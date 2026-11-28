@@ -17,6 +17,7 @@ import { fetchApproved } from "@/lib/submissions";
 import { useBookmarks } from "@/lib/bookmarks";
 import { Guestbook, GuestbookLink } from "./Reviews";
 import SubmitForm from "./SubmitForm";
+import { fetchNoteCounts } from "@/lib/reviews";
 import Assistant, { AssistantButton } from "./Assistant";
 import SvgMapView from "./map/SvgMapView";
 import KakaoMapView from "./map/KakaoMapView";
@@ -157,6 +158,19 @@ export default function ExhibitionMap({
   const [region, setRegion] = useState<Region>("kr");
   // 운영자가 승인한 '전시 등록 요청'은 Supabase에서 받아 함께 보여준다
   const [approved, setApproved] = useState<Exhibition[]>([]);
+  // 전시별 방명록 글 수 (지도 이름표·목록에 표시)
+  const [noteCounts, setNoteCounts] = useState<Map<string, number>>(new Map());
+  // 상세 창에서 방명록을 새로 읽었을 때(글을 쓰거나 지운 뒤 포함) 그 전시 숫자만 고친다
+  const updateNoteCount = useCallback((id: string, n: number | null) => {
+    if (n === null) return;
+    setNoteCounts((prev) => {
+      if ((prev.get(id) ?? 0) === n) return prev;
+      const next = new Map(prev);
+      if (n) next.set(id, n);
+      else next.delete(id);
+      return next;
+    });
+  }, []);
   useEffect(() => {
     let alive = true;
     loadLatest().then((d) => {
@@ -166,6 +180,9 @@ export default function ExhibitionMap({
       if (d.overseas) setOverseas((prev) => (sameExhibitions(prev, d.overseas!) ? prev : d.overseas!));
       if (d.popularity) setPopularity((prev) => (prev.updatedAt === d.popularity!.updatedAt ? prev : d.popularity!));
     });
+    fetchNoteCounts()
+      .then((m) => alive && setNoteCounts(m))
+      .catch(() => {});
     fetchApproved()
       .then((a) => alive && setApproved(a))
       .catch(() => {});
@@ -532,6 +549,7 @@ export default function ExhibitionMap({
     onMapDrag,
     spaces: shownSpaces,
     route: region !== "kr" ? null : route,
+    noteCounts,
   };
 
   return (
@@ -713,7 +731,9 @@ export default function ExhibitionMap({
                 <button key={x.id} className={"item" + (x.id === selectedId ? " sel" : "")} onClick={() => openFromList(x.id)}>
                   <Poster exhibition={x} className="thumb" />
                   <span className="t">
-                    <h3>{saved.has(x.id) && <span className="saved-dot" aria-label="저장한 전시">♥ </span>}{x.title}</h3>
+                    <h3>{saved.has(x.id) && <span className="saved-dot" aria-label="저장한 전시">♥ </span>}{x.title}
+                      {!!noteCounts.get(x.id) && <span className="lab-n item-n" aria-label={`방명록 ${noteCounts.get(x.id)}개`}>{noteCounts.get(x.id)}</span>}
+                    </h3>
                     <p>
                       {st.kind === "ending" ? <span className="tag end">{st.label}</span> : st.kind === "upcoming" ? <span className="tag up">{st.label}</span> : <span className="tag">{x.genre}</span>}
                       {dist.has(x.id) && <span className="dist">{formatDistance(dist.get(x.id)!)}</span>}
@@ -745,6 +765,7 @@ export default function ExhibitionMap({
             onClose={() => setSelectedId(null)}
             isSaved={saved.has(selected.id)}
             onToggleSaved={() => toggleSaved(selected.id)}
+            onNoteCount={updateNoteCount}
           />
         )}
       </aside>
@@ -776,13 +797,14 @@ export default function ExhibitionMap({
   );
 }
 
-function Detail({ x, distance, myLoc, onLocated, onClose, isSaved, onToggleSaved }: {
+function Detail({ x, distance, myLoc, onLocated, onClose, isSaved, onToggleSaved, onNoteCount }: {
   x: Exhibition;
   distance?: number;
   myLoc: MyLocation | null;
   onLocated: (loc: MyLocation) => void;
   onClose: () => void;
   isSaved: boolean;
+  onNoteCount: (id: string, n: number | null) => void;
   onToggleSaved: () => void;
 }) {
   const st = statusOf(x);
@@ -916,7 +938,13 @@ function Detail({ x, distance, myLoc, onLocated, onClose, isSaved, onToggleSaved
               {x.url ? " 아래 '전시 안내 보기'에서 자세한 내용을 볼 수 있어요." : ""}
             </p>
           )}
-          <Guestbook exhibitionId={x.id} onCount={setNoteCount} />
+          <Guestbook
+            exhibitionId={x.id}
+            onCount={(n) => {
+              setNoteCount(n);
+              onNoteCount(x.id, n);
+            }}
+          />
         </div>
       </div>
       <div className="cta">

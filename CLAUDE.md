@@ -35,7 +35,7 @@
 - `lib/remote.ts` — 앱이 열릴 때 GitHub raw(`DATA_BASE`)에서 최신 `data/*.json`을 받아 화면을 바꾼다. 실패하면 배포 때 묶인 데이터를 쓴다. (저장소가 공개여야 동작)
 - `lib/clean.ts` — 깨진 HTML 글자 정리 (서버·브라우저 공용).
 - **Supabase** (방명록·전시 등록 요청): `lib/supabase.ts`(라이브러리 없이 REST, 기기마다 익명 로그인), `lib/reviews.ts`, `lib/submissions.ts`, `components/Reviews.tsx`, `components/SubmitForm.tsx`. 테이블·보안 규칙은 `docs/supabase.sql`(SQL Editor에 붙여 실행). URL·anon 키는 `lib/config.ts`(공개용 값). 비어 있으면 리뷰·등록은 '준비 중'.
-  - 방명록(표 이름 `reviews`): 별점 없이 감상 한마디 + 정보 태그(`lib/reviews.ts`의 `NOTE_TAGS`). 전시당 기기 하나에 글 하나(고치기·지우기 가능). 숨기려면 `hidden=true`. 2026-11-18 별점을 없앰(`docs/supabase-guestbook.sql`). 위에 안내문("예술에 높고 낮음은 없습니다")을 둔다.
+  - 방명록(표 이름 `reviews`): 별점 없이 감상 한마디 + 정보 태그(`lib/reviews.ts`의 `NOTE_TAGS`). 전시별 글 수는 `fetchNoteCounts()`로 한 번에 받아 지도 핀 이름표 옆(말풍선+숫자, `components/map/label.ts`의 `.lab-n`)과 목록 제목 옆에 보인다. 상세 창에서 방명록을 다시 읽으면 그 전시 숫자만 고친다. 점수가 아니라 글 수만. 전시당 기기 하나에 글 하나(고치기·지우기 가능). 숨기려면 `hidden=true`. 2026-11-18 별점을 없앰(`docs/supabase-guestbook.sql`). 위에 안내문("예술에 높고 낮음은 없습니다")을 둔다.
   - 에티켓: 욕설 단어는 `lib/etiquette.ts`(앱)와 `docs/supabase-etiquette.sql`의 `has_bad_words`(서버)에 같이 있다. 바꿀 땐 두 곳 모두.
   - 신고: `review_reports`(운영자만 열람). 같은 글에 신고 3번이면 자동으로 `hidden=true`.
   - 등록 요청: `submissions`에 `pending`으로 들어감. 운영자가 `status`를 `approved`로 바꾸면 `approved_submissions` 보기로 공개돼 앱이 지도에 올린다(id `sub-…`). 연락처는 공개되지 않음.
