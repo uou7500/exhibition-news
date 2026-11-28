@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Exhibition } from "@/lib/types";
 import { statusOf } from "@/lib/status";
 import { futureKindOf } from "@/lib/future";
+import { labelElement, setLabelCount } from "./label";
 import { radiusBounds } from "@/lib/geo";
 import { POI_LABELS, type MapViewProps, type PoiCode } from "./types";
 
@@ -75,10 +76,7 @@ function pinElement(x: Exhibition, up: number, onClick: () => void): HTMLButtonE
   const pin = document.createElement("span");
   pin.className = "pin";
   pin.appendChild(document.createElement("i"));
-  const lab = document.createElement("span");
-  lab.className = "lab";
-  lab.textContent = x.title;
-  el.append(pin, lab);
+  el.append(pin, labelElement(x.title));
   if (futureKindOf(x)) el.append(starElement());
   setVoteBadge(el, up);
   el.addEventListener("click", (e) => {
@@ -88,7 +86,7 @@ function pinElement(x: Exhibition, up: number, onClick: () => void): HTMLButtonE
   return el;
 }
 
-export default function KakaoMapView({ appKey, items, selectedId, onSelect, onVisibleChange, focus, desktop, detailOpen, poi, myLoc, radius, locateSeq, onMapDrag, spaces, route, votes }: MapViewProps & { appKey: string }) {
+export default function KakaoMapView({ appKey, items, selectedId, onSelect, onVisibleChange, focus, desktop, detailOpen, poi, myLoc, radius, locateSeq, onMapDrag, spaces, route, noteCounts, votes }: MapViewProps & { appKey: string }) {
   const boxRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<any>(null);
   const clustererRef = useRef<any>(null);
@@ -255,6 +253,11 @@ export default function KakaoMapView({ appKey, items, selectedId, onSelect, onVi
       overlay.setZIndex(on ? 10 : 3);
     });
   }, [selectedId, items, ready]);
+
+  // 방명록 글 수 (이름표 옆)
+  useEffect(() => {
+    pinsRef.current.forEach(({ el }, id) => setLabelCount(el, noteCounts?.get(id)));
+  }, [noteCounts, items, ready]);
 
   // 확대 정도에 따라 핀 이름표 보이기
   useEffect(() => {

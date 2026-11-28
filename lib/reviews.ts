@@ -59,6 +59,15 @@ export async function fetchNotes(exhibitionId: string): Promise<Note[]> {
   return rows.map((r) => ({ ...r, tags: r.tags ?? [], vote: r.vote === 1 || r.vote === -1 ? r.vote : null }));
 }
 
+/** 전시별 방명록 글 수 (지도 이름표·목록에 표시). 숨긴 글은 보안 규칙에 따라 빠진다 */
+export async function fetchNoteCounts(): Promise<Map<string, number>> {
+  const m = new Map<string, number>();
+  if (!supabaseReady) return m;
+  const rows = await rest<{ exhibition_id: string }[]>("reviews?select=exhibition_id&limit=10000");
+  for (const r of rows) m.set(r.exhibition_id, (m.get(r.exhibition_id) ?? 0) + 1);
+  return m;
+}
+
 /** 내 방명록 쓰기·고치기 (전시마다 하나) */
 export async function saveNote(exhibitionId: string, body: string, tags: string[], nickname: string, vote: Vote | null): Promise<void> {
   const s = await session();
