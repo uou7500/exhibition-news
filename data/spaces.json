@@ -726,5 +726,61 @@
     "lon": 126.9058,
     "url": "https://wwwspace.kr/",
     "note": "망원동의 작가 지원 전시공간(1관 망원로6길 37 B1, 2관 월드컵로 163-5), 공모로 매달 전시"
+  },
+  {
+    "id": "the-untitled-void",
+    "name": "디언타이틀드보이드 (The Untitled Void)",
+    "search": "디언타이틀드보이드 성수동",
+    "area": "성수동",
+    "lat": 37.5455,
+    "lon": 127.044,
+    "url": "https://www.artbava.com/exhibits/forms-of-becoming",
+    "note": "성수동의 작은 현대미술 전시 공간, 신진 작가 2인전 등을 연다"
+  },
+  {
+    "id": "bulmoji",
+    "name": "공간불모지",
+    "search": "공간불모지 연수동",
+    "area": "샘말로8번길",
+    "url": "https://www.artbava.com/exhibits/평화교본friedensfibel-1-아직-하지-않은",
+    "instagram": "https://www.instagram.com/bullmoji",
+    "note": "인천 연수구의 작은 독립 전시 공간 (2026년 10월 박효범 개인전)"
+  },
+  {
+    "id": "tinc",
+    "name": "TINC",
+    "search": "TINC 삼선동",
+    "area": "삼선동",
+    "lat": 37.587,
+    "lon": 127.011,
+    "url": "https://t-i-n-c.com/",
+    "note": "성북구 삼선동 옛 교회 건물 3층의 전시 공간 (2026년 10월 서혜연 첫 개인전)"
+  },
+  {
+    "id": "space-pado",
+    "name": "공간 파도 (Space Pado)",
+    "search": "공간 파도 마포",
+    "area": "고산7길",
+    "url": "http://www.spacepado.kr",
+    "note": "마포구의 작은 전시 공간, 만지고 문지르는 촉각 작품 전시 등 (2026년 10월)"
+  },
+  {
+    "id": "anpak-space",
+    "name": "안팎스페이스",
+    "search": "안팎스페이스 북아현동",
+    "area": "북아현로",
+    "url": "https://www.artbava.com/exhibits/small-screen-baroque",
+    "note": "서대문구 북아현동 2층의 작은 전시 공간, 국내외 젊은 작가 그룹전 (2026년 8~9월)"
+  },
+  {
+    "id": "hab-hyoja",
+    "name": "합 (Hab)",
+    "search": "합 자하문로 55",
+    "area": "자하문로",
+    "lat": 37.581,
+    "lon": 126.97,
+    "url": "https://www.artbava.com/exhibits/권도연-개인전-금화의-밤",
+    "instagram": "https://www.instagram.com/hab_hyoja/",
+    "note": "서촌 자하문로의 작은 전시 공간 (2026년 10월 권도연 개인전)"
   }
 ]
