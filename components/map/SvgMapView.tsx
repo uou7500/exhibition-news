@@ -8,6 +8,7 @@ import { statusOf } from "@/lib/status";
 import { futureKindOf } from "@/lib/future";
 import { CITY_LABELS, DMZ_PATH, JEJU, LAND_PATH, MAP_HEIGHT, MAP_WIDTH, project } from "@/lib/korea-map";
 import type { MapViewProps } from "./types";
+import { noteText } from "./label";
 
 interface View { s: number; tx: number; ty: number }
 
@@ -279,10 +280,10 @@ export default function SvgMapView({ items, selectedId, onSelect, onVisibleChang
                 {(onRoute.size ? onRoute.has(x.id) : view.s > 5 || x.id === selectedId) && (
                   <span className="lab">
                     <span className="lab-t">{x.title}</span>
-                    <span className="lab-n" aria-label={noteCounts?.get(x.id) ? `방명록 ${noteCounts.get(x.id)}개` : undefined}>{noteCounts?.get(x.id) || ""}</span>
                   </span>
                 )}
                 {futureKindOf(x) && <span className="mk-star" aria-hidden="true" />}
+                {!!noteCounts?.get(x.id) && <span className={"mk-note" + (noteText(noteCounts.get(x.id)).length > 2 ? " long" : "")} aria-label={`방명록 ${noteCounts.get(x.id)}개`}>{noteText(noteCounts.get(x.id))}</span>}
               </button>
             );
           }

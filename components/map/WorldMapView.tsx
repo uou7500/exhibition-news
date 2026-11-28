@@ -8,7 +8,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Exhibition } from "@/lib/types";
 import { statusOf } from "@/lib/status";
 import { futureKindOf } from "@/lib/future";
-import { labelElement, setLabelCount } from "./label";
+import { labelElement, setPinNoteCount } from "./label";
 import type { MapViewProps } from "./types";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -161,9 +161,9 @@ export default function WorldMapView({ items, selectedId, onSelect, onVisibleCha
     });
   }, [selectedId, items, ready]);
 
-  // 방명록 글 수 (이름표 옆)
+  // 방명록 글 수 (핀 오른쪽 말풍선)
   useEffect(() => {
-    pinsRef.current.forEach(({ el }, id) => setLabelCount(el, noteCounts?.get(id)));
+    pinsRef.current.forEach(({ el }, id) => setPinNoteCount(el, noteCounts?.get(id)));
   }, [noteCounts, items, ready]);
 
   // 확대하면 핀 이름표 보이기
