@@ -11,7 +11,7 @@ import type { MapViewProps } from "./types";
 
 interface View { s: number; tx: number; ty: number }
 
-export default function SvgMapView({ items, selectedId, onSelect, onVisibleChange, focus, desktop, detailOpen, myLoc, radius, locateSeq, onMapDrag, route }: MapViewProps) {
+export default function SvgMapView({ items, selectedId, onSelect, onVisibleChange, focus, desktop, detailOpen, myLoc, radius, locateSeq, onMapDrag, route, noteCounts }: MapViewProps) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [size, setSize] = useState({ w: 0, h: 0 });
   const [view, setView] = useState<View>({ s: 1, tx: 0, ty: 0 });
@@ -276,7 +276,12 @@ export default function SvgMapView({ items, selectedId, onSelect, onVisibleChang
             return (
               <button key={x.id} className={cls} style={{ left: p[0], top: p[1] }} aria-label={`${x.title}, ${x.venue}`} onClick={() => onSelect(x.id)}>
                 <span className="pin"><i>{onRoute.has(x.id) ? routeOrder.indexOf(x.id) + 1 : null}</i></span>
-                {(onRoute.size ? onRoute.has(x.id) : view.s > 5 || x.id === selectedId) && <span className="lab">{x.title}</span>}
+                {(onRoute.size ? onRoute.has(x.id) : view.s > 5 || x.id === selectedId) && (
+                  <span className="lab">
+                    <span className="lab-t">{x.title}</span>
+                    <span className="lab-n" aria-label={noteCounts?.get(x.id) ? `방명록 ${noteCounts.get(x.id)}개` : undefined}>{noteCounts?.get(x.id) || ""}</span>
+                  </span>
+                )}
                 {futureKindOf(x) && <span className="mk-star" aria-hidden="true" />}
               </button>
             );

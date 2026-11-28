@@ -8,6 +8,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Exhibition } from "@/lib/types";
 import { statusOf } from "@/lib/status";
 import { futureKindOf } from "@/lib/future";
+import { labelElement, setLabelCount } from "./label";
 import type { MapViewProps } from "./types";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -52,10 +53,7 @@ function pinElement(x: Exhibition): HTMLButtonElement {
   const pin = document.createElement("span");
   pin.className = "pin";
   pin.appendChild(document.createElement("i"));
-  const lab = document.createElement("span");
-  lab.className = "lab";
-  lab.textContent = x.title;
-  el.append(pin, lab);
+  el.append(pin, labelElement(x.title));
   if (futureKindOf(x)) {
     const star = document.createElement("span");
     star.className = "mk-star";
@@ -65,7 +63,7 @@ function pinElement(x: Exhibition): HTMLButtonElement {
   return el;
 }
 
-export default function WorldMapView({ items, selectedId, onSelect, onVisibleChange, focus, desktop, detailOpen, myLoc, radius, locateSeq, onMapDrag, homeBounds, homeLabel }: MapViewProps & {
+export default function WorldMapView({ items, selectedId, onSelect, onVisibleChange, focus, desktop, detailOpen, myLoc, radius, locateSeq, onMapDrag, homeBounds, homeLabel, noteCounts }: MapViewProps & {
   /** 처음·'전체' 버튼을 누를 때 보여 줄 범위 (남서쪽, 북동쪽) */
   homeBounds: Bounds;
   /** 예: "미국 서부" */
@@ -162,6 +160,11 @@ export default function WorldMapView({ items, selectedId, onSelect, onVisibleCha
       marker.setZIndexOffset(on ? 1000 : 0);
     });
   }, [selectedId, items, ready]);
+
+  // 방명록 글 수 (이름표 옆)
+  useEffect(() => {
+    pinsRef.current.forEach(({ el }, id) => setLabelCount(el, noteCounts?.get(id)));
+  }, [noteCounts, items, ready]);
 
   // 확대하면 핀 이름표 보이기
   useEffect(() => {
