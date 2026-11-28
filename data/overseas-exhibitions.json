@@ -1411,5 +1411,143 @@
       "실험전시"
     ],
     "source": "manual"
+  },
+  {
+    "id": "us-ucb-windows-to-here-2026",
+    "title": "Windows to Here: Fall 2026 Senior Thesis Exhibition",
+    "venue": "Worth Ryder Art Gallery, UC Berkeley",
+    "city": "버클리",
+    "country": "US",
+    "lat": 37.8697,
+    "lon": -122.2552,
+    "genre": "기타",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-11",
+    "price": 0,
+    "description": "UC 버클리 미술실기(Art Practice) 전공 학부생 17명의 2026년 가을 졸업 논문 전시입니다. 학생 갤러리인 워스 라이더 갤러리에서 열리며, 12월 3일 오후 4~6시에 개막 행사가 있습니다. 주말에는 문을 닫습니다.",
+    "url": "https://art.berkeley.edu/gallery",
+    "address": "Anthropology and Art Practice Building, Room 116, Bancroft Way at College Ave, Berkeley, CA 94720",
+    "tags": [
+      "졸업전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-psarra-pythia-embodied-2026",
+    "title": "Afroditi Psarra: Pythia Embodied",
+    "venue": "Gallery 4Culture",
+    "city": "시애틀",
+    "country": "US",
+    "lat": 47.6016,
+    "lon": -122.3292,
+    "genre": "미디어",
+    "startDate": "2026-10-29",
+    "endDate": "2026-12-11",
+    "price": null,
+    "description": "시애틀 작가 아프로디티 프사라가 몸에 지니고 다니며 인터넷 없이 돌아가는 AI 신탁 '피티아'를 선보입니다. 마법·의례·고대 신화 글로 학습한 목소리와 직물 작업으로 여성의 몸을 다루는 기술의 통제를 묻습니다. 킹 카운티 공공 문화기관이 운영하는 작은 갤러리이며, 12월 3일 저녁 6~8시에 두 번째 리셉션이 있습니다.",
+    "url": "https://www.4culture.org/2026-27-season-gallery-4culture/",
+    "address": "101 Prefontaine Pl S, Seattle, WA 98104",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-dorr-bothwell-artcenter-2026",
+    "title": "Dorr Bothwell: In Her Mind's Eye",
+    "venue": "ArtCenter College of Design, Alyce de Roulet Williamson Gallery (Hillside Campus)",
+    "city": "패서디나",
+    "country": "US",
+    "lat": 34.1686,
+    "lon": -118.1855,
+    "genre": "회화",
+    "startDate": "2026-10-24",
+    "endDate": "2027-04-24",
+    "price": null,
+    "description": "캘리포니아의 초현실주의 화가이자 디자이너·교육자였던 도르 보스웰(1902–2000)을 처음으로 크게 돌아보는 전시입니다. 60년에 걸친 회화, 드로잉, 실크스크린, 도자, 직물 등 100점이 넘는 작품이 나옵니다. 아트센터 디자인대학 갤러리에서 열리며 수~토 낮 12시~5시에 엽니다.",
+    "url": "https://cms.artcenter.edu/connect/events/dorr-bothwell-in-her-minds-eye.html",
+    "address": "1700 Lida St, Pasadena, CA 91103",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-armory-nurtured-flames-2026",
+    "title": "Nurtured Flames: The Medicine of Fire",
+    "venue": "Armory Center for the Arts, Caldwell Gallery",
+    "city": "패서디나",
+    "country": "US",
+    "lat": 34.1488,
+    "lon": -118.1497,
+    "genre": "조각·설치",
+    "startDate": "2026-09-04",
+    "endDate": "2027-01-16",
+    "price": 0,
+    "description": "원주민 예술 단체 메스틀리 프로젝트와 함께 꾸린 전시로, 원주민 작가 11명이 불과 사람의 관계를 새 작품으로 풀어냅니다. 불을 두려움의 대상이 아니라 돌봄과 되살림의 힘으로 바라봅니다. 비영리 예술센터 아머리에서 목~토 오후 1~5시에 무료로 볼 수 있습니다.",
+    "url": "https://armoryarts.org/exhibitions/2026/nurtured-flames",
+    "address": "145 N Raymond Ave, Pasadena, CA 91103",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-oyg-empathys-alchemy-2026",
+    "title": "Empathy's Alchemy",
+    "venue": "Ortega y Gasset Projects",
+    "city": "브루클린",
+    "country": "US",
+    "lat": 40.675,
+    "lon": -73.9868,
+    "genre": "기타",
+    "startDate": "2026-11-07",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "작가들이 꾸려 가는 브루클린 고와너스의 전시 공간에서 열리는 단체전으로, 한국 출신 작가 선 유(Sun You)를 비롯한 다섯 작가가 참여합니다. 이야기·관찰·재료·의례 속에서 생겨나는 공감을 연금술에 빗대어 살핍니다. 토·일 오후 1~6시에만 엽니다.",
+    "url": "https://oygprojects.com/",
+    "address": "363 3rd Avenue, Brooklyn, NY 11215",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-80wse-incendiaries-2026",
+    "title": "Incendiaries: The People's Flag Show 1970",
+    "venue": "80WSE Gallery, NYU Steinhardt",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.73,
+    "lon": -73.9956,
+    "genre": "기타",
+    "startDate": "2026-09-09",
+    "endDate": "2027-01-16",
+    "price": null,
+    "description": "1970년 저드슨 기념교회에서 150명이 넘는 작가가 성조기를 재료로 베트남전에 반대했던 '민중의 깃발 전시'를 되짚는 뉴욕대 갤러리 전시입니다. 사진·영상·기록물로 페이스 링골드 등 작가 3명이 국기 모독죄로 기소된 일과 예술의 자유 문제를 보여 줍니다. 이본 레이너의 춤 'Trio A With Flags'가 중심 작품입니다.",
+    "thumbnail": "https://steinhardt.nyu.edu/sites/default/files/styles/16x9_400_x_225/public/2026-08/FLAG_POSTER2.png?h=12dedb86&itok=Uts-8Z1T",
+    "url": "https://steinhardt.nyu.edu/events/2026-09/80wse-gallery-exhibition-incendiaries-peoples-flag-show-1970",
+    "address": "80 Washington Square East, New York, NY 10003",
+    "source": "manual"
+  },
+  {
+    "id": "us-jungjin-lee-in-resonance-2026",
+    "title": "Jungjin Lee: In Resonance",
+    "venue": "Korean Cultural Center Washington, D.C.",
+    "city": "워싱턴 D.C.",
+    "country": "US",
+    "lat": 38.9131,
+    "lon": -77.0524,
+    "genre": "사진",
+    "startDate": "2026-12-03",
+    "endDate": "2027-02-19",
+    "price": null,
+    "description": "한국 사진가 이정진의 수십 년 작업을 아홉 개 연작으로 모은 전시입니다. 많은 작품이 한지에 감광액을 손으로 발라 인화한 것이어서 사진이면서 그림 같은 결을 지닙니다. 박주원이 객원 기획했고, 12월 3일 저녁 6시에 개막 행사가 있습니다.",
+    "url": "https://washingtondc.korean-culture.org/en/1126/board/890/list",
+    "address": "2370 Massachusetts Ave NW, Washington, DC 20008",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
   }
 ]
