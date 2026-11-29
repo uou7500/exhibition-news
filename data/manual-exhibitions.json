@@ -3602,5 +3602,76 @@
     "url": "https://www.d-art.co.kr/news/articleView.html?idxno=6675",
     "address": "서울 서초구 사임당로 66",
     "source": "manual"
+  },
+  {
+    "id": "manual-pageroom8-wayu-2026",
+    "title": "《와유 臥遊》 손동현 · 이은실 · 정해나",
+    "venue": "페이지룸8 (PAGEROOM8)",
+    "city": "서울",
+    "lat": 37.5797,
+    "lon": 126.9672,
+    "genre": "회화",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "서촌 옥인동의 전시공간 페이지룸8이 처음으로 여는 한국화 특별전입니다. 손동현·이은실·정해나 세 작가가 '누워서 산수를 유람한다'는 뜻의 와유(臥遊)를 주제로 오늘의 한국화를 보여 줍니다. 관람은 수~토 오후 1시~6시입니다.",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3759090",
+    "address": "서울 종로구 옥인길 18 3층",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kimsartfield-blank-never-empty-2026",
+    "title": "《백지가 비었던 적은 없다》 노영효 · 정다원 · 이예솔 · 임은지 · 주은 · 정안용 · 최민국",
+    "venue": "킴스아트필드미술관 1관",
+    "city": "부산",
+    "lat": 35.2196,
+    "lon": 129.2297,
+    "genre": "기타",
+    "startDate": "2026-10-27",
+    "endDate": "2026-12-12",
+    "price": null,
+    "description": "미술관의 신진·청년 작가 지원 사업에 참여했던 작가 7명을 다시 비추는 재조명 기획전으로, 60여 점을 보여 준다. 일·월 휴무, 11~18시.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026092701060166868",
+    "address": "부산 기장군 기장읍 동암해안길 53",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-cheongju-craft-residency-2026",
+    "title": "2026 공예스튜디오 입주작가 결과보고전 《시간이 쓰는 텍스트》",
+    "venue": "문화제조창 본관 3층 갤러리5 (청주시한국공예관)",
+    "city": "청주",
+    "lat": 36.6478,
+    "lon": 127.4893,
+    "genre": "공예",
+    "startDate": "2026-11-26",
+    "endDate": "2026-12-13",
+    "price": 0,
+    "description": "청주시한국공예관 공예스튜디오에 머문 금속·도자·섬유·옻칠·유리 작가 15명과 중국·프랑스 해외 레지던시 작가 3명의 결과보고전. 제목은 작가들이 직접 제안하고 투표로 골랐고, 비평가 매칭 프로그램에서 나온 비평 글 일부도 함께 전시한다. 월요일 휴관.",
+    "thumbnail": "https://www.okcb.net/data/okcb_net/mainimages/202611/350_495_2026112521221074.jpg",
+    "url": "https://okcb.net/117025",
+    "address": "충북 청주시 청원구 상당로 314",
+    "source": "manual"
+  },
+  {
+    "id": "manual-goeun-leeinmi-fluidscape-2026",
+    "title": "이인미 개인전 《흐르는 도시 FLUID SCAPE》",
+    "venue": "고은사진미술관",
+    "city": "부산",
+    "lat": 35.1612,
+    "lon": 129.1591,
+    "genre": "사진",
+    "startDate": "2026-09-16",
+    "endDate": "2026-12-26",
+    "price": null,
+    "description": "고은사진미술관 '부산 프로젝트'로 열리는 이인미의 개인전. 약 3년 동안 부산을 담은 신작 60여 점을 보여 준다. 화~일 10~18시.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026102119174767033",
+    "address": "부산 해운대구 해운대로452번길 16",
+    "source": "manual"
   }
 ]
