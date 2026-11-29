@@ -782,5 +782,49 @@
     "url": "https://www.artbava.com/exhibits/권도연-개인전-금화의-밤",
     "instagram": "https://www.instagram.com/hab_hyoja/",
     "note": "서촌 자하문로의 작은 전시 공간 (2026년 10월 권도연 개인전)"
+  },
+  {
+    "id": "d-slash-p",
+    "name": "d/p (디피)",
+    "search": "낙원악기상가 d/p 낙원동",
+    "area": "삼일대로",
+    "lat": 37.5733,
+    "lon": 126.9879,
+    "url": "https://padograph.com/ko/spaces/128",
+    "instagram": "https://www.instagram.com/dslashp/",
+    "note": "종로3가 낙원악기상가 417호, 기획자가 꾸리는 작은 전시공간 (지금 《곶 串 got》 11.17~12.19, 아트바바 목록)"
+  },
+  {
+    "id": "ff-seoul",
+    "name": "FF Seoul",
+    "search": "FF Seoul 세운상가",
+    "area": "청계천로",
+    "lat": 37.569,
+    "lon": 126.9946,
+    "url": "https://ffseoul.com/",
+    "instagram": "https://www.instagram.com/ffseoul/",
+    "note": "세운상가 가동 325호, 작가 8명이 함께 운영하는 아티스트런 스페이스 (2026.10~11 《Body as mountain》)"
+  },
+  {
+    "id": "haeso-seongsu",
+    "name": "해소 (Haeso)",
+    "search": "해소 성수동",
+    "area": "성수이로24길",
+    "lat": 37.5465,
+    "lon": 127.059,
+    "url": "https://www.artbava.com/exhibits/%EA%B9%80%EC%9D%B4%EB%8B%A8-%EC%9D%B4%ED%95%B4%EB%8F%99-%EA%B0%9D%EC%B2%B4%EC%A7%84%EB%8F%99%EC%84%B8%EA%B3%84-object-vibroscape",
+    "instagram": "https://www.instagram.com/haeso_seongsu",
+    "note": "성수동 지하 전시공간, 신진 작가 전시·퍼포먼스 (2026.10 김이단·이해동 《객체진동세계》)"
+  },
+  {
+    "id": "pageroom8",
+    "name": "페이지룸8 (Pageroom8)",
+    "search": "페이지룸8 옥인동",
+    "area": "옥인길",
+    "lat": 37.581,
+    "lon": 126.968,
+    "url": "https://www.d-art.co.kr/news/articleView.html?idxno=6526",
+    "instagram": "https://www.instagram.com/pageroom8/",
+    "note": "서촌 옥인길 3층, 전시와 미술 책을 함께 만드는 작은 갤러리 (2026.10~11 양소정 《ROYGBIV》)"
   }
 ]
