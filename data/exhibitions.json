@@ -2930,23 +2930,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-385584",
-    "title": "모던시대 선비의 안목이 머문 자리 - 일상과 예술의 균형",
-    "venue": "국립나주박물관",
-    "city": "광주",
-    "lat": 34.91484578042014,
-    "lon": 126.65889105907927,
-    "genre": "기타",
-    "startDate": "2026-06-23",
-    "endDate": "2026-12-31",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202606/9fe99c8d32254b1586546502343819ea.jpg",
-    "url": "https://naju.museum.go.kr/prog/spclexht/B/kor/sub02_02_01/view.do?spclExhtId=SPCLEXHT_00000000046",
-    "address": "전남광주통합특별시 나주시 반남면 고분로 747 국립나주박물관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-387813",
     "title": "김포문화재단 소장전 《미래를 꿈꾸는 한강 문화8경》",
     "venue": "김포문화재단",
@@ -2961,6 +2944,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/07/rdf_2026070721243506757.jpg",
     "url": "https://www.gcf.or.kr/main/exh/view.do?mthd=EXH&amp;exh_sn=1827",
     "address": "경기도 김포시 돌문로 26 김포문화재단",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-385584",
+    "title": "모던시대 선비의 안목이 머문 자리 - 일상과 예술의 균형",
+    "venue": "국립나주박물관",
+    "city": "광주",
+    "lat": 34.91484578042014,
+    "lon": 126.65889105907927,
+    "genre": "기타",
+    "startDate": "2026-06-23",
+    "endDate": "2026-12-31",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202606/9fe99c8d32254b1586546502343819ea.jpg",
+    "url": "https://naju.museum.go.kr/prog/spclexht/B/kor/sub02_02_01/view.do?spclExhtId=SPCLEXHT_00000000046",
+    "address": "전남광주통합특별시 나주시 반남면 고분로 747 국립나주박물관",
     "source": "culture.go.kr"
   },
   {
