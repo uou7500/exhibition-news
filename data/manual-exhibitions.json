@@ -3466,5 +3466,141 @@
       "작가전"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-choi-minkyung-outhouse-2026",
+    "title": "최민경 개인전 《손 끝에 남는 온기》",
+    "venue": "별관 (outhouse)",
+    "city": "서울",
+    "lat": 37.5563,
+    "lon": 126.9083,
+    "genre": "기타",
+    "startDate": "2026-11-28",
+    "endDate": "2026-12-13",
+    "price": null,
+    "description": "망원동 독립공간 별관(outhouse)에서 열리는 최민경 작가의 개인전입니다. K-아트 청년창작자 지원사업의 도움을 받아 기획됐고, 전시 기간 동안 쉬는 날 없이 오후 1시부터 8시까지 엽니다.",
+    "url": "https://outhouse.kr/entry/%EC%86%90-%EB%81%9D%EC%97%90-%EB%82%A8%EB%8A%94-%EC%98%A8%EA%B8%B0",
+    "address": "서울 마포구 망원로 74 2층",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-leetaedong-wasthere-2026",
+    "title": "이태동 개인전 《WasThere》",
+    "venue": "갤러리 크레인 (GALLERY CRANE)",
+    "city": "서울",
+    "lat": 37.6095,
+    "lon": 126.972,
+    "genre": "회화",
+    "startDate": "2026-11-14",
+    "endDate": "2026-12-12",
+    "price": null,
+    "description": "청년 작가 이태동의 개인전. 서로 다른 시간과 장소의 기억·풍경을 사진과 인터넷 이미지에서 모아 한 화면에 겹쳐 그리고 지우며, 익숙하지만 어디에도 없는 장소를 만든다. 화~토 11:00~18:30, 일·월 휴관.",
+    "thumbnail": "https://cdn.d-art.co.kr/news/thumbnail/202611/6710_23449_592_v150.jpg",
+    "url": "https://www.d-art.co.kr/news/articleView.html?idxno=6710",
+    "address": "서울 종로구 평창30길 17",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-leeyeeun-pinch-2026",
+    "title": "이예은 개인전 《끼임 주의》",
+    "venue": "갤러리퍼플 (Gallery Purple)",
+    "city": "남양주",
+    "lat": 37.585,
+    "lon": 127.23,
+    "genre": "조각·설치",
+    "startDate": "2026-11-13",
+    "endDate": "2026-12-26",
+    "price": null,
+    "description": "생계를 위한 노동과 작업 사이의 긴장을 다룬 개인전. 단단한 금속 구조물과 그 사이에서 눌리고 휘는 연약한 사물, 일상 사진, 매달린 달걀, 남에게서 받은 물건을 쌓은 연작이 함께 놓인다. 화~토 10:00~18:00, 일·월 휴관.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_copy_sHYgMge.jpg",
+    "url": "https://www.artbava.com/exhibits/%EC%9D%B4%EC%98%88%EC%9D%80-%EB%81%BC%EC%9E%84-%EC%A3%BC%EC%9D%98",
+    "address": "경기 남양주시 와부읍 수레로 457-1",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-loading-zone-spaceisu-2026",
+    "title": "신석호 · 양윤화 2인전 《로딩존 Loading Zone》",
+    "venue": "스페이스 이수 (Space Isu)",
+    "city": "서울",
+    "lat": 37.4995,
+    "lon": 126.9965,
+    "genre": "조각·설치",
+    "startDate": "2026-11-14",
+    "endDate": "2027-01-29",
+    "price": null,
+    "description": "1993년생 두 조각가가 몸과 재료가 만나며 형태가 생기고 바뀌는 과정을 보여 주는 2인전(기획 김소현). 신석호는 몸무게로 큰 철 구조물의 균형을 흔들고, 양윤화는 가벼운 천을 들어 올려 잠깐의 부피를 만든다. 매일 13:00~18:00, 공휴일 휴관.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/0_xeJqvQO.jpg",
+    "url": "https://www.artbava.com/exhibits/%EC%8B%A0%EC%84%9D%ED%98%B8-%EC%96%91%EC%9C%A4%ED%99%94-%EB%A1%9C%EB%94%A9%EC%A1%B4",
+    "address": "서울 서초구 사평대로 84",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-still-exposing-thec-2026",
+    "title": "김박현정 · 김재연 2인전 《스틸 익스포징》",
+    "venue": "갤러리더씨 (Gallery The C)",
+    "city": "서울",
+    "lat": 37.5432,
+    "lon": 126.9586,
+    "genre": "사진",
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-18",
+    "price": null,
+    "description": "'왜 우리는 사진을 놓지 못하는가'라는 물음에서 출발한 사진 2인전(기획 박이현). 경제적으로 합리적이지 않다는 걸 알면서도 여전히(Still) 사진 곁에 머무는 이유를 두 작가가 각자의 방식으로 풀어낸다. 화~일 12:00~18:00, 월 휴관.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_7v9DUlZ.jpg",
+    "url": "https://www.artbava.com/exhibits/%EA%B9%80%EB%B0%95%ED%98%84%EC%A0%95-%EA%B9%80%EC%9E%AC%EC%97%B0-%EC%8A%A4%ED%8B%B8-%EC%9D%B5%EC%8A%A4%ED%8F%AC%EC%A7%95",
+    "address": "서울 용산구 임정로 35",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kimyoonsoo-datmuseum-2026",
+    "title": "김윤수 개인전 《땅에 몸을 대고》",
+    "venue": "닻미술관 프레임",
+    "city": "경기",
+    "lat": 37.396,
+    "lon": 127.285,
+    "genre": "조각·설치",
+    "startDate": "2026-09-12",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "description": "2025년 봄부터 겨울까지 산과 들, 정원과 길가를 걸으며 작은 생명과 계절의 변화를 적은 기록을 조각·드로잉·회화·글과 함께 보여 준다. 먹물 들인 천 위의 눈 결정, 벽에 분필로 그린 〈안개〉 등이 나온다. 수~일 11:00~17:30, 무료.",
+    "thumbnail": "https://cdn.d-art.co.kr/news/photo/202609/6338_21505_3724.jpg",
+    "url": "https://www.d-art.co.kr/news/articleView.html?idxno=6338",
+    "address": "경기 광주시 초월읍 진새골길 184",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-choijeonghyeok-runny-2026",
+    "title": "최정혁 개인전 《머금다 : 색이 익어가는 시간》",
+    "venue": "뤄니갤러리 서초점 (Runny Gallery)",
+    "city": "서울",
+    "lat": 37.489,
+    "lon": 127.015,
+    "genre": "회화",
+    "startDate": "2026-11-14",
+    "endDate": "2026-12-13",
+    "price": null,
+    "description": "사과를 소재로 현실과 허구의 경계를 묻는 회화 개인전. 익어 가는 사과 위에 눈이 내리거나 사과나무에 봄꽃이 피는, 있을 수 없는 장면을 극사실적으로 그려 AI 이미지 시대의 '진짜'를 생각하게 한다.",
+    "thumbnail": "https://cdn.d-art.co.kr/news/photo/202611/6675_23283_3242.jpg",
+    "url": "https://www.d-art.co.kr/news/articleView.html?idxno=6675",
+    "address": "서울 서초구 사임당로 66",
+    "source": "manual"
   }
 ]
