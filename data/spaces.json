@@ -826,5 +826,55 @@
     "url": "https://www.d-art.co.kr/news/articleView.html?idxno=6526",
     "instagram": "https://www.instagram.com/pageroom8/",
     "note": "서촌 옥인길 3층, 전시와 미술 책을 함께 만드는 작은 갤러리 (2026.10~11 양소정 《ROYGBIV》)"
+  },
+  {
+    "id": "nangman-lab",
+    "name": "낭만시간연구소 (Nangman Lab)",
+    "search": "낭만시간연구소 초량동",
+    "area": "초량로",
+    "lat": 35.1185,
+    "lon": 129.039,
+    "url": "https://artnet.kr/p/solo-exhibitions/1616",
+    "instagram": "https://www.instagram.com/nangman.lab/",
+    "note": "부산 초량동 골목 안 파란 주택을 쓰는 작은 전시공간 (네이버 예약 입장)"
+  },
+  {
+    "id": "sozip-gangneung",
+    "name": "소집 (Sozip)",
+    "search": "소집 갤러리 병산동",
+    "area": "공항길30번길",
+    "lat": 37.7619146,
+    "lon": 128.9396638,
+    "url": "https://artnet.kr/p/solo-exhibitions/1615",
+    "instagram": "https://www.instagram.com/storysozip/",
+    "note": "강릉 병산동 '감자적본부' 뒤 회색 건물의 작은 갤러리, 젊은 작가 개인전을 꾸준히 엶"
+  },
+  {
+    "id": "jeonsigongan-hongik",
+    "name": "전시공간 (Jeonsigongan)",
+    "search": "전시공간 홍익로5길",
+    "area": "홍익로5길",
+    "lat": 37.553,
+    "lon": 126.9225,
+    "url": "https://www.artbava.com/exhibits/no-filter",
+    "note": "홍대 앞 홍익로5길의 작은 전시공간, 젊은 작가 기획전·개인전을 엶"
+  },
+  {
+    "id": "jay-studio-busan",
+    "name": "제이작업실",
+    "search": "제이작업실 증산동로",
+    "area": "증산동로",
+    "lat": 35.1225,
+    "lon": 129.042,
+    "url": "https://www.busan.com/view/busan/view.php?code=2026102119174767033",
+    "note": "부산 동구 증산동로 2층의 작은 작업실 겸 전시공간"
+  },
+  {
+    "id": "byeolchae-busan",
+    "name": "복합예술공간 별채",
+    "search": "복합예술공간 별채 새싹로",
+    "area": "새싹로",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026102119174767033",
+    "note": "부산진구 새싹로 대양빌딩 지하 1층의 복합예술공간"
   }
 ]
