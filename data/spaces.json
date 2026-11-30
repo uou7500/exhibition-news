@@ -876,5 +876,14 @@
     "area": "새싹로",
     "url": "https://www.busan.com/view/busan/view.php?code=2026102119174767033",
     "note": "부산진구 새싹로 대양빌딩 지하 1층의 복합예술공간"
+  },
+  {
+    "id": "futura-seoul",
+    "name": "푸투라 서울 (FUTURA SEOUL)",
+    "search": "푸투라서울 북촌로",
+    "area": "북촌로",
+    "url": "https://www.futuraseoul.org/",
+    "instagram": "https://www.instagram.com/futuraseoul/",
+    "note": "북촌 가회동(북촌로 61)에 문을 연 350평 규모의 전시 공간, '시' 연작 전시"
   }
 ]
