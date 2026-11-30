@@ -86,7 +86,7 @@ function pinElement(x: Exhibition, up: number, onClick: () => void): HTMLButtonE
   return el;
 }
 
-export default function KakaoMapView({ appKey, items, selectedId, onSelect, onVisibleChange, focus, desktop, detailOpen, poi, myLoc, radius, locateSeq, onMapDrag, spaces, route, noteCounts, votes }: MapViewProps & { appKey: string }) {
+export default function KakaoMapView({ appKey, items, selectedId, onSelect, onVisibleChange, focus, desktop, detailOpen, poi, myLoc, radius, locateSeq, onMapDrag, spaces, route, noteCounts, fitSeq, votes }: MapViewProps & { appKey: string }) {
   const boxRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<any>(null);
   const clustererRef = useRef<any>(null);
@@ -381,6 +381,25 @@ export default function KakaoMapView({ appKey, items, selectedId, onSelect, onVi
       circle.setMap(null);
     }
   }, [ready, myLoc, radius]);
+
+  // 전시 도우미 '지도에서 모두 보기': 찾은 전시가 모두 보이게 맞춘다
+  useEffect(() => {
+    if (!ready || !fitSeq) return;
+    const kakao = window.kakao;
+    const map = mapRef.current;
+    const xs = latest.current.items;
+    if (!xs.length) return;
+    const isDesk = latest.current.desktop;
+    if (xs.length === 1) {
+      map.setLevel(4);
+      map.setCenter(new kakao.maps.LatLng(xs[0].lat, xs[0].lon));
+      return;
+    }
+    const bounds = new kakao.maps.LatLngBounds();
+    xs.forEach((x) => bounds.extend(new kakao.maps.LatLng(x.lat, x.lon)));
+    // 위: 검색·필터, 아래: 목록 시트 + 대화창 띠(모바일), 왼쪽: 목록 패널, 오른쪽: 대화창(데스크톱)
+    map.setBounds(bounds, isDesk ? 80 : 190, isDesk ? 440 : 50, isDesk ? 60 : 290, isDesk ? 420 : 50);
+  }, [ready, fitSeq]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // 내 위치 버튼이나 반경을 바꾸면 지도를 그 범위에 맞춘다
   useEffect(() => {

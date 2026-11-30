@@ -12,7 +12,7 @@ import { noteText } from "./label";
 
 interface View { s: number; tx: number; ty: number }
 
-export default function SvgMapView({ items, selectedId, onSelect, onVisibleChange, focus, desktop, detailOpen, myLoc, radius, locateSeq, onMapDrag, route, noteCounts, votes }: MapViewProps) {
+export default function SvgMapView({ items, selectedId, onSelect, onVisibleChange, focus, desktop, detailOpen, myLoc, radius, locateSeq, onMapDrag, route, noteCounts, fitSeq, votes }: MapViewProps) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [size, setSize] = useState({ w: 0, h: 0 });
   const [view, setView] = useState<View>({ s: 1, tx: 0, ty: 0 });
@@ -177,6 +177,28 @@ export default function SvgMapView({ items, selectedId, onSelect, onVisibleChang
     setView({ s, tx: cx - px * s, ty: cy - py * s });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [locateSeq, radius]);
+
+  // 전시 도우미 '지도에서 모두 보기': 찾은 전시가 모두 보이게
+  useEffect(() => {
+    if (!fitSeq || !items.length) return;
+    const { w, h } = sizeRef.current;
+    const pts = items.map((x) => project(x.lat, x.lon));
+    const xs = pts.map((p) => p[0]);
+    const ys = pts.map((p) => p[1]);
+    const L = desktop ? 420 : 40;
+    const R = desktop ? 440 : 40;
+    const T = desktop ? 80 : 190;
+    const B = desktop ? 60 : 290;
+    const bw = Math.max(0.02, Math.max(...xs) - Math.min(...xs));
+    const bh = Math.max(0.02, Math.max(...ys) - Math.min(...ys));
+    const s = Math.max(0.5, Math.min(400, (w - L - R) / bw, (h - T - B) / bh));
+    const cx = L + (w - L - R) / 2;
+    const cy = T + (h - T - B) / 2;
+    const mx = (Math.max(...xs) + Math.min(...xs)) / 2;
+    const my = (Math.max(...ys) + Math.min(...ys)) / 2;
+    setView({ s, tx: cx - mx * s, ty: cy - my * s });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [fitSeq]);
 
   // 전시 도우미 동선에 지도 맞추기
   useEffect(() => {

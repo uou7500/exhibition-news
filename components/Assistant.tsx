@@ -30,6 +30,8 @@ export default function Assistant({
   onOpenExhibition,
   onShowRoute,
   routeIds = null,
+  onShowOnMap,
+  pickKey = null,
 }: {
   open: boolean;
   minimized?: boolean;
@@ -45,6 +47,10 @@ export default function Assistant({
   onShowRoute: (ids: string[]) => void;
   /** 지금 지도에 그려져 있는 동선 */
   routeIds?: string[] | null;
+  /** 답에서 찾은 전시를 모두 지도에 보여 달라는 요청 */
+  onShowOnMap: (ids: string[], label: string) => void;
+  /** 지금 지도에 보이는 '찾은 전시' 묶음 (같은 답인지 비교용) */
+  pickKey?: string | null;
 }) {
   const [msgs, setMsgs] = useState<Msg[]>([HELLO]);
   const [text, setText] = useState("");
@@ -182,6 +188,19 @@ export default function Assistant({
                     <path d="M7.5 18H15a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7.5" />
                   </svg>
                   {routeIds?.join() === m.ids.join() ? "지도에 동선이 그려져 있어요" : "지도에서 동선 보기"}
+                </button>
+              )}
+              {!m.route && m.allIds && m.allIds.length > 0 && (
+                <button
+                  type="button"
+                  className={"ai-route-btn ai-map-btn" + (pickKey === m.allIds.join() ? " on" : "")}
+                  onClick={() => onShowOnMap(m.allIds!, m.label ?? "찾은 전시")}
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" />
+                    <circle cx="12" cy="10" r="2.3" />
+                  </svg>
+                  {pickKey === m.allIds.join() ? `지도에 ${m.allIds.length}곳이 보여요` : `지도에서 ${m.allIds.length}곳 모두 보기`}
                 </button>
               )}
               {m.extra && byId.has(m.extra.id) && (
