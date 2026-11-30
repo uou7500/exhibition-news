@@ -387,6 +387,12 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .ai-cards.route{position:relative}
 .ai-route-btn{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;border:1px solid var(--future);background:var(--panel);color:var(--future);border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:600}
 .ai-route-btn.on{background:var(--future);color:#fff}
+.ai-map-btn{border-color:var(--accent);color:var(--accent)}
+.ai-map-btn.on{background:var(--accent);color:var(--accent-ink)}
+.pick-banner{max-width:calc(100vw - 32px);top:198px}
+@media (min-width:900px){.pick-banner{top:24px}}
+.pick-banner-mark{color:var(--accent);font-size:14px}
+.pick-banner-text{overflow:hidden;text-overflow:ellipsis}
 .ai-extra{display:flex;flex-direction:column;gap:6px;width:100%;min-width:min(300px,78vw);border-left:3px solid var(--future);padding-left:10px}
 .ai-extra-h{margin:0;font-size:12.5px;font-weight:600;color:var(--future)}
 .route-num{width:28px;height:28px;border-radius:50%;border:2.5px solid #fff;background:#7b2ff7;color:#fff;font-size:14px;font-weight:700;display:grid;place-items:center;box-shadow:0 2px 6px rgba(0,0,0,.35);padding:0;font-variant-numeric:tabular-nums}
