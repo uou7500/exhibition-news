@@ -8,8 +8,10 @@ export interface Exhibition {
   id: string;
   title: string;
   venue: string;
-  /** 시·군 이름. 예: "서울", "부산", "완주" */
+  /** 시·군 이름. 예: "서울", "부산", "완주" (해외는 한글 도시 이름. 예: "로스앤젤레스") */
   city: string;
+  /** 나라 코드. 비어 있으면 한국. 해외 전시(data/overseas-exhibitions.json)는 "US" */
+  country?: string;
   lat: number;
   lon: number;
   genre: Genre;
@@ -30,5 +32,7 @@ export interface Exhibition {
   /** 데이터 출처 */
   /** 직접 붙인 분류. 예: ["졸업전시"], ["실험전시"], ["작가전"] */
   tags?: string[];
+  /** 검색용 다른 이름. 예: 갤러리현대 → ["현대갤러리", "현대화랑", "Gallery Hyundai"] */
+  keywords?: string[];
   source: "sample" | "culture.go.kr" | "manual";
 }

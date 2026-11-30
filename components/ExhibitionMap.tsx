@@ -11,14 +11,17 @@ import type { PopularityData } from "@/lib/picks";
 import type { Space } from "@/lib/spaces";
 import type { TodayArt } from "@/lib/paintings";
 import { futureKindOf } from "@/lib/future";
+import { NEAR_ONLY_BELOW, matchLevel, searchTerms } from "@/lib/search";
 import { loadLatest } from "@/lib/remote";
 import { fetchApproved } from "@/lib/submissions";
 import { useBookmarks } from "@/lib/bookmarks";
 import { Guestbook, GuestbookLink } from "./Reviews";
 import SubmitForm from "./SubmitForm";
+import { fetchNoteCounts } from "@/lib/reviews";
 import Assistant, { AssistantButton } from "./Assistant";
 import SvgMapView from "./map/SvgMapView";
 import KakaoMapView from "./map/KakaoMapView";
+import WorldMapView from "./map/WorldMapView";
 import { POI_LABELS, type PoiCode } from "./map/types";
 
 const GENRES: Genre[] = ["회화", "미디어", "사진", "조각·설치", "공예", "디자인", "기타"];
@@ -26,6 +29,20 @@ const POI_CODES: PoiCode[] = ["CS2", "CE7", "SW8"];
 type StatusFilter = "all" | "on" | "upcoming";
 
 const DESKTOP = 900;
+/** 세계 지도에는 주변 장소·독립공간이 없다 (렌더링마다 새 값이 생기지 않게 밖에 둔다) */
+const NO_POI = new Set<PoiCode>();
+const NO_SPACES: Space[] = [];
+
+/** 지도 위에서 고르는 지역. 해외 전시는 경도로 미국 서부(로키산맥 서쪽)·동부를 나눈다 */
+type Region = "kr" | "usw" | "use";
+const US_WEST_MAX_LON = -104;
+const REGION_INFO: Record<Exclude<Region, "kr">, { label: string; bounds: [[number, number], [number, number]] }> = {
+  usw: { label: "미국 서부", bounds: [[32.4, -124.8], [48.2, -116.5]] },
+  use: { label: "미국 동부", bounds: [[25.4, -81.2], [42.6, -70.8]] },
+};
+function regionOf(x: Exhibition): Exclude<Region, "kr"> {
+  return x.lon < US_WEST_MAX_LON ? "usw" : "use";
+}
 /** 내려간 대화창 띠의 높이(px). globals.css의 --ai-peek과 같게 */
 const AI_PEEK = 64;
 const KAKAO_KEY = KAKAO_MAP_KEY;
@@ -35,6 +52,22 @@ function directionsUrl(x: Exhibition, from: MyLocation | null): string {
   const to = `${encodeURIComponent(x.venue)},${x.lat},${x.lon}`;
   if (!from) return `https://map.kakao.com/link/to/${to}`;
   return `https://map.kakao.com/link/from/${encodeURIComponent("내 위치")},${from.lat},${from.lon}/to/${to}`;
+}
+
+/** 해외 전시인지 (country가 비어 있거나 "KR"이면 국내) */
+function isOverseas(x: Exhibition): boolean {
+  return !!x.country && x.country !== "KR";
+}
+
+/** 구글 지도 길찾기 (해외 전시용. 출발지는 구글 지도가 현재 위치로 채운다) */
+function googleDirectionsUrl(x: Exhibition): string {
+  return `https://www.google.com/maps/dir/?api=1&destination=${x.lat},${x.lon}`;
+}
+
+/** 목록·상세에 보일 관람료. 해외 전시는 원화가 아니라 원문 표기(예: "일반 $25")를 그대로 보여 준다 */
+function priceLabel(x: Exhibition): string {
+  if (x.priceText && (x.price !== null || isOverseas(x))) return x.priceText;
+  return formatPrice(x.price);
 }
 
 /** 네이버 지도 웹 주소 (앱이 없거나 컴퓨터일 때). 장소 이름·주소로 검색해 연다. */
@@ -102,12 +135,15 @@ function useDesktop() {
 
 export default function ExhibitionMap({
   exhibitions: initialExhibitions,
+  overseas: initialOverseas = [],
   isSample,
   popularity: initialPopularity,
   spaces,
   initialArt,
 }: {
   exhibitions: Exhibition[];
+  /** 해외(미국 서부) 전시. '미국 서부' 버튼을 누르면 이 목록과 세계 지도로 바뀐다 */
+  overseas?: Exhibition[];
   isSample: boolean;
   popularity: PopularityData;
   spaces: Space[];
@@ -117,16 +153,36 @@ export default function ExhibitionMap({
   // 배포 때 묶인 데이터로 먼저 그리고, 열리자마자 최신 데이터를 받아 바꾼다
   const [exhibitions, setExhibitions] = useState(initialExhibitions);
   const [popularity, setPopularity] = useState(initialPopularity);
+  const [overseas, setOverseas] = useState(initialOverseas);
+  // 지금 보는 지역: 국내(카카오맵) / 미국 서부(세계 지도)
+  const [region, setRegion] = useState<Region>("kr");
   // 운영자가 승인한 '전시 등록 요청'은 Supabase에서 받아 함께 보여준다
   const [approved, setApproved] = useState<Exhibition[]>([]);
+  // 전시별 방명록 글 수 (지도 이름표·목록에 표시)
+  const [noteCounts, setNoteCounts] = useState<Map<string, number>>(new Map());
+  // 상세 창에서 방명록을 새로 읽었을 때(글을 쓰거나 지운 뒤 포함) 그 전시 숫자만 고친다
+  const updateNoteCount = useCallback((id: string, n: number | null) => {
+    if (n === null) return;
+    setNoteCounts((prev) => {
+      if ((prev.get(id) ?? 0) === n) return prev;
+      const next = new Map(prev);
+      if (n) next.set(id, n);
+      else next.delete(id);
+      return next;
+    });
+  }, []);
   useEffect(() => {
     let alive = true;
     loadLatest().then((d) => {
       if (!alive) return;
       // 배포 때 묶인 자료와 같으면 바꾸지 않는다 → 목록·지도 핀·포스터를 처음부터 다시 그리는 일(시작 직후 버벅임)을 피한다
       if (d.exhibitions) setExhibitions((prev) => (sameExhibitions(prev, d.exhibitions!) ? prev : d.exhibitions!));
+      if (d.overseas) setOverseas((prev) => (sameExhibitions(prev, d.overseas!) ? prev : d.overseas!));
       if (d.popularity) setPopularity((prev) => (prev.updatedAt === d.popularity!.updatedAt ? prev : d.popularity!));
     });
+    fetchNoteCounts()
+      .then((m) => alive && setNoteCounts(m))
+      .catch(() => {});
     fetchApproved()
       .then((a) => alive && setApproved(a))
       .catch(() => {});
@@ -135,6 +191,10 @@ export default function ExhibitionMap({
     };
   }, []);
   const allExhibitions = useMemo(() => (approved.length ? [...exhibitions, ...approved] : exhibitions), [exhibitions, approved]);
+  // 지도·목록·필터가 쓰는 전시: 고른 지역의 것만. (시작 화면·전시 도우미는 국내 전시만 쓴다)
+  const usWest = useMemo(() => overseas.filter((x) => regionOf(x) === "usw"), [overseas]);
+  const usEast = useMemo(() => overseas.filter((x) => regionOf(x) === "use"), [overseas]);
+  const regionItems = region === "usw" ? usWest : region === "use" ? usEast : allExhibitions;
 
   // 관심 전시 (이 기기에 저장)
   const { saved, toggle: toggleSaved } = useBookmarks();
@@ -146,6 +206,10 @@ export default function ExhibitionMap({
   const closeAsk = useCallback(() => setAskMode("closed"), []);
   // 전시 도우미가 짠 동선 (지도에 번호·점선으로 표시)
   const [routeReq, setRouteReq] = useState<{ ids: string[]; seq: number } | null>(null);
+  // 전시 도우미가 찾은 전시만 지도·목록에 보이기 (다른 필터보다 앞선다)
+  const [aiPick, setAiPick] = useState<{ ids: Set<string>; key: string; label: string } | null>(null);
+  const [fitSeq, setFitSeq] = useState(0);
+
   const [query, setQuery] = useState("");
   // null = 아무것도 고르지 않음 (전체와 같은 결과)
   const [status, setStatus] = useState<StatusFilter | null>(null);
@@ -183,16 +247,31 @@ export default function ExhibitionMap({
   const [locating, setLocating] = useState(false);
   const [locError, setLocError] = useState<string | null>(null);
 
-  const selected = allExhibitions.find((x) => x.id === selectedId) ?? null;
+  const selected = regionItems.find((x) => x.id === selectedId) ?? null;
   const route = useMemo(() => {
     if (!routeReq) return null;
     const stops = routeReq.ids.map((id) => allExhibitions.find((x) => x.id === id)).filter((x): x is Exhibition => !!x);
     return stops.length > 1 ? { stops, seq: routeReq.seq } : null;
   }, [routeReq, allExhibitions]);
 
+  // 검색어에 맞는 정도 (2 정확, 1 비슷). 정확히 맞는 전시가 충분하면 비슷한 것은 뺀다
+  const searchLevels = useMemo(() => {
+    const terms = searchTerms(query);
+    if (!terms.length) return null;
+    const m = new Map<string, number>();
+    let exact = 0;
+    for (const x of regionItems) {
+      const lv = matchLevel(x, terms);
+      if (lv) m.set(x.id, lv);
+      if (lv === 2) exact++;
+    }
+    if (exact >= NEAR_ONLY_BELOW) for (const [id, lv] of m) if (lv === 1) m.delete(id);
+    return m;
+  }, [regionItems, query]);
+
   const baseFiltered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return allExhibitions.filter((x) => {
+    if (aiPick && region === "kr") return regionItems.filter((x) => aiPick.ids.has(x.id) && statusOf(x).kind !== "over");
+    return regionItems.filter((x) => {
       const st = statusOf(x).kind;
       if (st === "over") return false;
       if (status === "on" && !(st === "on" || st === "ending")) return false;
@@ -201,17 +280,18 @@ export default function ExhibitionMap({
       if (freeOnly && x.price !== 0) return false;
       if (futureOnly && !futureKindOf(x)) return false;
       if (savedOnly && !saved.has(x.id)) return false;
-      if (q && !(x.title + x.venue + x.city + x.genre).toLowerCase().includes(q)) return false;
+      // 띄어쓰기는 무시하고, 여러 낱말이면 모두 맞는 전시만. 줄임말·비슷한 이름도 찾는다 (lib/search.ts)
+      if (searchLevels && !searchLevels.has(x.id)) return false;
       return true;
     });
-  }, [allExhibitions, query, status, genres, freeOnly, futureOnly, savedOnly, saved]);
+  }, [regionItems, searchLevels, status, genres, freeOnly, futureOnly, savedOnly, saved, aiPick, region]);
 
   // 내 위치에서 각 전시까지 거리(미터)
   const dist = useMemo(() => {
     const m = new Map<string, number>();
-    if (myLoc) for (const x of allExhibitions) m.set(x.id, distanceM(myLoc.lat, myLoc.lon, x.lat, x.lon));
+    if (myLoc) for (const x of regionItems) m.set(x.id, distanceM(myLoc.lat, myLoc.lon, x.lat, x.lon));
     return m;
-  }, [allExhibitions, myLoc]);
+  }, [regionItems, myLoc]);
 
   const inRadius = !!(myLoc && radius);
   const filteredRaw = useMemo(
@@ -230,15 +310,18 @@ export default function ExhibitionMap({
 
   // 목록: 조건(카테고리·검색·무료 등)에 맞는 전시 전체. 반경을 고르면 그 안으로 좁힌다.
   // 내 위치를 알면 가까운 순, 모르면 마감이 가까운 순.
+  // 검색어가 있으면 정확히 맞는 전시를 먼저, 비슷한 전시를 그 뒤에.
   const visible = useMemo(() => {
     const arr = [...filtered];
-    if (myLoc) return arr.sort((a, b) => (dist.get(a.id) ?? 0) - (dist.get(b.id) ?? 0));
-    return arr.sort((a, b) => +parseDate(a.endDate) - +parseDate(b.endDate));
-  }, [filtered, myLoc, dist]);
+    if (myLoc) arr.sort((a, b) => (dist.get(a.id) ?? 0) - (dist.get(b.id) ?? 0));
+    else arr.sort((a, b) => +parseDate(a.endDate) - +parseDate(b.endDate));
+    if (searchLevels) arr.sort((a, b) => (searchLevels.get(b.id) ?? 0) - (searchLevels.get(a.id) ?? 0));
+    return arr;
+  }, [filtered, myLoc, dist, searchLevels]);
   // 목록을 나눠 그리기: 조건이 바뀌면 처음 30개부터, 아래 끝이 보이면 30개씩 더
   const [listLimit, setListLimit] = useState(LIST_PAGE);
   const moreRef = useRef<HTMLDivElement>(null);
-  useEffect(() => setListLimit(LIST_PAGE), [query, status, genres, freeOnly, futureOnly, savedOnly, radius, myLoc]);
+  useEffect(() => setListLimit(LIST_PAGE), [query, status, genres, freeOnly, futureOnly, savedOnly, radius, myLoc, region, aiPick]);
   useEffect(() => {
     const el = moreRef.current;
     if (!el || listLimit >= visible.length) return;
@@ -251,6 +334,8 @@ export default function ExhibitionMap({
     io.observe(el);
     return () => io.disconnect();
   }, [listLimit, visible.length]);
+  // 검색어나 필터를 직접 바꾸면 '찾은 전시만 보기'는 끝낸다 (다른 조건이 안 먹는 것처럼 보이지 않게)
+  useEffect(() => setAiPick(null), [query, status, genres, freeOnly, futureOnly, savedOnly]);
   const hasFilter = !!query.trim() || (status !== null && status !== "all") || genres.size > 0 || freeOnly || futureOnly || savedOnly;
 
   // ----- 내 위치 -----
@@ -438,6 +523,16 @@ export default function ExhibitionMap({
     return () => removeEventListener("keydown", onKey);
   }, []);
 
+  // 지역을 바꾸면 고른 전시·동선·반경을 비운다 (다른 나라 반경 안에는 전시가 없으니)
+  const chooseRegion = (r: Region) => {
+    if (r === region) return;
+    setRegion(r);
+    setSelectedId(null);
+    setRouteReq(null);
+    setRadius(null);
+    setListOpen(false);
+  };
+
   const toggle = <T,>(set: React.Dispatch<React.SetStateAction<Set<T>>>, v: T) =>
     set((prev) => {
       const n = new Set(prev);
@@ -460,12 +555,20 @@ export default function ExhibitionMap({
     locateSeq,
     onMapDrag,
     spaces: shownSpaces,
-    route,
+    route: region !== "kr" ? null : route,
+    noteCounts,
+    fitSeq,
   };
 
   return (
     <div className={"app" + (peek ? " ai-peek" : "") + (selected && desktop ? " detail-open" : "")}>
-      {KAKAO_KEY ? <KakaoMapView appKey={KAKAO_KEY} {...mapProps} /> : <SvgMapView {...mapProps} />}
+      {region !== "kr" ? (
+        <WorldMapView key={region} {...mapProps} poi={NO_POI} spaces={NO_SPACES} homeBounds={REGION_INFO[region].bounds} homeLabel={REGION_INFO[region].label} />
+      ) : KAKAO_KEY ? (
+        <KakaoMapView appKey={KAKAO_KEY} {...mapProps} />
+      ) : (
+        <SvgMapView {...mapProps} />
+      )}
 
       <div className="top">
         <div className="bar">
@@ -497,6 +600,14 @@ export default function ExhibitionMap({
           </form>
         </div>
         <div className="chips">
+          {overseas.length > 0 && (
+            <>
+              <button className="chip region-chip" aria-pressed={region === "kr"} onClick={() => chooseRegion("kr")}>국내</button>
+              {usWest.length > 0 && <button className="chip region-chip" aria-pressed={region === "usw"} onClick={() => chooseRegion("usw")}>미국 서부</button>}
+              {usEast.length > 0 && <button className="chip region-chip" aria-pressed={region === "use"} onClick={() => chooseRegion("use")}>미국 동부</button>}
+              <span className="sep" />
+            </>
+          )}
           {([["all", "전체"], ["on", "진행 중"], ["upcoming", "개막 예정"]] as [StatusFilter, string][]).map(([k, l]) => (
             <button key={k} className="chip" aria-pressed={status === k} onClick={() => setStatus((cur) => (cur === k ? null : k))}>{l}</button>
           ))}
@@ -516,7 +627,7 @@ export default function ExhibitionMap({
               {radiusLabel(r)}
             </button>
           ))}
-          {KAKAO_KEY && (
+          {KAKAO_KEY && region === "kr" && (
             <>
               <span className="sep" />
               <span className="chips-label">주변</span>
@@ -532,6 +643,12 @@ export default function ExhibitionMap({
               ))}
             </>
           )}
+        </div>
+        <div className="legend-row">
+          <button type="button" className="future-legend" aria-pressed={futureOnly} onClick={() => setFutureOnly((v) => !v)} title="누르면 이 전시들만 지도에 남아요">
+            <span className="mk-star" aria-hidden="true" />
+            미래가 기대되는 작은 전시들
+          </button>
         </div>
       </div>
 
@@ -549,11 +666,18 @@ export default function ExhibitionMap({
         </svg>
       </button>
       {locError && <div className="map-msg" role="alert">{locError}</div>}
-      {route && (
+      {route && region === "kr" && (
         <div className="route-banner" role="status">
           <span className="route-banner-dot" aria-hidden="true" />
           동선 {route.stops.length}곳을 지도에 그렸어요
           <button type="button" onClick={() => setRouteReq(null)} aria-label="동선 지우기">지우기</button>
+        </div>
+      )}
+      {aiPick && region === "kr" && !route && (
+        <div className="route-banner pick-banner" role="status">
+          <span className="pick-banner-mark" aria-hidden="true">✦</span>
+          <span className="pick-banner-text">&apos;{aiPick.label}&apos; {filtered.length}곳만 보여요</span>
+          <button type="button" onClick={() => setAiPick(null)} aria-label="찾은 전시 보기 끝내기">모두 보기</button>
         </div>
       )}
       {!askOpen && (
@@ -572,6 +696,7 @@ export default function ExhibitionMap({
           popularity={popularity}
           onPick={(id) => {
             dismissWelcome();
+            setRegion("kr");
             openFromList(id);
           }}
           onNear={() => {
@@ -598,7 +723,7 @@ export default function ExhibitionMap({
         >
           <span className="grab" />
           <span className="list-title">
-            <h2>{inRadius && radius ? `내 위치 ${radiusLabel(radius)} 안 전시` : hasFilter ? "조건에 맞는 전시" : "전국 전시"}</h2>
+            <h2>{inRadius && radius ? `내 위치 ${radiusLabel(radius)} 안 전시` : hasFilter ? "조건에 맞는 전시" : region !== "kr" ? `${REGION_INFO[region].label} 전시` : "전국 전시"}</h2>
             <small>
               {`${visible.length}개 · ${myLoc ? "가까운 순" : "마감 임박 순"}`}
               <span className="list-toggle">{listOpen ? "접기 ▾" : "펼치기 ▴"}</span>
@@ -621,7 +746,9 @@ export default function ExhibitionMap({
                 <button key={x.id} className={"item" + (x.id === selectedId ? " sel" : "")} onClick={() => openFromList(x.id)}>
                   <Poster exhibition={x} className="thumb" />
                   <span className="t">
-                    <h3>{saved.has(x.id) && <span className="saved-dot" aria-label="저장한 전시">♥ </span>}{x.title}</h3>
+                    <h3>{saved.has(x.id) && <span className="saved-dot" aria-label="저장한 전시">♥ </span>}{x.title}
+                      {!!noteCounts.get(x.id) && <span className="lab-n item-n" aria-label={`방명록 ${noteCounts.get(x.id)}개`}>{noteCounts.get(x.id)}</span>}
+                    </h3>
                     <p>
                       {st.kind === "ending" ? <span className="tag end">{st.label}</span> : st.kind === "upcoming" ? <span className="tag up">{st.label}</span> : <span className="tag">{x.genre}</span>}
                       {dist.has(x.id) && <span className="dist">{formatDistance(dist.get(x.id)!)}</span>}
@@ -629,7 +756,7 @@ export default function ExhibitionMap({
                     </p>
                     <p>{formatDate(x.startDate)} – {formatDate(x.endDate)}</p>
                   </span>
-                  <span className={"price" + (x.price === 0 ? " free" : "")}>{formatPrice(x.price)}</span>
+                  <span className={"price" + (x.price === 0 ? " free" : "")}>{isOverseas(x) && x.price !== 0 ? (x.priceText ? "유료" : formatPrice(x.price)) : formatPrice(x.price)}</span>
                 </button>
               );
             })
@@ -653,6 +780,7 @@ export default function ExhibitionMap({
             onClose={() => setSelectedId(null)}
             isSaved={saved.has(selected.id)}
             onToggleSaved={() => toggleSaved(selected.id)}
+            onNoteCount={updateNoteCount}
           />
         )}
       </aside>
@@ -661,7 +789,21 @@ export default function ExhibitionMap({
         minimized={askMode === "min" && !desktop}
         selectedId={selectedId}
         routeIds={routeReq?.ids ?? null}
+        pickKey={aiPick?.key ?? null}
+        onShowOnMap={(ids, label) => {
+          setRegion("kr");
+          setSelectedId(null);
+          setListOpen(false);
+          setRouteReq(null);
+          // 검색어·반경이 남아 있으면 찾은 전시가 가려지니 풀어 둔다
+          setRadius(null);
+          if (!desktop) setAskMode("min");
+          setAiPick({ ids: new Set(ids), key: ids.join(), label });
+          setFitSeq((n) => n + 1);
+        }}
         onShowRoute={(ids) => {
+          setAiPick(null);
+          setRegion("kr");
           setSelectedId(null);
           setListOpen(false);
           if (!desktop) setAskMode("min");
@@ -674,6 +816,7 @@ export default function ExhibitionMap({
         onOpenExhibition={(id) => {
           // 대화창은 닫지 않는다: 휴대폰은 아래로 내려 띠만 남기고, 컴퓨터는 상세 창 왼쪽으로 비켜 선다
           if (!desktop) setAskMode("min");
+          setRegion("kr");
           openFromList(id);
         }}
       />
@@ -682,13 +825,14 @@ export default function ExhibitionMap({
   );
 }
 
-function Detail({ x, distance, myLoc, onLocated, onClose, isSaved, onToggleSaved }: {
+function Detail({ x, distance, myLoc, onLocated, onClose, isSaved, onToggleSaved, onNoteCount }: {
   x: Exhibition;
   distance?: number;
   myLoc: MyLocation | null;
   onLocated: (loc: MyLocation) => void;
   onClose: () => void;
   isSaved: boolean;
+  onNoteCount: (id: string, n: number | null) => void;
   onToggleSaved: () => void;
 }) {
   const st = statusOf(x);
@@ -811,7 +955,7 @@ function Detail({ x, distance, myLoc, onLocated, onClose, isSaved, onToggleSaved
           <dl className="facts">
             <dt>기간</dt><dd>{formatDate(x.startDate)} – {formatDate(x.endDate)}</dd>
             {x.hours && (<><dt>관람 시간</dt><dd>{x.hours}</dd></>)}
-            <dt>관람료</dt><dd>{x.price !== null && x.priceText ? x.priceText : formatPrice(x.price)}</dd>
+            <dt>관람료</dt><dd>{priceLabel(x)}</dd>
             <dt>장소</dt><dd>{x.address ?? x.venue}</dd>
           </dl>
           {x.description ? (
@@ -822,7 +966,13 @@ function Detail({ x, distance, myLoc, onLocated, onClose, isSaved, onToggleSaved
               {x.url ? " 아래 '전시 안내 보기'에서 자세한 내용을 볼 수 있어요." : ""}
             </p>
           )}
-          <Guestbook exhibitionId={x.id} onCount={setNoteCount} />
+          <Guestbook
+            exhibitionId={x.id}
+            onCount={(n) => {
+              setNoteCount(n);
+              onNoteCount(x.id, n);
+            }}
+          />
         </div>
       </div>
       <div className="cta">
@@ -837,12 +987,20 @@ function Detail({ x, distance, myLoc, onLocated, onClose, isSaved, onToggleSaved
             <>
               <div className="route-scrim" aria-hidden="true" onClick={() => setRouteOpen(false)} />
               <div className="route-menu" role="menu" aria-label="어느 지도로 길찾기 할까요?">
+                {isOverseas(x) ? (
+                  <a role="menuitem" href={googleDirectionsUrl(x)} target="_blank" rel="noopener noreferrer" onClick={() => setRouteOpen(false)}>
+                    <span className="route-dot google" aria-hidden="true" />구글 지도
+                  </a>
+                ) : (
+                <>
                 <a role="menuitem" href={directionsUrl(x, myLoc)} target="_blank" rel="noopener noreferrer" onClick={(e) => { if (myLoc) setRouteOpen(false); openDirections(e); }}>
                   <span className="route-dot kakao" aria-hidden="true" />카카오맵
                 </a>
                 <a role="menuitem" href={naverWebUrl(x)} target="_blank" rel="noopener noreferrer" onClick={openNaver}>
                   <span className="route-dot naver" aria-hidden="true" />네이버 지도
                 </a>
+                </>
+                )}
               </div>
             </>
           )}

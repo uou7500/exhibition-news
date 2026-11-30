@@ -642,5 +642,239 @@
     "url": "https://www.artbava.com/exhibits/햄버거-먹는-사람-먹는-햄버거",
     "instagram": "https://www.instagram.com/osisun.ch/",
     "note": "성수동, 옥상까지 네 층을 쓰는 작은 전시공간"
+  },
+  {
+    "id": "wwnn-samcheong",
+    "name": "WWNN",
+    "search": "WWNN 삼청로",
+    "area": "삼청로5길",
+    "lat": 37.5815,
+    "lon": 126.981,
+    "url": "https://www.artbava.com/exhibits/최수련-개인전-개자원-무덤-wwnn",
+    "note": "삼청동의 작은 전시공간"
+  },
+  {
+    "id": "artspace-gongwon",
+    "name": "아트스페이스 공-원",
+    "search": "아트스페이스 공-원 경기대로7길",
+    "area": "경기대로7길",
+    "lat": 37.5625,
+    "lon": 126.964,
+    "url": "https://www.artbava.com/exhibits/셰에라자드의-섬망-scheherazade-in-delirium",
+    "note": "서대문구의 실험적 영상·설치 전시공간"
+  },
+  {
+    "id": "space-afroasia",
+    "name": "스페이스 아프로아시아 (Space Afroasia)",
+    "search": "스페이스 아프로아시아 동두천",
+    "area": "중앙로353번길",
+    "lat": 37.9195,
+    "lon": 127.059,
+    "url": "https://www.artbava.com/exhibits/가족이라-부르리",
+    "note": "동두천 캠프 케이시 앞 옛 상가를 쓰는 이주·공동체 주제 예술공간"
+  },
+  {
+    "id": "outhouse-mangwon",
+    "name": "별관 (outhouse)",
+    "search": "별관 망원동",
+    "area": "망원로",
+    "lat": 37.558,
+    "lon": 126.9033,
+    "url": "https://outhouse.kr/",
+    "instagram": "https://www.instagram.com/outhouse.seoul/",
+    "note": "망원동 망원로 2층의 작은 전시공간, 신진 작가 개인전 위주"
+  },
+  {
+    "id": "space-tum",
+    "name": "SPACE TUM (스페이스틈)",
+    "search": "스페이스틈 망원동",
+    "area": "망원로",
+    "lat": 37.5576,
+    "lon": 126.9043,
+    "url": "https://padograph.com/ko/events/6143",
+    "instagram": "https://www.instagram.com/art.space.tum/",
+    "note": "망원동의 작은 전시공간, 기획 그룹전을 연다"
+  },
+  {
+    "id": "yangja-space",
+    "name": "양자 (YANGJA)",
+    "search": "양자 답십리",
+    "area": "사가정로2길",
+    "lat": 37.569,
+    "lon": 127.0525,
+    "url": "https://padograph.com/ko/spaces/441",
+    "instagram": "https://www.instagram.com/yangja.space/",
+    "note": "답십리의 지하 독립 전시공간, 작가 주도 실험 전시"
+  },
+  {
+    "id": "rainbowcube",
+    "name": "레인보우큐브 (RAINBOWCUBE)",
+    "search": "레인보우큐브 합정동",
+    "area": "토정로2길",
+    "lat": 37.5486,
+    "lon": 126.9139,
+    "url": "http://www.rainbowcube-space.co.kr/",
+    "instagram": "https://www.instagram.com/rainbowcube_gallery/",
+    "note": "합정동 주택을 고친 전시공간, 신진 작가 '처음의 개인전' 지원"
+  },
+  {
+    "id": "www-space-mangwon",
+    "name": "WWW SPACE",
+    "search": "WWW SPACE 망원동",
+    "area": "망원로6길",
+    "lat": 37.5559,
+    "lon": 126.9058,
+    "url": "https://wwwspace.kr/",
+    "note": "망원동의 작가 지원 전시공간(1관 망원로6길 37 B1, 2관 월드컵로 163-5), 공모로 매달 전시"
+  },
+  {
+    "id": "the-untitled-void",
+    "name": "디언타이틀드보이드 (The Untitled Void)",
+    "search": "디언타이틀드보이드 성수동",
+    "area": "성수동",
+    "lat": 37.5455,
+    "lon": 127.044,
+    "url": "https://www.artbava.com/exhibits/forms-of-becoming",
+    "note": "성수동의 작은 현대미술 전시 공간, 신진 작가 2인전 등을 연다"
+  },
+  {
+    "id": "bulmoji",
+    "name": "공간불모지",
+    "search": "공간불모지 연수동",
+    "area": "샘말로8번길",
+    "url": "https://www.artbava.com/exhibits/평화교본friedensfibel-1-아직-하지-않은",
+    "instagram": "https://www.instagram.com/bullmoji",
+    "note": "인천 연수구의 작은 독립 전시 공간 (2026년 10월 박효범 개인전)"
+  },
+  {
+    "id": "tinc",
+    "name": "TINC",
+    "search": "TINC 삼선동",
+    "area": "삼선동",
+    "lat": 37.587,
+    "lon": 127.011,
+    "url": "https://t-i-n-c.com/",
+    "note": "성북구 삼선동 옛 교회 건물 3층의 전시 공간 (2026년 10월 서혜연 첫 개인전)"
+  },
+  {
+    "id": "space-pado",
+    "name": "공간 파도 (Space Pado)",
+    "search": "공간 파도 마포",
+    "area": "고산7길",
+    "url": "http://www.spacepado.kr",
+    "note": "마포구의 작은 전시 공간, 만지고 문지르는 촉각 작품 전시 등 (2026년 10월)"
+  },
+  {
+    "id": "anpak-space",
+    "name": "안팎스페이스",
+    "search": "안팎스페이스 북아현동",
+    "area": "북아현로",
+    "url": "https://www.artbava.com/exhibits/small-screen-baroque",
+    "note": "서대문구 북아현동 2층의 작은 전시 공간, 국내외 젊은 작가 그룹전 (2026년 8~9월)"
+  },
+  {
+    "id": "hab-hyoja",
+    "name": "합 (Hab)",
+    "search": "합 자하문로 55",
+    "area": "자하문로",
+    "lat": 37.581,
+    "lon": 126.97,
+    "url": "https://www.artbava.com/exhibits/권도연-개인전-금화의-밤",
+    "instagram": "https://www.instagram.com/hab_hyoja/",
+    "note": "서촌 자하문로의 작은 전시 공간 (2026년 10월 권도연 개인전)"
+  },
+  {
+    "id": "d-slash-p",
+    "name": "d/p (디피)",
+    "search": "낙원악기상가 d/p 낙원동",
+    "area": "삼일대로",
+    "lat": 37.5733,
+    "lon": 126.9879,
+    "url": "https://padograph.com/ko/spaces/128",
+    "instagram": "https://www.instagram.com/dslashp/",
+    "note": "종로3가 낙원악기상가 417호, 기획자가 꾸리는 작은 전시공간 (지금 《곶 串 got》 11.17~12.19, 아트바바 목록)"
+  },
+  {
+    "id": "ff-seoul",
+    "name": "FF Seoul",
+    "search": "FF Seoul 세운상가",
+    "area": "청계천로",
+    "lat": 37.569,
+    "lon": 126.9946,
+    "url": "https://ffseoul.com/",
+    "instagram": "https://www.instagram.com/ffseoul/",
+    "note": "세운상가 가동 325호, 작가 8명이 함께 운영하는 아티스트런 스페이스 (2026.10~11 《Body as mountain》)"
+  },
+  {
+    "id": "haeso-seongsu",
+    "name": "해소 (Haeso)",
+    "search": "해소 성수동",
+    "area": "성수이로24길",
+    "lat": 37.5465,
+    "lon": 127.059,
+    "url": "https://www.artbava.com/exhibits/%EA%B9%80%EC%9D%B4%EB%8B%A8-%EC%9D%B4%ED%95%B4%EB%8F%99-%EA%B0%9D%EC%B2%B4%EC%A7%84%EB%8F%99%EC%84%B8%EA%B3%84-object-vibroscape",
+    "instagram": "https://www.instagram.com/haeso_seongsu",
+    "note": "성수동 지하 전시공간, 신진 작가 전시·퍼포먼스 (2026.10 김이단·이해동 《객체진동세계》)"
+  },
+  {
+    "id": "pageroom8",
+    "name": "페이지룸8 (Pageroom8)",
+    "search": "페이지룸8 옥인동",
+    "area": "옥인길",
+    "lat": 37.581,
+    "lon": 126.968,
+    "url": "https://www.d-art.co.kr/news/articleView.html?idxno=6526",
+    "instagram": "https://www.instagram.com/pageroom8/",
+    "note": "서촌 옥인길 3층, 전시와 미술 책을 함께 만드는 작은 갤러리 (2026.10~11 양소정 《ROYGBIV》)"
+  },
+  {
+    "id": "nangman-lab",
+    "name": "낭만시간연구소 (Nangman Lab)",
+    "search": "낭만시간연구소 초량동",
+    "area": "초량로",
+    "lat": 35.1185,
+    "lon": 129.039,
+    "url": "https://artnet.kr/p/solo-exhibitions/1616",
+    "instagram": "https://www.instagram.com/nangman.lab/",
+    "note": "부산 초량동 골목 안 파란 주택을 쓰는 작은 전시공간 (네이버 예약 입장)"
+  },
+  {
+    "id": "sozip-gangneung",
+    "name": "소집 (Sozip)",
+    "search": "소집 갤러리 병산동",
+    "area": "공항길30번길",
+    "lat": 37.7619146,
+    "lon": 128.9396638,
+    "url": "https://artnet.kr/p/solo-exhibitions/1615",
+    "instagram": "https://www.instagram.com/storysozip/",
+    "note": "강릉 병산동 '감자적본부' 뒤 회색 건물의 작은 갤러리, 젊은 작가 개인전을 꾸준히 엶"
+  },
+  {
+    "id": "jeonsigongan-hongik",
+    "name": "전시공간 (Jeonsigongan)",
+    "search": "전시공간 홍익로5길",
+    "area": "홍익로5길",
+    "lat": 37.553,
+    "lon": 126.9225,
+    "url": "https://www.artbava.com/exhibits/no-filter",
+    "note": "홍대 앞 홍익로5길의 작은 전시공간, 젊은 작가 기획전·개인전을 엶"
+  },
+  {
+    "id": "jay-studio-busan",
+    "name": "제이작업실",
+    "search": "제이작업실 증산동로",
+    "area": "증산동로",
+    "lat": 35.1225,
+    "lon": 129.042,
+    "url": "https://www.busan.com/view/busan/view.php?code=2026102119174767033",
+    "note": "부산 동구 증산동로 2층의 작은 작업실 겸 전시공간"
+  },
+  {
+    "id": "byeolchae-busan",
+    "name": "복합예술공간 별채",
+    "search": "복합예술공간 별채 새싹로",
+    "area": "새싹로",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026102119174767033",
+    "note": "부산진구 새싹로 대양빌딩 지하 1층의 복합예술공간"
   }
 ]

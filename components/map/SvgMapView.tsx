@@ -5,12 +5,14 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { Exhibition } from "@/lib/types";
 import { statusOf } from "@/lib/status";
+import { futureKindOf } from "@/lib/future";
 import { CITY_LABELS, DMZ_PATH, JEJU, LAND_PATH, MAP_HEIGHT, MAP_WIDTH, project } from "@/lib/korea-map";
 import type { MapViewProps } from "./types";
+import { noteText } from "./label";
 
 interface View { s: number; tx: number; ty: number }
 
-export default function SvgMapView({ items, selectedId, onSelect, onVisibleChange, focus, desktop, detailOpen, myLoc, radius, locateSeq, onMapDrag, route }: MapViewProps) {
+export default function SvgMapView({ items, selectedId, onSelect, onVisibleChange, focus, desktop, detailOpen, myLoc, radius, locateSeq, onMapDrag, route, noteCounts, fitSeq }: MapViewProps) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [size, setSize] = useState({ w: 0, h: 0 });
   const [view, setView] = useState<View>({ s: 1, tx: 0, ty: 0 });
@@ -176,6 +178,28 @@ export default function SvgMapView({ items, selectedId, onSelect, onVisibleChang
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [locateSeq, radius]);
 
+  // 전시 도우미 '지도에서 모두 보기': 찾은 전시가 모두 보이게
+  useEffect(() => {
+    if (!fitSeq || !items.length) return;
+    const { w, h } = sizeRef.current;
+    const pts = items.map((x) => project(x.lat, x.lon));
+    const xs = pts.map((p) => p[0]);
+    const ys = pts.map((p) => p[1]);
+    const L = desktop ? 420 : 40;
+    const R = desktop ? 440 : 40;
+    const T = desktop ? 80 : 190;
+    const B = desktop ? 60 : 290;
+    const bw = Math.max(0.02, Math.max(...xs) - Math.min(...xs));
+    const bh = Math.max(0.02, Math.max(...ys) - Math.min(...ys));
+    const s = Math.max(0.5, Math.min(400, (w - L - R) / bw, (h - T - B) / bh));
+    const cx = L + (w - L - R) / 2;
+    const cy = T + (h - T - B) / 2;
+    const mx = (Math.max(...xs) + Math.min(...xs)) / 2;
+    const my = (Math.max(...ys) + Math.min(...ys)) / 2;
+    setView({ s, tx: cx - mx * s, ty: cy - my * s });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [fitSeq]);
+
   // 전시 도우미 동선에 지도 맞추기
   useEffect(() => {
     if (!route || route.stops.length < 2) return;
@@ -275,7 +299,13 @@ export default function SvgMapView({ items, selectedId, onSelect, onVisibleChang
             return (
               <button key={x.id} className={cls} style={{ left: p[0], top: p[1] }} aria-label={`${x.title}, ${x.venue}`} onClick={() => onSelect(x.id)}>
                 <span className="pin"><i>{onRoute.has(x.id) ? routeOrder.indexOf(x.id) + 1 : null}</i></span>
-                {(onRoute.size ? onRoute.has(x.id) : view.s > 5 || x.id === selectedId) && <span className="lab">{x.title}</span>}
+                {(onRoute.size ? onRoute.has(x.id) : view.s > 5 || x.id === selectedId) && (
+                  <span className="lab">
+                    <span className="lab-t">{x.title}</span>
+                  </span>
+                )}
+                {futureKindOf(x) && <span className="mk-star" aria-hidden="true" />}
+                {!!noteCounts?.get(x.id) && <span className={"mk-note" + (noteText(noteCounts.get(x.id)).length > 2 ? " long" : "")} aria-label={`방명록 ${noteCounts.get(x.id)}개`}>{noteText(noteCounts.get(x.id))}</span>}
               </button>
             );
           }

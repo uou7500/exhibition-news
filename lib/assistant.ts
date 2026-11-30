@@ -17,6 +17,10 @@ export interface AssistantReply {
   ids: string[];
   /** 조건에 맞는 전시 전체 수 (ids보다 많을 수 있음) */
   total: number;
+  /** 조건에 맞는 전시 전체 id ('지도에서 모두 보기'용). 동선 답에는 없다 */
+  allIds?: string[];
+  /** 알아들은 조건 한 줄 (예: "성수 · 사진 · '고양이'") — 지도 위 안내에 쓴다 */
+  label?: string;
   /** 카드에 덧붙일 한 줄 (예: "최근 30일 블로그 12건") */
   notes?: Record<string, string>;
   /** true면 ids가 동선 순서(1→2→3)이다. 지도에 선으로 이어 보여 줄 수 있다. */
@@ -32,6 +36,7 @@ export const SUGGESTIONS = [
   "요즘 많이 이야기되는 전시",
   "무료로 볼 수 있는 사진전",
   "곧 끝나는 졸업전시",
+  "바다를 담은 전시 지도에 보여줘",
 ];
 
 const GENRE_WORDS: [RegExp, Genre][] = [
@@ -59,7 +64,22 @@ const STOP = new Set([
   "무료", "무료로", "공짜", "볼수", "수", "있는", "근처", "주변", "쪽", "에서", "에", "의", "좀", "뭐", "뭐가", "같은", "졸업", "졸업전", "졸업전시",
   "가장", "제일", "동선", "코스", "루트", "짜줘", "짜", "돌아보기", "둘러보기", "토요일", "일요일", "곳", "군데", "세곳", "두곳", "네곳", "인기", "인기있는", "인기가", "화제", "화제의", "핫한", "뜨는", "요즘", "많이", "이야기되는", "사람", "이번주", "유명한",
   "실험", "실험전시", "작가전", "개인전", "독립공간", "개막", "예정", "새로", "새로운", "그리고", "또는", "랑", "하고", "가볼", "가볼만한", "곳",
+  "작품", "작가", "미술", "미술관", "갤러리", "보고", "보고싶어", "싶어", "싶은", "찾고", "관련", "관련된", "주제", "주제로", "테마", "느낌", "분위기",
+  "다룬", "다루는", "담은", "나오는", "들어간", "키워드", "것", "거", "좋은", "좋아", "괜찮은", "재밌는", "재미있는", "보기", "모두", "전부", "다", "지도", "지도에",
 ]);
+
+/** 주제어에서 떼는 조사 ('이·가·도'는 고양이·바다가처럼 낱말 끝일 수 있어 떼지 않는다) */
+function stripTopicParticle(w: string): string {
+  return w.replace(/(에서|으로|에는|에도|에게|처럼|같은|관련|을|를|은|는|의|에|로|과|와|랑)$/u, "");
+}
+
+/** '줘·요·까'처럼 끝나는 말(부탁·질문)은 주제어로 보지 않는다 */
+const VERB_END = /(줘|요|까|해|니|래|자)$/u;
+
+/** 주제어를 찾을 글: 제목·장소·소개글·키워드·분류 */
+function topicText(x: Exhibition): string {
+  return `${x.title} ${x.venue} ${x.description ?? ""} ${(x.keywords ?? []).join(" ")} ${(x.tags ?? []).join(" ")}`.toLowerCase();
+}
 
 function stripParticle(w: string): string {
   return w.replace(/(에서|으로|에는|에도|근처|주변|쪽|에|로|의|은|는|이|가|을|를|도)$/u, "");
@@ -102,7 +122,23 @@ function isSmall(x: Exhibition): boolean {
 
 /** 같은 건물(장소 이름이 같거나 50m 안)인지 — 지도에서 핀이 겹치는 곳 */
 function samePlace(a: Exhibition, b: Exhibition): boolean {
-  return a.venue === b.venue || distanceM(a.lat, a.lon, b.lat, b.lon) < 50;
+  if (a.venue === b.venue || distanceM(a.lat, a.lon, b.lat, b.lon) < 50) return true;
+  // 도로명 주소(예: '을지로 281')가 같으면 같은 건물 — DDP처럼 한 건물 안 전시장이 좌표로는 100m 넘게 떨어져 있을 때
+  const ka = roadKey(a);
+  return !!ka && ka === roadKey(b);
+}
+
+/** 도로명 주소의 '길 이름 + 번호'만 뽑는다 (예: '서울특별시 중구 을지로 281 동대문디자인플라자' → '을지로281') */
+function roadKey(x: Exhibition): string | null {
+  const m = (x.address ?? "").match(/([가-힣A-Za-z0-9]+(?:로|길))\s*(\d+(?:-\d+)?)/);
+  return m ? `${m[1]}${m[2]}` : null;
+}
+
+/** 동선 전체 길이(직선거리 합) */
+function routeLength(r: Exhibition[]): number {
+  let t = 0;
+  for (let i = 1; i < r.length; i++) t += distanceM(r[i - 1].lat, r[i - 1].lon, r[i].lat, r[i].lon);
+  return t;
 }
 
 /** 걷는 거리 어림: 직선거리 × 1.3, 분속 67m(시속 약 4km) */
@@ -298,7 +334,8 @@ export function previewAnswer(question: string, all: Exhibition[], popularity?: 
   const words = q
     .replace(/[?!.,~·《》「」"'()]/g, " ")
     .split(/\s+/)
-    .flatMap((w) => [w, stripParticle(w)])
+    // '고양이'처럼 '이·가·도'로 끝나는 낱말이 전시 소개에 그대로 있으면 떼지 않는다 (고양이 → 고양시로 잘못 보지 않게)
+    .flatMap((w) => (/[이가도]$/u.test(w) && all.some((x) => topicText(x).includes(w.toLowerCase())) ? [w] : [w, stripParticle(w)]))
     .filter((w) => w.length >= 2 && !STOP.has(w) && !/^\d+곳$/.test(w) && !GENRE_WORDS.some(([re]) => re.test(w)) && !RANKING.test(w));
   const where = (x: Exhibition) => `${x.city} ${x.venue} ${x.address ?? ""}`;
   const place = words.find((w) => placeMatch(w) || all.some((x) => where(x).includes(w)));
@@ -308,6 +345,28 @@ export function previewAnswer(question: string, all: Exhibition[], popularity?: 
   if (place) {
     list = list.filter(inPlace);
     conds.unshift(place);
+  }
+  // 주제어: 동네가 아닌 남은 낱말 중 전시 제목·소개글에 나오는 말 (예: '고양이', '빛', '한지')
+  // 낱말 그대로 먼저, 없으면 조사를 뗀 말로. 어느 전시에도 없는 말은 조건으로 쓰지 않는다.
+  const topicWords: string[] = [];
+  const topicMissed: string[] = [];
+  for (const tok of q.replace(/[?!.,~·《》「」"'()]/g, " ").split(/\s+/)) {
+    const bare = stripTopicParticle(tok);
+    if (tok.length < 2 || STOP.has(tok) || STOP.has(bare) || /\d/.test(tok)) continue;
+    if (GENRE_WORDS.some(([re]) => re.test(tok)) || RANKING.test(tok) || POPULAR.test(tok) || ROUTE.test(tok)) continue;
+    if (/무료|공짜|졸업|졸전|학위|실험|신진|청년|작가전|개인전|독립|대안|소규모|주말|토요일|일요일|오늘|내일|지금|끝나|마감|개막|예정/.test(tok)) continue;
+    if (place && (tok === place || bare === place || tok.startsWith(place))) continue;
+    if (STOP.has(stripParticle(tok)) || (VERB_END.test(tok) && bare === tok)) continue;
+    // 조사를 뗀 말을 먼저 본다 ('바다를' → '바다', '빛을' → '빛')
+    const cands = [bare.toLowerCase(), tok.toLowerCase()].filter((w, i, a) => w.length >= 1 && a.indexOf(w) === i && !STOP.has(w));
+    const hit = cands.find((w) => open.some((x) => topicText(x).includes(w)));
+    if (hit) {
+      if (!topicWords.includes(hit)) topicWords.push(hit);
+    } else if (!placeMatch(tok) && bare.length >= 2) topicMissed.push(bare);
+  }
+  for (const w of topicWords) {
+    list = list.filter((x) => topicText(x).includes(w));
+    conds.push(w);
   }
   // 작은 전시 후보: 같은 날·같은 동네 조건만 따른다 (장르·무료 조건은 풀어서 더 넓게)
   // 날을 말하지 않았으면 오늘 열려 있는 곳만 (아직 안 연 전시를 '가까이 있어요'라고 하지 않게)
@@ -335,11 +394,12 @@ export function previewAnswer(question: string, all: Exhibition[], popularity?: 
     const n = Math.min(5, Math.max(2, num ? Number(num) : word ? COUNT_WORDS[word] : 3));
     let route = planRoute(list, n);
     let widened = false;
-    // 그 동네 주소만으로 곳 수가 모자라면, 동네 전시에서 출발해 1.5km 안의 옆 동네 전시까지 넓혀 채운다
-    if (route.length < n && list.length) {
+    // 동네 전시에서 1.5km 안의 옆 동네 전시까지 넓혀서도 짜 본다.
+    // 동네 주소만으로 곳 수가 모자라거나, 넓힌 길이 300m 넘게 짧으면 그 길을 쓴다 (물어본 동네 전시는 한 곳 이상 꼭 들어감)
+    if (place && list.length) {
       const near = beforePlace.filter((x) => list.some((p) => d(p, x) <= 1500));
       const wider = planRoute(near, n, inPlace);
-      if (wider.length > route.length) {
+      if (wider.length > route.length || (wider.length === route.length && routeLength(wider) < routeLength(route) - 300)) {
         route = wider;
         widened = true;
       }
@@ -373,7 +433,7 @@ export function previewAnswer(question: string, all: Exhibition[], popularity?: 
       route.length < n
         ? ` 4km 안에서 이어 볼 수 있는 장소가 ${route.length}곳뿐이라 그만큼만 묶었어요.`
         : widened
-          ? ` ${place} 주소만으로는 장소가 모자라서, 바로 옆 동네 전시도 넣었어요.`
+          ? ` ${place} 주소 안의 전시만으로는 가깝게 이어지지 않아서, 바로 옆 동네 전시도 넣었어요.`
           : "";
     return withSmall(
       {
@@ -410,17 +470,26 @@ export function previewAnswer(question: string, all: Exhibition[], popularity?: 
         text: `${basis}\n${label}지금 열려 있는 전시 중 이야기가 많은 ${shown.length}곳이에요.`,
         ids: shown.map((x) => x.id),
         total: list.length,
+        allIds: list.map((x) => x.id),
+        label: conds.length ? `${conds.join(" · ")} · 많이 이야기되는` : "많이 이야기되는 전시",
         notes: Object.fromEntries(shown.map((x) => [x.id, `최근 ${days}일 블로그 ${pop[x.id]?.recent ?? 0}건`])),
       },
       shown,
     );
   }
 
+  if (!conds.length && topicMissed.length) {
+    return {
+      text: `지금 열려 있거나 곧 열리는 전시 중에는 제목이나 소개글에 '${topicMissed.join(", ")}'${topicMissed.length > 1 ? " 같은 말" : ""}이 들어간 전시를 찾지 못했어요. 비슷한 다른 낱말로 다시 물어봐 주세요.`,
+      ids: [],
+      total: 0,
+    };
+  }
   if (!conds.length) {
     return {
       text: rankingAsked
         ? "앙데팡당은 전시에 점수나 순위를 매기지 않아요. 대신 동네·날짜·장르를 알려 주시면 조건에 맞는 전시를 모두 찾아 드릴게요."
-        : "지금은 미리보기라 동네, 날짜(오늘·이번 주말), 장르(사진·회화 등), 무료, 졸업전시, 인기, 동선 같은 말만 알아들어요. 예: '이번 주말 성수 무료 전시', '토요일 을지로 3곳 동선'",
+        : "지금은 미리보기라 동네, 날짜(오늘·이번 주말), 장르(사진·회화 등), 무료, 졸업전시, 인기, 동선, 그리고 전시 제목·소개글에 나오는 낱말(예: 고양이, 빛, 한지)을 알아들어요. 예: '이번 주말 성수 무료 전시', '고양이 나오는 전시'",
       ids: [],
       total: 0,
     };
@@ -446,6 +515,8 @@ export function previewAnswer(question: string, all: Exhibition[], popularity?: 
       text: `${lead}'${label}' 조건으로 찾아보니 ${list.length}곳이 있어요.${more}`,
       ids: shown.map((x) => x.id),
       total: list.length,
+      allIds: list.map((x) => x.id),
+      label,
     },
     shown,
   );

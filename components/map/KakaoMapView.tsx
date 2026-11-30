@@ -6,6 +6,8 @@
 import { useEffect, useRef, useState } from "react";
 import type { Exhibition } from "@/lib/types";
 import { statusOf } from "@/lib/status";
+import { futureKindOf } from "@/lib/future";
+import { labelElement, setPinNoteCount } from "./label";
 import { radiusBounds } from "@/lib/geo";
 import { POI_LABELS, type MapViewProps, type PoiCode } from "./types";
 
@@ -41,6 +43,14 @@ function loadKakao(appKey: string): Promise<any> {
   return sdkPromise;
 }
 
+/** '예술의 미래' 전시 핀 위 작은 노란 종이 별(그림은 CSS .mk-star) */
+function starElement(): HTMLSpanElement {
+  const s = document.createElement("span");
+  s.className = "mk-star";
+  s.setAttribute("aria-hidden", "true");
+  return s;
+}
+
 function pinElement(x: Exhibition, onClick: () => void): HTMLButtonElement {
   const st = statusOf(x).kind;
   const el = document.createElement("button");
@@ -50,10 +60,8 @@ function pinElement(x: Exhibition, onClick: () => void): HTMLButtonElement {
   const pin = document.createElement("span");
   pin.className = "pin";
   pin.appendChild(document.createElement("i"));
-  const lab = document.createElement("span");
-  lab.className = "lab";
-  lab.textContent = x.title;
-  el.append(pin, lab);
+  el.append(pin, labelElement(x.title));
+  if (futureKindOf(x)) el.append(starElement());
   el.addEventListener("click", (e) => {
     e.stopPropagation();
     onClick();
@@ -61,7 +69,7 @@ function pinElement(x: Exhibition, onClick: () => void): HTMLButtonElement {
   return el;
 }
 
-export default function KakaoMapView({ appKey, items, selectedId, onSelect, onVisibleChange, focus, desktop, detailOpen, poi, myLoc, radius, locateSeq, onMapDrag, spaces, route }: MapViewProps & { appKey: string }) {
+export default function KakaoMapView({ appKey, items, selectedId, onSelect, onVisibleChange, focus, desktop, detailOpen, poi, myLoc, radius, locateSeq, onMapDrag, spaces, route, noteCounts, fitSeq }: MapViewProps & { appKey: string }) {
   const boxRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<any>(null);
   const clustererRef = useRef<any>(null);
@@ -216,6 +224,11 @@ export default function KakaoMapView({ appKey, items, selectedId, onSelect, onVi
     });
   }, [selectedId, items, ready]);
 
+  // 방명록 글 수 (핀 오른쪽 말풍선)
+  useEffect(() => {
+    pinsRef.current.forEach(({ el }, id) => setPinNoteCount(el, noteCounts?.get(id)));
+  }, [noteCounts, items, ready]);
+
   // 확대 정도에 따라 핀 이름표 보이기
   useEffect(() => {
     boxRef.current?.classList.toggle("show-labels", level <= 6);
@@ -338,6 +351,25 @@ export default function KakaoMapView({ appKey, items, selectedId, onSelect, onVi
       circle.setMap(null);
     }
   }, [ready, myLoc, radius]);
+
+  // 전시 도우미 '지도에서 모두 보기': 찾은 전시가 모두 보이게 맞춘다
+  useEffect(() => {
+    if (!ready || !fitSeq) return;
+    const kakao = window.kakao;
+    const map = mapRef.current;
+    const xs = latest.current.items;
+    if (!xs.length) return;
+    const isDesk = latest.current.desktop;
+    if (xs.length === 1) {
+      map.setLevel(4);
+      map.setCenter(new kakao.maps.LatLng(xs[0].lat, xs[0].lon));
+      return;
+    }
+    const bounds = new kakao.maps.LatLngBounds();
+    xs.forEach((x) => bounds.extend(new kakao.maps.LatLng(x.lat, x.lon)));
+    // 위: 검색·필터, 아래: 목록 시트 + 대화창 띠(모바일), 왼쪽: 목록 패널, 오른쪽: 대화창(데스크톱)
+    map.setBounds(bounds, isDesk ? 80 : 190, isDesk ? 440 : 50, isDesk ? 60 : 290, isDesk ? 420 : 50);
+  }, [ready, fitSeq]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // 내 위치 버튼이나 반경을 바꾸면 지도를 그 범위에 맞춘다
   useEffect(() => {
