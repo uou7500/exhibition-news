@@ -242,23 +242,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-407667",
-    "title": "김선옥 개인전 《인생여희 - Boogie Woogie》",
-    "venue": "KT&G 상상마당 [춘천]",
-    "city": "춘천",
-    "lat": 37.87361303813677,
-    "lon": 127.7020859064706,
-    "genre": "기타",
-    "startDate": "2026-11-24",
-    "endDate": "2026-12-02",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/2fed5b9843ea48d1aa6a8dc01a7d61f6.jpg",
-    "url": "https://archivist.kr/exi?m=gov&amp;i=1793911287",
-    "address": "강원특별자치도 춘천시 스포츠타운길399번길 25 KT＆G 상상마당 춘천",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-407696",
     "title": "백은주 개인전 《땅의 풍경: 흙의 시간, 산의 기억》",
     "venue": "KT&G 상상마당 [춘천]",
@@ -272,6 +255,23 @@
     "priceText": "무료",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/cf9013ef4ff94623bcec640422b244ad.jpg",
     "url": "https://archivist.kr/exi?m=gov&amp;i=1793912438",
+    "address": "강원특별자치도 춘천시 스포츠타운길399번길 25 KT＆G 상상마당 춘천",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-407667",
+    "title": "김선옥 개인전 《인생여희 - Boogie Woogie》",
+    "venue": "KT&G 상상마당 [춘천]",
+    "city": "춘천",
+    "lat": 37.87361303813677,
+    "lon": 127.7020859064706,
+    "genre": "기타",
+    "startDate": "2026-11-24",
+    "endDate": "2026-12-02",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/2fed5b9843ea48d1aa6a8dc01a7d61f6.jpg",
+    "url": "https://archivist.kr/exi?m=gov&amp;i=1793911287",
     "address": "강원특별자치도 춘천시 스포츠타운길399번길 25 KT＆G 상상마당 춘천",
     "source": "culture.go.kr"
   },
@@ -741,23 +741,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-409633",
-    "title": "[원주 갤러리 원] 추임새 기획전 \"위로, 삶에 건네는 작은 쉼표\"",
-    "venue": "갤러리 원",
-    "city": "원주",
-    "lat": 37.3344235275605,
-    "lon": 127.930817739225,
-    "genre": "기타",
-    "startDate": "2026-11-24",
-    "endDate": "2026-12-06",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/4fd29be3042a474995d9f07968fa5924.png",
-    "url": "https://www.instagram.com/wonju_gallery_one/",
-    "address": "강원특별자치도 원주시 능라동길 59 4층 갤러리원",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-409011",
     "title": "지유 개인전 《동그란 안경 (ᅟᅟ) 쓰기》",
     "venue": "교동아트미술관",
@@ -772,6 +755,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/8b84a1b48066447aaa32ca1897b6f5be.jpg",
     "url": "https://archivist.kr/exi?i=1795152868",
     "address": "전북특별자치도 전주시 완산구 경기전길 89 교동아트미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-409633",
+    "title": "[원주 갤러리 원] 추임새 기획전 \"위로, 삶에 건네는 작은 쉼표\"",
+    "venue": "갤러리 원",
+    "city": "원주",
+    "lat": 37.3344235275605,
+    "lon": 127.930817739225,
+    "genre": "기타",
+    "startDate": "2026-11-24",
+    "endDate": "2026-12-06",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/4fd29be3042a474995d9f07968fa5924.png",
+    "url": "https://www.instagram.com/wonju_gallery_one/",
+    "address": "강원특별자치도 원주시 능라동길 59 4층 갤러리원",
     "source": "culture.go.kr"
   },
   {
@@ -840,6 +840,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/bd9b9558529c4012afc7e461c59315db.jpg",
     "url": "https://blog.naver.com/gu5658/224494643497",
     "address": "서울특별시 중구 퇴계로27길 28 한영빌딩 지하1층 3호 와이아트갤러리",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-409840",
+    "title": "넉넉",
+    "venue": "복합문화예술공간MERGE",
+    "city": "부산",
+    "lat": 35.2335553081098,
+    "lon": 129.086382076306,
+    "genre": "기타",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-07",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/1a12de853a484b75a375da58e681e4f0.jpg",
+    "url": "https://blog.naver.com/openartsmerge/224498124654",
+    "address": "부산광역시 금정구 부산대학로50번길 49 1층",
     "source": "culture.go.kr"
   },
   {
@@ -1356,6 +1373,22 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/c9da6fda67c142c89cc5e1f72c4d9773.jpg",
     "url": "https://cccf.or.kr/home/community/news?pageIndex=1&amp;searchCondition=TITLE&amp;articleSeq=13747",
     "address": "강원특별자치도 춘천시 효자상길5번길 13 춘천문화재단",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-410006",
+    "title": "신명준 작가 《HOME&HOME》",
+    "venue": "NC문화재단",
+    "city": "서울",
+    "lat": 37.5798042434578,
+    "lon": 127.004616599397,
+    "genre": "기타",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-17",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/ad2a5a379cfd47be90fd87195dcc22fb.png",
+    "url": "https://ncfoundation.or.kr/community/notice/6930",
     "source": "culture.go.kr"
   },
   {
@@ -3634,23 +3667,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-409456",
-    "title": "《이영일》",
-    "venue": "수원시립미술관",
-    "city": "수원",
-    "lat": 37.28265312084571,
-    "lon": 127.01586583721596,
-    "genre": "기타",
-    "startDate": "2026-11-26",
-    "endDate": "2027-03-07",
-    "price": 4000,
-    "priceText": "성인 4,000원 / 청소년, 군인 2,000원 / 어린이 1,000원",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/ab87b50f02a04f189a8a9e1f792ba902.jpg",
-    "url": "https://suma.suwon.go.kr/exhi/current_view.do?lang=ko&amp;ge_idx=1273",
-    "address": "경기도 수원시 팔달구 정조로 833 수원시립미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-409455",
     "title": "2026 얍-프로젝트 《돌봄 연습》",
     "venue": "수원시립미술관",
@@ -3664,6 +3680,23 @@
     "priceText": "성인 4,000원 / 청소년, 군인 2,000원 / 어린이 1,000원",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/153766cadb7140dda1d6b1c62e691c43.png",
     "url": "https://suma.suwon.go.kr/exhi/current_view.do?lang=ko&amp;ge_idx=1271",
+    "address": "경기도 수원시 팔달구 정조로 833 수원시립미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-409456",
+    "title": "《이영일》",
+    "venue": "수원시립미술관",
+    "city": "수원",
+    "lat": 37.28265312084571,
+    "lon": 127.01586583721596,
+    "genre": "기타",
+    "startDate": "2026-11-26",
+    "endDate": "2027-03-07",
+    "price": 4000,
+    "priceText": "성인 4,000원 / 청소년, 군인 2,000원 / 어린이 1,000원",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/ab87b50f02a04f189a8a9e1f792ba902.jpg",
+    "url": "https://suma.suwon.go.kr/exhi/current_view.do?lang=ko&amp;ge_idx=1273",
     "address": "경기도 수원시 팔달구 정조로 833 수원시립미술관",
     "source": "culture.go.kr"
   },
