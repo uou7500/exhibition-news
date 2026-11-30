@@ -242,23 +242,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-407696",
-    "title": "백은주 개인전 《땅의 풍경: 흙의 시간, 산의 기억》",
-    "venue": "KT&G 상상마당 [춘천]",
-    "city": "춘천",
-    "lat": 37.87361303813677,
-    "lon": 127.7020859064706,
-    "genre": "기타",
-    "startDate": "2026-11-24",
-    "endDate": "2026-12-02",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/cf9013ef4ff94623bcec640422b244ad.jpg",
-    "url": "https://archivist.kr/exi?m=gov&amp;i=1793912438",
-    "address": "강원특별자치도 춘천시 스포츠타운길399번길 25 KT＆G 상상마당 춘천",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-407667",
     "title": "김선옥 개인전 《인생여희 - Boogie Woogie》",
     "venue": "KT&G 상상마당 [춘천]",
@@ -272,6 +255,23 @@
     "priceText": "무료",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/2fed5b9843ea48d1aa6a8dc01a7d61f6.jpg",
     "url": "https://archivist.kr/exi?m=gov&amp;i=1793911287",
+    "address": "강원특별자치도 춘천시 스포츠타운길399번길 25 KT＆G 상상마당 춘천",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-407696",
+    "title": "백은주 개인전 《땅의 풍경: 흙의 시간, 산의 기억》",
+    "venue": "KT&G 상상마당 [춘천]",
+    "city": "춘천",
+    "lat": 37.87361303813677,
+    "lon": 127.7020859064706,
+    "genre": "기타",
+    "startDate": "2026-11-24",
+    "endDate": "2026-12-02",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/cf9013ef4ff94623bcec640422b244ad.jpg",
+    "url": "https://archivist.kr/exi?m=gov&amp;i=1793912438",
     "address": "강원특별자치도 춘천시 스포츠타운길399번길 25 KT＆G 상상마당 춘천",
     "source": "culture.go.kr"
   },
@@ -741,23 +741,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-409011",
-    "title": "지유 개인전 《동그란 안경 (ᅟᅟ) 쓰기》",
-    "venue": "교동아트미술관",
-    "city": "전주",
-    "lat": 35.8154858302,
-    "lon": 127.151133158,
-    "genre": "기타",
-    "startDate": "2026-11-24",
-    "endDate": "2026-12-06",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/8b84a1b48066447aaa32ca1897b6f5be.jpg",
-    "url": "https://archivist.kr/exi?i=1795152868",
-    "address": "전북특별자치도 전주시 완산구 경기전길 89 교동아트미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-409633",
     "title": "[원주 갤러리 원] 추임새 기획전 \"위로, 삶에 건네는 작은 쉼표\"",
     "venue": "갤러리 원",
@@ -772,6 +755,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/4fd29be3042a474995d9f07968fa5924.png",
     "url": "https://www.instagram.com/wonju_gallery_one/",
     "address": "강원특별자치도 원주시 능라동길 59 4층 갤러리원",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-409011",
+    "title": "지유 개인전 《동그란 안경 (ᅟᅟ) 쓰기》",
+    "venue": "교동아트미술관",
+    "city": "전주",
+    "lat": 35.8154858302,
+    "lon": 127.151133158,
+    "genre": "기타",
+    "startDate": "2026-11-24",
+    "endDate": "2026-12-06",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/8b84a1b48066447aaa32ca1897b6f5be.jpg",
+    "url": "https://archivist.kr/exi?i=1795152868",
+    "address": "전북특별자치도 전주시 완산구 경기전길 89 교동아트미술관",
     "source": "culture.go.kr"
   },
   {
@@ -874,6 +874,24 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/2d98fd2d6afc48e9b5f90464047c9b2d.png",
     "url": "https://1019art.com/invite/sanctuary",
     "address": "인천광역시 연수구 아트센터대로 107 301동 122호",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-410136",
+    "title": "불화 밖으로 &ndash; 보살님은 여행중",
+    "venue": "갤러리 그림손",
+    "city": "서울",
+    "lat": 37.57421348535665,
+    "lon": 126.98617806610517,
+    "genre": "회화",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-08",
+    "price": 0,
+    "priceText": "무료",
+    "description": "전통 불화 속 성스러운 존재들과 현대의 일상이 만나는 새로운 풍경\n\n강민지 작가는 전통 불화 속 불보살과 신중이 오늘날 우리의 일상으로 찾아온다면 어떤 모습일지 상상하는 데서 출발한다. 높고 장엄한 법당과 불화 속에 머물던 불보살과 신중들은 익숙한 자리를 벗어나 현대의 도시와 여행지로 향한다. 거리를 걷고, 낯선 풍경과 문화를 경험하며, 때로는 우리와 다르지 않은 모습으로 일상의 즐거움을 나눈다.\n\n작가는 실제 여행에서 마주했던 풍경과 음식, 문화와 장소에 대한 기억을 그림 속에 담아낸다. 자신의 여행 경험을 불보살과 신중의 여정으로 확장하며, 전통 불화의 형식과 상징을 오늘날의 감각으로 새롭게 풀어낸다.\n\n불교에서 보살은 중생의 곁에 머물며 함께하고 깨달음으로 이끄는 존재다. 이번 전시는 이러한 보살의 의미를 바탕으로 성스러운 존재와 일상의 거리를 좁히고, 전통과 현대, 종교성과 유머가 어우러지는 새로운 불화의 가능성을 보여준다.\n\n무겁고 어렵게 느껴질 수 있는 불교미술을 친근하고 유쾌한 이미지로 풀어낸 이번 전시는 관람객에게 색다른 감상 경험을 선사한다. 그림 속 불보살과 신중의 여행을 따라가다 보면, 어느새 성스러움은 멀리 있는 특별한 것이 아니라 우리의 일상 가까이에 있음을 발견하게 된다.",
+    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/11/show_2026113021175062323.jpg",
+    "url": "http://www.grimson.co.kr",
+    "address": "서울특별시 종로구 인사동10길 22 갤러리 그림손",
     "source": "culture.go.kr"
   },
   {
