@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-02T11:19:48.369Z",
+  "updatedAt": "2026-12-02T17:10:25.987Z",
   "windowDays": 30,
   "items": {
     "culture-400744": {
       "recent": 0,
-      "total": 4033459
+      "total": 4036423
     },
     "culture-408027": {
       "recent": 0,
@@ -12,7 +12,7 @@
     },
     "culture-407696": {
       "recent": 1,
-      "total": 67972
+      "total": 67973
     },
     "culture-407667": {
       "recent": 5,
@@ -24,7 +24,7 @@
     },
     "culture-407030": {
       "recent": 0,
-      "total": 15620473
+      "total": 15626073
     },
     "culture-409018": {
       "recent": 2,
@@ -32,15 +32,15 @@
     },
     "culture-408418": {
       "recent": 0,
-      "total": 57828
+      "total": 57873
     },
     "culture-409786": {
       "recent": 2,
-      "total": 2358
+      "total": 2359
     },
     "culture-394057": {
-      "recent": 2,
-      "total": 53548
+      "recent": 0,
+      "total": 53555
     },
     "culture-407969": {
       "recent": 0,
@@ -59,12 +59,12 @@
       "total": 1301
     },
     "culture-407029": {
-      "recent": 0,
-      "total": 1735634
+      "recent": 1,
+      "total": 1735719
     },
     "culture-408638": {
-      "recent": 0,
-      "total": 119614
+      "recent": 1,
+      "total": 119650
     },
     "culture-366683": {
       "recent": 1,
@@ -72,11 +72,11 @@
     },
     "culture-364986": {
       "recent": 0,
-      "total": 5361
+      "total": 5371
     },
     "culture-364451": {
-      "recent": 1,
-      "total": 47009
+      "recent": 3,
+      "total": 47141
     },
     "culture-394513": {
       "recent": 15,
@@ -84,7 +84,7 @@
     },
     "culture-398834": {
       "recent": 0,
-      "total": 951761
+      "total": 951780
     },
     "culture-398485": {
       "recent": 1,
@@ -108,19 +108,19 @@
     },
     "culture-407979": {
       "recent": 1,
-      "total": 81043
+      "total": 81041
     },
     "culture-407980": {
       "recent": 0,
-      "total": 258735
+      "total": 258785
     },
     "culture-407429": {
       "recent": 1,
-      "total": 35510
+      "total": 35508
     },
     "culture-409790": {
       "recent": 0,
-      "total": 106471
+      "total": 106485
     },
     "culture-408052": {
       "recent": 0,
@@ -128,11 +128,11 @@
     },
     "culture-409011": {
       "recent": 0,
-      "total": 16778
+      "total": 16780
     },
     "culture-409633": {
       "recent": 0,
-      "total": 751
+      "total": 750
     },
     "culture-409209": {
       "recent": 7,
@@ -140,15 +140,15 @@
     },
     "culture-410365": {
       "recent": 0,
-      "total": 406255
+      "total": 406291
     },
     "culture-410362": {
       "recent": 2,
-      "total": 30016
+      "total": 30019
     },
     "culture-398428": {
       "recent": 0,
-      "total": 478822
+      "total": 478890
     },
     "culture-409529": {
       "recent": 0,
@@ -156,15 +156,15 @@
     },
     "culture-409732": {
       "recent": 3,
-      "total": 15106
+      "total": 15110
     },
     "culture-409840": {
       "recent": 0,
-      "total": 713510
+      "total": 713573
     },
     "culture-409347": {
       "recent": 0,
-      "total": 2957
+      "total": 2956
     },
     "culture-410136": {
       "recent": 4,
@@ -179,16 +179,20 @@
       "total": 59
     },
     "culture-409016": {
-      "recent": 64,
-      "total": 388
+      "recent": 63,
+      "total": 390
     },
     "culture-410175": {
       "recent": 0,
-      "total": 67563
+      "total": 67582
+    },
+    "culture-410176": {
+      "recent": 0,
+      "total": 32814
     },
     "culture-362073": {
       "recent": 1,
-      "total": 2243
+      "total": 2244
     },
     "culture-409325": {
       "recent": 16,
@@ -196,7 +200,11 @@
     },
     "culture-409029": {
       "recent": 2,
-      "total": 37459
+      "total": 37463
+    },
+    "culture-410542": {
+      "recent": 0,
+      "total": 60782
     },
     "culture-410232": {
       "recent": 1,
@@ -204,15 +212,19 @@
     },
     "culture-400748": {
       "recent": 0,
-      "total": 285236
+      "total": 285257
     },
     "culture-406560": {
-      "recent": 0,
-      "total": 347420
+      "recent": 1,
+      "total": 347418
     },
     "culture-409349": {
       "recent": 2,
-      "total": 5345
+      "total": 5346
+    },
+    "culture-410543": {
+      "recent": 0,
+      "total": 556
     },
     "culture-409623": {
       "recent": 0,
@@ -220,27 +232,27 @@
     },
     "culture-410353": {
       "recent": 0,
-      "total": 437170
+      "total": 437440
     },
     "culture-406125": {
       "recent": 2,
       "total": 34
     },
     "culture-402883": {
-      "recent": 8,
-      "total": 68877
+      "recent": 10,
+      "total": 68880
     },
     "culture-406503": {
       "recent": 0,
-      "total": 854466
+      "total": 854708
     },
     "culture-408397": {
       "recent": 0,
-      "total": 15020
+      "total": 15021
     },
     "culture-409028": {
       "recent": 1,
-      "total": 1309
+      "total": 1310
     },
     "culture-410364": {
       "recent": 0,
@@ -248,7 +260,7 @@
     },
     "culture-409783": {
       "recent": 0,
-      "total": 7151
+      "total": 7149
     },
     "culture-409352": {
       "recent": 2,
@@ -256,19 +268,19 @@
     },
     "culture-369846": {
       "recent": 0,
-      "total": 543
+      "total": 544
     },
     "culture-384083": {
       "recent": 0,
-      "total": 4292
+      "total": 4288
     },
     "culture-394037": {
       "recent": 22,
-      "total": 3390
+      "total": 3391
     },
     "culture-402537": {
       "recent": 6,
-      "total": 2457
+      "total": 2453
     },
     "culture-409655": {
       "recent": 4,
@@ -284,15 +296,15 @@
     },
     "culture-409273": {
       "recent": 0,
-      "total": 1265
+      "total": 1264
     },
     "culture-410424": {
       "recent": 0,
-      "total": 2590797
+      "total": 2591029
     },
     "culture-410181": {
-      "recent": 0,
-      "total": 287530
+      "recent": 1,
+      "total": 287539
     },
     "culture-409363": {
       "recent": 1,
@@ -300,7 +312,7 @@
     },
     "culture-406132": {
       "recent": 0,
-      "total": 1469
+      "total": 1470
     },
     "culture-409287": {
       "recent": 3,
@@ -316,19 +328,19 @@
     },
     "culture-410049": {
       "recent": 0,
-      "total": 14846
+      "total": 14847
     },
     "culture-371541": {
       "recent": 1,
-      "total": 10206
+      "total": 10205
     },
     "culture-407766": {
       "recent": 0,
-      "total": 20411
+      "total": 20407
     },
     "culture-407761": {
       "recent": 0,
-      "total": 53085
+      "total": 53092
     },
     "culture-400464": {
       "recent": 1,
@@ -336,7 +348,7 @@
     },
     "culture-407032": {
       "recent": 0,
-      "total": 8139899
+      "total": 8142110
     },
     "culture-408415": {
       "recent": 3,
@@ -348,7 +360,7 @@
     },
     "culture-409717": {
       "recent": 0,
-      "total": 54686
+      "total": 54697
     },
     "culture-409432": {
       "recent": 0,
@@ -356,15 +368,15 @@
     },
     "culture-409162": {
       "recent": 0,
-      "total": 8776
+      "total": 8778
     },
     "culture-364987": {
       "recent": 5,
-      "total": 1203
+      "total": 1204
     },
     "culture-394839": {
-      "recent": 2,
-      "total": 1514
+      "recent": 3,
+      "total": 1515
     },
     "culture-395478": {
       "recent": 35,
@@ -376,7 +388,7 @@
     },
     "culture-401647": {
       "recent": 0,
-      "total": 4874
+      "total": 4877
     },
     "culture-402890": {
       "recent": 13,
@@ -387,7 +399,7 @@
       "total": 574
     },
     "culture-405338": {
-      "recent": 6,
+      "recent": 7,
       "total": 6258
     },
     "culture-407425": {
@@ -400,11 +412,11 @@
     },
     "culture-409534": {
       "recent": 0,
-      "total": 437755
+      "total": 437794
     },
     "culture-409897": {
       "recent": 1,
-      "total": 94900
+      "total": 94914
     },
     "culture-410422": {
       "recent": 0,
@@ -416,15 +428,15 @@
     },
     "culture-408645": {
       "recent": 0,
-      "total": 744378
+      "total": 744503
     },
     "culture-408894": {
       "recent": 0,
-      "total": 19928
+      "total": 19931
     },
     "culture-365902": {
       "recent": 0,
-      "total": 13769
+      "total": 13775
     },
     "culture-408835": {
       "recent": 1,
@@ -432,19 +444,19 @@
     },
     "culture-405231": {
       "recent": 0,
-      "total": 7921976
+      "total": 7922648
     },
     "culture-410367": {
       "recent": 1,
-      "total": 10096
+      "total": 10090
     },
     "culture-410344": {
       "recent": 1,
-      "total": 36219
+      "total": 36222
     },
     "culture-409898": {
       "recent": 0,
-      "total": 70330047
+      "total": 70337298
     },
     "culture-366684": {
       "recent": 0,
@@ -452,11 +464,11 @@
     },
     "culture-405966": {
       "recent": 35,
-      "total": 914
+      "total": 916
     },
     "culture-406393": {
       "recent": 10,
-      "total": 1048
+      "total": 1049
     },
     "culture-408403": {
       "recent": 0,
@@ -472,7 +484,7 @@
     },
     "culture-409624": {
       "recent": 0,
-      "total": 38596
+      "total": 38597
     },
     "culture-383876": {
       "recent": 0,
@@ -480,7 +492,7 @@
     },
     "culture-399226": {
       "recent": 0,
-      "total": 1356909
+      "total": 1356985
     },
     "culture-409420": {
       "recent": 2,
@@ -496,7 +508,7 @@
     },
     "culture-269031": {
       "recent": 1,
-      "total": 9695
+      "total": 9696
     },
     "culture-341122": {
       "recent": 0,
@@ -508,15 +520,15 @@
     },
     "culture-336194": {
       "recent": 2,
-      "total": 6233
+      "total": 6235
     },
     "culture-339644": {
       "recent": 6,
-      "total": 1134
+      "total": 1133
     },
     "culture-345071": {
       "recent": 0,
-      "total": 632167
+      "total": 632312
     },
     "culture-359174": {
       "recent": 0,
@@ -524,7 +536,7 @@
     },
     "culture-360633": {
       "recent": 5,
-      "total": 2003
+      "total": 2004
     },
     "culture-351005": {
       "recent": 0,
@@ -532,7 +544,7 @@
     },
     "culture-368064": {
       "recent": 0,
-      "total": 328611
+      "total": 328689
     },
     "culture-374183": {
       "recent": 0,
@@ -540,7 +552,7 @@
     },
     "culture-385584": {
       "recent": 0,
-      "total": 5332
+      "total": 5330
     },
     "culture-387813": {
       "recent": 1,
@@ -552,19 +564,19 @@
     },
     "culture-395494": {
       "recent": 0,
-      "total": 99687
+      "total": 99713
     },
     "culture-394093": {
       "recent": 0,
-      "total": 885412
+      "total": 885614
     },
     "culture-394094": {
       "recent": 0,
-      "total": 150664
+      "total": 150669
     },
     "culture-401101": {
       "recent": 0,
-      "total": 262427
+      "total": 262447
     },
     "culture-410369": {
       "recent": 1,
@@ -572,11 +584,11 @@
     },
     "culture-409270": {
       "recent": 6,
-      "total": 31007
+      "total": 31013
     },
     "culture-409649": {
       "recent": 0,
-      "total": 54014
+      "total": 54015
     },
     "culture-410137": {
       "recent": 0,
@@ -588,7 +600,7 @@
     },
     "culture-408527": {
       "recent": 0,
-      "total": 3449
+      "total": 3447
     },
     "culture-402299": {
       "recent": 1,
@@ -596,15 +608,15 @@
     },
     "culture-409019": {
       "recent": 0,
-      "total": 79226
+      "total": 79288
     },
     "culture-407873": {
-      "recent": 13,
-      "total": 6163
+      "recent": 12,
+      "total": 6170
     },
     "culture-409782": {
       "recent": 0,
-      "total": 29416
+      "total": 29407
     },
     "culture-408692": {
       "recent": 5,
@@ -612,15 +624,15 @@
     },
     "culture-399974": {
       "recent": 3,
-      "total": 13279
+      "total": 13282
     },
     "culture-402536": {
       "recent": 20,
-      "total": 19465
+      "total": 19464
     },
     "culture-399658": {
-      "recent": 79,
-      "total": 3799
+      "recent": 78,
+      "total": 3805
     },
     "culture-407861": {
       "recent": 1,
@@ -636,7 +648,7 @@
     },
     "culture-408077": {
       "recent": 0,
-      "total": 9633471
+      "total": 9635647
     },
     "culture-386328": {
       "recent": 0,
@@ -644,35 +656,35 @@
     },
     "culture-402892": {
       "recent": 9,
-      "total": 4289
+      "total": 4287
     },
     "culture-402044": {
       "recent": 0,
-      "total": 429644
+      "total": 429725
     },
     "culture-407042": {
       "recent": 0,
-      "total": 34996
+      "total": 35006
     },
     "culture-407876": {
       "recent": 2,
       "total": 1496
     },
     "culture-366251": {
-      "recent": 31,
-      "total": 28539
+      "recent": 35,
+      "total": 28577
     },
     "culture-409671": {
       "recent": 0,
-      "total": 4134
+      "total": 4133
     },
     "culture-407893": {
-      "recent": 37,
-      "total": 1431
+      "recent": 36,
+      "total": 1432
     },
     "culture-408664": {
       "recent": 0,
-      "total": 164773
+      "total": 164783
     },
     "culture-395920": {
       "recent": 0,
@@ -680,19 +692,19 @@
     },
     "culture-372673": {
       "recent": 0,
-      "total": 60281
+      "total": 60291
     },
     "culture-394528": {
       "recent": 10,
-      "total": 21370
+      "total": 21374
     },
     "culture-395490": {
-      "recent": 37,
-      "total": 15717
+      "recent": 38,
+      "total": 15719
     },
     "culture-394036": {
       "recent": 1,
-      "total": 953
+      "total": 955
     },
     "culture-399972": {
       "recent": 1,
@@ -703,7 +715,7 @@
       "total": 10977
     },
     "culture-398910": {
-      "recent": 5,
+      "recent": 6,
       "total": 51869
     },
     "culture-403145": {
@@ -711,8 +723,8 @@
       "total": 4376
     },
     "culture-398425": {
-      "recent": 3,
-      "total": 186034
+      "recent": 4,
+      "total": 186069
     },
     "culture-402451": {
       "recent": 10,
@@ -720,15 +732,19 @@
     },
     "culture-400692": {
       "recent": 0,
-      "total": 3013559
+      "total": 3014119
     },
     "culture-402872": {
       "recent": 20,
-      "total": 146
+      "total": 148
     },
     "culture-405146": {
       "recent": 2,
       "total": 438
+    },
+    "culture-405147": {
+      "recent": 10,
+      "total": 80
     },
     "culture-405483": {
       "recent": 5,
@@ -736,39 +752,43 @@
     },
     "culture-406261": {
       "recent": 1,
-      "total": 31483
+      "total": 31490
     },
     "culture-408060": {
       "recent": 0,
-      "total": 18533
+      "total": 18530
     },
     "culture-410347": {
       "recent": 1,
-      "total": 1745
+      "total": 1744
     },
     "culture-410346": {
       "recent": 0,
-      "total": 171797
+      "total": 171839
     },
     "culture-409442": {
       "recent": 4,
-      "total": 28440
+      "total": 28443
     },
     "culture-409463": {
       "recent": 0,
-      "total": 2129997
+      "total": 2130351
+    },
+    "culture-409785": {
+      "recent": 2,
+      "total": 16
     },
     "culture-378432": {
-      "recent": 11,
-      "total": 27588
+      "recent": 10,
+      "total": 27591
     },
     "culture-400753": {
       "recent": 6,
-      "total": 2170
+      "total": 2169
     },
     "culture-392457": {
       "recent": 80,
-      "total": 4714
+      "total": 4715
     },
     "culture-402891": {
       "recent": 0,
@@ -776,7 +796,7 @@
     },
     "culture-406392": {
       "recent": 25,
-      "total": 3666
+      "total": 3667
     },
     "culture-403460": {
       "recent": 6,
@@ -784,7 +804,7 @@
     },
     "culture-406479": {
       "recent": 2,
-      "total": 19285
+      "total": 19289
     },
     "culture-408058": {
       "recent": 13,
@@ -792,15 +812,15 @@
     },
     "culture-409650": {
       "recent": 0,
-      "total": 22554055
+      "total": 22556020
     },
     "culture-407891": {
       "recent": 1,
-      "total": 43924
+      "total": 43939
     },
     "culture-409438": {
       "recent": 0,
-      "total": 18932
+      "total": 18930
     },
     "culture-375306": {
       "recent": 0,
@@ -816,11 +836,11 @@
     },
     "culture-394041": {
       "recent": 5,
-      "total": 30313
+      "total": 30316
     },
     "culture-377787": {
-      "recent": 7,
-      "total": 3203
+      "recent": 8,
+      "total": 3204
     },
     "culture-406007": {
       "recent": 0,
@@ -828,7 +848,7 @@
     },
     "culture-408057": {
       "recent": 0,
-      "total": 291408
+      "total": 291434
     },
     "culture-405277": {
       "recent": 12,
@@ -844,7 +864,7 @@
     },
     "culture-409449": {
       "recent": 74,
-      "total": 219
+      "total": 221
     },
     "culture-368076": {
       "recent": 13,
@@ -859,8 +879,8 @@
       "total": 132
     },
     "culture-374510": {
-      "recent": 1,
-      "total": 20307
+      "recent": 2,
+      "total": 20310
     },
     "culture-394077": {
       "recent": 0,
@@ -872,18 +892,18 @@
     },
     "culture-401516": {
       "recent": 0,
-      "total": 2224125
+      "total": 2224560
     },
     "culture-409456": {
       "recent": 33,
-      "total": 10133
+      "total": 10135
     },
     "culture-409455": {
       "recent": 5,
       "total": 132
     },
     "culture-398836": {
-      "recent": 4,
+      "recent": 5,
       "total": 101083
     },
     "culture-398911": {
@@ -892,11 +912,11 @@
     },
     "culture-407870": {
       "recent": 4,
-      "total": 13952
+      "total": 13953
     },
     "culture-406458": {
       "recent": 84,
-      "total": 398
+      "total": 399
     },
     "culture-409439": {
       "recent": 12,
@@ -908,15 +928,15 @@
     },
     "culture-407808": {
       "recent": 65,
-      "total": 6194
+      "total": 6199
     },
     "culture-409656": {
       "recent": 22,
-      "total": 16025
+      "total": 16022
     },
     "culture-409453": {
-      "recent": 6,
-      "total": 92267
+      "recent": 9,
+      "total": 92276
     },
     "culture-394076": {
       "recent": 0,
@@ -924,7 +944,7 @@
     },
     "culture-399229": {
       "recent": 1,
-      "total": 172290
+      "total": 172304
     },
     "culture-408061": {
       "recent": 28,
@@ -932,23 +952,23 @@
     },
     "culture-407051": {
       "recent": 0,
-      "total": 435059
+      "total": 435153
     },
     "culture-409447": {
       "recent": 5,
-      "total": 68916
+      "total": 68913
     },
     "culture-407043": {
       "recent": 3,
-      "total": 2142
+      "total": 2141
     },
     "culture-409448": {
-      "recent": 83,
-      "total": 8575
+      "recent": 86,
+      "total": 8580
     },
     "culture-365419": {
-      "recent": 22,
-      "total": 42021
+      "recent": 24,
+      "total": 42028
     },
     "culture-396765": {
       "recent": 2,
