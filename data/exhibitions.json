@@ -1511,6 +1511,24 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-412061",
+    "title": "멈춰있는 것은 없다",
+    "venue": "금산갤러리",
+    "city": "서울",
+    "lat": 37.5594079371846,
+    "lon": 126.983218671611,
+    "genre": "회화",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-19",
+    "price": 0,
+    "priceText": "무료",
+    "description": "[금산갤러리《멈춰 있는 것은 없다》SINN(김진언) 개인전 안내]\n\n금산갤러리는 2026년 12월 1일부터 12월 19일까지 SINN(김진언)의 개인전 《멈춰 있는 것은 없다》(Nichts steht still)를 개최합니다.\n\nSINN은 금속이 지닌 고유한 물성을 바탕으로 반영(reflection), 투영(projection), 중첩(overlapping)의 미학을 탐구해 왔습니다. 금속 표면을 갈고 긁어낸 뒤 색을 입혀 연마하는 과정을 반복하며, 표면에 축적된 색과 흔적은 빛의 반사를 통해 관람자의 위치와 시선에 따라 서로 다른 깊이와 층위를 드러냅니다.\n\n작가는 이러한 금속의 성질을 통해 시간과 공간, 그 안에서 끊임없이 변화하는 존재를 살펴봅니다. 기억과 감각, 물질과 에너지가 서로 영향을 주고받으며 변화하듯, 작품 역시 빛과 공간, 관람자의 움직임에 따라 그 모습을 달리합니다.\n\n이번 전시는 하나의 시점에 고정되지 않는 SINN의 회화를 소개합니다. 특히 12월 3일 오프닝에서는 클라리네티스트 김은경과 퍼커셔니스트 본 마티즌, 요하네스 비퍼만이 참여하는 실험음악 퍼포먼스가 펼쳐집니다. 서로 다른 소리가 만나고 중첩되는 과정을 통해 작품의 시각적 경험을 청각으로 확장하며, 전시의 주제인 변화와 관계를 함께 경험할 수 있습니다.\n\n※ Opening Reception &amp; Experimental Music Performance\n일시 : 2026년 12월 3일(목) 오후 6시 30분\n장소 : 금산갤러리 (서울 중구 소공로 46, 남산쌍용플래티넘 B103)",
+    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120321365290898.jpg",
+    "url": "http://www.keumsangallery.com",
+    "address": "서울특별시 중구 소공로 46 서울 중구 소공로 46",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-409432",
     "title": "2026 해움&middot;새들 입주작가 프로젝트: 양정은 《Re/Dis-sonance》",
     "venue": "일산호수공원 고양시 예술창작공간 해움새들",
@@ -3853,23 +3871,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-409455",
-    "title": "2026 얍-프로젝트 《돌봄 연습》",
-    "venue": "수원시립미술관",
-    "city": "수원",
-    "lat": 37.28265312084571,
-    "lon": 127.01586583721596,
-    "genre": "기타",
-    "startDate": "2026-11-26",
-    "endDate": "2027-03-07",
-    "price": 4000,
-    "priceText": "성인 4,000원 / 청소년, 군인 2,000원 / 어린이 1,000원",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/153766cadb7140dda1d6b1c62e691c43.png",
-    "url": "https://suma.suwon.go.kr/exhi/current_view.do?lang=ko&amp;ge_idx=1271",
-    "address": "경기도 수원시 팔달구 정조로 833 수원시립미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-409456",
     "title": "《이영일》",
     "venue": "수원시립미술관",
@@ -3883,6 +3884,23 @@
     "priceText": "성인 4,000원 / 청소년, 군인 2,000원 / 어린이 1,000원",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/ab87b50f02a04f189a8a9e1f792ba902.jpg",
     "url": "https://suma.suwon.go.kr/exhi/current_view.do?lang=ko&amp;ge_idx=1273",
+    "address": "경기도 수원시 팔달구 정조로 833 수원시립미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-409455",
+    "title": "2026 얍-프로젝트 《돌봄 연습》",
+    "venue": "수원시립미술관",
+    "city": "수원",
+    "lat": 37.28265312084571,
+    "lon": 127.01586583721596,
+    "genre": "기타",
+    "startDate": "2026-11-26",
+    "endDate": "2027-03-07",
+    "price": 4000,
+    "priceText": "성인 4,000원 / 청소년, 군인 2,000원 / 어린이 1,000원",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/153766cadb7140dda1d6b1c62e691c43.png",
+    "url": "https://suma.suwon.go.kr/exhi/current_view.do?lang=ko&amp;ge_idx=1271",
     "address": "경기도 수원시 팔달구 정조로 833 수원시립미술관",
     "source": "culture.go.kr"
   },
