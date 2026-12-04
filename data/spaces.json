@@ -885,5 +885,42 @@
     "url": "https://www.futuraseoul.org/",
     "instagram": "https://www.instagram.com/futuraseoul/",
     "note": "북촌 가회동(북촌로 61)에 문을 연 350평 규모의 전시 공간, '시' 연작 전시"
+  },
+  {
+    "id": "night-shift-seoul",
+    "name": "나이트 쉬프트 (Night Shift)",
+    "search": "나이트쉬프트 창경궁로 58-2",
+    "area": "창경궁로",
+    "url": "https://www.artbava.com/exhibits/draft-05-%ED%83%9C%ED%98%84%EC%98%81-panoramique",
+    "instagram": "https://www.instagram.com/nightshift.seoul/",
+    "note": "세운상가 근처 2층의 작은 전시공간, 평일 밤 10시까지 여는 'Draft' 개인전 시리즈"
+  },
+  {
+    "id": "pocket-tales",
+    "name": "포켓테일즈 (Pocket Tales)",
+    "search": "포켓테일즈 대림상가",
+    "area": "을지로",
+    "url": "https://www.artbava.com/exhibits/%EC%9D%B4%EC%B1%84%EB%A6%BC-%EA%B0%9C%EC%9D%B8%EC%A0%84-the-backstage",
+    "instagram": "https://www.instagram.com/pokettales/",
+    "note": "을지로 대림상가 9층의 작은 전시공간, 젊은 작가 개인전"
+  },
+  {
+    "id": "jeonsigonggan-nakwon-busan",
+    "name": "전시공간 낙원",
+    "search": "전시공간 낙원 보수동",
+    "area": "책방골목길",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "note": "부산 보수동 책방골목 지하 1층의 작은 전시공간"
+  },
+  {
+    "id": "space167-busan",
+    "name": "스페이스167 (Space167)",
+    "search": "스페이스167 광안동",
+    "area": "광안로22번길",
+    "lat": 35.1538,
+    "lon": 129.1143,
+    "url": "https://artnet.kr/p/group-exhibitions/1435",
+    "instagram": "https://www.instagram.com/space167_official/",
+    "note": "부산 광안리 근처 2층의 작은 전시공간, 젊은 작가 2인전·기획전"
   }
 ]

@@ -3871,5 +3871,281 @@
       "북촌"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-hongik-ceramics-glass-grad-2026",
+    "title": "2026 홍익대학교 도예유리과 졸업전시 《Ting, Tack, Tock! – 물질에서 감각으로》",
+    "venue": "홍익대학교 문헌관 4층 현대미술관",
+    "city": "서울",
+    "lat": 37.5508,
+    "lon": 126.9254,
+    "genre": "공예",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-12",
+    "price": null,
+    "description": "홍익대 도예유리과 졸업생들이 흙과 유리가 불과 시간을 지나며 바뀌는 과정을 보여 주는 졸업전시예요. 작업실에서 들리는 소리, 가마 속에서 갈라지는 재료처럼 물질이 감각으로 바뀌는 순간을 작품으로 풀어냈어요.",
+    "thumbnail": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/02161617/20261202071616-20261202_071616.jpg",
+    "url": "https://design.co.kr/exhibition/ting-tack-tock/",
+    "address": "서울 마포구 와우산로 94",
+    "tags": [
+      "졸업전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-chosun-curator-onair-2026",
+    "title": "조선대학교 시각문화큐레이터전공 졸업전시 《ON AIR_시대를 밝히는 신호》",
+    "venue": "조선대학교 미술관 (미술대학 3층)",
+    "city": "광주",
+    "lat": 35.1417,
+    "lon": 126.9325,
+    "genre": "기타",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-11",
+    "price": null,
+    "description": "조선대 예비 큐레이터 13명이 4년 동안 배운 기획과 비평을 모아 꾸린 졸업전시예요. 현역 작가 13명의 작품과 학생들이 쓴 비평글이 함께 걸리고, AI와 소외, 이주와 공존, 재난, 재개발, 노동을 다섯 갈래로 나눠 보여 줘요.",
+    "thumbnail": "https://cdn.daily.hankooki.com/news/photo/202612/1431268_1609107_4940.jpg",
+    "url": "https://daily.hankooki.com/news/articleView.html?idxno=1431268",
+    "address": "광주 동구 필문대로 309",
+    "tags": [
+      "졸업전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-faction-limazin-sappho-2026",
+    "title": "임아진 개인전 《사포 가호 아래》",
+    "venue": "팩션 (Faction)",
+    "city": "서울",
+    "lat": 37.5668,
+    "lon": 126.9248,
+    "genre": "기타",
+    "startDate": "2026-11-28",
+    "endDate": "2026-12-19",
+    "price": 0,
+    "description": "고대 그리스 시인 사포와 그가 살던 레스보스섬을 따라가며 사랑, 욕망, 소속, 공동체를 이야기하는 개인전이에요. 회화·조각·퍼포먼스를 해 온 작가가 사포의 시를 우리말로 옮겨 읽고, 예전 작업의 인물 '나비'의 이야기를 레스보스까지 이어 가요.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_1pJzSMAZ_eda0c2b0eaa9b8c056e019b4d3fa2d60eb1513e9_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1631",
+    "address": "서울 서대문구 홍제천로6길 26",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-oksangfactory-ryuminsu-2026",
+    "title": "류민수 개인전 《나의 공중정원》",
+    "venue": "옥상팩토리",
+    "city": "서울",
+    "lat": 37.4829,
+    "lon": 127.1219,
+    "genre": "미디어",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-24",
+    "price": 0,
+    "description": "1인 가구의 고립과 그 안에 남은 만남의 흔적을 다루는 개인전이에요. 3D 스캔·프린팅과 디지털 시뮬레이션으로 서로 다른 때와 곳에서 모은 자료를 하나의 가상 공간에 모아, 함께 사는 모습을 상상해 봐요.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-c82f5e23a2a4f1e92977c41ad3a5651b_a1da8e72af2b0a053d2ba480a668edc46bf551fc_600x0.webp",
+    "url": "https://artnet.kr/p/solo-exhibitions/1628",
+    "address": "서울 송파구 법원로4길 5",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-museumhodu-songinyoung-2026",
+    "title": "송인영 개인전 《이음새를건너는움직임》",
+    "venue": "뮤지엄호두 전시실 초리",
+    "city": "천안",
+    "lat": 36.6775,
+    "lon": 127.0572,
+    "genre": "조각·설치",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-16",
+    "price": 0,
+    "description": "예전의 자신과 같지 않게 된 존재가 바뀐 조건 속에서 새 관계와 구조를 만들어 가는 과정을 다룬 조각·설치 개인전이에요. 혼자 서지 못하고 바깥 받침에 기대어 균형을 잡는 형태들이 멈춤과 움직임 사이에서 흔들려요.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-90e110a3cd9eaab4a659be8c4ac0bc95_03615880cbc59ece771e82660566178e57f56431_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1633",
+    "address": "충남 천안시 동남구 광덕면 광풍로 315",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-spacechungdam-parkminsook-2026",
+    "title": "박민숙 개인전 《Already, Again》",
+    "venue": "스페이스 청담",
+    "city": "양평",
+    "lat": 37.5416,
+    "lon": 127.3244,
+    "genre": "기타",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-10",
+    "price": 0,
+    "description": "늘 보던 물건과 재료를 새롭게 보이게 하는 작업을 모은 개인전이에요. 익숙한 것 안에서 낯선 느낌을 찾아내는 섬세한 시선과 구성을 만날 수 있어요.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-85f5803740c78bab993a311e466b300c_f9304448b58f75259d402ce2c18c3493d593b05f_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1630",
+    "address": "경기 양평군 양서면 양수로 98",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-space167-loose-tender-order-2026",
+    "title": "《느슨하고 다정한 질서》 임윤묵 · 서지희",
+    "venue": "스페이스167",
+    "city": "부산",
+    "lat": 35.1538,
+    "lon": 129.1143,
+    "genre": "회화",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-26",
+    "price": 0,
+    "description": "풍경의 인상과 일상의 감각을 서로 다른 그림 언어로 담는 두 작가의 회화 2인전이에요. 임윤묵은 스치는 순간을 무늬처럼 엮고, 서지희는 스스로 정한 간격과 규칙으로 자기만의 질서를 쌓아요.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-62b9219524aa60ae0fcf5443f4738b47_b31962fb7b08a30176d4df2c6d962df16ff4803e_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1435",
+    "address": "부산 수영구 광안로22번길 60",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-gallerygung-rainbow-tteok-2026",
+    "title": "《냉장고 속 무지개떡: 흩어진 좌표들》",
+    "venue": "갤러리 궁 3층",
+    "city": "부산",
+    "lat": 35.1683,
+    "lon": 129.1695,
+    "genre": "기타",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-18",
+    "price": 0,
+    "description": "경성대 앵커사업단이 주최하고 젊은 작가 6명(감지민·대상력·박채림·심지훈·이승훈·차지원)이 참여하는 기획전이에요. '우리가 잃어버린 건 유토피아일까, 유토피아를 꿈꾸던 능력일까'라는 질문에서 출발해요. 12월 10일 오후 5시에 작가와의 대화가 있어요.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-369e3c8f90ffc87df826d79a8acb62d6_730f310da6b26f6bc05138f88a54d15d5f129a62_600x0.webp",
+    "url": "https://artnet.kr/p/group-exhibitions/1433",
+    "address": "부산 해운대구 좌동로 21",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-nightshift-taehyunyoung-2026",
+    "title": "Draft 0.5 태현영 《Panoramique》",
+    "venue": "나이트 쉬프트 (Night Shift) 201호",
+    "city": "서울",
+    "lat": 37.5668,
+    "lon": 126.9968,
+    "genre": "회화",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-31",
+    "price": null,
+    "description": "되풀이되는 모티프와 음각·양각 드로잉으로, 우리가 일상의 사물을 알아볼 때 무엇을 고르고 무엇을 빠뜨리는지 묻는 전시예요. 잘 그리는 기술보다 '어떻게 보는가'에 마음을 둔 작업이에요. 수~금 16~22시, 토·일 14~20시에 열어요.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/932633686_18078659099586706_5106519279993749010_n.jpg",
+    "url": "https://www.artbava.com/exhibits/draft-05-%ED%83%9C%ED%98%84%EC%98%81-panoramique",
+    "address": "서울 중구 창경궁로 58-2",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-pockettales-leechaerim-2026",
+    "title": "이채림 개인전 《The Backstage》",
+    "venue": "포켓테일즈 (대림상가 9층)",
+    "city": "서울",
+    "lat": 37.5665,
+    "lon": 126.9958,
+    "genre": "기타",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-12",
+    "price": null,
+    "description": "공사 중인 도시의 보이지 않는 뒷면, 그러니까 잔해와 먼지, 아무도 듣지 않는 소리를 담은 개인전이에요. 관람객을 도시라는 무대의 뒤편으로 초대하는, 포켓테일즈의 2026년 마지막 전시예요.",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/925327327_18112205462617956_5374647610201455926_n.webp",
+    "url": "https://www.artbava.com/exhibits/%EC%9D%B4%EC%B1%84%EB%A6%BC-%EA%B0%9C%EC%9D%B8%EC%A0%84-the-backstage",
+    "address": "서울 중구 을지로 157",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-nakwon-nanafelix-ballad-2026",
+    "title": "나나와펠릭스 개인전 《외눈박이의 발라드》",
+    "venue": "전시공간 낙원 (지하 1층)",
+    "city": "부산",
+    "lat": 35.1025,
+    "lon": 129.0266,
+    "genre": "미디어",
+    "startDate": "2026-11-27",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "부산에서 활동하는 한국·핀란드 아티스트 듀오 나나와펠릭스의 멀티채널 영상 설치 개인전이에요. 같은 시기 보수동 책방골목의 프랙티스 유기력에서도 다른 개인전 《우리는 안전해요》가 열려서 두 곳을 함께 둘러보기 좋아요. 화·수요일은 쉬어요.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 중구 책방골목길 12",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-yugiryeok-nanafelix-safe-2026",
+    "title": "나나와펠릭스 개인전 《우리는 안전해요》",
+    "venue": "프랙티스 유기력",
+    "city": "부산",
+    "lat": 35.1032,
+    "lon": 129.0262,
+    "genre": "기타",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "한국·핀란드 아티스트 듀오 나나와펠릭스가 보수동 책방골목의 작은 작가 운영 공간에서 여는 개인전이에요. 가까운 전시공간 낙원에서 열리는 《외눈박이의 발라드》와 함께 볼 수 있어요.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 중구 보수동1가 125-4",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-gardeners-yesuljigu-p-2026",
+    "title": "《가드너스: 대지의 정원사들》",
+    "venue": "예술지구_P",
+    "city": "부산",
+    "lat": 35.2165,
+    "lon": 129.1035,
+    "genre": "기타",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-18",
+    "price": null,
+    "description": "생태를 바탕으로 지역 예술가들이 함께한 공공예술 프로젝트 '장화를 신고 모인 사람들'이 올 한 해 해 온 작업과 기록을 보여 주는 전시예요. 김태성·박자현·양나영·이재균·이창진·이혜진·임승균·전미·정만영 등이 참여했어요. 일요일은 쉬어요.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 금정구 개좌로 162",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-maensal-jay-studio-2026",
+    "title": "여성작가살이 부산전 《맨살의 우리》",
+    "venue": "제이작업실 · 최홍자 기억공간",
+    "city": "부산",
+    "lat": 35.1225,
+    "lon": 129.042,
+    "genre": "기타",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-27",
+    "price": null,
+    "description": "흩어져 있던 여성 작가들이 서로를 부르고 이어지며 만든 연대의 기록을 담은 기획전이에요. 김경화·김화순·방정아·배미정·서수경·서은혜·웁쓰양·정정엽 8명이 참여하고, 제이작업실 2층과 최홍자 기억공간(별관 1층)에서 열려요.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 동구 증산동로 17",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
   }
 ]
