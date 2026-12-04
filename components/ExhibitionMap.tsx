@@ -210,6 +210,10 @@ export default function ExhibitionMap({
   const closeAsk = useCallback(() => setAskMode("closed"), []);
   // 전시 도우미가 짠 동선 (지도에 번호·점선으로 표시)
   const [routeReq, setRouteReq] = useState<{ ids: string[]; seq: number } | null>(null);
+  // 전시 도우미가 찾은 전시만 지도·목록에 보이기 (다른 필터보다 앞선다)
+  const [aiPick, setAiPick] = useState<{ ids: Set<string>; key: string; label: string } | null>(null);
+  const [fitSeq, setFitSeq] = useState(0);
+
   const [query, setQuery] = useState("");
   // null = 아무것도 고르지 않음 (전체와 같은 결과)
   const [status, setStatus] = useState<StatusFilter | null>(null);
@@ -270,6 +274,7 @@ export default function ExhibitionMap({
   }, [regionItems, query]);
 
   const baseFiltered = useMemo(() => {
+    if (aiPick && region === "kr") return regionItems.filter((x) => aiPick.ids.has(x.id) && statusOf(x).kind !== "over");
     return regionItems.filter((x) => {
       const st = statusOf(x).kind;
       if (st === "over") return false;
@@ -283,7 +288,7 @@ export default function ExhibitionMap({
       if (searchLevels && !searchLevels.has(x.id)) return false;
       return true;
     });
-  }, [regionItems, searchLevels, status, genres, freeOnly, futureOnly, savedOnly, saved]);
+  }, [regionItems, searchLevels, status, genres, freeOnly, futureOnly, savedOnly, saved, aiPick, region]);
 
   // 내 위치에서 각 전시까지 거리(미터)
   const dist = useMemo(() => {
@@ -320,7 +325,7 @@ export default function ExhibitionMap({
   // 목록을 나눠 그리기: 조건이 바뀌면 처음 30개부터, 아래 끝이 보이면 30개씩 더
   const [listLimit, setListLimit] = useState(LIST_PAGE);
   const moreRef = useRef<HTMLDivElement>(null);
-  useEffect(() => setListLimit(LIST_PAGE), [query, status, genres, freeOnly, futureOnly, savedOnly, radius, myLoc, region]);
+  useEffect(() => setListLimit(LIST_PAGE), [query, status, genres, freeOnly, futureOnly, savedOnly, radius, myLoc, region, aiPick]);
   useEffect(() => {
     const el = moreRef.current;
     if (!el || listLimit >= visible.length) return;
@@ -333,6 +338,8 @@ export default function ExhibitionMap({
     io.observe(el);
     return () => io.disconnect();
   }, [listLimit, visible.length]);
+  // 검색어나 필터를 직접 바꾸면 '찾은 전시만 보기'는 끝낸다 (다른 조건이 안 먹는 것처럼 보이지 않게)
+  useEffect(() => setAiPick(null), [query, status, genres, freeOnly, futureOnly, savedOnly]);
   const hasFilter = !!query.trim() || (status !== null && status !== "all") || genres.size > 0 || freeOnly || futureOnly || savedOnly;
 
   // ----- 내 위치 -----
@@ -554,6 +561,7 @@ export default function ExhibitionMap({
     spaces: shownSpaces,
     route: region !== "kr" ? null : route,
     noteCounts,
+    fitSeq,
   };
 
   return (
@@ -670,6 +678,13 @@ export default function ExhibitionMap({
           <button type="button" onClick={() => setRouteReq(null)} aria-label="동선 지우기">지우기</button>
         </div>
       )}
+      {aiPick && region === "kr" && !route && (
+        <div className="route-banner pick-banner" role="status">
+          <span className="pick-banner-mark" aria-hidden="true">✦</span>
+          <span className="pick-banner-text">&apos;{aiPick.label}&apos; {filtered.length}곳만 보여요</span>
+          <button type="button" onClick={() => setAiPick(null)} aria-label="찾은 전시 보기 끝내기">모두 보기</button>
+        </div>
+      )}
       {!askOpen && (
         <AssistantButton
           style={!desktop && sheetH ? { bottom: sheetH + 14 } : undefined}
@@ -779,7 +794,20 @@ export default function ExhibitionMap({
         minimized={askMode === "min" && !desktop}
         selectedId={selectedId}
         routeIds={routeReq?.ids ?? null}
+        pickKey={aiPick?.key ?? null}
+        onShowOnMap={(ids, label) => {
+          setRegion("kr");
+          setSelectedId(null);
+          setListOpen(false);
+          setRouteReq(null);
+          // 검색어·반경이 남아 있으면 찾은 전시가 가려지니 풀어 둔다
+          setRadius(null);
+          if (!desktop) setAskMode("min");
+          setAiPick({ ids: new Set(ids), key: ids.join(), label });
+          setFitSeq((n) => n + 1);
+        }}
         onShowRoute={(ids) => {
+          setAiPick(null);
           setRegion("kr");
           setSelectedId(null);
           setListOpen(false);
