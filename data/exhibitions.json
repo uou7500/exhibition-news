@@ -1185,23 +1185,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-406486",
-    "title": "김상현 展 《원격의 테두리》",
-    "venue": "슬도아트",
-    "city": "울산",
-    "lat": 35.4809043004597,
-    "lon": 129.432766326538,
-    "genre": "기타",
-    "startDate": "2026-11-07",
-    "endDate": "2026-12-13",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/29e17bb3bb944585aa87314d9fe25f8d.jpg",
-    "url": "https://blog.naver.com/seuldoart/224464716569",
-    "address": "울산광역시 동구 성끝길 103 슬도아트",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-406485",
     "title": "나은민 展 《다가가는 방식》",
     "venue": "슬도아트",
@@ -1215,6 +1198,23 @@
     "priceText": "무료",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/c5be1dc4034b4198a0e032a115a1f526.jpg",
     "url": "https://blog.naver.com/seuldoart/224464676247",
+    "address": "울산광역시 동구 성끝길 103 슬도아트",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-406486",
+    "title": "김상현 展 《원격의 테두리》",
+    "venue": "슬도아트",
+    "city": "울산",
+    "lat": 35.4809043004597,
+    "lon": 129.432766326538,
+    "genre": "기타",
+    "startDate": "2026-11-07",
+    "endDate": "2026-12-13",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/29e17bb3bb944585aa87314d9fe25f8d.jpg",
+    "url": "https://blog.naver.com/seuldoart/224464716569",
     "address": "울산광역시 동구 성끝길 103 슬도아트",
     "source": "culture.go.kr"
   },
