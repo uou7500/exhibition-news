@@ -2108,5 +2108,81 @@
       "작가전"
     ],
     "source": "manual"
+  },
+  {
+    "id": "us-drawing-center-form-shadow-motion-2026",
+    "title": "Form, Shadow, Motion: Selections from the Burger Collection, Hong Kong",
+    "venue": "The Drawing Center",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7225,
+    "lon": -74.003,
+    "genre": "회화",
+    "startDate": "2026-10-23",
+    "endDate": "2027-01-24",
+    "price": null,
+    "description": "홍콩 버거 컬렉션이 모은 종이 작품 가운데 약 50점을 골라, 홍콩과 뉴욕을 잇는 한 편의 '그림 에세이'처럼 보여 줘요. 앤 트루잇, 시몬 파탈, 요코오 다다노리 등 여러 나라 작가의 드로잉이 동양 사상과 서양 철학을 오가며 이어져요. 소호의 비영리 드로잉 전문 공간 전체를 채운 전시예요.",
+    "thumbnail": "https://tdc.nyc3.cdn.digitaloceanspaces.com/tdc-1/2026-2027-Exhibitions/Form-Shadow-Motion/BC007b.jpg",
+    "url": "https://drawingcenter.org/exhibitions/form-shadow-motion",
+    "address": "35 Wooster Street, New York, NY 10013",
+    "source": "manual"
+  },
+  {
+    "id": "us-artists-space-connor-coplan-kusendila-tsurumoto-2026",
+    "title": "Fiona Connor, Eli Coplan, Joseph Kusendila, Tetsuta Tsurumoto",
+    "venue": "Artists Space",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.718,
+    "lon": -74.0023,
+    "genre": "조각·설치",
+    "startDate": "2026-12-11",
+    "endDate": "2027-02-27",
+    "price": null,
+    "description": "1972년부터 이어 온 뉴욕의 대표적인 비영리 작가 공간에서 작가 네 명의 작업을 함께 보여 줘요. 피오나 코너, 엘리 코플런, 조지프 쿠센딜라, 데쓰타 쓰루모토가 참여해요. 차이나타운·트라이베카 경계의 작은 골목 안에 있는 공간이에요.",
+    "url": "https://artistsspace.org/exhibitions",
+    "address": "11 Cortlandt Alley, New York, NY 10013",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-mak-center-social-housing-2026",
+    "title": "Social Housing: Vienna—Los Angeles",
+    "venue": "MAK Center for Art and Architecture, Schindler House",
+    "city": "웨스트할리우드",
+    "country": "US",
+    "lat": 34.0864,
+    "lon": -118.3708,
+    "genre": "디자인",
+    "startDate": "2026-10-22",
+    "endDate": "2027-01-17",
+    "price": null,
+    "priceText": "일반 $10, 할인 $7, 13세 이하 무료",
+    "description": "빈과 로스앤젤레스의 공공·사회 주택 사례를 나란히 놓고, 건축과 주거 정책, 도시의 책임이 어떻게 이어지는지 보여 줘요. 전시장은 건축가 루돌프 쉰들러가 1922년에 지은 쉰들러 하우스라서, 집 자체도 함께 둘러볼 수 있어요.",
+    "url": "https://www.makcenter.org/exhibitions",
+    "address": "835 North Kings Road, West Hollywood, CA 90069",
+    "source": "manual"
+  },
+  {
+    "id": "us-pcnw-currents-2026",
+    "title": "CURRENTS (Shutter and Light Collective)",
+    "venue": "Photographic Center Northwest (PCNW)",
+    "city": "시애틀",
+    "country": "US",
+    "lat": 47.6094,
+    "lon": -122.3167,
+    "genre": "사진",
+    "startDate": "2026-11-02",
+    "endDate": "2026-12-13",
+    "price": null,
+    "description": "시애틀의 사진 작가 모임 '셔터 앤 라이트 콜렉티브'가 사진 교육 비영리 기관 PCNW와 함께 여는 사진전이에요. 지역 사진가들이 지금 무엇을 바라보고 있는지 한자리에서 보여 줘요. 캐피톨 힐 근처 12번가에 있는 사진 전문 공간이에요.",
+    "url": "https://pcnw.org/?p=57",
+    "address": "900 12th Avenue, Seattle, WA 98122",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
   }
 ]
