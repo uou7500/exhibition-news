@@ -18,9 +18,9 @@ export function getExhibitions(): { items: Exhibition[]; isSample: boolean } {
 }
 
 /**
- * 해외(지금은 미국 서부) 전시. data/overseas-exhibitions.json.
+ * 해외(일본·미국) 전시. data/overseas-exhibitions.json.
  * 국내 전시와 섞지 않는다: 시작 화면·전시 도우미·대중을 위한 탭은 국내만 쓰고,
- * 지도 위 '미국 서부' 버튼을 누르면 이 목록과 세계 지도(OpenStreetMap)로 바뀐다.
+ * 지도 위 '일본'·'미국 서부'·'미국 동부' 버튼을 누르면 이 목록과 세계 지도(OpenStreetMap)로 바뀐다.
  */
 export function getOverseas(): Exhibition[] {
   return (overseas as Exhibition[]).map(clean);
