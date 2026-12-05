@@ -4147,5 +4147,302 @@
       "작가전"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-leedaeun-boan-2026",
+    "title": "이다은 개인전 《잔향과 추정 Reverberation and Estimation》",
+    "venue": "아트스페이스 보안3 (보안1942)",
+    "city": "서울",
+    "lat": 37.5772,
+    "lon": 126.9737,
+    "genre": "미디어",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-13",
+    "price": 0,
+    "description": "경기도의 한 승마장 관리인과 문을 닫은 영도 승마장을 담은 두 영상을 나란히 놓아 보여 줘요. 서로 상관없는 두 장소를 작가의 시선으로 엮으면서, 우리가 무엇을 믿고 무엇을 흘려보내는지 물어요. 기계 번역이 어긋나는 지점도 작품 안에 드러나요.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_copy_mE0zNq1.jpg",
+    "url": "https://www.artbava.com/exhibits/%EC%9D%B4%EB%8B%A4%EC%9D%80-%EA%B0%9C%EC%9D%B8%EC%A0%84-%EC%9E%94%ED%96%A5%EA%B3%BC-%EC%B6%94%EC%A0%95-da-eun-lee-reverberation-and-estimation",
+    "address": "서울 종로구 효자로 33",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-joycoyboytoy-arcade-2026",
+    "title": "《JOY COY BOY TOY》 성지윤 · 정주원",
+    "venue": "아케이드서울 (ARCADE SEOUL)",
+    "city": "서울",
+    "lat": 37.5155168,
+    "lon": 126.8945399,
+    "genre": "조각·설치",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-30",
+    "price": 0,
+    "description": "'놀이'를 통해 여성성을 탐구하는 2인전이에요. 형태를 고정된 틀이 아니라 밀고, 나풀거리고, 돌고, 새어 나가는 것으로 다뤄요. 운이 맞는 낱말을 짝지은 제목처럼 가볍고 재치 있게 경계를 흔들어 보여 줘요.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/939772833_18039943067906789_7908894809691919777_n.jpg",
+    "url": "https://www.artbava.com/exhibits/joy-coy-boy-toy",
+    "address": "서울 영등포구 도림로128길 23",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-taps-jungganjijeom-2026",
+    "title": "노오경 개인전 《탭스 taps》",
+    "venue": "중간지점 하나 (Jungganjijeom I)",
+    "city": "서울",
+    "lat": 37.5657,
+    "lon": 126.9958,
+    "genre": "조각·설치",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "description": "공식 역사에서 지워진 여성들을 위해 연주하는 장송곡을 상상한 전시예요. 퍼포먼스 영상, 골분으로 만든 벽화와 조각, 다시 짠 악보가 함께 놓여요. 침묵과 상실이 남긴 흔적을 따라가 보게 해요.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/87398_3723812_1795616379412497578.jpg",
+    "url": "https://www.artbava.com/exhibits/%ED%83%AD%EC%8A%A4-taps",
+    "address": "서울 중구 을지로14길 15",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-hongsujin-mihakgwan-2026",
+    "title": "홍수진 개인전 《Palimpspecters》",
+    "venue": "미학관",
+    "city": "서울",
+    "lat": 37.5886,
+    "lon": 126.9446,
+    "genre": "기타",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "description": "홍제동 주택가의 작은 전시공간 미학관에서 여는 홍수진 작가의 개인전이에요. 박지예의 글이 함께해요. 수요일부터 일요일 오후 1시~6시에 열어요.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/935562868_18115130240626703_211911944945454245_n.jpg",
+    "url": "https://www.artbava.com/exhibits/%ED%99%8D%EC%88%98%EC%A7%84-%EA%B0%9C%EC%9D%B8%EC%A0%84-palimpspecters",
+    "address": "서울 서대문구 홍제내2나길 2",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-leekyungeun-cadalogs-2026",
+    "title": "이경은 개인전 《잔설》",
+    "venue": "스페이스 카다로그 (Space Cadalogs)",
+    "city": "서울",
+    "lat": 37.5667,
+    "lon": 126.9915,
+    "genre": "기타",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-23",
+    "price": 0,
+    "description": "을지로 인쇄골목 건물 3층에서 열리는 이경은 작가의 개인전이에요. 녹다 남은 눈이라는 뜻의 제목처럼 겨울에 어울리는 전시예요. 서문은 콘노 유키가 썼어요.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/15_WBRMPnm.jpg",
+    "url": "https://www.artbava.com/exhibits/%EC%9D%B4%EA%B2%BD%EC%9D%80-%EA%B0%9C%EC%9D%B8%EC%A0%84-%EC%9E%94%EC%84%A4",
+    "address": "서울 중구 수표로 58-1",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-accordingto-16akaiv-2026",
+    "title": "《According to》 김주원 · 심다은 · 이연미",
+    "venue": "16아카이브 (16akaiv)",
+    "city": "서울",
+    "lat": 37.5643,
+    "lon": 126.9985,
+    "genre": "기타",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "description": "작품마다 만든 작가의 해석과 다른 참여 작가의 해석을 나란히 붙여 보여 줘요. 이름과 분류, 기록이 무엇을 '사실'로 만드는지, 이야기의 설득력은 어디서 오는지 생각해 보게 해요. 목~일 낮 12시~저녁 7시에 열어요.",
+    "url": "https://seoulartradar.com/e/ext-exh-ext-user-16akaiv-5.html",
+    "address": "서울 중구 퇴계로45길 31-15",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-chamber-kimhanwul-2026",
+    "title": "김한울 개인전 《팬텀 서킷 Phantom Circuit》",
+    "venue": "챔버 (Chamber)",
+    "city": "서울",
+    "lat": 37.5893,
+    "lon": 127.008,
+    "genre": "조각·설치",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-27",
+    "price": null,
+    "description": "환등기로 유령 같은 이미지를 띄우던 옛 공연 '판타스마고리아'를 틀로 삼아 기술과 정치를 들여다보는 전시예요. 몸이 아프다는 걸 알아차리는 감각이 실제 몸보다 늦게 오는 순간, 그리고 보는 것과 믿는 것의 차이를 이야기해요. 화요일부터 일요일 낮 12시~저녁 7시에 열고 월요일은 쉬어요.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/939341572_18080689646749521_2558279571433121799_n.jpg",
+    "url": "https://www.artbava.com/exhibits/김한울-개인전-팬텀-서킷-phantom-circuit",
+    "address": "서울 성북구 동소문로 26-6",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-hab-side-profile-2026",
+    "title": "《옆모습》 조승호 · 최리아",
+    "venue": "합 (Hab)",
+    "city": "서울",
+    "lat": 37.581,
+    "lon": 126.97,
+    "genre": "조각·설치",
+    "startDate": "2026-11-28",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "물건의 옆모습을 찾아 나서는 2인전이에요. 조승호는 얇은 나무판을 깎아 납작한 면 속의 단면과 깊이를 드러내고, 최리아는 시선과 동선을 열어 두어 관람객이 어디에 서서 무엇을 볼지 이끌어요. 걸음을 옮길 때마다 조각의 새로운 두께와 공간이 보여요. 화~일 오후 1시~8시, 월요일 휴관이에요.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/922166768_18651949963033620_8985835181834282172_n.jpg",
+    "url": "https://www.artbava.com/exhibits/옆모습",
+    "address": "서울 종로구 자하문로 55",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-spacedat-limited-edition-2026",
+    "title": "《리미티드 에디션》 백지숙 · 오현주 · 최성실 · 김현주 · 임영진 · 김정현 · 심성아 · 여향기 · 장정연 · 황미혜 · 윤계향",
+    "venue": "스페이스 닻",
+    "city": "부산",
+    "lat": 35.1031,
+    "lon": 129.0345,
+    "genre": "기타",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-14",
+    "price": null,
+    "description": "부산 원도심 대청로의 작은 공간에서 작가 열한 명이 함께 여는 단체전이에요. 이름처럼 수량을 한정한 작업들을 한자리에서 볼 수 있어요.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 중구 대청로135번길 3-1",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-daegu-univ-joint-2026",
+    "title": "2026 대구권 미술대학 연합전 《Daegu Art Odyssey 2026: 새로운 예술좌표를 위한 항해》",
+    "venue": "대구문화예술회관 6~13전시실",
+    "city": "대구",
+    "lat": 35.8414,
+    "lon": 128.5594,
+    "genre": "기타",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-19",
+    "price": null,
+    "description": "경북대·계명대·대구가톨릭대·대구대·대구예술대·영남대에서 막 졸업전을 마친 신진 작가 84명이 한자리에 모이는 연합전이에요. 회화·판화·사진·영상·조각·설치까지 200점이 넘는 작품을 보여 줘요. 졸업전을 놓쳤다면 대구 미대생들의 오늘을 한 번에 둘러보기 좋아요.",
+    "url": "https://www.imaeil.com/page/view/2026120417182129953",
+    "address": "대구 달서구 공원순환로 201",
+    "tags": [
+      "졸업전시"
+    ],
+    "keywords": [
+      "대구아트스퀘어",
+      "대구권미술대학연합전",
+      "대학연합전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kongminji-strangeness-2026",
+    "title": "공민지 개인전 《낯섦》",
+    "venue": "부산갤러리",
+    "city": "부산",
+    "lat": 35.106,
+    "lon": 128.966,
+    "genre": "공예",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-14",
+    "price": null,
+    "description": "경성대 도자공예디자인과를 졸업한 공민지 작가의 개인전이에요. 2026 K-ART 청년창작자지원사업의 지원을 받아 '낯섦'이라는 감정을 도자 작업으로 풀어 보여 줘요. 오전 11시부터 오후 7시까지 열어요.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 사하구 낙동대로 82-7",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-baekjeongrok-pan-2026",
+    "title": "백정록 개인전 《감정의 기호화》",
+    "venue": "판갤러리",
+    "city": "부산",
+    "lat": 35.231,
+    "lon": 129.087,
+    "genre": "회화",
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "동의대에서 서양화를 공부한 백정록 작가가 감정을 기호처럼 바꿔 그린 회화를 보여 주는 개인전이에요. 부산대 앞 작은 갤러리에서 한 달 동안 열려요. 일요일과 공휴일은 쉬어요.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 금정구 금정로 139-1",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kimsunhwa-galleryh-2026",
+    "title": "김선화 개인전 《ARCHIVE OF THE VISIBLE (가시의 아카이브)》",
+    "venue": "갤러리 H",
+    "city": "부산",
+    "lat": 35.1012,
+    "lon": 129.0257,
+    "genre": "회화",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-16",
+    "price": null,
+    "description": "일상에서 마주친 사물과 풍경, 스쳐 간 장면과 기억을 모아 회화로 다시 짜 맞춘 작품을 보여 줘요. 부산대와 같은 대학원에서 서양화를 공부한 김선화 작가의 개인전이에요. 낮 12시부터 오후 6시까지 열어요.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 중구 흑교로 56",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kimseungyu-bside-2026",
+    "title": "김승유(반트) 초대전 《B-SIDE: 조각조각, 사각사각》",
+    "venue": "사상인디스테이션 도란동 갤러리",
+    "city": "부산",
+    "lat": 35.1585,
+    "lon": 128.985,
+    "genre": "조각·설치",
+    "startDate": "2026-11-21",
+    "endDate": "2026-12-13",
+    "price": null,
+    "description": "레고 공인 작가 김승유(활동명 반트)가 블록을 하나하나 쌓아 만든 작품을 보여 주는 전시예요. 사상 인디스테이션 안의 작은 갤러리에서 열려요. 오전 10시부터 오후 5시까지, 쉬는 날 없이 열어요.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 사상구 사상로 190",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-bongwontang-jinju-2026",
+    "title": "《물이 빠진 자리에서》 고진미 · 표관영 외 12인",
+    "venue": "봉원탕",
+    "city": "진주",
+    "lat": 35.1985,
+    "lon": 128.088,
+    "genre": "조각·설치",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-17",
+    "price": null,
+    "description": "문을 닫은 옛 목욕탕 봉원탕에서 열두 작가가 여는 전시예요. 목욕탕 기능은 멈췄지만 오래 쓰인 흔적이 남은 공간에 작가들의 시간과 아카이브를 겹쳐 보여 줘요.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "경남 진주시 의병로 134",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
   }
 ]
