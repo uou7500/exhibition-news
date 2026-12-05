@@ -4444,5 +4444,196 @@
       "실험전시"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-kookmin-painting-grad-2026",
+    "title": "2026 제26회 국민대학교 미술학부 회화전공 졸업전시 《때로는 ( )을 믿는 마음으로》",
+    "venue": "국민대학교 예술관 2층 K-art Gallery · 1층 중앙로비 · 110호 전시실",
+    "city": "서울",
+    "lat": 37.6105,
+    "lon": 126.997,
+    "genre": "회화",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-19",
+    "price": null,
+    "description": "국민대학교 미술학부 회화전공의 스물여섯 번째 졸업전시입니다. 예술관 갤러리와 로비, 전시실에 졸업생들의 회화 작업이 함께 놓입니다. 12월 1일 오후 5시에 오프닝이 열렸습니다.",
+    "url": "https://entjs-whale.github.io/art-grad-calendar/",
+    "address": "서울 성북구 정릉로 77",
+    "tags": [
+      "졸업전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-duksung-oriental-grad-2026",
+    "title": "2026 덕성여자대학교 동양화전공 졸업작품전시회 《LOADING...[ ]》",
+    "venue": "마루아트센터 3층 제2·3·4전시실",
+    "city": "서울",
+    "lat": 37.5739,
+    "lon": 126.9857,
+    "genre": "회화",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-14",
+    "price": null,
+    "description": "덕성여자대학교 동양화전공 졸업생들이 인사동 마루아트센터에서 여는 졸업작품전입니다. 아직 채워지지 않은 괄호처럼, 이제 막 불러오는 중인 젊은 동양화 작가들의 작업을 볼 수 있습니다. 관람은 매일 오전 10시 30분부터 오후 6시 30분까지입니다.",
+    "url": "https://entjs-whale.github.io/art-grad-calendar/",
+    "address": "서울 종로구 인사동길 35-6",
+    "tags": [
+      "졸업전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-hongik-sculpture-grad-2026",
+    "title": "2026 홍익대학교 조소과 졸업전시",
+    "venue": "홍익대학교 문헌관 4층 현대미술관",
+    "city": "서울",
+    "lat": 37.5508,
+    "lon": 126.9254,
+    "genre": "조각·설치",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-19",
+    "price": null,
+    "description": "홍익대학교 미술대학 졸업전시 일정의 마지막 순서인 조소과 졸업전시입니다. 문헌관 현대미술관에서 졸업생들의 조각·설치 작업을 선보입니다. 화~금 오전 10시~오후 8시, 토요일은 오후 2시까지 열고 오프닝은 12월 15일 오후 5시 30분입니다.",
+    "url": "https://entjs-whale.github.io/art-grad-calendar/",
+    "address": "서울 마포구 와우산로 94",
+    "tags": [
+      "졸업전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-hahyeyoung-moony-2026",
+    "title": "하혜영 개인전 《2026 MOONY: THE NEXT CHAPTER》",
+    "venue": "성원아트갤러리",
+    "city": "부산",
+    "lat": 35.1985,
+    "lon": 129.064,
+    "genre": "회화",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-12",
+    "price": null,
+    "description": "젊은 작가 하혜영이 대표 캐릭터 '무니'를 앞세워 일상의 기억과 감정을 그린 작품을 보여 줍니다. 각자의 자리를 지키며 살아가는 오늘의 모습을 담은 '카우보이' 연작 신작이 함께 걸립니다. 오후 1~6시, 일·월요일 휴관.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 동래구 아시아드대로 250",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kimjiwon-spacejangcheon-2026",
+    "title": "김지원 개인전 《아름다움 그 고요》",
+    "venue": "스페이스 장천 (화승 부산 사옥 2층)",
+    "city": "부산",
+    "lat": 35.183,
+    "lon": 129.079,
+    "genre": "회화",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-18",
+    "price": null,
+    "description": "호두로 물들인 광목천 위에 먹·잉크·연필·안료로 꽃과 식물을 그리는 김지원의 열한 번째 개인전입니다. 한국화의 전통 재료와 기법으로 고요한 아름다움을 담았습니다. 기업의 작가 지원 프로그램으로 열리는 열린 전시공간에서 볼 수 있습니다.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 연제구 중앙대로 1079",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-jomyeonghwan-galleryfo-2026",
+    "title": "조명환 사진전 《물 위의 도시, 눈 속의 집》",
+    "venue": "갤러리 포 (현대오피스텔 1층)",
+    "city": "부산",
+    "lat": 35.137,
+    "lon": 129.098,
+    "genre": "사진",
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-10",
+    "price": null,
+    "description": "'양서류 프로젝트'와 일본 홋카이도의 '집' 연작을 함께 놓은 사진전입니다. 생명의 진화에서 사람이 자리 잡고 사는 풍경으로 이어지는 이야기를 사진으로 풀어냅니다. 오전 11시~오후 7시, 일요일 휴무.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 남구 수영로 282",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-leeseonok-migwang-2026",
+    "title": "이선옥 개인전 《이근처 여기쯤》",
+    "venue": "미광화랑",
+    "city": "부산",
+    "lat": 35.1545,
+    "lon": 129.1225,
+    "genre": "회화",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-11",
+    "price": null,
+    "description": "부산대 미술학과 출신 이선옥이 도시화의 뒤편에 남은 생태와 시간의 흔적을 그린 회화 20여 점을 보여 줍니다. 익숙하면서도 낯선 동네 풍경을 통해 도시 속 공존을 묻습니다. 일요일 휴무, 전화 예약 후 관람.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 수영구 광남로172번길 2",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-choihyuk-jeonju-2026",
+    "title": "최혁 개인전 《등장: Speak of the Tiger》",
+    "venue": "공유화음실 (동문길60)",
+    "city": "전주",
+    "lat": 35.8185,
+    "lon": 127.149,
+    "genre": "회화",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-11",
+    "price": 0,
+    "description": "전주문화재단의 릴레이 전시 '문예살롱 생·동·감' 일곱 번째 전시입니다. 최혁은 까치호랑이 같은 민화 이미지를 영화·만화·대중문화와 섞어 오늘의 사회를 유머와 풍자로 비춥니다. 평일 오전 10시~오후 5시, 무료.",
+    "url": "https://www.todayan.com/news/articleView.html?idxno=639086",
+    "address": "전북 전주시 완산구 동문길 60",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-jindaewon-jeju-2026",
+    "title": "진대원 첫 개인전 《바람이 머문 자리, 연필로 그리다》",
+    "venue": "창작오픈스튜디오 뜰 (송원빌딩 2층)",
+    "city": "제주",
+    "lat": 33.5125,
+    "lon": 126.5225,
+    "genre": "회화",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "제주 청년 연필화가 진대원의 첫 개인전입니다. 바람을 버티는 나무, 어두운 바다의 등대, 수평선 너머 지는 해 같은 제주 풍경을 색 없이 연필 선과 명암만으로 그렸습니다. 매일 오전 10시~오후 6시.",
+    "url": "https://www.newsnjeju.com/news/articleView.html?idxno=306218",
+    "address": "제주 제주시 관덕로6길 11",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-hwanghoseok-gaenari-2026",
+    "title": "황호석 개인전 《순간 Instant》",
+    "venue": "개나리미술관",
+    "city": "춘천",
+    "lat": 37.8546,
+    "lon": 127.7583,
+    "genre": "회화",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-13",
+    "price": 0,
+    "description": "20여 년 동안 일상의 기쁨과 쓸쓸함을 그려 온 황호석의 개인전입니다. 매일 걷는 산책길과 오르막을 그리되 도착하는 장면은 빼고, 걷는 순간의 움직임과 온기를 담았습니다. 11:00~18:00, 월요일 휴관, 무료.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-944ebc7e9a80ec8d4cc3b784b9a7308a_5a086904147673adb6355855a334c8e3609a0004_600x0.webp",
+    "url": "https://artnet.kr/p/solo-exhibitions/1634",
+    "address": "강원 춘천시 동내면 거두택지길44번길 7-19",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
   }
 ]

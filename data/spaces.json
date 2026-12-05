@@ -922,5 +922,35 @@
     "url": "https://artnet.kr/p/group-exhibitions/1435",
     "instagram": "https://www.instagram.com/space167_official/",
     "note": "부산 광안리 근처 2층의 작은 전시공간, 젊은 작가 2인전·기획전"
+  },
+  {
+    "id": "bongwontang-jinju",
+    "name": "봉원탕",
+    "search": "봉원탕 상봉동",
+    "area": "상봉동",
+    "lat": 35.1985,
+    "lon": 128.088,
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "note": "진주 원도심의 문 닫은 옛 공중목욕탕을 2026년부터 지역 청년 작가들이 전시공간으로 쓰는 곳"
+  },
+  {
+    "id": "tteul-openstudio-jeju",
+    "name": "창작오픈스튜디오 뜰",
+    "search": "창작오픈스튜디오 뜰 제주",
+    "area": "관덕로6길",
+    "lat": 33.5125,
+    "lon": 126.5225,
+    "url": "https://www.newsnjeju.com/news/articleView.html?idxno=306218",
+    "note": "제주 원도심(관덕정 근처) 건물 2층의 작업실 겸 전시공간, 청년 작가 초대전"
+  },
+  {
+    "id": "yesulgonggan-ia-jeju",
+    "name": "예술공간 이아 (Art Space IAA)",
+    "search": "예술공간 이아 제주",
+    "area": "중앙로14길",
+    "lat": 33.5127,
+    "lon": 126.5262,
+    "url": "https://www.newsnjeju.com/news/articleView.html?idxno=305001",
+    "note": "제주 원도심의 예술공간, 대학 졸업전시 등 전시가 열림"
   }
 ]
