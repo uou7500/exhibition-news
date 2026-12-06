@@ -4733,5 +4733,102 @@
       "작가전"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-osco-private-declarations-2026",
+    "title": "청년예술가 26팀 기획전 《매우 사적인 선언들》",
+    "venue": "충북갤러리 청주오스코관",
+    "city": "청주",
+    "lat": 36.6266,
+    "lon": 127.3355,
+    "genre": "기타",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "description": "전국 공모로 모인 청년 예술가 26팀이 개인의 경험과 일상을 회화·조각·설치·사운드·영상·퍼포먼스로 풀어낸 전시입니다. 12월 12일 재즈 공연, 19일 평론가 토크와 공연도 열립니다. 월요일은 쉽니다.",
+    "thumbnail": "https://www.kclassicnews.com/data/photos/portnews/202612/20261202181930-41076.jpg",
+    "url": "https://www.kclassicnews.com/news/article.html?no=235192",
+    "address": "충북 청주시 흥덕구 오송읍 오송생명로 250",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-chungjang22-artrace-2026",
+    "title": "2026 충장22 레지던시 결과보고전 《경계없는 아트레이스 – 일상적 고뇌와 사유》",
+    "venue": "갤러리 충장22 (1·2층)",
+    "city": "광주",
+    "lat": 35.1516,
+    "lon": 126.9108,
+    "genre": "기타",
+    "startDate": "2026-11-23",
+    "endDate": "2026-12-16",
+    "price": 0,
+    "description": "한국·캐나다·몽골·시리아 작가 11팀이 광주 충장로에 머물며 만든 작업을 선보이는 레지던시 결과보고전입니다. 시각예술과 입체, 텍스타일, 음악 등 여러 분야가 함께합니다.",
+    "thumbnail": "https://cdn.ddnnews.kr/news/photo/202611/25524_38425_1729.jpg",
+    "url": "https://www.ddnnews.kr/news/articleView.html?idxno=25524",
+    "address": "광주 동구 충장로22번길 2",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-carin-yoonjongseok-2026",
+    "title": "윤종석 개인전 《BEYOND》",
+    "venue": "카린 갤러리 2층",
+    "city": "부산",
+    "lat": 35.1592,
+    "lon": 129.1755,
+    "genre": "회화",
+    "startDate": "2026-12-08",
+    "endDate": "2027-01-31",
+    "price": null,
+    "description": "296일 동안 유라시아를 여행한 경험에서 나온 풍경 그림을 세 연작으로 보여 주는 개인전입니다. 색을 여러 겹 쌓아 시간의 흔적을 드러냅니다. 12월 10일 오후 2시에 작가와의 대화가 있습니다.",
+    "url": "https://gallrmap.com/exhibitions/beyond-yoon-jong-seok-0bd0/",
+    "address": "부산 해운대구 달맞이길65번길 154",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-lotus-kimhyungju-2026",
+    "title": "김형주 개인전 《소통》",
+    "venue": "로터스갤러리 1층",
+    "city": "부산",
+    "lat": 35.1655,
+    "lon": 129.1515,
+    "genre": "기타",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-24",
+    "price": null,
+    "description": "부산 해운대의 로터스갤러리에서 열리는 김형주 작가의 개인전입니다.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 해운대구 해운대로483번가길 39",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-sanmokhwi-siminhoe-2026",
+    "title": "심인회 초대 개인전 《Flow of life》",
+    "venue": "산목&휘갤러리",
+    "city": "부산",
+    "lat": 35.1655,
+    "lon": 129.1755,
+    "genre": "기타",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-18",
+    "price": null,
+    "description": "부산 해운대의 산목&휘갤러리에서 열리는 심인회 작가의 초대 개인전입니다.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 해운대구 좌동순환로 23",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
   }
 ]

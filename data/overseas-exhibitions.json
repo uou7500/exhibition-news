@@ -2417,5 +2417,125 @@
     "url": "https://icamiami.org/exhibition/sheroanawe-hakihiiwe/",
     "address": "61 NE 41st St, Miami, FL 33137",
     "source": "manual"
+  },
+  {
+    "id": "us-pao-emerging-from-rupture-2026",
+    "title": "Emerging from Rupture: Chinese Adoptee Voices",
+    "venue": "Pao Arts Center",
+    "city": "보스턴",
+    "country": "US",
+    "lat": 42.3487,
+    "lon": -71.0612,
+    "genre": "기타",
+    "startDate": "2026-11-12",
+    "endDate": "2027-01-29",
+    "price": null,
+    "description": "미국에서 자란 중국계 입양인 작가들이 자신에 대해 말해져 온 이야기를 스스로 다시 쓰는 전시입니다. 입양인의 삶에 영향을 준 정치·문화 사건 연표도 함께 볼 수 있습니다.",
+    "thumbnail": "https://static1.squarespace.com/static/5f1ee9f02f0eca0267084513/5f28336d885c1c045abb61e9/6ac4661982cd550874a0aa1e/1793296527043/Rupture_postcard.jpg?format=1500w",
+    "url": "https://www.paoartscenter.org/events/2026/rupture",
+    "address": "99 Albany Street, Boston, MA 02111",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-joan-ali-eyal-2026",
+    "title": "Ali Eyal: Colorful Landscapes from New England",
+    "venue": "JOAN",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0357,
+    "lon": -118.2563,
+    "genre": "회화",
+    "startDate": "2026-11-07",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "로스앤젤레스의 비영리 예술공간 JOAN에서 열리는 알리 에얄의 개인전입니다. 목요일부터 토요일까지 낮 12시~오후 6시에 문을 엽니다.",
+    "thumbnail": "https://img.artrabbit.com/events/ali-eyal-colorful-landscapes-from-new-england/images/yHG8AuqT3psi/1500x1023/image-1.jpg",
+    "url": "https://www.joanlosangeles.org/",
+    "address": "1206 Maple Avenue, Suite 715, Los Angeles, CA 90015",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-belowgrand-fmg-2026",
+    "title": "F = mg: Coco Ma & Jeenho Seo",
+    "venue": "Below Grand",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7168,
+    "lon": -73.9918,
+    "genre": "기타",
+    "startDate": "2026-11-12",
+    "endDate": "2026-12-19",
+    "price": null,
+    "description": "뉴욕 로어이스트사이드의 작은 전시공간 빌로 그랜드에서 열리는 코코 마와 Jeenho Seo 2인전입니다. Emily Chun이 기획했습니다.",
+    "url": "https://www.belowgrandnyc.com/",
+    "address": "52 Allen Street, New York, NY 10002",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-spencerbrownstone-youjinyi-2026",
+    "title": "Youjin Yi: FEEEL",
+    "venue": "Spencer Brownstone Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7209,
+    "lon": -73.9849,
+    "genre": "회화",
+    "startDate": "2026-11-18",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "강릉에서 태어나 뮌헨에서 활동하는 작가 Youjin Yi의 미국 첫 개인전입니다. 밑그림 없이 직관으로 그린 새 회화와 종이 작업, 도자를 선보입니다.",
+    "thumbnail": "https://spencerbrownstonegallery.com/media/pages/exhibitions/feeel/86d1ca2b7c-1795202435/aaa_yy_instal_09.jpg",
+    "url": "https://spencerbrownstonegallery.com/exhibitions/feeel",
+    "address": "170-A Suffolk Street, New York, NY 10002",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-vox-stagecraft-2026",
+    "title": "Stagecraft",
+    "venue": "Vox Populi",
+    "city": "필라델피아",
+    "country": "US",
+    "lat": 39.9582,
+    "lon": -75.1567,
+    "genre": "미디어",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "필라델피아의 작가 운영 공간 복스 포풀리에서 Ella Konefal이 기획한 영상 전시입니다. 세 편의 영상을 보이지 않는 배우들의 무대로 삼아 전쟁과 은폐를 다룹니다.",
+    "url": "https://www.voxpopuligallery.org/current-and-upcoming",
+    "address": "319 North 11th Street, 3rd Floor, Philadelphia, PA 19107",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-risd-apparel-triennial-2026",
+    "title": "Apparel Design Triennial",
+    "venue": "Woods-Gerry Gallery, RISD",
+    "city": "프로비던스",
+    "country": "US",
+    "lat": 41.829,
+    "lon": -71.4085,
+    "genre": "디자인",
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-13",
+    "price": null,
+    "description": "로드아일랜드 디자인 스쿨(RISD)의 우즈게리 갤러리에서 열리는 의상 디자인 트리엔날레 전시입니다.",
+    "url": "https://www.risd.edu/academics/campus-resources/woods-gerry-gallery",
+    "address": "62 Prospect Street, Providence, RI 02906",
+    "source": "manual"
   }
 ]
