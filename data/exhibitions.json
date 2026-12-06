@@ -1267,23 +1267,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-407766",
-    "title": "[우리동네 MG갤러리] 유재희 작가 《잠깐 반짝였던 것들의 자리》",
-    "venue": "MG북울산새마을금고 우리동네 MG갤러리",
-    "city": "울산",
-    "lat": 35.555626524602,
-    "lon": 129.35656521305,
-    "genre": "기타",
-    "startDate": "2026-11-23",
-    "endDate": "2026-12-18",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/feefbf50865f4907bb2a39a24bf479a6.jpg",
-    "url": "https://mggallery.kr",
-    "address": "울산광역시 북구 명촌로 52 2층",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-407761",
     "title": "[우리동네 MG갤러리] 전재석 작가 《익숙한 풍경 다시 바라보기》",
     "venue": "MG초읍동새마을금고 본점 우리동네MG갤러리",
@@ -1298,6 +1281,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/964b2e9385584319872fbc4202c7ec6d.jpg",
     "url": "https://mggallery.kr/",
     "address": "부산광역시 부산진구 성지로 90 2층",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-407766",
+    "title": "[우리동네 MG갤러리] 유재희 작가 《잠깐 반짝였던 것들의 자리》",
+    "venue": "MG북울산새마을금고 우리동네 MG갤러리",
+    "city": "울산",
+    "lat": 35.555626524602,
+    "lon": 129.35656521305,
+    "genre": "기타",
+    "startDate": "2026-11-23",
+    "endDate": "2026-12-18",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/feefbf50865f4907bb2a39a24bf479a6.jpg",
+    "url": "https://mggallery.kr",
+    "address": "울산광역시 북구 명촌로 52 2층",
     "source": "culture.go.kr"
   },
   {
@@ -3272,23 +3272,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-409463",
-    "title": "의미는 그렇게 만들어진다",
-    "venue": "경남도립미술관",
-    "city": "창원",
-    "lat": 35.23946151632929,
-    "lon": 128.6908488376953,
-    "genre": "기타",
-    "startDate": "2026-11-25",
-    "endDate": "2027-02-14",
-    "price": 1000,
-    "priceText": "성인 1,000원 / 청소년, 군인 700원",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/98273fae97024bfb822d49d14995726a.png",
-    "url": "https://www.gyeongnam.go.kr/gam/index.gyeong?menuCd=DOM_000003401001000000&amp;pageIndex=1&amp;exhibitKey=1585",
-    "address": "경상남도 창원시 의창구 용지로 296 경남도립미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-409442",
     "title": "《기계 인간 유령》",
     "venue": "경남도립미술관",
@@ -3302,6 +3285,23 @@
     "priceText": "성인 1,000원 / 청소년, 군인 700원",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/7a1c86fada4f4eb0a4b908bf501e6d13.png",
     "url": "https://www.gyeongnam.go.kr/gam/index.gyeong?menuCd=DOM_000003401001000000&amp;pageIndex=1&amp;exhibitKey=1586",
+    "address": "경상남도 창원시 의창구 용지로 296 경남도립미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-409463",
+    "title": "의미는 그렇게 만들어진다",
+    "venue": "경남도립미술관",
+    "city": "창원",
+    "lat": 35.23946151632929,
+    "lon": 128.6908488376953,
+    "genre": "기타",
+    "startDate": "2026-11-25",
+    "endDate": "2027-02-14",
+    "price": 1000,
+    "priceText": "성인 1,000원 / 청소년, 군인 700원",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/98273fae97024bfb822d49d14995726a.png",
+    "url": "https://www.gyeongnam.go.kr/gam/index.gyeong?menuCd=DOM_000003401001000000&amp;pageIndex=1&amp;exhibitKey=1585",
     "address": "경상남도 창원시 의창구 용지로 296 경남도립미술관",
     "source": "culture.go.kr"
   },
@@ -3375,23 +3375,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-406392",
-    "title": "스페인 미술 거장전 - 피카소 | 미로 | 달리 : 20세기 그래픽 아트를 열다",
-    "venue": "고양시립 아람미술관",
-    "city": "고양",
-    "lat": 37.6614846053787,
-    "lon": 126.7744538751873,
-    "genre": "기타",
-    "startDate": "2026-10-21",
-    "endDate": "2027-02-21",
-    "price": 20000,
-    "priceText": "성인: 20,000원 &middot; 청소년 (만 14세~만 18세) 16,000원 &middot; 어린이(24개월~만 13세) 12,000원",
-    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/11/rdf_2026110521172497415.jpg",
-    "url": "https://www.artgy.or.kr/EH/EH0201V.aspx?showid=0000008497",
-    "address": "경기도 고양시 일산동구 중앙로 1286 고양시립 아람미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-402891",
     "title": "《린 허쉬만 리슨: 나의 [나]들》",
     "venue": "서울시립미술관",
@@ -3406,6 +3389,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/c66b151a834c4b20b02c4ed80d79b2b4.png",
     "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068",
     "address": "서울특별시 중구 덕수궁길 61 서울시립미술관 서소문본관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-406392",
+    "title": "스페인 미술 거장전 - 피카소 | 미로 | 달리 : 20세기 그래픽 아트를 열다",
+    "venue": "고양시립 아람미술관",
+    "city": "고양",
+    "lat": 37.6614846053787,
+    "lon": 126.7744538751873,
+    "genre": "기타",
+    "startDate": "2026-10-21",
+    "endDate": "2027-02-21",
+    "price": 20000,
+    "priceText": "성인: 20,000원 &middot; 청소년 (만 14세~만 18세) 16,000원 &middot; 어린이(24개월~만 13세) 12,000원",
+    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/11/rdf_2026110521172497415.jpg",
+    "url": "https://www.artgy.or.kr/EH/EH0201V.aspx?showid=0000008497",
+    "address": "경기도 고양시 일산동구 중앙로 1286 고양시립 아람미술관",
     "source": "culture.go.kr"
   },
   {
