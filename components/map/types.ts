@@ -38,4 +38,6 @@ export interface MapViewProps {
   fitSeq?: number;
   /** 전시 ID → 방명록 글 수 (이름표 옆에 표시) */
   noteCounts?: Map<string, number>;
+  /** 전시별 추천(👍) 수. 0이면 표시하지 않음 */
+  votes: Record<string, number>;
 }
