@@ -952,5 +952,15 @@
     "lon": 126.5262,
     "url": "https://www.newsnjeju.com/news/articleView.html?idxno=305001",
     "note": "제주 원도심의 예술공간, 대학 졸업전시 등 전시가 열림"
+  },
+  {
+    "id": "chungjang22",
+    "name": "충장22 (Chungjang22)",
+    "search": "충장22",
+    "area": "충장로22번길",
+    "lat": 35.1516,
+    "lon": 126.9108,
+    "url": "https://www.ddnnews.kr/news/articleView.html?idxno=25446",
+    "note": "광주 충장로의 문화예술복합공간. 국내외 작가 레지던시와 갤러리를 운영"
   }
 ]
