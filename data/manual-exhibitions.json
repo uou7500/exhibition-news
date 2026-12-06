@@ -4635,5 +4635,103 @@
       "작가전"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-seo-jiin-3in1-outhouse-2026",
+    "title": "서지인 개인전 《3 in 1》",
+    "venue": "별관 (outhouse)",
+    "city": "서울",
+    "lat": 37.558,
+    "lon": 126.9033,
+    "genre": "기타",
+    "startDate": "2026-12-27",
+    "endDate": "2027-01-03",
+    "price": null,
+    "description": "레인보우큐브에서 10~11월에 열린 서지인 개인전 《3 in 1》이 망원동 별관으로 자리를 옮겨 이어지는 전시입니다. 서울시·서울문화재단 2026 예술창작활동지원 선정 프로젝트이며 별도 오프닝은 없습니다. 별관 관람 시간은 13:00~20:00입니다.",
+    "thumbnail": "https://www.rainbowcube-space.co.kr/wp/wp-content/uploads/2026/10/a1-size_re.jpg",
+    "url": "https://www.rainbowcube-space.co.kr/9248-2/",
+    "address": "서울 마포구 망원로 74 2층",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-go-hyeyoung-uooyoung-2026",
+    "title": "고혜영 《흐르는 - 사이》",
+    "venue": "유영공간 (space uooyoung)",
+    "city": "서울",
+    "lat": 37.5928,
+    "lon": 126.9985,
+    "genre": "기타",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "성북동 한옥 전시공간 유영공간에서 열리는 고혜영 작가의 전시입니다. 공간이 공개한 2026-2027 예정 전시 목록의 첫 전시로, 일정은 바뀔 수 있다고 안내되어 있으니 방문 전 공식 채널을 확인하세요.",
+    "url": "https://spaceuooyoung.art/",
+    "address": "서울 성북구 성북로16가길 1",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kimhwidong-sweep-2026",
+    "title": "김휘동 개인전 《Cold-Pressed Matter》",
+    "venue": "스윕 서울 (SWEEP Seoul)",
+    "city": "서울",
+    "lat": 37.5245,
+    "lon": 126.8935,
+    "genre": "회화",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "작가가 도쿄 진보초 헌책방에서 찾은 오래된 사진집에서 출발해, 시간이 지나며 흐려지고 바뀌는 기억과 정체성을 알루미늄 패널 위 회화로 다시 짠 개인전입니다. 상업 사진집의 이야기식 배치를 빌려 사물의 물질감과 유령 같은 이미지 사이의 경계를 살핍니다. 화~토 12:00-19:00, 일·월요일 휴관.",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/937694284_17906903529656278_9147336952815505567_n.webp",
+    "url": "https://www.artbava.com/exhibits/김휘동-개인전-cold-pressed-matter",
+    "address": "서울 영등포구 선유로 85-3",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-woori-kimtaehee-2026",
+    "title": "2026 우리미술관 레지던시 결과보고전 김태희 《망각의 서》",
+    "venue": "우리미술관 (제2전시실·우리미술관 레지던시)",
+    "city": "인천",
+    "lat": 37.483,
+    "lon": 126.624,
+    "genre": "미디어",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "description": "우리미술관 2026 레지던시 입주작가 김태희의 결과보고전으로, 생의 끝자락에 선 할머니의 기억과 사라져 가는 만석동 풍경을 나란히 놓습니다. 캐스팅·3D 스캔·AI로 모은 동네의 흔적을 미디어와 설치로 다시 세우고, 동네 아이들과 주민이 함께 만든 커뮤니티 아트이기도 합니다. 무료 관람, 월요일·공휴일 휴관(시설 안내 기준).",
+    "thumbnail": "https://cdn.gukjenews.com/news/photo/202612/3768494_3953480_00.png",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3768494",
+    "address": "인천 제물포구 화도진로198번길 6",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-gallerygung-rainbow-2026",
+    "title": "《냉장고 속 무지개 떡: 흩어진 좌표들》",
+    "venue": "갤러리 궁",
+    "city": "부산",
+    "lat": 35.169,
+    "lon": 129.176,
+    "genre": "기타",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-18",
+    "price": null,
+    "description": "심준섭, Nomad-Hunch, 김미래, 김유경 네 작가가 함께하는 그룹전입니다. 해운대 좌동의 작은 갤러리에서 열립니다.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 해운대구 좌동로 21",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
   }
 ]
