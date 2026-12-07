@@ -162,11 +162,6 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .poi-CE7 .poi-dot{background:#8a5a2b}
 .poi-SW8 .poi-dot{background:#1971c2}
 .poi-name{font-size:11px;font-weight:600;background:rgba(255,255,255,.92);color:#1d2430;padding:1px 5px;border-radius:4px;white-space:nowrap;max-width:110px;overflow:hidden;text-overflow:ellipsis;box-shadow:0 1px 3px rgba(0,0,0,.15)}
-.poi-chips{align-items:center}
-.chips-label{flex:none;font-size:12px;font-weight:600;color:var(--muted);background:var(--panel);padding:6px 8px;border-radius:999px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
-.poi-chip-CS2[aria-pressed="true"]{background:#e8590c;border-color:#e8590c;color:#fff}
-.poi-chip-CE7[aria-pressed="true"]{background:#8a5a2b;border-color:#8a5a2b;color:#fff}
-.poi-chip-SW8[aria-pressed="true"]{background:#1971c2;border-color:#1971c2;color:#fff}
 .map-hint,.map-msg{position:absolute;z-index:16;left:50%;transform:translateX(-50%);top:198px;background:var(--ink);color:var(--panel);font-size:12.5px;padding:7px 12px;border-radius:999px;box-shadow:var(--shadow);white-space:nowrap;pointer-events:none}
 .map-msg{background:var(--warn);color:#fff;white-space:normal;max-width:calc(100% - 32px);text-align:center}
 @media (min-width:900px){.map-hint,.map-msg{left:calc(50% + 200px);top:56px}}
@@ -180,8 +175,6 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .me-dot{width:18px;height:18px;border-radius:50%;background:#2f6bff;border:3px solid #fff;box-shadow:0 0 0 6px rgba(47,107,255,.22),0 1px 4px rgba(0,0,0,.35);animation:me-pulse 2s ease-out infinite}
 .me-dot.svg{position:absolute;transform:translate(-50%,-50%);pointer-events:none}
 @keyframes me-pulse{0%{box-shadow:0 0 0 0 rgba(47,107,255,.35),0 1px 4px rgba(0,0,0,.35)}100%{box-shadow:0 0 0 14px rgba(47,107,255,0),0 1px 4px rgba(0,0,0,.35)}}
-.radius-chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.radius-chips{align-items:center}
 .dist{display:inline-block;font-size:11px;font-weight:600;color:var(--accent);margin-right:5px;font-variant-numeric:tabular-nums}
 @media (min-width:900px){.locate{left:400px;bottom:24px!important}}
 @media (prefers-reduced-motion: reduce){.me-dot,.locate.busy svg{animation:none}}
@@ -500,3 +493,16 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 /* 안내 띠(동선·찾은 전시)가 떠 있으면 그 아래로 */
 .app:has(.route-banner) .map-hint,.app:has(.route-banner) .map-msg{top:248px}
 @media (min-width:900px){.app:has(.route-banner) .map-hint,.app:has(.route-banner) .map-msg{top:104px}}
+
+/* ---------- 거리·편의시설: 누르면 아래로 펼쳐진다 ---------- */
+.drops{display:flex;gap:6px;position:relative;z-index:2;pointer-events:none}
+.drop{position:relative;pointer-events:auto}
+.drop-btn{display:inline-flex;align-items:center;gap:6px}
+.drop-btn.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.drop-menu{position:absolute;top:calc(100% + 6px);left:0;min-width:150px;max-height:calc(100dvh - 190px);overflow-y:auto;overscroll-behavior:contain;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:4px}
+.drop-h{margin:0;padding:8px 12px 4px;font-size:12px;font-weight:600;color:var(--muted)}
+.drop-item{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:42px;border:0;background:none;border-radius:8px;padding:0 12px;font-size:15px;text-align:left;white-space:nowrap}
+.drop-item::after{content:"";width:6px;height:11px;margin-right:3px}
+.drop-item[aria-pressed="true"]{font-weight:600;color:var(--accent);background:var(--soft)}
+.drop-item[aria-pressed="true"]::after{border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-1px)}
+.drop-item+.drop-item{margin-top:1px}

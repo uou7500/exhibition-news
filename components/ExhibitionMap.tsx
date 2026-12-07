@@ -16,6 +16,7 @@ import { loadLatest } from "@/lib/remote";
 import { fetchApproved } from "@/lib/submissions";
 import { useBookmarks } from "@/lib/bookmarks";
 import { Guestbook, GuestbookLink } from "./Reviews";
+import DropMenu from "./DropMenu";
 import LegalLinks from "./LegalLinks";
 import SubmitForm from "./SubmitForm";
 import { fetchNoteCounts } from "@/lib/reviews";
@@ -640,23 +641,49 @@ export default function ExhibitionMap({
             <button key={g} className="chip" aria-pressed={genres.has(g)} onClick={() => toggle(setGenres, g)}>{g}</button>
           ))}
         </div>
-        <div className="chips radius-chips" aria-label="내 위치 반경">
-          <span className="chips-label">내 위치</span>
-          {RADIUS_STEPS.map((r) => (
-            <button key={r} className="chip radius-chip" aria-pressed={radius === r && !!myLoc} onClick={() => chooseRadius(r)}>
-              {radiusLabel(r)}
-            </button>
-          ))}
-          {KAKAO_KEY && region === "kr" && (
-            <>
-              <span className="sep" />
-              <span className="chips-label">주변</span>
-              {POI_CODES.map((c) => (
-                <button key={c} className={`chip poi-chip poi-chip-${c}`} aria-pressed={poi.has(c)} onClick={() => toggle(setPoi, c)}>
-                  {POI_LABELS[c]}
+        <div className="drops">
+          <DropMenu label={inRadius && radius ? `거리 ${radiusLabel(radius)}` : "거리"} active={inRadius}>
+            {(close) => (
+              <>
+                <p className="drop-h">내 위치에서</p>
+                {RADIUS_STEPS.map((r) => (
+                  <button
+                    key={r}
+                    type="button"
+                    className="drop-item"
+                    aria-pressed={inRadius && radius === r}
+                    onClick={() => {
+                      if (!(inRadius && radius === r)) chooseRadius(r);
+                      close();
+                    }}
+                  >
+                    {radiusLabel(r)} 안
+                  </button>
+                ))}
+                <button
+                  type="button"
+                  className="drop-item"
+                  aria-pressed={!inRadius}
+                  onClick={() => {
+                    setRadius(null);
+                    close();
+                  }}
+                >
+                  제한 없음
                 </button>
-              ))}
-            </>
+              </>
+            )}
+          </DropMenu>
+          {KAKAO_KEY && region === "kr" && (
+            <DropMenu label={poi.size ? `편의시설 ${poi.size}` : "편의시설"} active={poi.size > 0}>
+              {() =>
+                POI_CODES.map((c) => (
+                  <button key={c} type="button" className={`drop-item poi-item poi-${c}-item`} aria-pressed={poi.has(c)} onClick={() => toggle(setPoi, c)}>
+                    {POI_LABELS[c]}
+                  </button>
+                ))
+              }
+            </DropMenu>
           )}
         </div>
         <div className="legend-row">
@@ -771,7 +798,7 @@ export default function ExhibitionMap({
           {visible.length === 0 ? (
             <div className="empty">
               {inRadius && radius ? (
-                <>내 위치 {radiusLabel(radius)} 안에는 조건에 맞는 전시가 없어요.<br />위쪽에서 반경을 더 넓혀 보세요.</>
+                <>내 위치 {radiusLabel(radius)} 안에는 조건에 맞는 전시가 없어요.<br />위쪽 ‘거리’에서 더 넓혀 보세요.</>
               ) : (
                 <>조건에 맞는 전시가 없어요.<br />카테고리나 검색어를 바꿔 보세요.</>
               )}
