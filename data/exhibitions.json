@@ -447,6 +447,23 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-412300",
+    "title": "[광주문화재단&times;국립아시아문화전당] AI 창작 워크숍 아카이빙 전시《생성의 결정》",
+    "venue": "빛고을시민문화관",
+    "city": "광주",
+    "lat": 35.14807112438449,
+    "lon": 126.90864040041544,
+    "genre": "기타",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-11",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/82f1440125474049a858a94d3cf09483.png",
+    "url": "https://www.gjcf.or.kr/cf/Board/87431/detailView.do",
+    "address": "전남광주통합특별시 남구 천변좌로338번길 7 빛고을시민문화관",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-406125",
     "title": "[UNAW Gallery] 젠야 다츠코 국내 첫 개인전 <The Unspoken Hour>",
     "venue": "UNAW Gallery",
@@ -872,6 +889,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/c9da6fda67c142c89cc5e1f72c4d9773.jpg",
     "url": "https://cccf.or.kr/home/community/news?pageIndex=1&amp;searchCondition=TITLE&amp;articleSeq=13747",
     "address": "강원특별자치도 춘천시 효자상길5번길 13 춘천문화재단",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-412348",
+    "title": "와이아트갤러리 기획전 <Latent> 그룹전",
+    "venue": "와이아트갤러리",
+    "city": "서울",
+    "lat": 37.5623817630809,
+    "lon": 126.991642957434,
+    "genre": "기타",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-16",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/35ff3e6199304d65ba6c89c01ed28533.jpg",
+    "url": "https://blog.naver.com/gu5658/224507331632",
+    "address": "서울특별시 중구 퇴계로27길 28 한영빌딩 지하1층 3호 와이아트갤러리",
     "source": "culture.go.kr"
   },
   {
@@ -1752,7 +1786,7 @@
   },
   {
     "id": "culture-412237",
-    "title": "ZAKHO 개인전 《HAPPY BOOM》",
+    "title": "ZAKHO 개인전 《HAPPY BOOM!》",
     "venue": "서신갤러리 별관",
     "city": "전주",
     "lat": 35.8167793887697,
@@ -2585,6 +2619,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/8c18427213914f0dbece29984ce84e9d.jpg",
     "url": "https://inartplatform.kr/program/view?no=1370",
     "address": "인천광역시 제물포구 제물량로218번길 3 인천아트플랫폼",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-412307",
+    "title": "2026 김근태기념도서관 민주주의&middot;인권 기획전 《동행: 함께 살아가기 위해》",
+    "venue": "김근태기념도서관",
+    "city": "서울",
+    "lat": 37.68766726029315,
+    "lon": 127.04401177464752,
+    "genre": "기타",
+    "startDate": "2026-12-01",
+    "endDate": "2027-01-31",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2c00a68a87b34526b08125afd818f1c3.jpg",
+    "url": "https://www.geuntae.co.kr/Exhibit_Current/view/244",
+    "address": "서울특별시 도봉구 도봉산길 14 김근태기념도서관",
     "source": "culture.go.kr"
   },
   {
