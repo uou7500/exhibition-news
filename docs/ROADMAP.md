@@ -59,6 +59,7 @@
   - [ ] `docs/supabase-store-ready.sql` 실행, 스토어 화면 찍기  ← 사용자
   - [x] 아이폰 앱 껍데기(Capacitor, `ios/`)와 클라우드 시험 빌드 (`.github/workflows/app-ios.yml`)
   - [ ] 애플 개발자 가입  ← 사용자 (1년 129,000원 안팎)
-  - [ ] 저장한 전시 알림, TestFlight로 시험, 앱스토어 심사
+  - [x] 저장한 전시 알림 (앱 안에서만, `lib/reminders.ts`)
+  - [ ] TestFlight로 시험, 앱스토어 심사
   - [ ] 안드로이드 (계정 확인에 실제 안드로이드 폰 필요, 시험 참여자 12명·14일)
 - [x] 전시 도우미: 낱말(주제어 포함)로 찾은 전시를 지도에 모두 보기
