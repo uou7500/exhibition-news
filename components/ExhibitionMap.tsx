@@ -542,8 +542,16 @@ export default function ExhibitionMap({
       return n;
     });
 
+  // 동선 전시는 반경·필터에 걸려 있어도 지도에 핀을 보여 준다
+  const mapItems = useMemo(() => {
+    if (!route || region !== "kr") return filtered;
+    const have = new Set(filtered.map((x) => x.id));
+    const missing = route.stops.filter((x) => !have.has(x.id));
+    return missing.length ? [...filtered, ...missing] : filtered;
+  }, [filtered, route, region]);
+
   const mapProps = {
-    items: filtered,
+    items: mapItems,
     selectedId,
     onSelect: select,
     onVisibleChange,
@@ -646,17 +654,20 @@ export default function ExhibitionMap({
           )}
         </div>
         <div className="legend-row">
-          <button type="button" className="future-legend" aria-pressed={futureOnly} onClick={() => setFutureOnly((v) => !v)} title="누르면 이 전시들만 지도에 남아요">
-            <span className="mk-star" aria-hidden="true" />
-            미래가 기대되는 작은 전시들
-          </button>
+          {/* 동선·찾은 전시 안내 띠가 같은 자리에 뜨므로 그동안은 숨긴다 */}
+          {!((route || aiPick) && region === "kr") && (
+            <button type="button" className="future-legend" aria-pressed={futureOnly} onClick={() => setFutureOnly((v) => !v)} title="누르면 이 전시들만 지도에 남아요">
+              <span className="mk-star" aria-hidden="true" />
+              미래가 기대되는 작은 전시들
+            </button>
+          )}
         </div>
       </div>
 
       <button
         type="button"
         className={"locate" + (myLoc ? " on" : "") + (locating ? " busy" : "")}
-        style={!desktop && sheetH ? { bottom: sheetH + 14 + peek } : undefined}
+        style={!desktop && sheetH ? { bottom: peek ? `calc(${sheetH + 14 + peek}px + env(safe-area-inset-bottom, 0px))` : sheetH + 14 } : undefined}
         aria-label="내 위치로 이동"
         onClick={() => locate()}
       >
@@ -808,6 +819,8 @@ export default function ExhibitionMap({
           setRegion("kr");
           setSelectedId(null);
           setListOpen(false);
+          // 반경 원이 남아 있으면 동선이 원 밖으로 나가 헷갈리니 풀어 둔다
+          setRadius(null);
           if (!desktop) setAskMode("min");
           setRouteReq((r) => ({ ids, seq: (r?.seq ?? 0) + 1 }));
         }}
