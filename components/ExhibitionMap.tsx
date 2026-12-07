@@ -217,8 +217,20 @@ export default function ExhibitionMap({
   const [genres, setGenres] = useState<Set<Genre>>(new Set());
   const [freeOnly, setFreeOnly] = useState(false);
   const [futureOnly, setFutureOnly] = useState(false);
-  const [showSpaces, setShowSpaces] = useState(true);
-  const shownSpaces = useMemo(() => (showSpaces ? spaces : []), [showSpaces, spaces]);
+  const [showSpaces, setShowSpaces] = useState(false);
+  // '예술의 미래'만 볼 때는 독립공간 마름모도 감춘다
+  const shownSpaces = useMemo(() => (showSpaces && !futureOnly ? spaces : []), [showSpaces, futureOnly, spaces]);
+  // 켜면 전국의 해당 전시만 보이게 반경도 풀고, 끄면 모두 다시 보인다
+  // 독립공간 마름모는 평소엔 감추고, 버튼을 켤 때만 보여 준다 (전시인 노란 별과 헷갈리지 않게)
+  const spacesOn = showSpaces && !futureOnly;
+  const toggleSpaces = () => {
+    if (!spacesOn) setFutureOnly(false);
+    setShowSpaces(!spacesOn);
+  };
+  const toggleFuture = () => {
+    if (!futureOnly) setRadius(null);
+    setFutureOnly(!futureOnly);
+  };
   const [poi, setPoi] = useState<Set<PoiCode>>(new Set());
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [listOpen, setListOpen] = useState(false);
@@ -529,7 +541,6 @@ export default function ExhibitionMap({
     if (r === region) return;
     setRegion(r);
     setSelectedId(null);
-    setRouteReq(null);
     setRadius(null);
     setListOpen(false);
   };
@@ -622,7 +633,7 @@ export default function ExhibitionMap({
           ))}
           <span className="sep" />
           <button className="chip free" aria-pressed={freeOnly} onClick={() => setFreeOnly((v) => !v)}>무료만</button>
-          <button className="chip future" aria-pressed={futureOnly} onClick={() => setFutureOnly((v) => !v)}>예술의 미래</button>
+          <button className="chip future" aria-pressed={futureOnly} onClick={toggleFuture}>예술의 미래</button>
           <button className="chip saved" aria-pressed={savedOnly} onClick={() => setSavedOnly((v) => !v)}>♥ 저장한 전시{saved.size ? ` ${saved.size}` : ""}</button>
           <span className="sep" />
           {GENRES.map((g) => (
@@ -641,7 +652,7 @@ export default function ExhibitionMap({
               <span className="sep" />
               <span className="chips-label">주변</span>
               {spaces.length > 0 && (
-                <button className="chip space-chip" aria-pressed={showSpaces} onClick={() => setShowSpaces((v) => !v)}>
+                <button className="chip space-chip" aria-pressed={spacesOn} onClick={toggleSpaces}>
                   독립공간
                 </button>
               )}
@@ -654,11 +665,15 @@ export default function ExhibitionMap({
           )}
         </div>
         <div className="legend-row">
-          {/* 동선·찾은 전시 안내 띠가 같은 자리에 뜨므로 그동안은 숨긴다 */}
-          {!((route || aiPick) && region === "kr") && (
-            <button type="button" className="future-legend" aria-pressed={futureOnly} onClick={() => setFutureOnly((v) => !v)} title="누르면 이 전시들만 지도에 남아요">
-              <span className="mk-star" aria-hidden="true" />
-              미래가 기대되는 작은 전시들
+          <button type="button" className="future-legend" aria-pressed={futureOnly} onClick={toggleFuture} title="누르면 이 전시들만 지도에 남아요">
+            <span className="mk-star" aria-hidden="true" />
+            미래가 기대되는 작은 전시들
+          </button>
+          {/* 마름모를 켰을 때만: 무엇인지 알려 주고, 누르면 다시 감춘다 */}
+          {KAKAO_KEY && region === "kr" && spacesOn && (
+            <button type="button" className="future-legend space-legend" onClick={toggleSpaces} title="작가나 작은 단체가 운영하는 전시 공간이에요. 누르면 감춰요">
+              <span className="space-mark" aria-hidden="true" />
+              독립 전시공간
             </button>
           )}
         </div>
@@ -678,10 +693,25 @@ export default function ExhibitionMap({
         </svg>
       </button>
       {locError && <div className="map-msg" role="alert">{locError}</div>}
-      {route && region === "kr" && (
+      {route && (
         <div className="route-banner" role="status">
-          <span className="route-banner-dot" aria-hidden="true" />
-          동선 {route.stops.length}곳을 지도에 그렸어요
+          <button
+            type="button"
+            className="route-back"
+            onClick={() => {
+              // 다른 곳(미국 지도 포함)을 보고 있어도 동선이 보이는 자리로 돌아온다
+              setRegion("kr");
+              setSelectedId(null);
+              setListOpen(false);
+              const again = () => setRouteReq((r) => r && { ...r, seq: r.seq + 1 });
+              // 미국 지도에서 돌아올 때는 국내 지도가 다시 뜬 뒤에 맞춘다
+              if (region === "kr") again();
+              else setTimeout(again, 700);
+            }}
+          >
+            <span className="route-banner-dot" aria-hidden="true" />
+            동선 {route.stops.length}곳 다시 보기
+          </button>
           <button type="button" onClick={() => setRouteReq(null)} aria-label="동선 지우기">지우기</button>
         </div>
       )}
