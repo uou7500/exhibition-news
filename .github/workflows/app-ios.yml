@@ -11,11 +11,6 @@ permissions:
 
 jobs:
   simulator:
-    strategy:
-      fail-fast: false
-      matrix:
-        # bundled: 화면 파일을 앱 안에 담음 / live: 앱이 공개 사이트를 엶
-        mode: [bundled, live]
     runs-on: macos-latest
     timeout-minutes: 40
     steps:
@@ -28,19 +23,13 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npm run build
       - name: 시험용 설정
-        env:
-          MODE: ${{ matrix.mode }}
         run: |
           node -e '
             const fs = require("fs");
             // 시작 화면을 건너뛰어 지도를 바로 보이게 (시험 빌드에만)
             const f = "out/index.html";
             fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("<head>", "<head><script>try{sessionStorage.setItem(\"welcome-dismissed\",\"1\")}catch(e){}</script>"));
-            if (process.env.MODE === "live") {
-              const c = JSON.parse(fs.readFileSync("capacitor.config.json", "utf8"));
-              c.server = { ...c.server, url: "https://uou7500.github.io/exhibition-news/" };
-              fs.writeFileSync("capacitor.config.json", JSON.stringify(c));
-            }'
+            '
           npx cap sync ios
       - name: 앱 만들기
         run: |
@@ -55,17 +44,17 @@ jobs:
           xcrun simctl launch "$ID" com.andepandang.app
           sleep 60
           mkdir shots
-          xcrun simctl io "$ID" screenshot "shots/${{ matrix.mode }}.png"
+          xcrun simctl io "$ID" screenshot "shots/app.png"
       - name: 화면 글자로 판정
-        env:
-          MODE: ${{ matrix.mode }}
         run: |
-          TEXT=$(swift scripts/read-screen.swift "shots/$MODE.png")
-          echo "::notice title=$MODE::$(sips -g pixelWidth -g pixelHeight "shots/$MODE.png" | tail -2 | tr -d '\n') $TEXT"
-          if echo "$TEXT" | grep -q "불러오지"; then echo "::error title=$MODE::카카오 지도가 뜨지 않았어요"; exit 1; fi
-          echo "$TEXT" | grep -q "앙데" || { echo "::error title=$MODE::앱 화면이 뜨지 않았어요"; exit 1; }
+          TEXT=$(swift scripts/read-screen.swift "shots/app.png")
+          echo "::notice title=app::$(sips -g pixelWidth -g pixelHeight "shots/app.png" | tail -2 | tr -d '\n') $TEXT"
+          if echo "$TEXT" | grep -q "불러오지"; then echo "::error title=app::카카오 지도가 뜨지 않았어요"; exit 1; fi
+          # 검색창과 카카오 지도의 도시 이름이 함께 보이면 성공
+          N=0; for c in 서산 안동 충주 구미 군산 여수 통영 속초 원주 울산; do echo "$TEXT" | grep -q "$c" && N=$((N+1)); done
+          echo "$TEXT" | grep -q "전시명" && [ "$N" -ge 2 ] || { echo "::error title=app::지도 화면을 확인하지 못했어요"; exit 1; }
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: shot-${{ matrix.mode }}
+          name: app-screen
           path: shots

@@ -64,6 +64,7 @@
 - 수동 데이터(manual-exhibitions, spaces)는 확인된 실제 정보만 넣는다. 주소·날짜를 추측해 넣지 않는다.
 
 - 웹앱(PWA) 먼저, 앱스토어 앱은 나중 (같은 코드 재활용).
+- 아이폰 앱: Capacitor(`capacitor.config.json`, `ios/`, 앱 id `com.andepandang.app` — 스토어에 올린 뒤엔 못 바꿈). 웹 화면(`out/`)을 앱 안에 담고(basePath 없음) 카카오 지도도 그대로 뜬다(2026-12-07 시뮬레이터로 확인). 빌드는 GitHub Actions macOS에서.
 - 처음엔 DB 없이 저장소 안 JSON 파일로 운영. 사용자 기능(즐겨찾기, 로그인)이 생기면 Supabase 도입.
 - 앱 내 결제는 사업자등록·PG 계약 이후. 그 전까지 예매는 외부 링크.
 - 내 위치는 브라우저 안에서만 쓰고(거리 계산·지도 표시) 서버로 보내거나 저장하지 않는다. 반경 단계는 `lib/geo.ts`의 `RADIUS_STEPS`.
