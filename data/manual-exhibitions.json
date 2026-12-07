@@ -5081,5 +5081,164 @@
       "작가전"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-kim-gyurim-conservators-2026",
+    "title": "김규림 개인전 《보존가들》",
+    "venue": "YPC SPACE",
+    "city": "서울",
+    "lat": 37.56245179541029,
+    "lon": 127.00037067744796,
+    "genre": "기타",
+    "startDate": "2026-12-17",
+    "endDate": "2027-01-17",
+    "price": null,
+    "description": "수천 년에 걸친 일부터 한순간에 사라지는 것까지, 저마다 다른 빠르기로 흐르는 자연의 시간을 다룹니다. 그 사이에서 무언가를 붙잡아 두려는 사람들의 시도를 살펴보는 전시로, 권정현과 함께 기획했습니다.",
+    "thumbnail": "https://yellowpenclub.com/wp-content/uploads/2026/12/conservators-scaled.jpg",
+    "url": "https://yellowpenclub.com/exhibition/1206",
+    "address": "서울 중구 퇴계로 258",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-whiteblock-saengsaenghwahwa-2026",
+    "title": "생생화화 生生化化 2026 《교란의 조건》 박기진 · 송석우 · 송주형 · 임재형 · 최수앙 · 최은철 · 최지목 · 홍은아",
+    "venue": "아트센터 화이트블럭",
+    "city": "경기",
+    "lat": 37.78889,
+    "lon": 126.6994,
+    "genre": "조각·설치",
+    "startDate": "2026-12-04",
+    "endDate": "2027-03-14",
+    "price": null,
+    "description": "경기 시각예술 창작지원을 받은 작가 여덟 명이 한 해의 신작을 선보이는 성과발표전입니다. 단단해 보이는 구조에 틈이 생기고 변화가 시작되는 순간을 여섯 개 전시실에 걸쳐 다룹니다. 관람료는 3,000원이며 카페 이용객과 경기도민은 무료입니다.",
+    "thumbnail": "https://lh3.googleusercontent.com/0MbmW3wXHSr7kOJ9jwmMthdHSgqM6uKOcVGkp6hHrwBlmPfJ374OndsXRSNYmIqR4wSoxlPdrgYwlQ1Zn7wRVRC85WhCg0JLTtQWirCdnq-MshdqMi800w=w800",
+    "url": "https://www.whiteblock.org/%EC%A0%84%EC%8B%9C/view/6369864",
+    "address": "경기 파주시 탄현면 헤이리마을길 72",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-leeungno-artlab-plus-2026",
+    "title": "아트랩 플러스 (ARTLAB PLUS) 김예진 · 남기승 · 심성훈 · 오선경 · 임성희 · 정보라",
+    "venue": "이응노미술관 2·3·4전시실",
+    "city": "대전",
+    "lat": 36.366875,
+    "lon": 127.387044,
+    "genre": "회화",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-25",
+    "price": null,
+    "description": "대전 지역에서 활동하는 시각예술 작가 여섯 명의 작품을 소개하는 전시입니다. 서양화와 한국화, 도예, 드로잉·설치까지 서로 다른 작업을 한자리에서 볼 수 있습니다.",
+    "thumbnail": "https://cdn.cctoday.co.kr/news/photo/202612/2241644_702121_2607.jpg",
+    "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241644",
+    "address": "대전 서구 둔산대로 157",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-gunpo-gyap1939-2026",
+    "title": "제6회 군포청년작가전 GYAP1939 《고유명사》",
+    "venue": "군포문화예술회관 제1·2전시실",
+    "city": "경기",
+    "lat": 37.3549,
+    "lon": 126.9266,
+    "genre": "기타",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "군포에서 활동하는 청년 시각예술가 여섯 명이 함께하는 전시입니다. '군포 청년작가'라는 이름 아래 저마다의 정체성과 표현 방식을 서로 다른 매체로 보여 줍니다.",
+    "thumbnail": "https://www.gheadline.co.kr/data/photos/portnews/202612/20261203102746-44484.jpg",
+    "url": "https://www.gheadline.co.kr/news/article.html?no=643870",
+    "address": "경기 군포시 고산로 599",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-seongbuk-kimjiwon-2026",
+    "title": "김지원 개인전 《일상을 비행하다》",
+    "venue": "성북예술창작터",
+    "city": "서울",
+    "lat": 37.5896,
+    "lon": 127.0056,
+    "genre": "회화",
+    "startDate": "2026-11-24",
+    "endDate": "2026-12-12",
+    "price": 0,
+    "description": "'2026 A.P. 커먼스 성북'의 첫 전시로, 맨드라미 그림으로 알려진 김지원 작가의 회화와 드로잉, 입체 작품 27점가량을 모았습니다. 미공개작과 작업실에서 출발한 설치도 함께 볼 수 있습니다. 일·월요일과 공휴일은 쉽니다.",
+    "thumbnail": "https://file.newswire.co.kr/data/datafile2/thumb_480/2026/11/2038625370_20261124123823_8451419305.jpg",
+    "url": "https://www.newswire.co.kr/newsRead.php?no=1047890",
+    "address": "서울 성북구 성북로 23",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-ulsan-bangayeon-2026",
+    "title": "반가연 개인전 (2026 올해의 작가 개인전)",
+    "venue": "울산문화예술회관 상설전시장",
+    "city": "울산",
+    "lat": 35.542922,
+    "lon": 129.327122,
+    "genre": "기타",
+    "startDate": "2026-11-01",
+    "endDate": "2026-12-30",
+    "price": null,
+    "description": "공모로 뽑힌 울산 청년작가를 소개하는 연속 개인전의 올해 마지막 순서입니다. 버스에서 본 건물 유리의 노을빛, 골목과 담벼락, 장생포 가는 길 같은 도시의 조각을 해체하고 다시 이어 붙입니다.",
+    "thumbnail": "https://ujnews.co.kr/news/data/20261029/p1065575994693946_979_thum.png",
+    "url": "https://ujnews.co.kr/news/newsview.php?ncode=1065575994693946",
+    "address": "울산 남구 번영로 200",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-gmap-openlab-2026",
+    "title": "2026 디지털아트 컬처랩 쇼케이스 《오픈 랩》",
+    "venue": "광주미디어아트플랫폼 (G.MAP)",
+    "city": "광주",
+    "lat": 35.148071,
+    "lon": 126.90864,
+    "genre": "미디어",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-30",
+    "price": null,
+    "description": "디지털 기술과 예술을 잇는 디지털아트 컬처랩의 한 해 실험을 공개하는 자리입니다. 프로젝트랩, 시민·청년랩, 리서치랩의 결과를 G.MAP과 시내 곳곳의 미디어아트 시설에서 선보입니다.",
+    "thumbnail": "https://cdn.ddnnews.kr/news/photo/202612/25806_38930_5425.jpg",
+    "url": "https://www.ddnnews.kr/news/articleView.html?idxno=25806",
+    "address": "광주 남구 천변좌로338번길 7",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-haedong-kwakintan-2026",
+    "title": "곽인탄 개인전 《이상하고 다정한 세계》",
+    "venue": "해동문화예술촌 어린이 전시장",
+    "city": "전남",
+    "lat": 35.317598,
+    "lon": 126.983893,
+    "genre": "조각·설치",
+    "startDate": "2026-11-07",
+    "endDate": "2027-02-14",
+    "price": 0,
+    "description": "조각가 곽인탄이 어린이를 위해 꾸민 전시입니다. 서로 다른 존재들이 어울려 사는 모습을 점토 조각으로 빚어 다양성과 공존을 이야기합니다. 월요일은 쉽니다.",
+    "url": "https://www.thebigdata.co.kr/view.php?ud=202611051730179414e91b94b033_23",
+    "address": "전남 담양군 담양읍 지침1길 6",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
   }
 ]
