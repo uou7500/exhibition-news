@@ -56,6 +56,14 @@ jobs:
           sleep 60
           mkdir shots
           xcrun simctl io "$ID" screenshot "shots/${{ matrix.mode }}.png"
+      - name: 화면 글자로 판정
+        env:
+          MODE: ${{ matrix.mode }}
+        run: |
+          TEXT=$(swift scripts/read-screen.swift "shots/$MODE.png")
+          echo "::notice title=$MODE::$(sips -g pixelWidth -g pixelHeight "shots/$MODE.png" | tail -2 | tr -d '\n') $TEXT"
+          if echo "$TEXT" | grep -q "불러오지"; then echo "::error title=$MODE::카카오 지도가 뜨지 않았어요"; exit 1; fi
+          echo "$TEXT" | grep -q "앙데" || { echo "::error title=$MODE::앱 화면이 뜨지 않았어요"; exit 1; }
       - uses: actions/upload-artifact@v4
         if: always()
         with:
