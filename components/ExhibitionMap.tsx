@@ -663,6 +663,24 @@ export default function ExhibitionMap({
             <span className="mk-star" aria-hidden="true" />
             미래가 기대되는 작은 전시들
           </button>
+          {/* 보라색 마름모가 무엇인지 알려 준다. 누르면 마름모를 감추거나 다시 보인다 */}
+          {KAKAO_KEY && region === "kr" && spaces.length > 0 && (
+            <button
+              type="button"
+              className="future-legend space-legend"
+              aria-pressed={showSpaces && !futureOnly}
+              title="작가나 작은 단체가 운영하는 전시 공간이에요. 누르면 감추거나 다시 보여요"
+              onClick={() => {
+                if (futureOnly) {
+                  setFutureOnly(false);
+                  setShowSpaces(true);
+                } else setShowSpaces((v) => !v);
+              }}
+            >
+              <span className="space-mark" aria-hidden="true" />
+              독립 전시공간
+            </button>
+          )}
         </div>
       </div>
 
