@@ -167,9 +167,9 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .poi-chip-CS2[aria-pressed="true"]{background:#e8590c;border-color:#e8590c;color:#fff}
 .poi-chip-CE7[aria-pressed="true"]{background:#8a5a2b;border-color:#8a5a2b;color:#fff}
 .poi-chip-SW8[aria-pressed="true"]{background:#1971c2;border-color:#1971c2;color:#fff}
-.map-hint,.map-msg{position:absolute;z-index:16;left:50%;transform:translateX(-50%);top:160px;background:var(--ink);color:var(--panel);font-size:12.5px;padding:7px 12px;border-radius:999px;box-shadow:var(--shadow);white-space:nowrap;pointer-events:none}
+.map-hint,.map-msg{position:absolute;z-index:16;left:50%;transform:translateX(-50%);top:198px;background:var(--ink);color:var(--panel);font-size:12.5px;padding:7px 12px;border-radius:999px;box-shadow:var(--shadow);white-space:nowrap;pointer-events:none}
 .map-msg{background:var(--warn);color:#fff;white-space:normal;max-width:calc(100% - 32px);text-align:center}
-@media (min-width:900px){.map-hint,.map-msg{left:calc(50% + 200px);top:24px}}
+@media (min-width:900px){.map-hint,.map-msg{left:calc(50% + 200px);top:56px}}
 
 /* ---------- 내 위치 ---------- */
 .locate{position:absolute;z-index:17;left:max(12px, env(safe-area-inset-left, 0px));bottom:calc(190px + 14px + env(safe-area-inset-bottom, 0px));
@@ -497,3 +497,6 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .space-legend .space-mark{flex:none;width:11px;height:11px}
 .space-legend[aria-pressed="false"]{color:var(--muted)}
 .space-legend[aria-pressed="false"] .space-mark{opacity:.45}
+/* 안내 띠(동선·찾은 전시)가 떠 있으면 그 아래로 */
+.app:has(.route-banner) .map-hint,.app:has(.route-banner) .map-msg{top:248px}
+@media (min-width:900px){.app:has(.route-banner) .map-hint,.app:has(.route-banner) .map-msg{top:104px}}
