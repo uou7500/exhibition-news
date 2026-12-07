@@ -16,6 +16,7 @@ import { loadLatest } from "@/lib/remote";
 import { fetchApproved } from "@/lib/submissions";
 import { useBookmarks } from "@/lib/bookmarks";
 import { Guestbook, GuestbookLink } from "./Reviews";
+import LegalLinks from "./LegalLinks";
 import SubmitForm from "./SubmitForm";
 import { fetchNoteCounts } from "@/lib/reviews";
 import Assistant, { AssistantButton } from "./Assistant";
@@ -765,6 +766,7 @@ export default function ExhibitionMap({
           <button type="button" className="submit-link" onClick={() => setShowSubmit(true)}>
             찾는 전시가 없나요? <b>전시 등록 요청하기</b>
           </button>
+          <LegalLinks />
           {isSample && <div className="note">지금은 화면 확인용 예시 데이터가 표시돼요. 공공데이터 수집이 시작되면 실제 전시로 바뀝니다.</div>}
         </div>
       </section>
