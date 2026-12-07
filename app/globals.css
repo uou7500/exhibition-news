@@ -346,8 +346,9 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
   display:inline-flex;align-items:center;gap:6px;height:46px;padding:0 16px 0 14px;border:0;border-radius:999px;background:var(--ink);color:var(--panel);
   font-size:14.5px;font-weight:600;box-shadow:var(--shadow);transition:bottom .25s ease}
 .ai-fab span{color:var(--brand-bg);font-size:15px}
-.ai-backdrop{position:fixed;inset:0;z-index:50;background:rgba(10,14,22,.38);opacity:0;pointer-events:none;transition:opacity .25s}
-.ai-backdrop.show{opacity:1;pointer-events:auto}
+/* 닫히면 visibility까지 숨긴다: 아이폰이 맨 위 상태 표시줄을 이 회색으로 계속 물들이지 않게 */
+.ai-backdrop{position:fixed;inset:0;z-index:50;background:rgba(10,14,22,.38);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility 0s .25s}
+.ai-backdrop.show{opacity:1;visibility:visible;transition:opacity .25s;pointer-events:auto}
 .ai-sheet{position:fixed;z-index:51;left:0;right:0;bottom:0;height:88vh;height:88dvh;max-height:760px;background:var(--panel);color:var(--ink);
   border-radius:16px 16px 0 0;box-shadow:var(--shadow);display:flex;flex-direction:column;transform:translateY(105%);visibility:hidden;
   transition:transform .28s ease,visibility 0s linear .28s}
@@ -397,7 +398,8 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .ai-extra-h{margin:0;font-size:12.5px;font-weight:600;color:var(--future)}
 .route-num{width:28px;height:28px;border-radius:50%;border:2.5px solid #fff;background:#7b2ff7;color:#fff;font-size:14px;font-weight:700;display:grid;place-items:center;box-shadow:0 2px 6px rgba(0,0,0,.35);padding:0;font-variant-numeric:tabular-nums}
 .route-num.svg{position:absolute;transform:translate(-50%,0);pointer-events:auto}
-.route-banner{position:absolute;z-index:16;left:50%;transform:translateX(-50%);top:160px;display:flex;align-items:center;gap:8px;background:var(--panel);color:var(--ink);font-size:13px;font-weight:600;padding:6px 6px 6px 12px;border-radius:999px;box-shadow:var(--shadow);white-space:nowrap}
+.route-banner{position:absolute;z-index:16;left:50%;transform:translateX(-50%);top:198px;display:flex;align-items:center;gap:8px;background:var(--panel);color:var(--ink);font-size:13px;font-weight:600;padding:6px 6px 6px 12px;border-radius:999px;box-shadow:var(--shadow);white-space:nowrap}
+.route-banner .route-back{display:inline-flex;align-items:center;gap:8px;background:none;padding:5px 4px;font-size:13px}
 .route-banner-dot{width:10px;height:10px;border-radius:50%;background:var(--future)}
 .route-banner button{border:0;background:var(--soft);color:var(--ink);border-radius:999px;padding:5px 10px;font-size:12.5px;font-weight:600}
 @media (min-width:900px){.route-banner{left:calc(50% + 200px);top:24px}}
@@ -459,7 +461,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .route-dot.google{border-color:var(--accent)}
 
 /* 지도 표시: '예술의 미래' 전시는 핀 왼쪽 위 노란 별 */
-.mk-star{position:absolute;top:-9px;left:calc(50% - 21px);width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Cpath d=%22M20.0 3.0 L24.5 14.9 L37.1 15.4 L27.2 23.3 L30.6 35.6 L20.0 28.6 L9.4 35.6 L12.8 23.3 L2.9 15.4 L15.5 14.9Z%22 fill=%22%23f7d117%22 stroke=%22%23c99a00%22 stroke-width=%22.8%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.35));pointer-events:none}
+.mk-star{position:absolute;top:-10px;left:calc(50% - 22px);width:19px;height:19px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%22-1 -1 42 42%22%3E%3Cpath d=%22M20.0 3.0 L24.5 14.9 L37.1 15.4 L27.2 23.3 L30.6 35.6 L20.0 28.6 L9.4 35.6 L12.8 23.3 L2.9 15.4 L15.5 14.9Z%22 fill=%22%23ffdd1f%22 paint-order=%22stroke%22 stroke=%22%23f36c21%22 stroke-width=%224%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.35));pointer-events:none}
 .mk.dim .mk-star,.kmap.routing .mk.k:not(.on-route) .mk-star{display:none}
 
 /* 지도 범례: 노란 별 = 미래가 기대되는 작은 전시들 (누르면 그 전시만) */

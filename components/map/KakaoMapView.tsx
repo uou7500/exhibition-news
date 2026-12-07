@@ -368,7 +368,7 @@ export default function KakaoMapView({ appKey, items, selectedId, onSelect, onVi
     const bounds = new kakao.maps.LatLngBounds();
     xs.forEach((x) => bounds.extend(new kakao.maps.LatLng(x.lat, x.lon)));
     // 위: 검색·필터, 아래: 목록 시트 + 대화창 띠(모바일), 왼쪽: 목록 패널, 오른쪽: 대화창(데스크톱)
-    map.setBounds(bounds, isDesk ? 80 : 190, isDesk ? 440 : 50, isDesk ? 60 : 290, isDesk ? 420 : 50);
+    map.setBounds(bounds, isDesk ? 80 : 270, isDesk ? 440 : 50, isDesk ? 60 : 290, isDesk ? 420 : 50);
   }, [ready, fitSeq]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // 내 위치 버튼이나 반경을 바꾸면 지도를 그 범위에 맞춘다
@@ -499,7 +499,7 @@ export default function KakaoMapView({ appKey, items, selectedId, onSelect, onVi
     pos.forEach((p: any) => bounds.extend(p));
     const isDesk = latest.current.desktop;
     // 위: 검색·필터, 아래: 목록 시트 + 대화창 띠(모바일), 왼쪽: 목록 패널, 오른쪽: 대화창(데스크톱)
-    map.setBounds(bounds, isDesk ? 80 : 190, isDesk ? 440 : 50, isDesk ? 60 : 290, isDesk ? 420 : 50);
+    map.setBounds(bounds, isDesk ? 80 : 270, isDesk ? 440 : 50, isDesk ? 60 : 290, isDesk ? 420 : 50);
     return () => {
       line.setMap(null);
       nums.forEach((o) => o.setMap(null));
