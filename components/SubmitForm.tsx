@@ -1,8 +1,8 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
 import { submitExhibition, type SubmissionInput } from "@/lib/submissions";
+import { SITE_URL } from "@/lib/config";
 import { supabaseReady } from "@/lib/supabase";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -124,7 +124,7 @@ export default function SubmitForm({ onClose }: { onClose: () => void }) {
             {f.contact.trim() && (
               <label className="sf-check"><input id="sf-agree" type="checkbox" checked={f.agree} onChange={(e) => set("agree", e.target.checked)} /> <span>연락처 수집에 동의해요 (전시 확인 목적, 직접 지울 때까지 보관). 동의하지 않아도 연락처를 비우고 요청할 수 있어요.</span></label>
             )}
-            <p className="rv-terms">보내면 <Link href="/terms/" prefetch={false} target="_blank">이용약관</Link>에 동의하는 것으로 봐요. 정보 처리 방법은 <Link href="/privacy/" prefetch={false} target="_blank">개인정보처리방침</Link>에 있어요.</p>
+            <p className="rv-terms">보내면 <a href={`${SITE_URL}/terms/`} target="_blank" rel="noopener noreferrer">이용약관</a>에 동의하는 것으로 봐요. 정보 처리 방법은 <a href={`${SITE_URL}/privacy/`} target="_blank" rel="noopener noreferrer">개인정보처리방침</a>에 있어요.</p>
             {error && <p className="rv-error" role="alert">{error}</p>}
             <button type="submit" className="btn" disabled={sending}>{sending ? "보내는 중…" : "등록 요청 보내기"}</button>
           </form>

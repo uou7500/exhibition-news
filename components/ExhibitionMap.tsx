@@ -17,6 +17,7 @@ import { fetchApproved } from "@/lib/submissions";
 import { useBookmarks } from "@/lib/bookmarks";
 import { Guestbook, GuestbookLink } from "./Reviews";
 import DropMenu from "./DropMenu";
+import { askReminderPermission, onReminderTap, syncReminders } from "@/lib/reminders";
 import LegalLinks from "./LegalLinks";
 import SubmitForm from "./SubmitForm";
 import { fetchNoteCounts } from "@/lib/reviews";
@@ -199,7 +200,18 @@ export default function ExhibitionMap({
   const regionItems = region === "usw" ? usWest : region === "use" ? usEast : allExhibitions;
 
   // 관심 전시 (이 기기에 저장)
-  const { saved, toggle: toggleSaved } = useBookmarks();
+  const { saved, toggle: toggleBookmark } = useBookmarks();
+  const savedList = useMemo(() => [...allExhibitions, ...overseas].filter((x) => saved.has(x.id)), [allExhibitions, overseas, saved]);
+  // 앱스토어 앱: 저장한 전시 알림을 다시 예약한다 (처음 불러올 때 여러 번 바뀌므로 잠깐 기다렸다가 한 번)
+  useEffect(() => {
+    const t = setTimeout(() => syncReminders(savedList), 1500);
+    return () => clearTimeout(t);
+  }, [savedList]);
+  const toggleSaved = async (id: string) => {
+    const adding = !saved.has(id);
+    toggleBookmark(id);
+    if (adding && (await askReminderPermission())) syncReminders([...savedList, ...[...allExhibitions, ...overseas].filter((x) => x.id === id)]);
+  };
   const [savedOnly, setSavedOnly] = useState(false);
   const [showSubmit, setShowSubmit] = useState(false);
   // 전시 도우미 대화창. 휴대폰에서 전시 카드를 누르면 "min"(아래로 내려가 띠만 남음)
@@ -528,6 +540,16 @@ export default function ExhibitionMap({
     select(id);
     setFocus((f) => ({ id, seq: (f?.seq ?? 0) + 1 }));
   };
+  // 알림을 눌러 들어오면 그 전시로
+  const openReminder = useRef<(id: string) => void>(() => {});
+  openReminder.current = (id) => {
+    const x = [...allExhibitions, ...overseas].find((e) => e.id === id);
+    if (!x) return;
+    dismissWelcome();
+    setRegion(isOverseas(x) ? regionOf(x) : "kr");
+    openFromList(id);
+  };
+  useEffect(() => onReminderTap((id) => openReminder.current(id)), []);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
