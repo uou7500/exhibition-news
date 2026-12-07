@@ -1,7 +1,9 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { deleteNote, fetchNotes, reportNote, saveNote, NOTE_TAGS, REPORT_REASONS, type Note } from "@/lib/reviews";
+import { loadBlocked, saveBlocked } from "@/lib/blocks";
 import { hasBadWords } from "@/lib/etiquette";
 import { myUserId, supabaseReady } from "@/lib/supabase";
 
@@ -68,7 +70,23 @@ export function GuestbookLink({ count, onClick }: { count: number | null; onClic
 
 /** 상세 창 안의 방명록: 감상 한마디 + 정보 태그. 점수·평균은 없다 */
 export function Guestbook({ exhibitionId, onCount }: { exhibitionId: string; onCount: (n: number | null) => void }) {
-  const [list, setList] = useState<Note[] | null>(null);
+  const [all, setList] = useState<Note[] | null>(null);
+  const [blocked, setBlocked] = useState<Set<string>>(() => loadBlocked());
+  // 가린 사람의 글은 빼고 보여 준다
+  const list = useMemo(() => all?.filter((n) => !blocked.has(n.user_id)) ?? null, [all, blocked]);
+  const hiddenCount = (all?.length ?? 0) - (list?.length ?? 0);
+  const block = (n: Note) => {
+    if (!window.confirm(`‘${n.nickname || "익명 관람객"}’ 님의 글을 모두 안 볼까요?`)) return;
+    const next = new Set(blocked).add(n.user_id);
+    saveBlocked(next);
+    setBlocked(next);
+  };
+  const unblock = () => {
+    const here = new Set(all?.map((n) => n.user_id));
+    const next = new Set([...blocked].filter((id) => !here.has(id)));
+    saveBlocked(next);
+    setBlocked(next);
+  };
   const [error, setError] = useState<string | null>(null);
   const [body, setBody] = useState("");
   const [tags, setTags] = useState<string[]>([]);
@@ -212,6 +230,7 @@ export function Guestbook({ exhibitionId, onCount }: { exhibitionId: string; onC
             내 방명록 지우기
           </button>
         )}
+        <p className="rv-terms">남기면 <Link href="/terms/" prefetch={false}>이용약관</Link>에 동의하는 것으로 봐요. 글과 이름은 모두에게 공개돼요.</p>
         {error && <p className="rv-error" role="alert">{error}</p>}
         {done && <p className="rv-done">{done}</p>}
       </form>
@@ -226,7 +245,12 @@ export function Guestbook({ exhibitionId, onCount }: { exhibitionId: string; onC
                 <b>{r.nickname || "익명 관람객"}</b>
                 {r.user_id === myUserId() && <span className="rv-me">내 글</span>}
                 <time>{fmt(r.created_at)}</time>
-                {r.user_id !== myUserId() && <ReportButton noteId={r.id} />}
+                {r.user_id !== myUserId() && (
+                  <>
+                    <ReportButton noteId={r.id} />
+                    <button type="button" className="gb-report" onClick={() => block(r)}>이 사람 안 보기</button>
+                  </>
+                )}
               </div>
               {r.body && <p>{r.body}</p>}
               {r.tags.length > 0 && (
@@ -235,6 +259,9 @@ export function Guestbook({ exhibitionId, onCount }: { exhibitionId: string; onC
             </li>
           ))}
         </ul>
+      )}
+      {hiddenCount > 0 && (
+        <p className="rv-note">안 보기로 한 글 {hiddenCount}개 <button type="button" className="gb-report" onClick={unblock}>다시 보기</button></p>
       )}
     </div>
   );
