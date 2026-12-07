@@ -429,6 +429,8 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .ai-head{position:relative;min-height:var(--ai-peek)}
 .ai-sheet.min{transform:translateY(calc(100% - var(--ai-peek) - env(safe-area-inset-bottom, 0px)));box-shadow:0 -6px 20px rgba(20,28,45,.16)}
 .ai-sheet.min .ai-head{border-bottom-color:transparent;padding-top:12px}
+/* 아이폰 아래 여백에 대화 글이 비치지 않게 */
+.ai-sheet.min .ai-scroll,.ai-sheet.min .ai-compose{visibility:hidden}
 .ai-sheet.min .ai-title{cursor:pointer}
 .ai-sheet.min .ai-sub{color:var(--accent);font-weight:600}
 .ai-grab{position:absolute;top:5px;left:50%;transform:translateX(-50%);width:36px;height:4px;border-radius:2px;background:var(--line)}
