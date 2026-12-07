@@ -217,10 +217,16 @@ export default function ExhibitionMap({
   const [genres, setGenres] = useState<Set<Genre>>(new Set());
   const [freeOnly, setFreeOnly] = useState(false);
   const [futureOnly, setFutureOnly] = useState(false);
-  const [showSpaces, setShowSpaces] = useState(true);
+  const [showSpaces, setShowSpaces] = useState(false);
   // '예술의 미래'만 볼 때는 독립공간 마름모도 감춘다
   const shownSpaces = useMemo(() => (showSpaces && !futureOnly ? spaces : []), [showSpaces, futureOnly, spaces]);
   // 켜면 전국의 해당 전시만 보이게 반경도 풀고, 끄면 모두 다시 보인다
+  // 독립공간 마름모는 평소엔 감추고, 버튼을 켤 때만 보여 준다 (전시인 노란 별과 헷갈리지 않게)
+  const spacesOn = showSpaces && !futureOnly;
+  const toggleSpaces = () => {
+    if (!spacesOn) setFutureOnly(false);
+    setShowSpaces(!spacesOn);
+  };
   const toggleFuture = () => {
     if (!futureOnly) setRadius(null);
     setFutureOnly(!futureOnly);
@@ -646,7 +652,7 @@ export default function ExhibitionMap({
               <span className="sep" />
               <span className="chips-label">주변</span>
               {spaces.length > 0 && (
-                <button className="chip space-chip" aria-pressed={showSpaces} onClick={() => setShowSpaces((v) => !v)}>
+                <button className="chip space-chip" aria-pressed={spacesOn} onClick={toggleSpaces}>
                   독립공간
                 </button>
               )}
@@ -663,20 +669,9 @@ export default function ExhibitionMap({
             <span className="mk-star" aria-hidden="true" />
             미래가 기대되는 작은 전시들
           </button>
-          {/* 보라색 마름모가 무엇인지 알려 준다. 누르면 마름모를 감추거나 다시 보인다 */}
-          {KAKAO_KEY && region === "kr" && spaces.length > 0 && (
-            <button
-              type="button"
-              className="future-legend space-legend"
-              aria-pressed={showSpaces && !futureOnly}
-              title="작가나 작은 단체가 운영하는 전시 공간이에요. 누르면 감추거나 다시 보여요"
-              onClick={() => {
-                if (futureOnly) {
-                  setFutureOnly(false);
-                  setShowSpaces(true);
-                } else setShowSpaces((v) => !v);
-              }}
-            >
+          {/* 마름모를 켰을 때만: 무엇인지 알려 주고, 누르면 다시 감춘다 */}
+          {KAKAO_KEY && region === "kr" && spacesOn && (
+            <button type="button" className="future-legend space-legend" onClick={toggleSpaces} title="작가나 작은 단체가 운영하는 전시 공간이에요. 누르면 감춰요">
               <span className="space-mark" aria-hidden="true" />
               독립 전시공간
             </button>

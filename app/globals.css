@@ -493,8 +493,6 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .legal-links a,.rv-terms a{color:var(--muted)}
 .rv-terms{margin:0;font-size:12px;color:var(--muted);line-height:1.5}
 
-/* 독립 전시공간(보라 마름모) 안내. 감췄을 때는 흐리게 */
-.future-legend.space-legend[aria-pressed]{border-color:var(--line);font-weight:400;gap:8px;padding-left:12px}
-.future-legend.space-legend[aria-pressed="false"]{color:var(--muted)}
-.future-legend.space-legend[aria-pressed="false"] .space-mark{opacity:.3}
+/* 독립 전시공간(보라 마름모) 안내 */
+.space-legend{gap:8px;padding-left:12px}
 .space-legend .space-mark{flex:none;width:11px;height:11px}
