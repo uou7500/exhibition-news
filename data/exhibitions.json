@@ -120,23 +120,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-410650",
-    "title": "[청주 갤러리 원] A관 B관 청주공예협회 회원전",
-    "venue": "CGV청주(서문) 갤러리원 1층",
-    "city": "청주",
-    "lat": 36.63508289706297,
-    "lon": 127.4869596346555,
-    "genre": "공예",
-    "startDate": "2026-12-03",
-    "endDate": "2026-12-08",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/08dacb9e8cdd44528738fd47013fae21.png",
-    "url": "https://www.instagram.com/cheongju_gallery_one/",
-    "address": "충청북도 청주시 상당구 상당로81번길 63 CGV청주(서문)",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-410637",
     "title": "호랑소",
     "venue": "복합문화예술공간MERGE",
@@ -151,6 +134,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/7fad3c4ca2db44a29b7bce427be3ecb7.jpg",
     "url": "https://blog.naver.com/openartsmerge/224491436192",
     "address": "부산광역시 금정구 부산대학로50번길 49 1층",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-410650",
+    "title": "[청주 갤러리 원] A관 B관 청주공예협회 회원전",
+    "venue": "CGV청주(서문) 갤러리원 1층",
+    "city": "청주",
+    "lat": 36.63508289706297,
+    "lon": 127.4869596346555,
+    "genre": "공예",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-08",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/08dacb9e8cdd44528738fd47013fae21.png",
+    "url": "https://www.instagram.com/cheongju_gallery_one/",
+    "address": "충청북도 청주시 상당구 상당로81번길 63 CGV청주(서문)",
     "source": "culture.go.kr"
   },
   {
@@ -1438,6 +1438,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/6fcc396c221a4a9e80fb4597f073064e.jpg",
     "url": "https://www.galleryjone.com/",
     "address": "서울특별시 종로구 팔판길 13 GALLERY J.ONE(seoul)",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-412445",
+    "title": "《Time Difference》 이성희 개인전",
+    "venue": "1019 갤러리앤라운지",
+    "city": "인천",
+    "lat": 37.4009479998168,
+    "lon": 126.63861656794,
+    "genre": "기타",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-22",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/e49b3059d6c44b8ba3215728bb6696f8.png",
+    "url": "https://1019art.com/invite/time-difference",
+    "address": "인천광역시 연수구 아트센터대로 107 301동 122호",
     "source": "culture.go.kr"
   },
   {
