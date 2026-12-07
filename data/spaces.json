@@ -876,5 +876,91 @@
     "area": "새싹로",
     "url": "https://www.busan.com/view/busan/view.php?code=2026102119174767033",
     "note": "부산진구 새싹로 대양빌딩 지하 1층의 복합예술공간"
+  },
+  {
+    "id": "futura-seoul",
+    "name": "푸투라 서울 (FUTURA SEOUL)",
+    "search": "푸투라서울 북촌로",
+    "area": "북촌로",
+    "url": "https://www.futuraseoul.org/",
+    "instagram": "https://www.instagram.com/futuraseoul/",
+    "note": "북촌 가회동(북촌로 61)에 문을 연 350평 규모의 전시 공간, '시' 연작 전시"
+  },
+  {
+    "id": "night-shift-seoul",
+    "name": "나이트 쉬프트 (Night Shift)",
+    "search": "나이트쉬프트 창경궁로 58-2",
+    "area": "창경궁로",
+    "url": "https://www.artbava.com/exhibits/draft-05-%ED%83%9C%ED%98%84%EC%98%81-panoramique",
+    "instagram": "https://www.instagram.com/nightshift.seoul/",
+    "note": "세운상가 근처 2층의 작은 전시공간, 평일 밤 10시까지 여는 'Draft' 개인전 시리즈"
+  },
+  {
+    "id": "pocket-tales",
+    "name": "포켓테일즈 (Pocket Tales)",
+    "search": "포켓테일즈 대림상가",
+    "area": "을지로",
+    "url": "https://www.artbava.com/exhibits/%EC%9D%B4%EC%B1%84%EB%A6%BC-%EA%B0%9C%EC%9D%B8%EC%A0%84-the-backstage",
+    "instagram": "https://www.instagram.com/pokettales/",
+    "note": "을지로 대림상가 9층의 작은 전시공간, 젊은 작가 개인전"
+  },
+  {
+    "id": "jeonsigonggan-nakwon-busan",
+    "name": "전시공간 낙원",
+    "search": "전시공간 낙원 보수동",
+    "area": "책방골목길",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "note": "부산 보수동 책방골목 지하 1층의 작은 전시공간"
+  },
+  {
+    "id": "space167-busan",
+    "name": "스페이스167 (Space167)",
+    "search": "스페이스167 광안동",
+    "area": "광안로22번길",
+    "lat": 35.1538,
+    "lon": 129.1143,
+    "url": "https://artnet.kr/p/group-exhibitions/1435",
+    "instagram": "https://www.instagram.com/space167_official/",
+    "note": "부산 광안리 근처 2층의 작은 전시공간, 젊은 작가 2인전·기획전"
+  },
+  {
+    "id": "bongwontang-jinju",
+    "name": "봉원탕",
+    "search": "봉원탕 상봉동",
+    "area": "상봉동",
+    "lat": 35.1985,
+    "lon": 128.088,
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "note": "진주 원도심의 문 닫은 옛 공중목욕탕을 2026년부터 지역 청년 작가들이 전시공간으로 쓰는 곳"
+  },
+  {
+    "id": "tteul-openstudio-jeju",
+    "name": "창작오픈스튜디오 뜰",
+    "search": "창작오픈스튜디오 뜰 제주",
+    "area": "관덕로6길",
+    "lat": 33.5125,
+    "lon": 126.5225,
+    "url": "https://www.newsnjeju.com/news/articleView.html?idxno=306218",
+    "note": "제주 원도심(관덕정 근처) 건물 2층의 작업실 겸 전시공간, 청년 작가 초대전"
+  },
+  {
+    "id": "yesulgonggan-ia-jeju",
+    "name": "예술공간 이아 (Art Space IAA)",
+    "search": "예술공간 이아 제주",
+    "area": "중앙로14길",
+    "lat": 33.5127,
+    "lon": 126.5262,
+    "url": "https://www.newsnjeju.com/news/articleView.html?idxno=305001",
+    "note": "제주 원도심의 예술공간, 대학 졸업전시 등 전시가 열림"
+  },
+  {
+    "id": "chungjang22",
+    "name": "충장22 (Chungjang22)",
+    "search": "충장22",
+    "area": "충장로22번길",
+    "lat": 35.1516,
+    "lon": 126.9108,
+    "url": "https://www.ddnnews.kr/news/articleView.html?idxno=25446",
+    "note": "광주 충장로의 문화예술복합공간. 국내외 작가 레지던시와 갤러리를 운영"
   }
 ]

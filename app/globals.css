@@ -482,3 +482,19 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .mk-note{position:absolute;left:calc(50% + 12px);top:1px;width:31px;height:27px;box-sizing:border-box;padding:0 0 1px 5px;display:flex;align-items:center;justify-content:center;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 34 30%22%3E%3Ccircle cx=%2219%22 cy=%2214.5%22 r=%2213%22 fill=%22%23ffffff%22/%3E%3Cpath d=%22M8.5 17 C7.5 19.5 5 21.5 2 22.5 C6 23.5 9.5 22.5 12 20.5 Z%22 fill=%22%23ffffff%22/%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(0 1.5px 2.5px rgba(0,0,0,.28));color:#1d2430;font-size:12px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums;pointer-events:none}
 .mk.dim .mk-note,.kmap.routing .mk.k:not(.on-route) .mk-note{display:none}
 .mk-note.long{font-size:10px;letter-spacing:-.02em}
+
+/* ---------- 개인정보처리방침·이용약관 ---------- */
+.legal{height:100dvh;overflow-y:auto;background:var(--panel);font-size:15px;line-height:1.75}
+.legal article{max-width:640px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top,0px)) max(20px, env(safe-area-inset-right,0px)) calc(48px + env(safe-area-inset-bottom,0px)) max(20px, env(safe-area-inset-left,0px))}
+.legal h1{font-family:var(--f-display);font-size:28px;margin:18px 0 8px}
+.legal h2{font-size:17px;margin:30px 0 6px}
+.legal p,.legal ul{margin:6px 0}
+.legal ul{padding-left:20px}
+.legal li+li{margin-top:5px}
+.legal a{color:var(--accent)}
+.legal .btn{width:100%;margin-top:6px}
+.legal-confirm{background:var(--soft);border-radius:12px;padding:12px}
+.legal-date{color:var(--muted);font-size:13px}
+.legal-links{display:flex;justify-content:center;gap:16px;padding:8px 0 10px;font-size:12px}
+.legal-links a,.rv-terms a{color:var(--muted)}
+.rv-terms{margin:0;font-size:12px;color:var(--muted);line-height:1.5}

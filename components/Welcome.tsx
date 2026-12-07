@@ -3,6 +3,7 @@
 // 앱을 켰을 때 처음 보이는 화면: 오늘 열리는 전시 수, 대중을 위한·예술의 미래 탭, 시작 버튼.
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import LegalLinks from "./LegalLinks";
 import InstallApp from "./InstallApp";
 import type { Exhibition } from "@/lib/types";
 import { topPopular, type PopularityData } from "@/lib/picks";
@@ -258,6 +259,7 @@ export default function Welcome({
               ))}
             </ol>
           )}
+          <LegalLinks />
         </section>
 
         <footer ref={footRef} className="w-actions">
