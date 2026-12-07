@@ -8,6 +8,7 @@
  * - 이미 홈 화면 앱으로 열었으면 아무것도 보이지 않는다
  */
 import { useEffect, useState } from "react";
+import { isStoreApp } from "@/lib/reminders";
 
 type InstallPromptEvent = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> };
 
@@ -21,11 +22,6 @@ function isStandalone(): boolean {
 function isIOS(): boolean {
   const ua = navigator.userAgent;
   return /iPhone|iPad|iPod/.test(ua) || (/Mac/.test(ua) && navigator.maxTouchPoints > 1);
-}
-
-/** 앱스토어에서 받은 앱 안에서 열렸는지 (Capacitor) */
-function isStoreApp(): boolean {
-  return !!(window as Window & { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor?.isNativePlatform?.();
 }
 
 export default function InstallApp() {
