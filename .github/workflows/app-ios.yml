@@ -1,0 +1,63 @@
+name: 아이폰 앱 시험
+
+# 앱 껍데기(Capacitor)가 만들어지고, 가상 아이폰에서 지도까지 뜨는지 본다. 서명·업로드는 하지 않는다.
+on:
+  pull_request:
+    paths: ["ios/**", "capacitor.config.json", ".github/workflows/app-ios.yml"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  simulator:
+    strategy:
+      fail-fast: false
+      matrix:
+        # bundled: 화면 파일을 앱 안에 담음 / live: 앱이 공개 사이트를 엶
+        mode: [bundled, live]
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: npm run build
+      - name: 시험용 설정
+        env:
+          MODE: ${{ matrix.mode }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            // 시작 화면을 건너뛰어 지도를 바로 보이게 (시험 빌드에만)
+            const f = "out/index.html";
+            fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("<head>", "<head><script>try{sessionStorage.setItem(\"welcome-dismissed\",\"1\")}catch(e){}</script>"));
+            if (process.env.MODE === "live") {
+              const c = JSON.parse(fs.readFileSync("capacitor.config.json", "utf8"));
+              c.server = { ...c.server, url: "https://uou7500.github.io/exhibition-news/" };
+              fs.writeFileSync("capacitor.config.json", JSON.stringify(c));
+            }'
+          npx cap sync ios
+      - name: 앱 만들기
+        run: |
+          xcodebuild -version
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO -quiet build
+      - name: 가상 아이폰에서 열기
+        run: |
+          ID=$(xcrun simctl list devices available -j | node -e 'const d=JSON.parse(require("fs").readFileSync(0)).devices;const a=Object.entries(d).filter(([k])=>k.includes("iOS")).flatMap(([,v])=>v).filter(x=>/^iPhone/.test(x.name));console.log(a[a.length-1].udid)')
+          xcrun simctl bootstatus "$ID" -b
+          xcrun simctl install "$ID" build/Build/Products/Debug-iphonesimulator/App.app
+          xcrun simctl launch "$ID" com.andepandang.app
+          sleep 60
+          mkdir shots
+          xcrun simctl io "$ID" screenshot "shots/${{ matrix.mode }}.png"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shot-${{ matrix.mode }}
+          path: shots

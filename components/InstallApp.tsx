@@ -23,6 +23,11 @@ function isIOS(): boolean {
   return /iPhone|iPad|iPod/.test(ua) || (/Mac/.test(ua) && navigator.maxTouchPoints > 1);
 }
 
+/** 앱스토어에서 받은 앱 안에서 열렸는지 (Capacitor) */
+function isStoreApp(): boolean {
+  return !!(window as Window & { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor?.isNativePlatform?.();
+}
+
 export default function InstallApp() {
   const [prompt, setPrompt] = useState<InstallPromptEvent | null>(null);
   const [ios, setIos] = useState(false);
@@ -30,6 +35,7 @@ export default function InstallApp() {
   const [guide, setGuide] = useState(false);
 
   useEffect(() => {
+    if (isStoreApp()) return;
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.register(`${BASE}/sw.js`, { scope: `${BASE}/` }).catch(() => {});
     }

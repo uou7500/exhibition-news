@@ -13,3 +13,6 @@ export const SUPABASE_ANON_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || "s
 export const OPERATOR_NAME = "앙데팡당";
 export const PRIVACY_OFFICER = "김동헌";
 export const CONTACT_EMAIL = "andepandang.app@gmail.com";
+
+// 공개 사이트 주소 (앱스토어 앱 안에서 새 창으로 여는 안내 페이지에 쓴다)
+export const SITE_URL = "https://uou7500.github.io/exhibition-news";
