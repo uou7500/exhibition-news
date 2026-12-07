@@ -8,6 +8,7 @@
  * - 이미 홈 화면 앱으로 열었으면 아무것도 보이지 않는다
  */
 import { useEffect, useState } from "react";
+import { isStoreApp } from "@/lib/reminders";
 
 type InstallPromptEvent = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> };
 
@@ -30,6 +31,7 @@ export default function InstallApp() {
   const [guide, setGuide] = useState(false);
 
   useEffect(() => {
+    if (isStoreApp()) return;
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.register(`${BASE}/sw.js`, { scope: `${BASE}/` }).catch(() => {});
     }

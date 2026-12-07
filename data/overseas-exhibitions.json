@@ -2539,6 +2539,128 @@
     "source": "manual"
   },
   {
+    "id": "us-tacita-dean-film-2026",
+    "title": "Tacita Dean: FILM",
+    "venue": "Marciano Art Foundation",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0622,
+    "lon": -118.3235,
+    "genre": "미디어",
+    "startDate": "2026-09-18",
+    "endDate": "2027-02-27",
+    "price": 0,
+    "description": "타시타 딘이 테이트 모던의 의뢰로 만든 11분짜리 무성 35mm 필름 설치 작품 《FILM》을 미국에서 처음 선보입니다. 디지털 보정 없이 카메라 안에서 만든 이미지가 거대한 필름 띠처럼 펼쳐지고, 로비에는 2026년 콜라주 48점도 걸립니다. 무료이지만 시간대 예약이 필요합니다.",
+    "thumbnail": "https://marcianoartfoundation.org/wp-content/uploads/2026/06/Dean_Banner_Image_02-400x225.jpg",
+    "url": "https://marcianoartfoundation.org/exhibition/tacita-dean-film/",
+    "address": "4357 Wilshire Blvd, Los Angeles, CA 90010",
+    "source": "manual"
+  },
+  {
+    "id": "us-julia-hung-wen-2026",
+    "title": "Julia Hung: 雯 Wen",
+    "venue": "re.riddle (Minnesota Street Project)",
+    "city": "샌프란시스코",
+    "country": "US",
+    "lat": 37.7544,
+    "lon": -122.3894,
+    "genre": "조각·설치",
+    "startDate": "2026-11-07",
+    "endDate": "2026-12-31",
+    "price": null,
+    "description": "줄리아 헝의 첫 개인전입니다. 에나멜을 입힌 가는 구리선으로 구름과 물결, 바다 생물을 떠올리게 하는 섬세한 조각을 만들었습니다.",
+    "thumbnail": "https://minnesotastreetproject.com/sites/default/files/screenshot_2026-11-03_at_4.16.01_pm.png",
+    "url": "https://minnesotastreetproject.com/exhibitions/1275-minnesota-st/julia-hung-%E9%9B%AF-wen",
+    "address": "1275 Minnesota St, San Francisco, CA 94107",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-zedekiah-gonsalves-schild-2026",
+    "title": "Zedekiah Gonsalves Schild: A Verb Meaning to Wash One's Wounds in an Ocean",
+    "venue": "Slash (Minnesota Street Project)",
+    "city": "샌프란시스코",
+    "country": "US",
+    "lat": 37.7518,
+    "lon": -122.3896,
+    "genre": "미디어",
+    "startDate": "2026-10-03",
+    "endDate": "2026-12-19",
+    "price": null,
+    "description": "다친 팔을 바닷물에 담그려 달려가는 사람의 이미지에서 출발한 설치전입니다. 홍수 장면과 퍼포먼스를 담은 영상 조각으로 생태 위기와 몸의 연약함, 치유와 노동, 수감의 문제를 엮습니다.",
+    "thumbnail": "https://minnesotastreetproject.com/sites/default/files/screenshot_2026-09-29_at_2.23.27_pm.png",
+    "url": "https://minnesotastreetproject.com/exhibitions/1150-25th-st/zedekiah-gonsalves-schild-verb-meaning-wash-ones-wounds-ocean",
+    "address": "1150 25th St, San Francisco, CA 94107",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-iscp-skin-of-the-earth-2026",
+    "title": "The Skin of the Earth Is Seamless",
+    "venue": "International Studio & Curatorial Program (ISCP)",
+    "city": "브루클린",
+    "country": "US",
+    "lat": 40.7142,
+    "lon": -73.9347,
+    "genre": "기타",
+    "startDate": "2026-10-27",
+    "endDate": "2027-02-12",
+    "price": 0,
+    "description": "국경을 정치적인 선이 아니라 그 위를 넘나들고 남고 다시 만들어지는 것들로 바라보는 8인 그룹전입니다. 조각, 사진, 판화, 영상으로 이주와 수탈, 식민 폭력의 흔적을 다룹니다. 평일(월~금)에만 문을 엽니다.",
+    "url": "https://iscp-nyc.org/event/the-skin-of-the-earth-is-seamless",
+    "address": "1040 Metropolitan Ave, Brooklyn, NY 11211",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-urbanglass-emergence-2026",
+    "title": "Emergence",
+    "venue": "UrbanGlass, Robert Lehman Gallery",
+    "city": "브루클린",
+    "country": "US",
+    "lat": 40.6888,
+    "lon": -73.9793,
+    "genre": "공예",
+    "startDate": "2026-11-17",
+    "endDate": "2027-01-10",
+    "price": null,
+    "description": "유리 공예 공간 어반글라스에서 열리는 6인 그룹전입니다. 개인의 이야기에서 출발한 공예 작업으로 정체성, 생태, 기억, 노동을 이야기합니다.",
+    "thumbnail": "https://s3.amazonaws.com/urbanglass-site/events/chevali7detail.jpg",
+    "url": "https://urbanglass.org/events/detail/emergence",
+    "address": "647 Fulton St, Brooklyn, NY 11217",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-carl-hazlewood-welancora-2026",
+    "title": "Carl E. Hazlewood",
+    "venue": "Welancora Gallery",
+    "city": "브루클린",
+    "country": "US",
+    "lat": 40.68,
+    "lon": -73.952,
+    "genre": "기타",
+    "startDate": "2026-10-10",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "추상 작업을 이어 온 칼 E. 헤이즐우드의 신작과 근작을 모은 개인전입니다. 뉴욕에서 처음 공개하는 대형 작품 두 점과 새 종이 소품, 2022년 작업을 함께 선보입니다.",
+    "thumbnail": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0482/usr/images/exhibitions/main_image_override/44/ch099-image.jpg",
+    "url": "https://www.welancoragallery.com/exhibitions/44-carl-e.-hazlewood/overview/",
+    "address": "33 Herkimer St, Brooklyn, NY 11216",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
     "id": "jp-mariko-mori-2026",
     "title": "Mariko Mori: All That Shines",
     "venue": "Mori Art Museum",

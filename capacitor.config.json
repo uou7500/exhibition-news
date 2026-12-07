@@ -1,0 +1,6 @@
+{
+  "appId": "com.andepandang.app",
+  "appName": "앙데팡당",
+  "webDir": "out",
+  "ios": { "contentInset": "never" }
+}

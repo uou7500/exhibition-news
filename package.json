@@ -10,11 +10,15 @@
     "fetch:exhibitions": "node scripts/fetch-exhibitions.mjs"
   },
   "dependencies": {
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/local-notifications": "^8.3.1",
     "next": "^15.5.9",
     "react": "^19.1.2",
     "react-dom": "^19.1.2"
   },
   "devDependencies": {
+    "@capacitor/cli": "^8.6.3",
+    "@capacitor/ios": "^8.6.3",
     "@types/node": "22.10.7",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",

@@ -20,6 +20,7 @@ const KOREA_CENTER = { lat: 36.35, lon: 127.85 };
 const KOREA_LEVEL = 13;
 const DETAIL_LEVEL = 4; // 이 정도로 확대하면 골목 도로와 상점 이름이 보인다
 const POI_MAX_LEVEL = 4; // 주변 장소는 이 레벨 이하(더 확대)에서만 찾는다
+const WIDE_LEVEL = 8; // 이보다 넓으면 지도 가운데를 확대해도 엉뚱한 곳이라 내 위치를 쓴다
 
 let sdkPromise: Promise<any> | null = null;
 function loadKakao(appKey: string): Promise<any> {
@@ -253,6 +254,43 @@ export default function KakaoMapView({ appKey, items, selectedId, onSelect, onVi
     }
   }, [ready, focus?.seq]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  // 주변 장소를 켰는데 지도가 너무 넓으면 보이는 만큼 확대해 준다.
+  // 전국처럼 아주 넓을 때는 내 위치로, 내 위치를 모르면 안내만 띄운다
+  const poiCount = useRef(0);
+  useEffect(() => {
+    const grew = poi.size > poiCount.current;
+    poiCount.current = poi.size;
+    const map = mapRef.current;
+    if (!ready || !grew || map.getLevel() <= POI_MAX_LEVEL) return;
+    if (map.getLevel() > WIDE_LEVEL) {
+      if (!myLoc) return;
+      map.setCenter(new window.kakao.maps.LatLng(myLoc.lat, myLoc.lon));
+    }
+    map.setLevel(POI_MAX_LEVEL);
+  }, [ready, poi]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // 독립공간을 켰는데 지금 화면에 하나도 없으면 가까운 세 곳이 보이게 지도를 넓힌다
+  const spacesWereOn = useRef(false);
+  useEffect(() => {
+    if (!ready) return;
+    const on = spaces.length > 0;
+    const turnedOn = on && !spacesWereOn.current;
+    spacesWereOn.current = on;
+    if (!turnedOn) return;
+    const kakao = window.kakao;
+    const map = mapRef.current;
+    const at = spaces.filter((p) => p.lat && p.lon).map((p) => new kakao.maps.LatLng(p.lat, p.lon));
+    const view = map.getBounds();
+    if (!at.length || at.some((p: any) => view.contain(p))) return;
+    const c = map.getCenter();
+    const far = (p: any) => Math.hypot(p.getLat() - c.getLat(), (p.getLng() - c.getLng()) * 0.8);
+    const b = new kakao.maps.LatLngBounds();
+    b.extend(c);
+    at.sort((p: any, q: any) => far(p) - far(q)).slice(0, 3).forEach((p: any) => b.extend(p));
+    const isDesk = latest.current.desktop;
+    map.setBounds(b, isDesk ? 80 : 230, isDesk ? 80 : 60, isDesk ? 60 : 230, isDesk ? 420 : 40);
+  }, [ready, spaces]);
+
   // ----- 주변 장소 (편의점·카페·지하철역) -----
   useEffect(() => {
     if (!ready) return;
@@ -368,7 +406,7 @@ export default function KakaoMapView({ appKey, items, selectedId, onSelect, onVi
     const bounds = new kakao.maps.LatLngBounds();
     xs.forEach((x) => bounds.extend(new kakao.maps.LatLng(x.lat, x.lon)));
     // 위: 검색·필터, 아래: 목록 시트 + 대화창 띠(모바일), 왼쪽: 목록 패널, 오른쪽: 대화창(데스크톱)
-    map.setBounds(bounds, isDesk ? 80 : 190, isDesk ? 440 : 50, isDesk ? 60 : 290, isDesk ? 420 : 50);
+    map.setBounds(bounds, isDesk ? 80 : 270, isDesk ? 440 : 50, isDesk ? 60 : 290, isDesk ? 420 : 50);
   }, [ready, fitSeq]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // 내 위치 버튼이나 반경을 바꾸면 지도를 그 범위에 맞춘다
@@ -499,7 +537,7 @@ export default function KakaoMapView({ appKey, items, selectedId, onSelect, onVi
     pos.forEach((p: any) => bounds.extend(p));
     const isDesk = latest.current.desktop;
     // 위: 검색·필터, 아래: 목록 시트 + 대화창 띠(모바일), 왼쪽: 목록 패널, 오른쪽: 대화창(데스크톱)
-    map.setBounds(bounds, isDesk ? 80 : 190, isDesk ? 440 : 50, isDesk ? 60 : 290, isDesk ? 420 : 50);
+    map.setBounds(bounds, isDesk ? 80 : 270, isDesk ? 440 : 50, isDesk ? 60 : 290, isDesk ? 420 : 50);
     return () => {
       line.setMap(null);
       nums.forEach((o) => o.setMap(null));

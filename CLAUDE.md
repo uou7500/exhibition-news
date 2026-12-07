@@ -23,7 +23,7 @@
 - 시작 화면 그림 띠(`PatternBand`, `public/pattern/01~11.jpg`): 사용자(앱 만든 사람) 본인 그림의 한 부분을 같은 크기 동그라미로 엇갈려 배치, 날마다 순서가 돌아감. 첫 화면 아래 버튼 위로 '대중을 위한·예술의 미래' 탭 줄이 살짝 보이도록 화면 높이에 맞춰 띠를 3줄→2줄→1줄로 줄이고 동그라미 크기를 맞춘다(`fitBand`, `PICKS_PEEK`). 사람 얼굴·몸이 크게 나온 그림, 글자·상표가 든 그림은 넣지 않는다.
 - `lib/picks.ts` — `data/popularity.json`(대중픽) 읽기.
 - `lib/future.ts` — '예술의 미래' 분류(졸업전시·실험전시·작가전): `tags`가 있으면 우선, 없으면 제목·장소·소개글 키워드로 추정. 큰 기관(미술관·문화재단 등) 개인전은 작가전에서 뺀다.
-- `lib/spaces.ts` + `data/spaces.json` — 독립공간 목록. 지도에 보라색 마름모 핀. 좌표가 없으면 브라우저에서 카카오 장소 검색(`search`)으로 찾되 주소에 `area` 글자가 있을 때만 쓴다.
+- `lib/spaces.ts` + `data/spaces.json` — 독립공간 목록. 지도에 보라색 마름모 핀(장소라서 전시가 없어도 표시). 전시에 붙는 노란 별과 헷갈리지 않게 평소엔 감추고 별 범례 옆 '독립 전시공간' 버튼(`.space-legend`)을 켤 때만 보인다. 좌표가 없으면 브라우저에서 카카오 장소 검색(`search`)으로 찾되 주소에 `area` 글자가 있을 때만 쓴다.
 - `data/manual-exhibitions.json` — 공공데이터에 없는 전시를 직접 넣는 곳(졸업전시, 독립공간 전시). `Exhibition` 형태, `source: "manual"`, `tags`로 분류 지정. 흔히 다르게 부르는 이름은 `keywords`(예: 갤러리현대 → "현대갤러리", "현대화랑")에 넣는다. `lib/data.ts`가 합친다.
 - `components/Poster.tsx` — 썸네일이 없을 때 장르별 생성 포스터.
 - `lib/types.ts` — `Exhibition` 타입. 모든 데이터는 이 형태를 따른다.
@@ -64,6 +64,7 @@
 - 수동 데이터(manual-exhibitions, spaces)는 확인된 실제 정보만 넣는다. 주소·날짜를 추측해 넣지 않는다.
 
 - 웹앱(PWA) 먼저, 앱스토어 앱은 나중 (같은 코드 재활용).
+- 아이폰 앱: Capacitor(`capacitor.config.json`, `ios/`, 앱 id `com.andepandang.app` — 스토어에 올린 뒤엔 못 바꿈). 웹 화면(`out/`)을 앱 안에 담고(basePath 없음) 카카오 지도도 그대로 뜬다(2026-12-07 시뮬레이터로 확인). 빌드는 GitHub Actions macOS에서.
 - 처음엔 DB 없이 저장소 안 JSON 파일로 운영. 사용자 기능(즐겨찾기, 로그인)이 생기면 Supabase 도입.
 - 앱 내 결제는 사업자등록·PG 계약 이후. 그 전까지 예매는 외부 링크.
 - 내 위치는 브라우저 안에서만 쓰고(거리 계산·지도 표시) 서버로 보내거나 저장하지 않는다. 반경 단계는 `lib/geo.ts`의 `RADIUS_STEPS`.
