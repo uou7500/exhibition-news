@@ -4830,5 +4830,256 @@
       "작가전"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-hong-suhyun-777-2026",
+    "title": "홍수현 개인전 《프레임: 안과 밖의 가장자리에서》",
+    "venue": "양주시립미술창작스튜디오 3층 777갤러리",
+    "city": "양주",
+    "lat": 37.729,
+    "lon": 126.954,
+    "genre": "조각·설치",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-22",
+    "price": 0,
+    "description": "옛 모텔을 고친 777갤러리의 작은 방 일곱 개를 전시장으로 삼아, 창문이 사라진 공간에서 '틀'이 우리의 시선을 어떻게 정하는지 살핍니다. 빛과 건축 구조를 통해 안과 밖의 경계를 몸으로 느끼게 합니다.",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3771123",
+    "address": "경기 양주시 장흥면 권율로 103-1",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-sung-sangeun-seetangraum-2026",
+    "title": "성상은 개인전 《피어난 기억 Memories in Bloom》",
+    "venue": "새탕라움 2층",
+    "city": "제주",
+    "lat": 33.514,
+    "lon": 126.529,
+    "genre": "조각·설치",
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-11",
+    "price": 0,
+    "description": "레진·아크릴·종이로 만든 꽃잎 같은 작은 형상들이 벽을 타고 피어나 바닥으로 흘러내립니다. 빛과 그림자가 겹치며 보는 자리마다 다른 장면을 만듭니다.",
+    "url": "https://www.mediajeju.com/news/articleView.html?idxno=367720",
+    "address": "제주 제주시 동문로14길 42",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kim-kyungsun-gamseong-2026",
+    "title": "김경선 개인전 《결을 잇는 시간》",
+    "venue": "북구예술창작소 감성갱도2020 A동 2층 갤러리",
+    "city": "울산",
+    "lat": 35.61,
+    "lon": 129.36,
+    "genre": "공예",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-24",
+    "price": null,
+    "description": "해체한 청바지와 천, 실을 이어 과거와 현재의 관계를 풀어낸 섬유조형 작품 약 25점을 선보입니다. 반복되는 바느질과 천 뒷면에 스며든 색, 둥글게 오려낸 구멍이 화면을 넓혀 갑니다.",
+    "thumbnail": "https://artgram.kr/storage/2026/12/1209_김경선-개인전_포스터.jpg",
+    "url": "https://artgram.kr/art-event/kimsunnie67_20261209/",
+    "address": "울산 북구 제내3길 6-9",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-survivors-room-2026",
+    "title": "《생존자의 방 survivors' room》",
+    "venue": "이한열기념관 3층 기획전시실",
+    "city": "서울",
+    "lat": 37.554,
+    "lon": 126.935,
+    "genre": "기타",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-19",
+    "price": 0,
+    "description": "성폭력을 고발한 뒤 생존자가 살아낸 시간에 함께하고자 기획된 16인의 전시입니다. 생존자의 물건과 이야기로 방을 채우고 서로를 지지하며 기록합니다. 승강기가 없어 계단으로만 갈 수 있습니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-36527ce192bef9bd159e503d38cea851_3RnP92F5_12c7ca338a77a1644d31de2a73c6ac60cb2330bd_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1429",
+    "address": "서울 마포구 신촌로12나길 26",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-anseong-young-artists-2026",
+    "title": "안성 청년 예술가 작품 전시 《내일을 여는 눈》",
+    "venue": "안성맞춤아트홀 전시실",
+    "city": "안성",
+    "lat": 36.999,
+    "lon": 127.264,
+    "genre": "기타",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-19",
+    "price": 0,
+    "description": "한경국립대·동아방송예술대·중앙대·한국폴리텍대 예술 전공 학생들의 작품 70여 점을 모은 전시입니다. 회화, 조소, 패션, 영상, 설치, 디지털 그래픽을 함께 볼 수 있습니다. 화~토요일에 엽니다.",
+    "thumbnail": "https://www.citizenadmnews.co.kr/data/photos/portnews/202612/20261207115958-63711.jpg",
+    "url": "https://www.citizenadmnews.co.kr/news/article.html?no=1514881",
+    "address": "경기 안성시 발화대길 21",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-wonju-namsangol-2026",
+    "title": "원주 남산골문화센터 입주작가 결과보고전 《꿈±공항±겹±벅수》 강진아 · 서지희 · 엄영달 · 임진세",
+    "venue": "남산골문화센터 미담전시실",
+    "city": "원주",
+    "lat": 37.346,
+    "lon": 127.946,
+    "genre": "기타",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "남산골문화센터 입주작가 네 명이 한 해 작업을 모아 보여줍니다. 한지와 3D 프린팅, 한국화 설치, 도자 벅수, 공항 벤치의 노인을 그린 유화가 생명과 기억, 공존을 이야기합니다.",
+    "url": "https://www.newstown.co.kr/news/articleView.html?idxno=723745",
+    "address": "강원 원주시 향교길 77",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-andong-nangnang2-2026",
+    "title": "안동 청년 작가 지원전시 《낭랑화랑Ⅱ: 마법 같은 예술가들》 권진우 · 김승환 · 이정은 · 장기용",
+    "venue": "안동문화예술의전당 상설갤러리",
+    "city": "안동",
+    "lat": 36.561,
+    "lon": 128.72,
+    "genre": "기타",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-27",
+    "price": null,
+    "description": "안동의 청년 작가 네 명이 조각과 회화로 사람의 감정과 기억, 상상을 펼칩니다. 같은 기간 5갤러리에서는 중견 작가전 《현:백》도 열립니다.",
+    "url": "https://www.imaeil.com/page/view/2026112509461241270",
+    "address": "경북 안동시 축제장길 66",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-gimhae-welcome-residency9-2026",
+    "title": "2026 웰컴레지던시 9기 입주작가 결과보고전 《잇고 새겨지는 사이》",
+    "venue": "김해문화의전당 윤슬미술관 1관",
+    "city": "김해",
+    "lat": 35.2437,
+    "lon": 128.8694,
+    "genre": "기타",
+    "startDate": "2026-11-26",
+    "endDate": "2026-12-10",
+    "price": null,
+    "description": "김해 웰컴레지던시 9기 작가 여섯 명의 결과보고전입니다. 김진휘, 문수민, 사랑해(김민경), 이지연, 전지홍, 한혜림이 참여합니다.",
+    "url": "https://www.newsgn.com/news/articleView.html?idxno=585935",
+    "address": "경남 김해시 김해대로 2060",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-dsac-raon-kim-hyunjin-2026",
+    "title": "DSAC 갤러리 라온 시리즈 김현진 개인전",
+    "venue": "달서아트센터 갤러리 라온",
+    "city": "대구",
+    "lat": 35.841,
+    "lon": 128.533,
+    "genre": "기타",
+    "startDate": "2026-11-10",
+    "endDate": "2026-12-29",
+    "price": null,
+    "description": "달서아트센터 청년작가 지원 프로그램으로 열리는 개인전입니다. 스쳐 간 순간과 감정이 시간에 따라 다른 모습으로 쌓이고 남는 과정을 다룹니다.",
+    "url": "https://www.dsac.or.kr/main/site/ticket/page2_1.do",
+    "address": "대구 달서구 문화회관길 160",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-minju-park-traces-body-2026",
+    "title": "2026 민주화운동 주제 전시 《흔적과 몸》 문지영 · 미소 · 박자현",
+    "venue": "민주공원 잡은펼쳐보임방",
+    "city": "부산",
+    "lat": 35.11,
+    "lon": 129.027,
+    "genre": "기타",
+    "startDate": "2026-11-17",
+    "endDate": "2027-01-31",
+    "price": null,
+    "description": "세 작가가 민주화운동의 역사와 민중미술의 맥락을 살피며 만든 드로잉과 에스키스를 기존 작품과 함께 보여줍니다. 월요일은 쉽니다.",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "address": "부산 중구 민주공원길 19",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kwon-jieun-cheongyu-2026",
+    "title": "권지은 개인전 《몽상(夢想)_오래된 계절》",
+    "venue": "청유갤러리",
+    "city": "제주",
+    "lat": 33.35,
+    "lon": 126.31,
+    "genre": "회화",
+    "startDate": "2026-11-25",
+    "endDate": "2026-12-13",
+    "price": null,
+    "description": "제주의 유채꽃과 갈대, 동백, 바다를 기억과 상상으로 다시 엮은 한국화 개인전입니다. 여러 계절이 한 화면에 겹치고 달 두 개가 뜨는 풍경을 시와 함께 보여줍니다.",
+    "url": "https://www.jejusori.net/news/articleView.html?idxno=508941",
+    "address": "제주 제주시 한림읍 금악목장길 2",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kim-daehwan-pco-2026",
+    "title": "김대환 개인전 《자연스러운 킴》",
+    "venue": "피코 (PCO) 3층",
+    "city": "서울",
+    "lat": 37.5606,
+    "lon": 126.9979,
+    "genre": "기타",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-28",
+    "price": null,
+    "description": "충무로 근처 전시공간 피코에서 열리는 김대환의 개인전입니다. 화~일요일 낮 12시부터 저녁 7시까지 열고 월요일은 쉽니다.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/936271168_17954463525348415_3656476887967575378_n.jpg",
+    "url": "https://www.artbava.com/exhibits/김대환-개인전-자연스러운-킴",
+    "address": "서울 중구 서애로 15-6",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-poetics-of-play-grappe-2026",
+    "title": "《유희의 시학 The Poetics of Play》 다미앙 카반 · 주진스",
+    "venue": "갤러리 그라프 (Gallery Grappe)",
+    "city": "서울",
+    "lat": 37.5225,
+    "lon": 127.053,
+    "genre": "회화",
+    "startDate": "2026-12-04",
+    "endDate": "2027-02-10",
+    "price": 0,
+    "description": "색과 형태를 다양하게 변주하는 다미앙 카반과 물감을 두껍게 쌓아 우연과 물성을 드러내는 주진스의 2인전입니다. 상상과 자유에 관한 베르그송의 생각을 실마리로 삼습니다.",
+    "url": "https://artnet.kr/p/group-exhibitions/1417",
+    "address": "서울 강남구 삼성로149길 10",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
   }
 ]

@@ -962,5 +962,49 @@
     "lon": 126.9108,
     "url": "https://www.ddnnews.kr/news/articleView.html?idxno=25446",
     "note": "광주 충장로의 문화예술복합공간. 국내외 작가 레지던시와 갤러리를 운영"
+  },
+  {
+    "id": "seetangraum",
+    "name": "새탕라움 (Seetangraum)",
+    "search": "새탕라움",
+    "area": "동문로14길",
+    "url": "https://www.mediajeju.com/news/articleView.html?idxno=367720",
+    "instagram": "https://www.instagram.com/seetangraum",
+    "note": "제주 원도심 2층에 있는 작은 전시공간"
+  },
+  {
+    "id": "studio126-jeju",
+    "name": "스튜디오126 (Studio126)",
+    "search": "스튜디오126 제주",
+    "area": "북성로",
+    "url": "https://www.newsnjeju.com/news/articleView.html?idxno=305212",
+    "instagram": "https://www.instagram.com/studio126_jeju",
+    "note": "신진작가 공모 개인전을 여는 제주 대안공간"
+  },
+  {
+    "id": "viaart-jeju",
+    "name": "비아아트 (ViaArt)",
+    "search": "비아아트 제주",
+    "area": "관덕로15길",
+    "url": "https://www.jejusori.net/news/articleView.html?idxno=508762",
+    "note": "제주 원도심에서 건축·미술 전시를 여는 공간"
+  },
+  {
+    "id": "artspace-arum-suwon",
+    "name": "예술공간 아름 (Art Space ARUM)",
+    "search": "예술공간 아름 수원",
+    "area": "정조로",
+    "url": "https://www.kgnews.co.kr/news/article.html?no=921619",
+    "note": "사진갤러리에서 출발한 수원 행궁동 복합예술공간"
+  },
+  {
+    "id": "pco-seoul",
+    "name": "피코 (PCO)",
+    "search": "피코 서애로",
+    "area": "서애로",
+    "lat": 37.5606,
+    "lon": 126.9979,
+    "url": "https://www.artbava.com/exhibits/김대환-개인전-자연스러운-킴",
+    "note": "서울 중구 서애로 건물 3층의 전시공간"
   }
 ]
