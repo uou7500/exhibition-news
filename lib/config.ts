@@ -11,4 +11,5 @@ export const SUPABASE_ANON_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || "s
 
 // 문의처 (개인정보처리방침·이용약관에 그대로 공개된다).
 export const OPERATOR_NAME = "앙데팡당";
+export const PRIVACY_OFFICER = "김동헌";
 export const CONTACT_EMAIL = "andepandang.app@gmail.com";

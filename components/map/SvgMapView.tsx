@@ -187,7 +187,7 @@ export default function SvgMapView({ items, selectedId, onSelect, onVisibleChang
     const ys = pts.map((p) => p[1]);
     const L = desktop ? 420 : 40;
     const R = desktop ? 440 : 40;
-    const T = desktop ? 80 : 190;
+    const T = desktop ? 80 : 270;
     const B = desktop ? 60 : 290;
     const bw = Math.max(0.02, Math.max(...xs) - Math.min(...xs));
     const bh = Math.max(0.02, Math.max(...ys) - Math.min(...ys));
@@ -209,7 +209,7 @@ export default function SvgMapView({ items, selectedId, onSelect, onVisibleChang
     const ys = pts.map((p) => p[1]);
     const L = desktop ? 420 : 40;
     const R = desktop ? 440 : 40;
-    const T = desktop ? 80 : 190;
+    const T = desktop ? 80 : 270;
     const B = desktop ? 60 : 290;
     const bw = Math.max(0.02, Math.max(...xs) - Math.min(...xs));
     const bh = Math.max(0.02, Math.max(...ys) - Math.min(...ys));
