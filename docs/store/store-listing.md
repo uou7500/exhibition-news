@@ -72,5 +72,5 @@
 - [x] 글쓴이 차단: '이 사람 안 보기'
 - [x] 약관 동의 안내
 - [x] 내 정보 지우기 — `docs/supabase-store-ready.sql` 실행 필요
-- [ ] 문의처 공개 — `lib/config.ts`의 `CONTACT_EMAIL` 채우기
+- [x] 문의처 공개 (`lib/config.ts`)
 - [ ] 신고가 들어오면 24시간 안에 확인 (운영자가 Supabase `review_reports`를 봐야 함, 알림 없음)
