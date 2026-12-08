@@ -242,23 +242,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-410542",
-    "title": "Scale Studies",
-    "venue": "두루아트스페이스",
-    "city": "서울",
-    "lat": 37.5989391143112,
-    "lon": 126.959396386305,
-    "genre": "사진",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-10",
-    "price": 0,
-    "priceText": "무료",
-    "description": "황상준 개인전\n\n우리는 중요한 것은 크게, 사소한 것은 작게 만든다. 큰 것은 멀리서 보고, 작은 것은 가까이서 본다. 크기는 단순히 치수가 아니라 보는 방식과 태도이기도 하다. 어떤 대상 앞에 취하는 자세가 그것의 무게를 결정하기도 한다. 이 관성은 너무 자연스러워서 그것이 우리의 선택임을 잊곤 한다.\n\n이 전시는 관성을 뒤집어 보는 시도이다. 사소하다고 여겨지는 것은 크게 만들고, 위대한 것을 작게 만든다. 크기가 바뀌었을 때 여전히 같은 무게감으로 그 대상을 대하게 될까? 아니면 크기와 무게 사이의 관성 자체를 의식하게 될까? 이 시도를 드러내기 위해 게임 매체를 대상으로 삼는다. 게임은 현실을 반영하는 가상 세계이기도 하고, 가상 세계를 매개로 한 현실이기도 하다. 게임 속 요소가 중요한지 사소한지는 코드로 정해져 있다. 따라서 그 위계를 뒤집는 실험 또한 선명하게 할 수 있다.\n\n전시는 세 가지 작업으로 구성되어 있다. 첫 번째, 게임 속 이름없는 NPC를 큰 현수막에 인쇄한다. NPC의 자세와 표정은 증명 사진과 닮아 있어, 사소하게 여겨졌던 캐릭터가 비로소 정체성을 얻는다. 두 번째, NPC가 주인공이 된 판타지 세계의 이야기를 손바닥만한 작은 책에 옮긴다. 이야기는 장대한 영웅 서사시가 손에 쥘 수 있는 형태가 되고, 사람들은 고개를 숙여 그것을 바라 본다. 세 번째, 그 세계의 전경을 원 입자로 환원한 이미지로 제작한다. 가까이서는 원입자의 집합일 뿐이지만 멀리 보면 비로소 풍경이 된다.\n\n세 작업은 모두 크기를 바꾸는 일이라기 보다 보는 사람의 태도와 자세를 조정하는 행위이다. 현수막과 풍경 작업은 거친 입자를 숨기지 않음으로써, 다시 말해 화질을 낮춤으로써 매체의 본질을 여실히 드러낸다. 책 작업은 거대한 서사를 작은 물건에 옮김으로써 자세를 조정한다. 역설적으로 무언가의 크기를 줄일 때 사람들은 대상과 가까워진다. 어쩌면 크기라고 불러온 것은 거리의 다른 이름일지도 모른다.\n\n2026.12.01 – 12.10",
-    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120221183142496.jpg",
-    "url": "http://www.duruartspace.co.kr",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-410232",
     "title": "이수 미뇽 미년 개인전 《가없는 가족》",
     "venue": "OMG SEOUL",
@@ -273,6 +256,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/287cad994f8c4f32bb92c4f4b4bdd2d3.png",
     "url": "https://omg-kr.com/EnDrAgeless",
     "address": "서울특별시 용산구 대사관로12길 8 지하층 101호",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-410542",
+    "title": "Scale Studies",
+    "venue": "두루아트스페이스",
+    "city": "서울",
+    "lat": 37.5989391143112,
+    "lon": 126.959396386305,
+    "genre": "사진",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-10",
+    "price": 0,
+    "priceText": "무료",
+    "description": "황상준 개인전\n\n우리는 중요한 것은 크게, 사소한 것은 작게 만든다. 큰 것은 멀리서 보고, 작은 것은 가까이서 본다. 크기는 단순히 치수가 아니라 보는 방식과 태도이기도 하다. 어떤 대상 앞에 취하는 자세가 그것의 무게를 결정하기도 한다. 이 관성은 너무 자연스러워서 그것이 우리의 선택임을 잊곤 한다.\n\n이 전시는 관성을 뒤집어 보는 시도이다. 사소하다고 여겨지는 것은 크게 만들고, 위대한 것을 작게 만든다. 크기가 바뀌었을 때 여전히 같은 무게감으로 그 대상을 대하게 될까? 아니면 크기와 무게 사이의 관성 자체를 의식하게 될까? 이 시도를 드러내기 위해 게임 매체를 대상으로 삼는다. 게임은 현실을 반영하는 가상 세계이기도 하고, 가상 세계를 매개로 한 현실이기도 하다. 게임 속 요소가 중요한지 사소한지는 코드로 정해져 있다. 따라서 그 위계를 뒤집는 실험 또한 선명하게 할 수 있다.\n\n전시는 세 가지 작업으로 구성되어 있다. 첫 번째, 게임 속 이름없는 NPC를 큰 현수막에 인쇄한다. NPC의 자세와 표정은 증명 사진과 닮아 있어, 사소하게 여겨졌던 캐릭터가 비로소 정체성을 얻는다. 두 번째, NPC가 주인공이 된 판타지 세계의 이야기를 손바닥만한 작은 책에 옮긴다. 이야기는 장대한 영웅 서사시가 손에 쥘 수 있는 형태가 되고, 사람들은 고개를 숙여 그것을 바라 본다. 세 번째, 그 세계의 전경을 원 입자로 환원한 이미지로 제작한다. 가까이서는 원입자의 집합일 뿐이지만 멀리 보면 비로소 풍경이 된다.\n\n세 작업은 모두 크기를 바꾸는 일이라기 보다 보는 사람의 태도와 자세를 조정하는 행위이다. 현수막과 풍경 작업은 거친 입자를 숨기지 않음으로써, 다시 말해 화질을 낮춤으로써 매체의 본질을 여실히 드러낸다. 책 작업은 거대한 서사를 작은 물건에 옮김으로써 자세를 조정한다. 역설적으로 무언가의 크기를 줄일 때 사람들은 대상과 가까워진다. 어쩌면 크기라고 불러온 것은 거리의 다른 이름일지도 모른다.\n\n2026.12.01 – 12.10",
+    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120221183142496.jpg",
+    "url": "http://www.duruartspace.co.kr",
     "source": "culture.go.kr"
   },
   {
@@ -1029,6 +1029,23 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-412187",
+    "title": "2026 제26회 국민대학교 미술학부 회화전공 졸업전시 《때로는 ( )을 믿는 마음으로》",
+    "venue": "국민대학교 예술대학",
+    "city": "서울",
+    "lat": 37.6108694,
+    "lon": 126.99728890000006,
+    "genre": "회화",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-19",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2459278248b940a594f7fb7f2964558a.jpg",
+    "url": "https://archivist.kr/exi?m=gov&amp;i=1796164616",
+    "address": "서울특별시 성북구 정릉로 77 - 0 국민대학교 예술관 BM2층 대극장",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-412061",
     "title": "멈춰있는 것은 없다",
     "venue": "금산갤러리",
@@ -1044,23 +1061,6 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120321365290898.jpg",
     "url": "http://www.keumsangallery.com",
     "address": "서울특별시 중구 소공로 46 서울 중구 소공로 46",
-    "source": "culture.go.kr"
-  },
-  {
-    "id": "culture-412187",
-    "title": "2026 제26회 국민대학교 미술학부 회화전공 졸업전시 《때로는 ( )을 믿는 마음으로》",
-    "venue": "국민대학교 예술대학",
-    "city": "서울",
-    "lat": 37.6108694,
-    "lon": 126.99728890000006,
-    "genre": "회화",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-19",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2459278248b940a594f7fb7f2964558a.jpg",
-    "url": "https://archivist.kr/exi?m=gov&amp;i=1796164616",
-    "address": "서울특별시 성북구 정릉로 77 - 0 국민대학교 예술관 BM2층 대극장",
     "source": "culture.go.kr"
   },
   {
@@ -1301,6 +1301,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2502e277d9d0446ab11ae59de9d1b2e4.jpg",
     "url": "https://www.gongjucf.or.kr/gongjucf/nrr/performance/read?performanceNo=10043&amp;type=&amp;page=&amp;dateType=1&amp;menuLevel=2&amp;menuNo=201&amp;performanceManagementNo=3&amp;searchCategory",
     "address": "충청남도 공주시 봉황로 134 공주문화예술촌",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-412616",
+    "title": "연민의 구조",
+    "venue": "인천아트플랫폼",
+    "city": "인천",
+    "lat": 37.47251383983643,
+    "lon": 126.62024922759471,
+    "genre": "기타",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-20",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/bb59c5f2929445fe8c1af8b4deedfabc.jpg",
+    "url": "https://inartplatform.kr/program/view?no=1383",
+    "address": "인천광역시 제물포구 제물량로218번길 3 인천아트플랫폼",
     "source": "culture.go.kr"
   },
   {
@@ -2177,23 +2194,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-410137",
-    "title": "2026 K-뮤지엄 지역 순회 전시 및 투어 지원사업 <우주, 보이지 않는 것을 구성하는 방식 II>",
-    "venue": "국립중앙과학관",
-    "city": "대전",
-    "lat": 36.37620779663227,
-    "lon": 127.37523808598442,
-    "genre": "기타",
-    "startDate": "2026-11-25",
-    "endDate": "2026-12-31",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/b67ed833d69946ff8d26c19c6bfb1740.jpg",
-    "url": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&amp;mod=view&amp;no=2523882",
-    "address": "대전광역시 유성구 대덕대로 481 국립중앙과학관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-409649",
     "title": "Mountains as Mountains, Waters as Waters",
     "venue": "갤러리 팔조",
@@ -2209,6 +2209,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/11/show_2026112621172197322.jpg",
     "url": "http://www.gallerypalzo.com",
     "address": "대구광역시 수성구 용학로 145-3 대구 수성구 용학로 145-3",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-410137",
+    "title": "2026 K-뮤지엄 지역 순회 전시 및 투어 지원사업 <우주, 보이지 않는 것을 구성하는 방식 II>",
+    "venue": "국립중앙과학관",
+    "city": "대전",
+    "lat": 36.37620779663227,
+    "lon": 127.37523808598442,
+    "genre": "기타",
+    "startDate": "2026-11-25",
+    "endDate": "2026-12-31",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/b67ed833d69946ff8d26c19c6bfb1740.jpg",
+    "url": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&amp;mod=view&amp;no=2523882",
+    "address": "대전광역시 유성구 대덕대로 481 국립중앙과학관",
     "source": "culture.go.kr"
   },
   {
@@ -3050,23 +3067,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-409463",
-    "title": "의미는 그렇게 만들어진다",
-    "venue": "경남도립미술관",
-    "city": "창원",
-    "lat": 35.23946151632929,
-    "lon": 128.6908488376953,
-    "genre": "기타",
-    "startDate": "2026-11-25",
-    "endDate": "2027-02-14",
-    "price": 1000,
-    "priceText": "성인 1,000원 / 청소년, 군인 700원",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/98273fae97024bfb822d49d14995726a.png",
-    "url": "https://www.gyeongnam.go.kr/gam/index.gyeong?menuCd=DOM_000003401001000000&amp;pageIndex=1&amp;exhibitKey=1585",
-    "address": "경상남도 창원시 의창구 용지로 296 경남도립미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-409442",
     "title": "《기계 인간 유령》",
     "venue": "경남도립미술관",
@@ -3080,6 +3080,23 @@
     "priceText": "성인 1,000원 / 청소년, 군인 700원",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/7a1c86fada4f4eb0a4b908bf501e6d13.png",
     "url": "https://www.gyeongnam.go.kr/gam/index.gyeong?menuCd=DOM_000003401001000000&amp;pageIndex=1&amp;exhibitKey=1586",
+    "address": "경상남도 창원시 의창구 용지로 296 경남도립미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-409463",
+    "title": "의미는 그렇게 만들어진다",
+    "venue": "경남도립미술관",
+    "city": "창원",
+    "lat": 35.23946151632929,
+    "lon": 128.6908488376953,
+    "genre": "기타",
+    "startDate": "2026-11-25",
+    "endDate": "2027-02-14",
+    "price": 1000,
+    "priceText": "성인 1,000원 / 청소년, 군인 700원",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/98273fae97024bfb822d49d14995726a.png",
+    "url": "https://www.gyeongnam.go.kr/gam/index.gyeong?menuCd=DOM_000003401001000000&amp;pageIndex=1&amp;exhibitKey=1585",
     "address": "경상남도 창원시 의창구 용지로 296 경남도립미술관",
     "source": "culture.go.kr"
   },
