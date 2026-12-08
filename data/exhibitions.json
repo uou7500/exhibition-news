@@ -3971,6 +3971,23 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-412610",
+    "title": "옛날 옛적, 동물 이야기",
+    "venue": "강화자연사박물관",
+    "city": "인천",
+    "lat": 37.7745967161,
+    "lon": 126.434721356,
+    "genre": "기타",
+    "startDate": "2026-12-08",
+    "endDate": "2027-04-11",
+    "price": 3000,
+    "priceText": "강화박물관 통합권 3,000원",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/c7dc026afa9f4bae8a7690b6b6408729.jpg",
+    "url": "https://www.ganghwa.go.kr/museum/natural/bbs/bbsMsgDetail.do?msg_seq=90&amp;bcd=exhibit",
+    "address": "인천광역시 강화군 하점면 강화대로 994-33 강화자연사박물관",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-365419",
     "title": "파리의 이방인",
     "venue": "국립현대미술관 덕수궁관",
