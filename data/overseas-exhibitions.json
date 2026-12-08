@@ -2818,6 +2818,168 @@
     "source": "manual"
   },
   {
+    "id": "us-soil-hope-you-like-it-2026",
+    "title": "Hope You Like It",
+    "venue": "SOIL Artist-Run Gallery",
+    "city": "시애틀",
+    "country": "US",
+    "lat": 47.601,
+    "lon": -122.3297,
+    "genre": "기타",
+    "startDate": "2026-12-03",
+    "endDate": "2027-01-10",
+    "price": 0,
+    "description": "작가들이 직접 운영하는 공간 소일의 회원 단체전입니다. 회원들이 해마다 서로를 위해 몰래 만든 선물 작품을, 받을 사람에게 건네기 전에 먼저 선보입니다.",
+    "thumbnail": "https://static1.squarespace.com/static/5fa9bc4d6a30dd6a1ff6eacb/6048070766fc975f308c1687/6b1091e929294e614f7e24b8/1796248741378/hope+you+like+it+sans+letters.jpg?format=1500w",
+    "url": "https://soilart.org/2026-exhibitions/december-2026-hope-you-like-it",
+    "address": "112 3rd Ave S, Seattle, WA 98104",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-gallery114-present-perfect-2026",
+    "title": "Present Perfect: Gallery 114 Members Show",
+    "venue": "Gallery 114",
+    "city": "포틀랜드",
+    "country": "US",
+    "lat": 45.5265,
+    "lon": -122.6822,
+    "genre": "기타",
+    "startDate": "2026-12-03",
+    "endDate": "2027-01-02",
+    "price": null,
+    "description": "작가들이 함께 꾸려 가는 협동 갤러리 114의 연말 회원전입니다. 현재 활동 중인 회원 작가 모두의 작품을 한 달 동안 볼 수 있습니다.",
+    "url": "https://www.gallery114.com/",
+    "address": "1100 NW Glisan St, Portland, OR 97209",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-mercury20-at-20-2026",
+    "title": "Mercury Twenty at 20",
+    "venue": "Mercury 20 Gallery",
+    "city": "오클랜드",
+    "country": "US",
+    "lat": 37.8134,
+    "lon": -122.266,
+    "genre": "기타",
+    "startDate": "2026-12-04",
+    "endDate": "2027-01-02",
+    "price": 0,
+    "description": "2006년 문을 연 작가 운영 공간 머큐리 20의 20주년 기념전입니다. 지금의 회원과 예전 회원들이 회화, 사진, 조각, 판화, 퀼트, 설치 작품을 함께 선보입니다.",
+    "thumbnail": "https://mercurytwenty.com/wp-content/uploads/2026/11/Mercury20at20-768x576.jpg",
+    "url": "https://mercurytwenty.com/",
+    "address": "475 25th St, Oakland, CA 94612",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-fisher-paul-r-williams-2026",
+    "title": "Paul R. Williams: An Architect Considered",
+    "venue": "USC Fisher Museum of Art",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0187,
+    "lon": -118.2876,
+    "genre": "디자인",
+    "startDate": "2026-08-18",
+    "endDate": "2027-03-13",
+    "price": 0,
+    "description": "건축가 폴 R. 윌리엄스가 남긴 공동주택 작업을 조명하는 대학 미술관 전시입니다. 도면과 사진 등 기록 자료에 오늘날 작가와 건축가들이 새로 만든 작품 7점을 더했습니다.",
+    "url": "https://fisher.usc.edu/exhibitions/paul-r-williams-an-architect-considered/",
+    "address": "823 W Exposition Blvd, Los Angeles, CA 90089",
+    "source": "manual"
+  },
+  {
+    "id": "us-hillyer-joy-lab-2026",
+    "title": "Sanah Brown-Bowers: Joy Lab 2.0: The Next Experiment",
+    "venue": "IA&A at Hillyer",
+    "city": "워싱턴 D.C.",
+    "country": "US",
+    "lat": 38.9117,
+    "lon": -77.0477,
+    "genre": "조각·설치",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-31",
+    "price": 0,
+    "description": "기쁨을 영적인 실천이자 물려받은 유산으로 바라보는 사나 브라운바워스의 개인전입니다. 신앙과 아프로퓨처리즘을 섞은 참여형 설치에 미래의 할머니 '로보 나나'가 등장합니다.",
+    "thumbnail": "https://i0.wp.com/athillyer.org/wp-content/uploads/2026/11/Sanah-standard.jpg?fit=1024%2C768&ssl=1",
+    "url": "https://athillyer.org/exhibitions/joy-lab-2-0-the-next-experiment/",
+    "address": "9 Hillyer Ct NW, Washington, DC 20008",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-baxterst-nowhere-land-2026",
+    "title": "Jiatong Lu: Nowhere Land",
+    "venue": "Baxter St at CCNY",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7209,
+    "lon": -73.9877,
+    "genre": "사진",
+    "startDate": "2026-11-19",
+    "endDate": "2027-01-27",
+    "price": null,
+    "description": "라임병을 직접 앓은 작가가 병과 의료 제도를 사진, 기록 문서, 증언, 과학 연구로 풀어낸 개인전입니다. 보험 이의신청 한 건에서 나온 1,700여 쪽의 서류로 만든 설치도 있습니다.",
+    "url": "https://www.baxterst.org/events/nowhere-land/",
+    "address": "154 Ludlow St, New York, NY 10002",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-fwm-how-to-survive-2026",
+    "title": "Suzanne Bocanegra and The Crossing: How to Survive",
+    "venue": "The Fabric Workshop and Museum",
+    "city": "필라델피아",
+    "country": "US",
+    "lat": 39.9537,
+    "lon": -75.1604,
+    "genre": "미디어",
+    "startDate": "2026-11-20",
+    "endDate": "2027-01-03",
+    "price": 0,
+    "description": "수잰 보카네그라와 합창단 더 크로싱이 합창, 영상, 소리, 의상을 엮은 설치 작업입니다. 토네이도, 허리케인, 지진, 산불을 다룬 새 노래 네 곡이 실제 생존 요령과 함께 펼쳐집니다.",
+    "thumbnail": "https://fabricworkshopandmuseum.org/wp-content/uploads/2026/06/2026_Suzanne_Bocanegra_Initial_Installation_Views-2_LR-1024x683.jpg",
+    "url": "https://fabricworkshopandmuseum.org/exhibition/how-to-survive/",
+    "address": "1214 Arch St, Philadelphia, PA 19107",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-mocanomi-sudden-leap-2026",
+    "title": "Josh Aronson: A Sudden Leap",
+    "venue": "Museum of Contemporary Art, North Miami (MOCA)",
+    "city": "마이애미",
+    "country": "US",
+    "lat": 25.8904,
+    "lon": -80.1833,
+    "genre": "조각·설치",
+    "startDate": "2026-10-14",
+    "endDate": "2027-01-17",
+    "price": null,
+    "description": "마이애미에서 활동하는 사진가 조시 애런슨이 미술관 광장에 세운 야외 설치입니다. 연못에서 솟은 두 돛대에 플로리다의 자연을 찍은 사진을 인쇄한 돛을 달았습니다.",
+    "thumbnail": "https://cdn.prod.website-files.com/63efe5ac6caf6286501fdc3a/6b0093b70bc23975700a1e15_Josh%20Aronson%27s%20A%20Sudden%20Leap%20(2026)%2C%2004.jpg",
+    "url": "https://www.mocanomi.org/current-exhibitions",
+    "address": "770 NE 125th St, North Miami, FL 33161",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
     "id": "jp-mariko-mori-2026",
     "title": "Mariko Mori: All That Shines",
     "venue": "Mori Art Museum",
