@@ -5666,5 +5666,161 @@
     "url": "https://www.newsview.co.kr/333404",
     "address": "경기 양평군 양평읍 문화복지길 2",
     "source": "manual"
+  },
+  {
+    "id": "manual-jeongseoin-sahngup-yongsan-2026",
+    "title": "정서인 개인전 《Touched, Brushed, Left Behind》",
+    "venue": "상업화랑 용산 (Sahng-up Gallery Yongsan)",
+    "city": "서울",
+    "lat": 37.5448,
+    "lon": 126.967,
+    "genre": "조각·설치",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-31",
+    "price": null,
+    "description": "한지를 태우고 겹쳐 풍경을 추상화해 온 정서인 작가가 이번에는 투명 아크릴, 깎은 돌, 숯 조각을 높낮이를 달리해 공간에 놓습니다. 관람객이 움직이는 데 따라 흐릿하게 남은 기억 속 풍경이 달리 보이도록 꾸민 전시입니다.",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/940359133_18654326068039657_4561970716244353865_n.webp",
+    "url": "https://www.artbava.com/exhibits/정서인-개인전-touched-brushed-left-behind",
+    "address": "서울 용산구 원효로97길 26",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-choinacjun-ephemera-ffseoul-2026",
+    "title": "최낙준 개인전 《Ephemera》",
+    "venue": "FF Seoul (세운상가 가동 325호)",
+    "city": "서울",
+    "lat": 37.569,
+    "lon": 126.9946,
+    "genre": "조각·설치",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-26",
+    "price": null,
+    "description": "얇은 종이 선과 면이 서로 버티며 서 있는 종이 조각을 세운상가의 작은 방에 놓은 개인전입니다. 재료와 조립, 해체까지 조각이 성립하는 최소 조건을 묻고, 전시가 끝나면 작품을 해체합니다.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_f8Hb6Rc.jpg",
+    "url": "https://www.artbava.com/exhibits/최낙준-개인전-ephemera",
+    "address": "서울 종로구 청계천로 159",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-jeonjangyeun-tact-2026",
+    "title": "전장연 개인전 《수고로운 높이 Height of Weight》",
+    "venue": "TACT",
+    "city": "서울",
+    "lat": 37.5778,
+    "lon": 126.9838,
+    "genre": "조각·설치",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-23",
+    "price": null,
+    "description": "탁자·손잡이 등에 남은 남의 생활 흔적을 닦아 내던 경험에서 출발해, 유토를 깎고 누르고 긁어 그 흔적을 붙잡은 조각을 보여 줍니다. 작품이 낮게 흩어져 있어 관람객이 몸을 굽히며 높이와 깊이를 느끼게 합니다.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_3LfUJ1r.jpg",
+    "url": "https://www.artbava.com/exhibits/전장연-개인전-수고로운-높이-jangyeun-jun-height-of-weight",
+    "address": "서울 종로구 윤보선길 35",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-swing-swing-alounge-2026",
+    "title": "《Swing Swing》 권용주 · 권현빈 · 지원김 · 써니킴 · 이형구",
+    "venue": "에이라운지 (A Lounge) 2층",
+    "city": "서울",
+    "lat": 37.5927,
+    "lon": 126.9665,
+    "genre": "기타",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-26",
+    "price": null,
+    "description": "작가 다섯 명이 각자의 작업을 판화라는 방식 안에 옮겨 놓으면 어떻게 될지 실험한 단체전입니다. 지난 작품을 복제하는 대신 새 매체와 방법으로 판화를 또 하나의 창작으로 다룹니다. 작가 운영 프로젝트 패들러스와 에이라운지가 함께 꾸몄습니다.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_8uBkB54.jpg",
+    "url": "https://www.artbava.com/exhibits/swing-swing",
+    "address": "서울 종로구 백석동1가길 45",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-alt-archivespace-2026",
+    "title": "《2026 Alt + ( )》",
+    "venue": "아카이브스페이스 전시장 (JUNSIJANG)",
+    "city": "서울",
+    "lat": 37.564,
+    "lon": 126.9235,
+    "genre": "기타",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-26",
+    "price": null,
+    "description": "참여 작가 모두에게 가로 285mm·세로 325mm·깊이 38mm의 같은 상자 칸을 주고, 각자 그 조건에 어떻게 응답하는지를 보여 주는 단체전입니다. 조합에 따라 기능이 바뀌는 Alt 키처럼 서로 다른 선택이 서로 다른 작품으로 이어집니다.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_copy_wlWhgsH.jpg",
+    "url": "https://www.artbava.com/exhibits/2026-alt",
+    "address": "서울 마포구 성미산로17길 68",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-jeonahyun-suplex-2026",
+    "title": "전아현 개인전 《성실한 수플렉스》",
+    "venue": "레인보우큐브 (RAINBOWCUBE)",
+    "city": "서울",
+    "lat": 37.5486,
+    "lon": 126.9139,
+    "genre": "기타",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-27",
+    "price": null,
+    "description": "레인보우큐브의 '2026 처음의 개인전' 공모에 선정된 전아현 작가의 첫 개인전입니다. 작가와 최지우가 퍼포머로 참여하고 서문은 배혜정이 썼습니다. 13:00~19:00 관람, 월·화요일은 쉽니다.",
+    "thumbnail": "https://www.rainbowcube-space.co.kr/wp/wp-content/uploads/2026/12/전아현-개인전-모션-포스터_web_re.jpg",
+    "url": "https://www.rainbowcube-space.co.kr/9447-2/",
+    "address": "서울 마포구 토정로2길 6-19",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-mimesis-voyager-2026",
+    "title": "보이저-히어, 보이저-데어",
+    "venue": "미메시스 아트 뮤지엄",
+    "city": "파주",
+    "lat": 37.7318,
+    "lon": 126.688,
+    "genre": "기타",
+    "startDate": "2026-11-04",
+    "endDate": "2027-02-14",
+    "price": 11000,
+    "priceText": "11,000원",
+    "description": "'보이저'라는 이름을 함께 쓰는 두 개의 소장품 전시입니다. 1층 '보이저-데어'는 책과 문학을 실마리로 먼 곳의 이야기로 이끌고, 3층 '보이저-히어'는 가까운 일상에서 생각을 넓혀 갑니다. 두 층을 오가며 하나의 여정처럼 이어 볼 수 있습니다.",
+    "thumbnail": "https://www.gg.go.kr/myggd/img/contents/vol210/sub3_4/img3.jpg",
+    "url": "https://www.gg.go.kr/myggd/vol210/3_4.php",
+    "address": "경기 파주시 문발로 253",
+    "source": "manual"
+  },
+  {
+    "id": "manual-hangang-museum-slow-ritual-2026",
+    "title": "쉼표: 슬로우 리추얼",
+    "venue": "한강뮤지엄",
+    "city": "남양주",
+    "lat": 37.564,
+    "lon": 127.243,
+    "genre": "기타",
+    "startDate": "2026-09-16",
+    "endDate": "2027-03-14",
+    "price": 10000,
+    "priceText": "10,000원",
+    "description": "빠르게 돌아가는 일상에서 잃어버린 삶의 리듬을 되돌아보자는 그룹전입니다. 시간의 흔적, 반복, 몸의 감각, 자연의 리듬, 일상의 풍경을 여러 작가가 다양한 재료와 방식으로 풀어 보여 줍니다.",
+    "thumbnail": "https://www.gg.go.kr/myggd/img/contents/vol210/sub3_4/img2.jpg",
+    "url": "https://www.gg.go.kr/myggd/vol210/3_4.php",
+    "address": "경기 남양주시 와부읍 경강로926번길 30",
+    "source": "manual"
   }
 ]

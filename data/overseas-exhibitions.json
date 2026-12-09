@@ -3129,5 +3129,127 @@
     "url": "https://www.lowe.miami.edu/exhibitions/on-view/dustin-yellin-psychogeographies/index.html",
     "address": "1301 Stanford Dr, Coral Gables, FL 33146",
     "source": "manual"
+  },
+  {
+    "id": "us-gallery4culture-chau-mandery-2027",
+    "title": "Monyee Chau & Meilani Mandery",
+    "venue": "Gallery 4Culture",
+    "city": "시애틀",
+    "country": "US",
+    "lat": 47.6017,
+    "lon": -122.3289,
+    "genre": "기타",
+    "startDate": "2027-01-07",
+    "endDate": "2027-02-19",
+    "price": null,
+    "description": "미국 서부 차이나타운의 풀뿌리 운동을 겪은 사람들의 구술 기록을 바탕으로 만든 새 진, 만화, 판화, 도자, 사진을 보여 줍니다. 킹 카운티 문화 기관 4Culture가 운영하는 작은 공공 전시장의 2인전입니다. 1월 7일과 2월 4일 저녁에 리셉션이 열립니다.",
+    "url": "https://www.4culture.org/2026-27-season-gallery-4culture/",
+    "address": "101 Prefontaine Pl S, Seattle, WA 98104",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-seattlecentral-james-washington-2026",
+    "title": "Grace and Tenacity: James W. Washington, Jr. and the Power of Community",
+    "venue": "M. Rosetta Hunter Art Gallery, Seattle Central College",
+    "city": "시애틀",
+    "country": "US",
+    "lat": 47.6164,
+    "lon": -122.3211,
+    "genre": "회화",
+    "startDate": "2026-11-02",
+    "endDate": "2027-01-21",
+    "price": null,
+    "description": "시애틀 미술 공동체를 일군 작가 제임스 W. 워싱턴 주니어의 보기 드문 회화를 대학 전시장에서 보여 줍니다. 미국 남부의 흑인 공간을 그린 그림, 멕시코시티에서 만난 디에고 리베라의 영향, 시애틀 예술 공동체에서의 역할을 함께 살펴봅니다. 월~목 오전 10시~오후 3시에 열립니다.",
+    "thumbnail": "https://artgallery.seattlecentral.edu/sites/art-gallery/files/2026-10/James%20Washington%20Jr.%2C%20Phalander%20Smith%20College%2C%20Little%20Rock%2C%20AR%2C%201943.jpeg",
+    "url": "https://artgallery.seattlecentral.edu/grace-and-tenacity-james-w-washington-jr-and-power-community",
+    "address": "1701 Broadway, Seattle, WA 98122",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-quint-foreign-bodies-2026",
+    "title": "Foreign Bodies",
+    "venue": "Quint Gallery",
+    "city": "샌디에이고",
+    "country": "US",
+    "lat": 32.8457,
+    "lon": -117.274,
+    "genre": "기타",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "샌디에이고 작가 데이비드 아데이, 스티브 깁슨, 메이링 마르티네스 세 사람의 작업을 함께 보여 주는 그룹전입니다. 라호야 거리의 작은 갤러리에서 열립니다.",
+    "url": "https://quintgallery.com/exhibitions",
+    "address": "7722 Girard Ave, La Jolla, CA 92037",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-areum-yang-meet-me-at-12-2026",
+    "title": "Areum Yang: Meet Me at 12",
+    "venue": "Derek Eller Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7191,
+    "lon": -74.0042,
+    "genre": "회화",
+    "startDate": "2026-11-20",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "서울에서 태어나 뉴욕에서 활동하는 Areum Yang 작가의 개인전입니다. 아크릴·유화·연필·오일 파스텔에 천과 종이 콜라주를 섞은 2026년 신작 회화를 보여 줍니다.",
+    "thumbnail": "https://static-assets.artlogic.net/w_260,h_180,c_limit/exhibit-e/54b424b307a72c205d4c0bae/866e0b702f2a3bed1a267269ecd1af8d.jpeg",
+    "url": "https://www.derekeller.com/exhibitions/areum-yang3",
+    "address": "38 Walker Street, Ground Floor, New York, NY 10013",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-meeson-pae-seed-memory-2026",
+    "title": "Meeson Pae: Seed Memory",
+    "venue": "Anat Ebgi (Tribeca)",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7183,
+    "lon": -74.0031,
+    "genre": "조각·설치",
+    "startDate": "2026-11-06",
+    "endDate": "2026-12-19",
+    "price": null,
+    "description": "한국계 미국인 작가 Meeson Pae의 개인전으로, 앤엇 에브기 갤러리 트라이베카 공간에서 열립니다. 씨앗과 기억을 주제로 한 신작을 소개합니다.",
+    "url": "https://anatebgi.com/exhibitions/",
+    "address": "372 Broadway, New York, NY 10013",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-lu-heintz-knot-note-net-2026",
+    "title": "Lu Heintz: Knot Note Net: A Syllabary",
+    "venue": "Hunt-Cavanagh Gallery, Providence College",
+    "city": "프로비던스",
+    "country": "US",
+    "lat": 41.842,
+    "lon": -71.4375,
+    "genre": "공예",
+    "startDate": "2026-08-31",
+    "endDate": "2027-02-27",
+    "price": null,
+    "description": "루 하인츠가 언어학·직물·노동·손의 지식을 잇는 최근 작업을 모은 대학 갤러리 전시입니다. 그물 짜기·바느질·산업 직조를 실마리로 조각·판화·드로잉·설치·영상을 보여 주며, 손과 기계·무늬와 언어 사이에서 의미가 어떻게 바뀌는지 묻습니다.",
+    "url": "https://pcgalleries.providence.edu/?p=6194",
+    "address": "212 Huxley Avenue, Providence, RI 02918",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
   }
 ]
