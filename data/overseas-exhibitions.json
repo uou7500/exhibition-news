@@ -3251,5 +3251,123 @@
       "작가전"
     ],
     "source": "manual"
+  },
+  {
+    "id": "us-kitchen-jemison-cant-2026",
+    "title": "Steffani Jemison: Cant",
+    "venue": "The Kitchen (Westbeth satellite)",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7364,
+    "lon": -74.0089,
+    "genre": "조각·설치",
+    "startDate": "2026-12-04",
+    "endDate": "2027-02-06",
+    "price": 0,
+    "description": "학제적 작가 스테판 제미슨이 10년 만에 뉴욕에서 여는 기관 개인전이다. 무대 배경막, 새 쫓는 장치를 이용한 소리 설치, 양동이와 돌로 만든 조각, 보는 각도에 따라 바뀌는 렌티큘러 사진으로 공간 속 제약과 자율을 탐구한다. 12월 23일~1월 5일은 연말 휴관이며 1~2월에 퍼포먼스가 열린다.",
+    "thumbnail": "https://images.ctfassets.net/a9iaiu8vcml1/6uRWWutUJihKYPA98frEVN/3fdfffd744294c05dd31520a33e5cb63/The_Kitchen_Glass_Drawing_-_5.png",
+    "url": "https://thekitchen.org/on-view/cant/",
+    "address": "163B Bank Street, 4th Floor Loft, New York, NY 10014",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-sva-a-place-called-2026",
+    "title": "a place called",
+    "venue": "SVA Flatiron Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7419,
+    "lon": -73.9946,
+    "genre": "기타",
+    "startDate": "2026-12-04",
+    "endDate": "2027-01-05",
+    "price": null,
+    "description": "스쿨 오브 비주얼 아츠(SVA) 8개 학과 학생 11명이 참여한 학생 그룹전이다. 어린 시절의 집, 임시 거처, 그리운 사람의 기억, 스스로 만든 공동체 등 '집'과 소속감을 사진·콜라주·회화·조각·애니메이션·영화·일러스트로 풀어낸다.",
+    "thumbnail": "https://assets.sva.edu/heroImage/event-page-thumbnail-image-1794256116-1794256171.jpg",
+    "url": "https://sva.edu/events/a-place-called",
+    "address": "133/141 West 21st Street, 1st floor, New York, NY 10011",
+    "tags": [
+      "졸업전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-leslielohman-mi-kafchin-2026",
+    "title": "Hortensia Mi Kafchin: Through Different Eyes",
+    "venue": "Leslie-Lohman Museum of Art",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7216,
+    "lon": -74.0036,
+    "genre": "미디어",
+    "startDate": "2026-02-20",
+    "endDate": "2027-01-03",
+    "price": null,
+    "description": "몽환적 풍경화로 알려진 화가 호르텐시아 미 카프친이 미술관 외벽에 펼친 3채널 영상 설치다. 사람·고양이·로봇의 눈부터 혈구·DNA·행성까지 눈을 닮은 형상이 반복되며, '제3의 눈'과 마그리트의 〈잘못된 거울〉에서 출발해 보는 일과 인간 정체성의 경계를 묻는다. 퀴어 미술을 다루는 소호의 작은 미술관이다.",
+    "url": "https://www.leslielohman.org/exhibitions/hortensia-mi-kafchin-through-different-eyes",
+    "address": "26 Wooster Street, New York, NY 10013",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-smcitygallery-held-in-trust-2026",
+    "title": "Held in Trust: Selections from the Art Bank Collection, 1980s to Present",
+    "venue": "Santa Monica City Gallery (Bergamot Station)",
+    "city": "샌타모니카",
+    "country": "US",
+    "lat": 34.0281,
+    "lon": -118.4686,
+    "genre": "기타",
+    "startDate": "2026-10-24",
+    "endDate": "2027-03-20",
+    "price": null,
+    "description": "샌타모니카 시가 1980년대부터 모아 온 공공 소장품(아트 뱅크) 가운데 남부 캘리포니아 작가 16명의 작품을 처음으로 한자리에 모은 전시다. 킴 에이블스, 존 디볼라, 제임스 터렐 등의 작품이 그동안 시청 건물 곳곳을 돌다 이번에 함께 걸린다. 수~토 오전 11시~오후 5시.",
+    "thumbnail": "https://cityofsantamonica.getbynder.com/asset/a5c16d72-ab94-40b0-b614-3796015a4186/Desktop-Header/Held-in-Trust-art-exhibit-at-City-Gallery.jpg",
+    "url": "https://www.santamonica.gov/events/4v0naphs6kscmrssg0n2ejrsce/202612051100",
+    "address": "2525 Michigan Ave, Santa Monica, CA 90404",
+    "source": "manual"
+  },
+  {
+    "id": "us-lbma-ayala-gonzalez-2026",
+    "title": "Mario Ayala and Alfonso Gonzalez Jr.",
+    "venue": "Long Beach Museum of Art (LBMA Ocean)",
+    "city": "롱비치",
+    "country": "US",
+    "lat": 33.7629,
+    "lon": -118.1651,
+    "genre": "회화",
+    "startDate": "2026-10-16",
+    "endDate": "2027-02-28",
+    "price": null,
+    "description": "팬데믹 때 작업실을 함께 쓰기 시작한 LA의 치카노 작가 마리오 아얄라와 알폰소 곤살레스 주니어가 2020~2026년에 함께 또는 나란히 만든 작품을 모았다. 같은 장면과 장소를 서로 다르게 그려 낸 그림들로 LA의 거리 풍경과 공동체를 보여 주고, 두 작가가 고른 미술관 소장품도 함께 걸린다.",
+    "thumbnail": "https://lbma.org/client-uploads/transform/Exhibitions/Mario-Ayala-Alfonso-Gonzalez-Jr.-MA_AGJ/_goldenRatioTest/Website-Banner_Headshots_4000px.png",
+    "url": "https://lbma.org/exhibitions/mario-ayala-and-alfonso-gonzalez-jr",
+    "address": "2300 E Ocean Blvd, Long Beach, CA 90803",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-caam-hodges-miracles-2026",
+    "title": "Reggie Burrows Hodges: A Theater of Miracles",
+    "venue": "California African American Museum (CAAM)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0164,
+    "lon": -118.2858,
+    "genre": "회화",
+    "startDate": "2026-10-20",
+    "endDate": "2027-02-28",
+    "price": null,
+    "description": "레지 버로스 호지스가 LA 세 기관(게티, CAAM, 아트+프랙티스)에서 동시에 여는 전시 가운데 CAAM 편이다. 바사노의 16세기 그림 〈메추라기의 기적〉 등 옛 거장 회화가 호지스의 작업에 준 영향을 보여 주며, 바사노 원화도 함께 전시된다. 큐레이터는 브리짓 R. 쿡스.",
+    "url": "https://www.getty.edu/news/reggie-burrows-hodges-three-los-angeles-arts-institutions",
+    "address": "600 State Drive, Los Angeles, CA 90037",
+    "source": "manual"
   }
 ]
