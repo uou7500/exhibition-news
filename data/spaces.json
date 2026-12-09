@@ -1015,5 +1015,29 @@
     "url": "https://artspace128.com/",
     "instagram": "https://www.instagram.com/artspace128",
     "note": "2013년 작가 운영 공간에서 출발한 대전 원도심의 대안 전시공간"
+  },
+  {
+    "id": "artspace-lumos",
+    "name": "아트스페이스 루모스 (Artspace Lumos)",
+    "search": "아트스페이스 루모스 대구 이천동",
+    "area": "이천",
+    "url": "https://www.imaeil.com/page/view/2026011914325518252",
+    "note": "대구 남구 이천로 139의 사진 전문 전시공간 (일·월 휴관, 무료). 2026년 1·3·12월 전시 확인"
+  },
+  {
+    "id": "anjjokui-ttang",
+    "name": "공간 안쪽의땅",
+    "search": "안쪽의땅 대구 내당동",
+    "area": "내당동",
+    "url": "https://www.imaeil.com/page/view/2026112300194248288",
+    "note": "대구 서구 내당동 반고개 무침회골목 입구의 옛 살림집 3층, 독립기획자 김현진이 운영하는 대안공간 (2026-11 구민지 개인전 'GRAND')"
+  },
+  {
+    "id": "black-house-jeju",
+    "name": "검은집예술문화공간",
+    "search": "검은집예술문화공간 협재",
+    "area": "협재",
+    "url": "https://www.newsjeju.net/news/articleView.html?idxno=428929",
+    "note": "제주시 한림읍 협재남6길 78-8의 예술문화공간. 2026년 11~12월 한일 신진작가 20인전 'NIJU 2026' 개최 (목~일 12-18시, 무료)"
   }
 ]

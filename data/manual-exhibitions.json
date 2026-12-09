@@ -5822,5 +5822,179 @@
     "url": "https://www.gg.go.kr/myggd/vol210/3_4.php",
     "address": "경기 남양주시 와부읍 경강로926번길 30",
     "source": "manual"
+  },
+  {
+    "id": "manual-artspace3-parksungrim-2026",
+    "title": "박성림 개인전 《밤의 구조》",
+    "venue": "아트스페이스3",
+    "city": "서울",
+    "lat": 37.5806,
+    "lon": 126.9724,
+    "genre": "기타",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-22",
+    "price": null,
+    "description": "작가 박성림의 개인전으로, 박미란·유진·육상수의 글이 함께하는 전시입니다. 서울시와 서울문화재단의 지원을 받았습니다. 화~토 10:30~18:00 운영, 일·월 휴관.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_6gyCpTW.jpg",
+    "url": "https://www.artbava.com/exhibits/박성림-개인전-밤의-구조",
+    "address": "서울 종로구 효자로7길 23",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-cbnu-layered-voices-2026",
+    "title": "2026 충북대학교 미술학과 졸업작품전시회 《layered voices》",
+    "venue": "문화제조창 3층 갤러리 2-1~2-4 (청주시한국공예관)",
+    "city": "청주",
+    "lat": 36.6478,
+    "lon": 127.4893,
+    "genre": "회화",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-13",
+    "price": 0,
+    "description": "충북대학교 미술학과 졸업예정자 25명(동양화 8·서양화 10·조소 7)이 함께 여는 졸업작품전입니다. '겹쳐진 목소리들'이라는 제목처럼 서로 다른 매체와 시선이 한 전시장에서 만납니다. 관람 시간 10시~19시, 무료.",
+    "url": "https://www.veritas-a.com/news/articleView.html?idxno=642062",
+    "address": "충북 청주시 청원구 상당로 314",
+    "tags": [
+      "졸업전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-doosan-walt-doug-2026",
+    "title": "《월트와 더그 Walt & Doug》 구동희 · 깃발옆차기 · 소민경 · 송민정 · 이민선",
+    "venue": "두산갤러리 (두산아트센터)",
+    "city": "서울",
+    "lat": 37.5709,
+    "lon": 127.0023,
+    "genre": "조각·설치",
+    "startDate": "2026-12-09",
+    "endDate": "2027-01-30",
+    "price": 0,
+    "description": "1994년 폭염 속에 찾아온 태풍 '월트와 더그'에서 제목을 따온 그룹전으로, 다섯 작가가 되돌아가기·반복·감추기 같은 우회의 방식으로 현실과의 거리를 다시 잽니다. 무대 세트처럼 꾸민 전시장 곳곳에 각자의 이야기가 놓입니다. 화~토 11시~19시, 무료.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-44addb6d57181afb9e5036f256f5cb19_0f8dd130e09b24f95cc4626c6d5fa2ed8d72425f_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1463",
+    "address": "서울 종로구 종로33길 15",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-damyang-residency-ongi-2026",
+    "title": "담양 국제 레지던시 4기 입주작가 결과전 《온기가 머무는 자리》 김지영 · 송미경",
+    "venue": "해동문화예술촌 아레아갤러리",
+    "city": "담양",
+    "lat": 35.3176,
+    "lon": 126.9839,
+    "genre": "기타",
+    "startDate": "2026-11-24",
+    "endDate": "2026-12-13",
+    "price": null,
+    "description": "담양군문화재단의 국제 레지던시 4기 입주작가인 섬유 작가 김지영과 서양화가 송미경이 담양에 머물며 만든 작업을 보여 주는 결과전입니다. 자수·섬유 조각과 몸을 통해 감정을 다루는 회화가 함께 놓입니다.",
+    "url": "https://www.kchannel.kr/news/articleView.html?idxno=213556",
+    "address": "전남 담양군 담양읍 지침1길 6",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-thisweekendroom-moonmean-2026",
+    "title": "문민 개인전 《외피의 발생 Study of Tomorrows》",
+    "venue": "디스위켄드룸 (ThisWeekendRoom)",
+    "city": "서울",
+    "lat": 37.5383,
+    "lon": 127.0035,
+    "genre": "회화",
+    "startDate": "2026-12-03",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "종이 펄프를 반죽해 말리고 떼어 낸 표면 위에 여러 장면을 겹쳐 그린 신작을 보여 주는 개인전입니다. 부풀고 꺼진 질감이 평면과 입체의 경계를 흐리고, 몸으로 하는 일상의 기록과 아직 오지 않은 내일에 대한 기대와 불안이 담깁니다. 수~토 12시~19시.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/1_fKQ7huZ.jpg",
+    "url": "https://www.artbava.com/exhibits/문민-개인전-외피의-발생-moon-mean-study-of-tomorrows",
+    "address": "서울 용산구 한남대로42길 30",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-pnc-jisujang-2026",
+    "title": "JISU JANG: Things that are not bodies",
+    "venue": "피앤씨갤러리 (PNC Gallery)",
+    "city": "서울",
+    "lat": 37.5826,
+    "lon": 126.9804,
+    "genre": "기타",
+    "startDate": "2026-12-03",
+    "endDate": "2027-01-28",
+    "price": 0,
+    "description": "삼청동 피앤씨갤러리에서 열리는 작가 JISU JANG의 개인전입니다. '몸이 아닌 것들'이라는 제목 아래 신작을 선보입니다. 무료.",
+    "url": "https://seoulartradar.com/e/ext-exh-ext-user-pncgallery-2.html",
+    "address": "서울 종로구 팔판길 42",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-iap-minjinyoung-2026",
+    "title": "민진영 개인전 《연민의 구조 The Structure of Compassion》",
+    "venue": "인천아트플랫폼",
+    "city": "인천",
+    "lat": 37.4725,
+    "lon": 126.6202,
+    "genre": "조각·설치",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "설치와 사진으로 작업하는 민진영의 개인전으로, '연민의 구조'라는 제목 아래 연민이라는 감정이 만들어지고 작동하는 방식을 들여다봅니다. 일주일 동안만 열리는 짧은 전시입니다.",
+    "url": "https://neolook.com/archives",
+    "address": "인천 제물포구 제물량로218번길 3",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-jeju-young-artist-32-2026",
+    "title": "제32회 제주청년작가전 오지원 · 김지훈 · 신민정",
+    "venue": "제주문예회관",
+    "city": "제주",
+    "lat": 33.5061,
+    "lon": 126.5355,
+    "genre": "기타",
+    "startDate": "2026-12-21",
+    "endDate": "2026-12-30",
+    "price": null,
+    "description": "제주에서 활동하는 청년 작가 오지원·김지훈·신민정이 함께하는 서른두 번째 제주청년작가전입니다. 지역 젊은 작가들의 최근 작업을 한자리에서 볼 수 있습니다.",
+    "url": "https://neolook.com/archives",
+    "address": "제주 제주시 동광로 69",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-lumos-to-be-found-2026",
+    "title": "TO BE FOUND",
+    "venue": "아트스페이스 루모스",
+    "city": "대구",
+    "lat": 35.8545,
+    "lon": 128.603,
+    "genre": "사진",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-30",
+    "price": null,
+    "description": "대만의 양자신과 김도림·김진아·김규태, 한국과 대만의 젊은 사진가 네 명이 자기 경험에서 출발한 사진 작업을 보여 주는 전시입니다. 수술 기록과 어머니의 간병 일기, 아버지와 보낸 마지막 시간, 사라져 가는 광둥어, 파도가 지나간 해변 등을 다룹니다. 신진 사진가를 찾는 2년 프로젝트 '나를 찾아가는 시선들'의 첫 전시이며, 12일과 19일에 작가와의 대화가 열립니다.",
+    "url": "https://www.imaeil.com/page/view/2026120318534254757",
+    "address": "대구 남구 이천로 139",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
   }
 ]
