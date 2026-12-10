@@ -3429,6 +3429,130 @@
     "source": "manual"
   },
   {
+    "id": "us-redcat-flesh-witness-2026",
+    "title": "Flesh Witness",
+    "venue": "REDCAT (Roy and Edna Disney/CalArts Theater)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0561,
+    "lon": -118.2502,
+    "genre": "미디어",
+    "startDate": "2026-09-12",
+    "endDate": "2026-12-13",
+    "price": null,
+    "description": "재미 한인 디아스포라 큐레이터 그룹 GYOPO와 에이미 강이 꾸린 단체전으로, 하와이·한국·오키나와·필리핀·사모아를 중심으로 아시아태평양의 군사주의를 돌아봅니다. 제인 진 카이젠, 정지수, 전규리 등 작가 11명의 영상·조각·사진·설치를 1970년대 작업부터 새 커미션까지 함께 보여 줍니다.",
+    "thumbnail": "https://www.redcat.org/sites/default/files/2026-07/Jane%20Jin%20Kaisen%20Burial%20of%20this%20Order2.png",
+    "url": "https://www.redcat.org/events/flesh-witness",
+    "address": "631 W 2nd St, Los Angeles, CA 90012",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-sfcamerawork-forecast-2026",
+    "title": "FORECAST 2026",
+    "venue": "SF Camerawork",
+    "city": "샌프란시스코",
+    "country": "US",
+    "lat": 37.8064,
+    "lon": -122.4316,
+    "genre": "사진",
+    "startDate": "2026-11-21",
+    "endDate": "2027-01-09",
+    "price": 0,
+    "description": "비영리 사진 공간 SF 캠어워크가 해마다 여는 신진 사진가 전시로, 공개 모집으로 고른 사진가 최대 5명의 작업을 소개합니다. 포트 메이슨 센터 A동에서 열리며 무료입니다.",
+    "url": "https://sfcamerawork.org/upcoming-2026-2027",
+    "address": "Fort Mason Center, 2 Marina Blvd, Building A, San Francisco, CA 94123",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-ox-thought-forms-2026",
+    "title": "Thought Forms: Open Studio",
+    "venue": "Oregon Contemporary",
+    "city": "포틀랜드",
+    "country": "US",
+    "lat": 45.5838,
+    "lon": -122.6862,
+    "genre": "기타",
+    "startDate": "2026-11-07",
+    "endDate": "2027-02-06",
+    "price": 0,
+    "description": "레지던시 큐레이터 제이미슨 에드거가 전시실 하나를 열린 작업실로 바꾸어, 관람객이 포틀랜드에서 '피난처(sanctuary)'가 지켜야 할 것에 대한 종이 깃발과 팻말을 직접 만드는 참여형 전시입니다. 매달 첫 토요일 작가와 함께하는 워크숍에서 큰 천 깃발도 만듭니다.",
+    "thumbnail": "https://images.squarespace-cdn.com/content/v1/60b7f6774f0ef07e201ff66a/bab79734-e0ab-4235-95f0-9f9db0122bf5/Sanctuary+Banners+SSP+%283%29.jpg",
+    "url": "https://www.oregoncontemporary.org/thought-forms-open-studio",
+    "address": "8371 N Interstate Ave, Portland, OR 97217",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-creativealliance-jhu-ppf-2026",
+    "title": "Past, Present, Future: Celebrating the Arts of Johns Hopkins",
+    "venue": "Creative Alliance",
+    "city": "볼티모어",
+    "country": "US",
+    "lat": 39.2857,
+    "lon": -76.5713,
+    "genre": "기타",
+    "startDate": "2026-12-04",
+    "endDate": "2027-01-29",
+    "price": null,
+    "description": "존스홉킨스 대학교 개교 150주년을 맞아 이 대학 예술 프로그램의 재학생·졸업생 작품을 심사로 골라 모은 전시입니다. 회화와 시, 음악, 영상, 공연 포스터, 공동 작업까지 아우르며 학교의 과거와 현재, 앞으로를 살아 있는 기록처럼 보여 줍니다.",
+    "thumbnail": "https://creativealliance.org/wp-content/uploads/2026/08/JHU_SocialsHero-16x9-1_JAN_2027-1080x608.png",
+    "url": "https://creativealliance.org/event/past-present-future-celebrating-the-arts-of-johns-hopkins/",
+    "address": "3134 Eastern Ave, Baltimore, MD 21224",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-creativealliance-pangea-2026",
+    "title": "Pangea: Human Nature",
+    "venue": "Creative Alliance, Amalie Rothschild Gallery",
+    "city": "볼티모어",
+    "country": "US",
+    "lat": 39.2857,
+    "lon": -76.5713,
+    "genre": "기타",
+    "startDate": "2026-12-18",
+    "endDate": "2027-01-15",
+    "price": null,
+    "description": "볼티모어 예술고등학교 학생 19명이 참여하고 학생들이 직접 운영하는 전시 모임 '판게아'가 꾸린 첫 전시입니다. 영상·회화·조각으로 사람과 자연의 관계를 묻습니다.",
+    "thumbnail": "https://creativealliance.org/wp-content/uploads/2026/12/Human_Nature_graphicsHero-16x9_DEC-JAN-2027-1080x608.png",
+    "url": "https://creativealliance.org/event/pangea-human-nature/",
+    "address": "3134 Eastern Ave, Baltimore, MD 21224",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-as220-shelby-head-2026",
+    "title": "Shelby Head: What is This? Between Fracture and Wonder",
+    "venue": "AS220 Aborn Gallery",
+    "city": "프로비던스",
+    "country": "US",
+    "lat": 41.8215,
+    "lon": -71.4153,
+    "genre": "기타",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "작가들이 운영하는 프로비던스의 비영리 예술 공동체 AS220의 애번 갤러리에서 열리는 셸비 헤드의 개인전입니다. 12월 20일부터 1월 8일까지는 연휴로 문을 닫고 1월 9일에 다시 엽니다.",
+    "url": "https://as220.org/calendar",
+    "address": "95 Empire St, 2nd Fl, Providence, RI 02903",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
     "id": "jp-mariko-mori-2026",
     "title": "Mariko Mori: All That Shines",
     "venue": "Mori Art Museum",
