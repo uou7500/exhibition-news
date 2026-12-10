@@ -3369,5 +3369,63 @@
     "url": "https://www.getty.edu/news/reggie-burrows-hodges-three-los-angeles-arts-institutions",
     "address": "600 State Drive, Los Angeles, CA 90037",
     "source": "manual"
+  },
+  {
+    "id": "us-marta-small-print-2026",
+    "title": "Veronica Ditting: Small Print",
+    "venue": "Marta",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.1091,
+    "lon": -118.2702,
+    "genre": "디자인",
+    "startDate": "2026-11-07",
+    "endDate": "2026-12-19",
+    "price": null,
+    "description": "디자이너 베로니카 디팅이 모아 온 미니어처 책 258권을 보여 주는 전시입니다. 돋보기로 봐야 할 만큼 작은 책, 1960년대 위스키 회사가 만든 36권짜리 시리즈, 예술가들이 만든 작은 책들이 함께 나옵니다.",
+    "thumbnail": "https://marta.la/media/pages/exhibitions/veronica-ditting-small-print/425b90a8fa-1795152134/20261106-marta-installs-187-hires-10x.jpg",
+    "url": "https://marta.la/exhibitions",
+    "address": "3021 Rowena Avenue, Los Angeles, CA 90039",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-tinakim-kim-tschang-yeul-2026",
+    "title": "Kim Tschang-Yeul: Recurrence",
+    "venue": "Tina Kim Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7472,
+    "lon": -74.0066,
+    "genre": "회화",
+    "startDate": "2026-11-05",
+    "endDate": "2026-12-19",
+    "price": null,
+    "description": "'물방울 화가' 김창열(1929–2021)의 1980~2010년대 작품을 모은 개인전으로, '회귀(Recurrence)' 연작과 물방울 그림을 함께 보여 줍니다. 재료와 표면, 크기가 점점 넓어지는 변화를 따라가 볼 수 있습니다.",
+    "url": "https://tinakimgallery.com/exhibitions/242-kim-tschang-yeul-recurrence/",
+    "address": "525 West 21st Street, New York, NY 10011",
+    "source": "manual"
+  },
+  {
+    "id": "us-fountainhouse-small-works-2026",
+    "title": "Small Works: $100 & Under",
+    "venue": "Fountain House Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7622,
+    "lon": -73.9891,
+    "genre": "기타",
+    "startDate": "2026-11-12",
+    "endDate": "2026-12-24",
+    "price": null,
+    "description": "정신질환을 안고 살아가는 작가들을 대표하는 비영리 갤러리의 연례 소품전입니다. 15cm 안팎의 작은 작품 수백 점이 벽에 걸리고, 회화·사진·조각·직물 등 매체가 다양합니다.",
+    "url": "https://fountainhousegallery.org/post/19877-fountain-house-gallery-announces-upcoming-exhibitions-through-2027",
+    "address": "702 Ninth Avenue, New York, NY 10019",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
   }
 ]
