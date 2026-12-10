@@ -6281,5 +6281,145 @@
     "url": "https://www.artinsight.co.kr/news/view2.php?no=83584",
     "address": "서울 강남구 가로수길 17",
     "source": "manual"
+  },
+  {
+    "id": "manual-kimtaehyun-square-mask-ujeongguk-2026",
+    "title": "김태현 개인전 《광장 탈 광장 Square Mask Square》",
+    "venue": "탈영역우정국",
+    "city": "서울",
+    "lat": 37.5488,
+    "lon": 126.9325,
+    "genre": "미디어",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "광장과 탈(가면), 모임과 떠남 사이를 오가며 광장을 사람들이 역할을 맡는 무대로 바라보는 영상 작가 김태현의 개인전. 2024년 계엄과 광화문 집회, 한국전쟁 포로수용소, 양주별산대놀이 등을 엮어 감시와 카메라 프레임, 군중이 만들어지는 방식을 묻는다.",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/14_copy_g1jc5Zp.webp",
+    "url": "https://www.artbava.com/exhibits/김태현-개인전-광장-탈-광장-kim-taehyun-square-mask-square",
+    "address": "서울 마포구 독막로20길 42",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-jiachang-loop-2026",
+    "title": "장지아 개인전 《누군가 듣고 있기라도 한 것처럼 If Anyone were Listening》",
+    "venue": "대안공간 루프 (Alternative Space LOOP)",
+    "city": "서울",
+    "lat": 37.5692,
+    "lon": 126.9968,
+    "genre": "조각·설치",
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "장지아 작가가 약 20년 만에 루프에서 여는 개인전. 복잡계 붕괴를 연구하다 추방된 가상의 여성 수학자 '켈리 정'의 증언을 축으로, 모스 부호 영상 〈종말함수〉와 오브제, 피·식물·동물성 지방처럼 시간에 따라 변하는 재료로 만든 작업을 보여 준다.",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/jia-chang_poster_copy.webp",
+    "url": "https://www.artbava.com/exhibits/장지아-개인전-누군가-듣고-있기라도-한-것처럼-jia-chang-if-anyone-were-listening",
+    "address": "서울 중구 청계천로 172-1",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-anjiwon-teal-shhh-2026",
+    "title": "안지원 개인전 《Teal Tick Tok Town》",
+    "venue": "shhh",
+    "city": "인천",
+    "lat": 37.4718,
+    "lon": 126.6262,
+    "genre": "기타",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-30",
+    "price": null,
+    "description": "도시가 새로 지어지는 시간이 누군가에겐 삶의 터전이 생기는 시간이고 다른 누군가에겐 집이 철거되는 시간이라는 간극을 다루는 개인전. 도시는 누구를 위해 지어지는지, 밀려난 사람들은 어떻게 다시 도시 안에 나타날 수 있는지 묻는다. 화~일 13~18시, 월요일·12월 25일 휴관.",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/946733543_18103877435661241_4398423885984695952_n.webp",
+    "url": "https://www.artbava.com/exhibits/안지원-개인전-teal-tick-tok-town",
+    "address": "인천 제물포구 제물량로166번길 5",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-atopia-studiya-2026",
+    "title": "《Atopia》 주단 이 · 롤라 그레이엄 (Judan Yi · Lola Graham)",
+    "venue": "스투디야 갤러리 (Studiya)",
+    "city": "서울",
+    "lat": 37.5598,
+    "lon": 126.9675,
+    "genre": "기타",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-23",
+    "price": null,
+    "description": "중림동의 아티스트런 공간 스투디야에서 열리는 주단 이(Judan Yi)와 롤라 그레이엄(Lola Graham)의 2인전. 짧은 기간 열리는 실험적인 전시로, 화~토 13~19시 운영(일·월 휴관).",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/948482826_17971202739190851_8268371866893608934_n.webp",
+    "url": "https://www.artbava.com/exhibits/atopia",
+    "address": "서울 중구 청파로 443",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-parallax-biogallery-2026",
+    "title": "《Parallax》 김효영 · 양도혁 · 조세희 · 조지훈 · 허수인",
+    "venue": "바이오갤러리 (Bio Gallery)",
+    "city": "서울",
+    "lat": 37.5547,
+    "lon": 126.9823,
+    "genre": "기타",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-19",
+    "price": null,
+    "description": "남산 아래 명지빌딩 구관 401호의 작은 전시공간 바이오갤러리에서 다섯 작가가 함께 여는 그룹전. 수~토 14~19시에 문을 연다(일·월·화 휴관).",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/944429379_18362315659170492_2492610553555760250_n.webp",
+    "url": "https://www.artbava.com/exhibits/parallax",
+    "address": "서울 중구 소파로 129",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-precarious-morning-hall1-2026",
+    "title": "《여전히 위태로운 아침을 맞이하고, 맞이하고,》 권세정 · 김민성 · 새훈 · 신정균 · 이솝이 · 홍도연",
+    "venue": "Hall1 (홀원)",
+    "city": "서울",
+    "lat": 37.539,
+    "lon": 126.8945,
+    "genre": "조각·설치",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-29",
+    "price": null,
+    "description": "재난을 해결해야 할 위기로만 보는 익숙한 틀을 의심하고, 재난을 겪은 사람들이 일상에서 마주하는 상실을 다른 방식으로 생각해 보는 6인 기획전. 작가 새훈과 전그륜이 기획하고 서동진이 글을 썼다. 매일 12~19시.",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/948652733_18110933888345404_3109839036250780040_n.webp",
+    "url": "https://www.artbava.com/exhibits/여전히-위태로운-아침을-맞이하고-맞이하고",
+    "address": "서울 영등포구 양평로22마길 8",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-supporting-noise-prototype-keyshape-2026",
+    "title": "서포팅 노이즈(박예림 · 박송이) 《Prototype》",
+    "venue": "키쉐입 (KEYSHAPE)",
+    "city": "서울",
+    "lat": 37.5386,
+    "lon": 126.893,
+    "genre": "회화",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "한지와 먹으로 작업하는 박예림·박송이가 '서포팅 노이즈'라는 이름으로 함께 여는 전시입니다. 서로의 작업 방식을 맞바꾸며 그림과 그 바탕(지지체), 그리고 둘레 공간의 관계를 새로 실험합니다.",
+    "thumbnail": "https://oqrvbstopuppznxqoonp.supabase.co/storage/v1/object/public/exhibition-images/cms/ee21db94-616d-4d38-bd91-c8521892a909/original.jpg",
+    "url": "https://gallrmap.com/exhibitions/prototype-supporting-noise-e3ef/",
+    "address": "서울 영등포구 양평로 100",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
   }
 ]
