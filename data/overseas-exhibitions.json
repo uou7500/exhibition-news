@@ -3646,5 +3646,100 @@
     "url": "https://press.philamuseum.org/el-anatsui-prints-and-play/",
     "address": "2600 Benjamin Franklin Pkwy, Philadelphia, PA 19130",
     "source": "manual"
+  },
+  {
+    "id": "us-gathered-imaginations-sdkag-2026",
+    "title": "Gathered Imaginations",
+    "venue": "Pacific Beach/Taylor Branch Library (San Diego Public Library)",
+    "city": "샌디에이고",
+    "country": "US",
+    "lat": 32.7935,
+    "lon": -117.2511,
+    "genre": "회화",
+    "startDate": "2026-11-04",
+    "endDate": "2026-12-30",
+    "price": 0,
+    "description": "샌디에이고에서 10년 가까이 함께 모여 온 한인 미술가 모임 '샌디에이고 한인 작가 길드(San Diego Korean Artists Guild)'의 단체전입니다. 정식으로 미술을 배운 작가와 독학한 작가 7명에 초대 작가 이영근을 더해 8명이 참여했습니다. 퍼시픽비치 동네 도서관 안 전시 공간에서 무료로 볼 수 있습니다.",
+    "url": "https://www.sandiego.gov/public-library/visualarts",
+    "address": "4275 Cass St, San Diego, CA 92109",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-becoming-heirlooms-sdpl-2026",
+    "title": "Becoming Heirlooms: A Craft Desert",
+    "venue": "Judith Harris Art Gallery, San Diego Central Library",
+    "city": "샌디에이고",
+    "country": "US",
+    "lat": 32.7083,
+    "lon": -117.1533,
+    "genre": "공예",
+    "startDate": "2026-08-24",
+    "endDate": "2027-01-09",
+    "price": 0,
+    "description": "공예품이 사람을 모으고, 지켜보고, 기억하는 도구가 되는 방식을 묻는 공예 전시입니다. 큐레이터 커리앤 퀵과 애덤 존 맨리가 기획했고, 김소연·크리스틴 리 등 작가 10명이 새 작품을 냈습니다. 혈연뿐 아니라 스스로 고른 가족과 문화적 유대까지 '가족'으로 넓혀 봅니다.",
+    "url": "https://www.sandiego.gov/public-library/visualarts",
+    "address": "330 Park Blvd, San Diego, CA 92101",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-william-matheson-nationale-2026",
+    "title": "William Matheson: Under the Firmament",
+    "venue": "Nationale",
+    "city": "포틀랜드",
+    "country": "US",
+    "lat": 45.5225,
+    "lon": -122.6434,
+    "genre": "회화",
+    "startDate": "2026-11-28",
+    "endDate": "2027-01-10",
+    "price": null,
+    "description": "포틀랜드의 작은 독립 갤러리 내셔널(Nationale)에서 여는 윌리엄 매시슨의 개인전입니다. 매시슨은 밤 풍경과 빛을 담은 고요한 회화로 알려진 포틀랜드 작가로, 이 갤러리에서 꾸준히 전시해 왔습니다.",
+    "url": "https://nationale.us/william-matheson",
+    "address": "15 SE 22nd Ave, Portland, OR 97214",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-manet-maximilian-norton-simon-2026",
+    "title": "Making History: Manet's \"Execution of Maximilian\" from the National Gallery, London",
+    "venue": "Norton Simon Museum",
+    "city": "패서디나",
+    "country": "US",
+    "lat": 34.1461,
+    "lon": -118.159,
+    "genre": "회화",
+    "startDate": "2026-11-13",
+    "endDate": "2027-03-01",
+    "price": null,
+    "description": "런던 내셔널 갤러리가 가진 마네의 '막시밀리안의 처형'을 빌려 와 패서디나 노턴 사이먼 미술관에서 보여 주는 전시입니다. 1867년 멕시코에서 일어난 황제 처형 사건을 그린 이 그림이 어떻게 '역사를 만든' 그림이 되었는지 살펴봅니다.",
+    "url": "https://www.nortonsimon.org/calendar/2026",
+    "address": "411 W Colorado Blvd, Pasadena, CA 91105",
+    "source": "manual"
+  },
+  {
+    "id": "us-routed-west-nmwa-2026",
+    "title": "Routed West: Twentieth-Century African American Quilts in California",
+    "venue": "National Museum of Women in the Arts (NMWA)",
+    "city": "워싱턴 D.C.",
+    "country": "US",
+    "lat": 38.9002,
+    "lon": -77.0297,
+    "genre": "공예",
+    "startDate": "2026-09-18",
+    "endDate": "2027-01-17",
+    "price": null,
+    "description": "1940~1970년 미국 남부에서 서부 도시로 옮겨 간 흑인 가족들이 캘리포니아에서 만든 퀼트 약 80점을 주제별로 보여 줍니다. 버클리 미술관(BAMPFA)이 기획한 전시로, 이주의 기억이 천 조각과 바느질에 어떻게 담겼는지 볼 수 있습니다. 매달 첫째 일요일·둘째 수요일은 무료 관람일입니다.",
+    "thumbnail": "https://nmwa.org/wp-content/uploads/2025/12/bampfa_OBJ1143_001_4_clip-1.jpg",
+    "url": "https://nmwa.org/exhibitions/routed-west-twentieth-century-african-american-quilts-in-california/",
+    "address": "1250 New York Ave NW, Washington, DC 20005",
+    "source": "manual"
   }
 ]

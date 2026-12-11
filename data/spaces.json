@@ -1068,5 +1068,22 @@
     "url": "http://artspaceat.com",
     "instagram": "https://www.instagram.com/atstudio_/",
     "note": "신사동의 작은 전시공간, 신진 작가 개인전을 엶"
+  },
+  {
+    "id": "gallery-sayu-haebangchon",
+    "name": "갤러리 사유 (Gallery Sayu)",
+    "search": "갤러리 사유 신흥로",
+    "area": "신흥로",
+    "url": "https://www.handmk.com/news/articleView.html?idxno=44378",
+    "note": "해방촌 신흥로 11 지하 1층의 작은 전시공간(2025-11 개관). 2026-10 아날로그 인베이전 개인전 《Locus-Response》처럼 소리·설치·퍼포먼스 작업도 연다."
+  },
+  {
+    "id": "sosulguem-gallery",
+    "name": "소슬금 갤러리 (Sosulguem Gallery)",
+    "search": "소슬금 갤러리 신흥로20길",
+    "area": "신흥로20길",
+    "url": "https://sosulguem.com/",
+    "instagram": "https://www.instagram.com/sosulguem_official/",
+    "note": "해방촌 신흥로20길 17 1층의 작은 갤러리. 작가와 관람객이 동등한 문화를 내세우며 신진 작가 개인전·연합전을 연다(2026-10~11 이한 개인전 《CONATIUM》)."
   }
 ]
