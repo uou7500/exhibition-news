@@ -6421,5 +6421,224 @@
       "실험전시"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-dongguk-wise-buddhistart-grad-2026",
+    "title": "2026 동국대학교 WISE캠퍼스 디자인미술학과 불교미술전공 제45회 졸업전시",
+    "venue": "동덕아트갤러리",
+    "city": "서울",
+    "lat": 37.5733,
+    "lon": 126.9837,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-28",
+    "price": null,
+    "description": "경주 동국대 WISE캠퍼스 불교미술전공 졸업예정자들이 처음으로 서울에서 여는 제45회 졸업전시입니다. 전통 불교미술을 익힌 학생들의 졸업 작품을 인사동 동덕아트갤러리에서 볼 수 있습니다. 개막식은 12월 23일 오후 3시 30분입니다.",
+    "thumbnail": "https://cdn.veritas-a.com/news/photo/202612/642520_556784_343.jpg",
+    "url": "https://www.veritas-a.com/news/articleView.html?idxno=642520",
+    "address": "서울 종로구 우정국로 68 동덕빌딩",
+    "tags": [
+      "졸업전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-rohkwang-gallerydoll-2026",
+    "title": "노광 개인전 《그리움이 데려간 곳 Where Longing Leads》",
+    "venue": "갤러리도올 (Gallery Doll)",
+    "city": "서울",
+    "lat": 37.5826,
+    "lon": 126.9822,
+    "genre": "회화",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "description": "전국을 다니며 직접 보고 그린 풍경화 개인전입니다. 사람이 머물다 간 흔적이 남은 풍경과 지금은 사라진 장소의 기억을 함께 화면에 담아 그리움과 쉼을 전합니다.",
+    "thumbnail": "https://cdn.ppss.kr/news/photo/202611/323927_148155_428.jpg",
+    "url": "https://www.ppss.kr/news/articleView.html?idxno=323927",
+    "address": "서울 종로구 삼청로 87 도올빌딩 2층",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-sozip-kimcheoljin-2026",
+    "title": "김철진 개인전 《덧없지 않게 더없이》",
+    "venue": "소집 (Sozip)",
+    "city": "강릉",
+    "lat": 37.7619146,
+    "lon": 128.9396638,
+    "genre": "회화",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "description": "오랫동안 관객으로 그림을 보던 김철진 작가가 10년 전 거처를 옮긴 뒤 배운 그림을 처음 선보이는 생애 첫 개인전입니다. 강릉 소집의 마지막 전시이기도 합니다. 정오부터 오후 6시까지, 월·화요일은 쉽니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-46edf955ea902e3376cd93928e761018_83f8ad083ca83dcf4d1620acc7c6fc99a0780f8b_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1664",
+    "address": "강원 강릉시 공항길30번길 5",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-merge-seokanghyeonjin-2026",
+    "title": "서강현진 개인전 《알아차림 : 마음공부》",
+    "venue": "복합문화예술공간 MERGE? (머지)",
+    "city": "부산",
+    "lat": 35.2312,
+    "lon": 129.085,
+    "genre": "회화",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-18",
+    "price": 0,
+    "description": "반야심경의 산스크리트 소리를 로마자로 옮긴 뒤 모스 부호의 점과 선으로 바꾼 추상 회화를 선보입니다. 우리가 안다고 믿는 것이 무엇에 기대고 있는지 되묻는 전시입니다. 오전 11시부터 오후 7시까지 열립니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-f407a689ca9ae60356a3c0a249c7b52b_06b891bd5acc081fecaf97d94b9f39b7fd91fdcc_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1645",
+    "address": "부산 금정구 부산대학로50번길 49",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-seongsu-atelier-winter-2026",
+    "title": "《겨울, 서로의 온기가 되는 풍경》 임솔지 · 서준헌 · 오서경",
+    "venue": "성수아뜰리에 (스탈릿성수 3층 외부)",
+    "city": "서울",
+    "lat": 37.5449,
+    "lon": 127.057,
+    "genre": "회화",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-31",
+    "price": 0,
+    "description": "성동문화재단이 성수아뜰리에에서 여는 연말 기획전입니다. 임솔지·서준헌의 회화와 오서경의 미디어 작품으로 겨울의 따뜻한 풍경을 보여 줍니다. 일·월요일과 공휴일은 쉽니다.",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3778953",
+    "address": "서울 성동구 아차산로 104",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-seongsunamu-trunk-2026",
+    "title": "《트렁크 프로젝트: 천천히 도착하는 것들》 강재준 · 이정수 · 박수진 · 김의진 · 이세빈 · 최서은 · 시난슬",
+    "venue": "성수나무 갤러리",
+    "city": "서울",
+    "lat": 37.544,
+    "lon": 127.047,
+    "genre": "기타",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-26",
+    "price": 0,
+    "description": "성수나무 공모로 뽑힌 작가 7명의 단체전입니다. 조각·회화·도자·한지·사진·설치 작업이 완성보다 과정, 풀었다 다시 묶는 상태에 주목합니다. 1960년대 공장 기숙사였던 건물에서 열리며 일·월요일은 쉽니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-975e22b92b62cb0f5735b37a80b703db_78853485ffc9c0d3aee691019392dbe3c9525ae5_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1467",
+    "address": "서울 성동구 성덕정3가길 3-14",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-gblue-sixpack-2026",
+    "title": "《식스팩 접기》 정들돌 · 하지민",
+    "venue": "그블루갤러리 (GBlue Gallery) 302호",
+    "city": "서울",
+    "lat": 37.5638,
+    "lon": 126.9935,
+    "genre": "기타",
+    "startDate": "2026-12-12",
+    "endDate": "2027-01-03",
+    "price": null,
+    "description": "서로 반대되는 두 상태를 동시에 원하는 마음을 다루는 2인전입니다. 정들돌과 하지민이 재료를 이중으로 쓰는 방식을 보여 줍니다. 수~일 오후 1~7시에 엽니다.",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/948221966_18071430020788206_6584399360480465851_n.webp",
+    "url": "https://www.artbava.com/exhibits/%EC%8B%9D%EC%8A%A4%ED%8C%A9-%EC%A0%91%EA%B8%B0",
+    "address": "서울 중구 충무로5길 2",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-iah-skin-the-sun-2026",
+    "title": "세실 렘퍼트 · 김주원 2인전 《Skin the Sun》",
+    "venue": "IAH (이화빌딩 1층)",
+    "city": "서울",
+    "lat": 37.556,
+    "lon": 127.011,
+    "genre": "기타",
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-17",
+    "price": null,
+    "description": "세실 렘퍼트와 김주원이 함께하는 2인전입니다. 중구 다산로의 작은 전시공간 IAH에서 열리며 화요일은 쉽니다.",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/942516322_18656912725063373_501885910445211738_n.webp",
+    "url": "https://www.artbava.com/exhibits/%EC%84%B8%EC%8B%A4-%EB%A0%98%ED%8D%BC%ED%8A%B8-%EA%B9%80%EC%A3%BC%EC%9B%90-skin-the-sun",
+    "address": "서울 중구 다산로 62",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-cync-some-heat-2026",
+    "title": "김명찬 · 조성국 2인전 《Some Heat Is Always Lost》",
+    "venue": "cync",
+    "city": "서울",
+    "lat": 37.6,
+    "lon": 126.935,
+    "genre": "기타",
+    "startDate": "2026-11-11",
+    "endDate": "2026-12-26",
+    "price": null,
+    "description": "김명찬과 조성국의 2인전입니다. 은평구 통일로의 전시공간 cync에서 수~토 오후 1~7시에 볼 수 있습니다.",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/901195620_17946534000362392_8522989886434401726_n.webp",
+    "url": "https://www.artbava.com/exhibits/%EA%B9%80%EB%AA%85%EC%B0%AC-%EC%A1%B0%EC%84%B1%EA%B5%AD-some-heat-is-always-lost",
+    "address": "서울 은평구 통일로 577",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-albus-kimjeongyun-2026",
+    "title": "김정윤 개인전 《NOWHERE. NOW HERE.》",
+    "venue": "알부스갤러리 (Albus Gallery)",
+    "city": "서울",
+    "lat": 37.5355,
+    "lon": 127.006,
+    "genre": "회화",
+    "startDate": "2026-12-10",
+    "endDate": "2027-01-24",
+    "price": null,
+    "description": "수채·유화·디지털 드로잉·만화·GIF 애니메이션을 오가는 1989년생 작가 김정윤의 개인전입니다. 파도와 바람 속 인물을 담은 신작 회화와 LED 영상, 그간의 작업을 모은 도록을 선보입니다. 월요일은 쉽니다.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/939661292_18443302522178357_4585219656789910860_n.jpg",
+    "url": "https://www.artbava.com/exhibits/%EA%B9%80%EC%A0%95%EC%9C%A4-%EA%B0%9C%EC%9D%B8%EC%A0%84-nowhere-now-here",
+    "address": "서울 용산구 한남대로28길 26",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-artspaceat-jeonghanna-2026",
+    "title": "정한나 개인전 《불꽃이 사라졌구나》",
+    "venue": "아트스페이스엣 (Art Space AT)",
+    "city": "서울",
+    "lat": 37.523,
+    "lon": 127.026,
+    "genre": "기타",
+    "startDate": "2026-11-19",
+    "endDate": "2027-01-17",
+    "price": 0,
+    "description": "여행에서 모은 평범한 장면과 사물을 투명 아크릴판에 실크스크린으로 겹쳐 찍은 작업을 보여 줍니다. 빛이 가려지는 자리에서 새로운 색이 생기며 익숙한 것을 낯설게 보는 감각을 다룹니다. 12월 12일 오후 5시 오프닝, 월요일 휴관.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-108ef8fdb2802bbef3075619f715e2bc_8a10331ba47dfbf63704d1ed5c3e39ae29c4b301_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1659",
+    "address": "서울 강남구 신사동 627-27",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
   }
 ]

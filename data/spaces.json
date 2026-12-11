@@ -1039,5 +1039,34 @@
     "area": "협재",
     "url": "https://www.newsjeju.net/news/articleView.html?idxno=428929",
     "note": "제주시 한림읍 협재남6길 78-8의 예술문화공간. 2026년 11~12월 한일 신진작가 20인전 'NIJU 2026' 개최 (목~일 12-18시, 무료)"
+  },
+  {
+    "id": "seongsu-namu",
+    "name": "성수나무 갤러리 (Seongsu Namu)",
+    "search": "성수나무 갤러리 성수동",
+    "area": "성수동",
+    "url": "http://www.namu-seoul.com",
+    "instagram": "https://www.instagram.com/namu_seoul/",
+    "note": "1960년대 공장 기숙사를 고친 성수동 전시공간, 공모로 작가 전시를 엶"
+  },
+  {
+    "id": "space-sophora",
+    "name": "스페이스 소포라 (Space Sophora)",
+    "search": "스페이스 소포라 정동",
+    "area": "정동",
+    "lat": 37.5677,
+    "lon": 126.9732,
+    "url": "https://www.spacesophora.com/",
+    "instagram": "https://www.instagram.com/space_sophora/",
+    "note": "정동 정덕원 건물 안 전시공간, 2026년 내내 2인전·개인전·그룹전을 이어 옴 (덕수궁길 114)"
+  },
+  {
+    "id": "artspace-at",
+    "name": "아트스페이스엣 (Art Space AT)",
+    "search": "아트스페이스엣 신사동",
+    "area": "신사동",
+    "url": "http://artspaceat.com",
+    "instagram": "https://www.instagram.com/atstudio_/",
+    "note": "신사동의 작은 전시공간, 신진 작가 개인전을 엶"
   }
 ]
