@@ -1093,5 +1093,67 @@
     "area": "이화동",
     "url": "https://sites.google.com/view/artspacehyeong",
     "note": "을지로(을지로 105, 302호)에서 시작해 종로구 이화장1길 10 2층으로 옮긴 흰 벽 전시공간. 공모 기획전과 IRP 펠로십(2026–2027)을 운영"
+  },
+  {
+    "id": "hall1",
+    "name": "Hall1 (홀원)",
+    "search": "Hall1 양평동",
+    "area": "양평로22마길",
+    "lat": 37.538,
+    "lon": 126.893,
+    "url": "https://www.instagram.com/hallinfo2020",
+    "instagram": "https://www.instagram.com/hallinfo2020",
+    "note": "영등포 양평동의 작은 전시공간 (2026-12 그룹전 진행 중)"
+  },
+  {
+    "id": "junsijang",
+    "name": "아카이브스페이스 전시장 (JUNSIJANG)",
+    "search": "아카이브스페이스 전시장 연남동",
+    "area": "성미산로17길",
+    "lat": 37.564,
+    "lon": 126.9225,
+    "url": "http://junsijang.com/",
+    "note": "연남동 성미산로의 전시공간, 연말 소품 그룹전 《Alt + ( )》 운영"
+  },
+  {
+    "id": "cylinder2",
+    "name": "실린더2 (Cylinder 2)",
+    "search": "실린더2 한강로",
+    "area": "한강대로48길",
+    "lat": 37.534,
+    "lon": 126.9725,
+    "url": "https://www.instagram.com/cylinder_________",
+    "instagram": "https://www.instagram.com/cylinder_________",
+    "note": "용산 삼각지 부근의 작은 전시공간 (목~일 운영)"
+  },
+  {
+    "id": "cha-studio-incheon",
+    "name": "차 스튜디오 (Cha Studio)",
+    "search": "차 스튜디오 신포동",
+    "area": "신포로15번길",
+    "lat": 37.4735,
+    "lon": 126.6215,
+    "url": "https://www.artbava.com/exhibits/스크리닝-프로젝트-동시상영-23-사라진다-sarajinda",
+    "note": "인천 중구의 작은 공간, 영상 상영 전시 '동시상영' 시리즈 진행"
+  },
+  {
+    "id": "cync",
+    "name": "cync",
+    "search": "cync 녹번동",
+    "area": "통일로",
+    "lat": 37.6005,
+    "lon": 126.9355,
+    "url": "https://www.cync.art",
+    "note": "은평구 통일로의 전시공간, 2인전 등 소규모 전시"
+  },
+  {
+    "id": "iah",
+    "name": "IAH",
+    "search": "IAH 신당동",
+    "area": "다산로",
+    "lat": 37.553,
+    "lon": 127.0105,
+    "url": "https://iah.kr/",
+    "note": "신당동 이화빌딩 1층의 전시공간 (화요일 휴관)"
   }
 ]
