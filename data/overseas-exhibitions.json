@@ -3741,5 +3741,103 @@
     "url": "https://nmwa.org/exhibitions/routed-west-twentieth-century-african-american-quilts-in-california/",
     "address": "1250 New York Ave NW, Washington, DC 20005",
     "source": "manual"
+  },
+  {
+    "id": "us-gallery110-smallworks-2026",
+    "title": "Member Exhibition: Small Works",
+    "venue": "Gallery 110",
+    "city": "시애틀",
+    "country": "US",
+    "lat": 47.6014,
+    "lon": -122.3299,
+    "genre": "기타",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-26",
+    "price": 0,
+    "description": "1990년대부터 이어진 시애틀 파이어니어 스퀘어의 작가 운영 비영리 갤러리 '갤러리 110'의 회원 작가들이 작은 회화·조각·사진·혼합매체 작품을 함께 내놓는 연말 전시입니다. 같은 기간 갤러리 운영을 돕는 연말 작품 판매전도 열립니다.",
+    "thumbnail": "http://static1.squarespace.com/static/67c66217631e6f69b65aa2e3/67d9061a346f570ffc94b960/69c2cba06495a31f4a477afb/1796006326536/XinLu-Where_Winter_Waits_ukdk2c.jpg?format=1500w",
+    "url": "https://gallery110.com/exhibitions/gallery-110-all-members-show-2026",
+    "address": "110 3rd Ave S, Seattle, WA 98104",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-icala-carlcheng-2026",
+    "title": "Carl Cheng: Nature Never Loses",
+    "venue": "Institute of Contemporary Art, Los Angeles (ICA LA)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0337,
+    "lon": -118.2362,
+    "genre": "조각·설치",
+    "startDate": "2026-09-26",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "description": "1942년생 로스앤젤레스 작가 칼 쳉의 60년 작업을 처음으로 깊이 돌아보는 전시로, 기술·생태·환경 변화를 다룬 작품과 자료 약 50점을 보여 줍니다. 작가가 오래 관심을 둔 '물'을 주제로 한 새 작품도 이번 전시를 위해 만들었습니다.",
+    "url": "https://www.theicala.org/en/exhibitions/765-carl-cheng-nature-never-loses",
+    "address": "1717 E 7th St, Los Angeles, CA 90021",
+    "source": "manual"
+  },
+  {
+    "id": "us-icala-amiayokoyama-2026",
+    "title": "Amia Yokoyama: Our Strange Hollows",
+    "venue": "Institute of Contemporary Art, Los Angeles (ICA LA)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0337,
+    "lon": -118.2362,
+    "genre": "조각·설치",
+    "startDate": "2026-09-26",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "description": "용암이나 진흙처럼 유약을 바른 점토 위에 유리 형태를 띄우고, 청동 탑과 다림추·수평계를 매단 아미아 요코야마의 프로젝트룸 전시입니다. 지질학과 신화, 흙·불·물·공기 같은 보이지 않는 힘과 변화를 이야기합니다.",
+    "thumbnail": "https://d1u1wt6xlk1ysg.cloudfront.net/api/file/VVTVcbQcTbeoBhMeGWtM/convert?format=jpg&w=1400&compress=true&fit=max",
+    "url": "https://www.theicala.org/es/exhibitions/831-amia-yokoyama",
+    "address": "1717 E 7th St, Los Angeles, CA 90021",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-seattleasian-kondo-2026",
+    "title": "The Kondo Family: Storytellers in Clay",
+    "venue": "Seattle Asian Art Museum",
+    "city": "시애틀",
+    "country": "US",
+    "lat": 47.6302,
+    "lon": -122.3147,
+    "genre": "공예",
+    "startDate": "2026-07-15",
+    "endDate": "2027-01-03",
+    "price": null,
+    "description": "일본 교토의 도예가 집안 곤도 가문 3대 네 작가(곤도 유조, 아들 유타카·히로시, 손자 다카히로)의 작품 60점을 모았습니다. 투명 유약 아래 코발트로 그린 청화백자(소메쓰케)가 중심입니다.",
+    "thumbnail": "https://sam.canto.com/direct/image/idkulh4sa55154qajgpvfrim3l/Rety7V5TkH87KsuUmFI3r4QvkPc/m800/1200",
+    "url": "https://www.seattleartmuseum.org/whats-on/exhibitions/the-kondo-family-storytellers-in-clay",
+    "address": "1400 E Prospect St, Seattle, WA 98112",
+    "source": "manual"
+  },
+  {
+    "id": "us-mocanyc-hildashen-2026",
+    "title": "Hilda Shen: Their Landscapes",
+    "venue": "Museum of Chinese in America (MOCA)",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7194,
+    "lon": -73.9993,
+    "genre": "조각·설치",
+    "startDate": "2026-10-22",
+    "endDate": "2027-01-24",
+    "price": null,
+    "description": "브루클린에서 활동하는 중국계 미국 작가 힐다 셴의 최근 도자 조각과 판화를 보여 주는 개인전으로, 미술관의 새 '솔로 아티스트 프로젝트' 시리즈의 첫 전시입니다. 자연의 형태를 해체해 포스트미니멀리즘과 중국 산수화, 건축 공간을 잇습니다.",
+    "thumbnail": "https://www.mocanyc.org/wp-content/uploads/2026/08/Hilda-Shen_Web-Banner_new-lock-up-for-PR-1800x887.png",
+    "url": "https://www.mocanyc.org/event/hilda-shen/",
+    "address": "215 Centre St, New York, NY 10013",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
   }
 ]
