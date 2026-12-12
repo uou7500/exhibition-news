@@ -36,14 +36,17 @@ const DESKTOP = 900;
 const NO_POI = new Set<PoiCode>();
 const NO_SPACES: Space[] = [];
 
-/** 지도 위에서 고르는 지역. 해외 전시는 경도로 미국 서부(로키산맥 서쪽)·동부를 나눈다 */
-type Region = "kr" | "usw" | "use";
+/** 지도 위에서 고르는 지역. 일본은 country "JP", 미국은 경도로 서부(로키산맥 서쪽)·동부를 나눈다 */
+type Region = "kr" | "jp" | "usw" | "use";
 const US_WEST_MAX_LON = -104;
 const REGION_INFO: Record<Exclude<Region, "kr">, { label: string; bounds: [[number, number], [number, number]] }> = {
   usw: { label: "미국 서부", bounds: [[32.4, -124.8], [48.2, -116.5]] },
   use: { label: "미국 동부", bounds: [[25.4, -81.2], [42.6, -70.8]] },
+  // 처음 화면: 후쿠오카~도쿄 (전시가 많은 곳). 홋카이도·오키나와도 지도를 움직이면 보인다
+  jp: { label: "일본", bounds: [[33.2, 130.2], [36.2, 140.2]] },
 };
 function regionOf(x: Exhibition): Exclude<Region, "kr"> {
+  if (x.country === "JP") return "jp";
   return x.lon < US_WEST_MAX_LON ? "usw" : "use";
 }
 /** 내려간 대화창 띠의 높이(px). globals.css의 --ai-peek과 같게 */
@@ -145,7 +148,7 @@ export default function ExhibitionMap({
   initialArt,
 }: {
   exhibitions: Exhibition[];
-  /** 해외(미국 서부) 전시. '미국 서부' 버튼을 누르면 이 목록과 세계 지도로 바뀐다 */
+  /** 해외(일본·미국) 전시. '미국 서부' 버튼을 누르면 이 목록과 세계 지도로 바뀐다 */
   overseas?: Exhibition[];
   isSample: boolean;
   popularity: PopularityData;
@@ -157,7 +160,7 @@ export default function ExhibitionMap({
   const [exhibitions, setExhibitions] = useState(initialExhibitions);
   const [popularity, setPopularity] = useState(initialPopularity);
   const [overseas, setOverseas] = useState(initialOverseas);
-  // 지금 보는 지역: 국내(카카오맵) / 미국 서부(세계 지도)
+  // 지금 보는 지역: 국내(카카오맵) / 일본·미국 서부·동부(세계 지도)
   const [region, setRegion] = useState<Region>("kr");
   // 운영자가 승인한 '전시 등록 요청'은 Supabase에서 받아 함께 보여준다
   const [approved, setApproved] = useState<Exhibition[]>([]);
@@ -197,7 +200,8 @@ export default function ExhibitionMap({
   // 지도·목록·필터가 쓰는 전시: 고른 지역의 것만. (시작 화면·전시 도우미는 국내 전시만 쓴다)
   const usWest = useMemo(() => overseas.filter((x) => regionOf(x) === "usw"), [overseas]);
   const usEast = useMemo(() => overseas.filter((x) => regionOf(x) === "use"), [overseas]);
-  const regionItems = region === "usw" ? usWest : region === "use" ? usEast : allExhibitions;
+  const japan = useMemo(() => overseas.filter((x) => regionOf(x) === "jp"), [overseas]);
+  const regionItems = region === "usw" ? usWest : region === "use" ? usEast : region === "jp" ? japan : allExhibitions;
 
   // 관심 전시 (이 기기에 저장)
   const { saved, toggle: toggleBookmark } = useBookmarks();
@@ -646,6 +650,7 @@ export default function ExhibitionMap({
           {overseas.length > 0 && (
             <>
               <button className="chip region-chip" aria-pressed={region === "kr"} onClick={() => chooseRegion("kr")}>국내</button>
+              {japan.length > 0 && <button className="chip region-chip" aria-pressed={region === "jp"} onClick={() => chooseRegion("jp")}>일본</button>}
               {usWest.length > 0 && <button className="chip region-chip" aria-pressed={region === "usw"} onClick={() => chooseRegion("usw")}>미국 서부</button>}
               {usEast.length > 0 && <button className="chip region-chip" aria-pressed={region === "use"} onClick={() => chooseRegion("use")}>미국 동부</button>}
               <span className="sep" />
