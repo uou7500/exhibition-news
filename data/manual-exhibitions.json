@@ -6736,5 +6736,82 @@
       "작가전"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-onsu-yusugon-stranger-2026",
+    "title": "유수곤 개인전 《이방인》",
+    "venue": "온수공간 (Onsugonggan)",
+    "city": "서울",
+    "lat": 37.5566,
+    "lon": 126.9205,
+    "genre": "사진",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-16",
+    "price": 0,
+    "description": "조금 엉뚱하고 유머러스한 시선으로 '함께 살아가기'를 바라보는 사진전. 남과 달라서 속마음을 숨기고 사는 사람들에게 작은 위로를 건넨다. 낮 12시~저녁 8시, 무료·예약 없음.",
+    "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh93NW02JWGcx8ZyXcXPUTLFj3Q1fH89o97bgr2TSmJ0Hc4uSigfYBAMP5CQB9n7ZkBzLGKTTEsFG4or5XqjfHPfyZA5iva4F69Q6pAihlNmcdd6J_vgoCqHcWLPOQqrzxv9U4LWFW4GMfu3V5_RB9szlDAQ2nkfAPlYn-sm0QroJB0FEkSnRvruIyc9xk/w570-h712/IMG_9854.JPG",
+    "url": "https://www.onsu-gonggan.com/2026/12/2026.html",
+    "address": "서울 마포구 월드컵북로1길 74",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-modu-parkmi-2026",
+    "title": "박미 《머물렀다가 흩어지는》",
+    "venue": "모두미술공간",
+    "city": "서울",
+    "lat": 37.5559,
+    "lon": 126.973,
+    "genre": "기타",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-24",
+    "price": 0,
+    "description": "형태가 흐려지고 시각·촉각·기억 사이를 오가는 감각의 풍경을 다룬 개인전. 목탄, 거울 스테인리스, 유리구슬을 쓰고 점자를 시각 언어로 다시 풀어낸다. 무료, 일요일 휴관.",
+    "thumbnail": "https://www.moduartspace.or.kr/uploads/exhibition/2026/12/56272362c22a24d539caac9fe200a8c5.png",
+    "url": "https://www.moduartspace.or.kr/exhibition/view/65",
+    "address": "서울 중구 한강대로 416",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-simgeon-jejugallery-2026",
+    "title": "심건 개인전 《너는 잠시, 산이었다가》",
+    "venue": "제주갤러리 (인사아트센터 B1)",
+    "city": "서울",
+    "lat": 37.5741,
+    "lon": 126.9849,
+    "genre": "사진",
+    "startDate": "2026-12-17",
+    "endDate": "2027-01-04",
+    "price": 0,
+    "description": "제주 서귀포 바다에서 2021년부터 2026년까지 찍은 사진 연작으로, 파도가 잠깐 산봉우리처럼 솟았다가 거품으로 무너지는 순간을 담았다. 같은 해안을 색·높이·윤곽만 달리해 되풀이한 큰 사진들이 변주곡처럼 이어진다. 2025년 제주 전시를 새 장면으로 넓혀 서울에서 다시 연다. (화요일 휴관, 10~19시)",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_tfLl3GPZ_b1d8a8628163d5bd8416d5a921c55f6148169368_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1665",
+    "address": "서울 종로구 인사동길 41-1",
+    "source": "manual"
+  },
+  {
+    "id": "manual-chastudio-dongsi23-2026",
+    "title": "스크리닝 프로젝트: 동시상영 #23 《사라진다 Sarajinda》 김숙현/조혜정 · 박아름빛 · 유리 안카라니 · 정아람",
+    "venue": "차 스튜디오",
+    "city": "인천",
+    "lat": 37.4731,
+    "lon": 126.6222,
+    "genre": "미디어",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-20",
+    "price": 0,
+    "description": "가구 조립 라인, AI 학습 노동자, 대리석 채석장, 로봇 수술, 재활용 선별장 등 일하는 사람을 담은 영상 작품 다섯 편을 함께 상영한다. '사라진다'와 '살아진다'를 겹친 제목처럼, AI 시대에 노동의 의미와 가치를 다시 묻는다. 화~일 13~18시, 월요일 휴관.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/15_copy_Z5xktr3.jpg",
+    "url": "https://www.artbava.com/exhibits/스크리닝-프로젝트-동시상영-23-사라진다-sarajinda",
+    "address": "인천 중구 신포로15번길 58",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
   }
 ]
