@@ -6832,5 +6832,83 @@
       "작가전"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-ahn-eunsaem-snow-tulip-2026",
+    "title": "AHN Eunsaem 개인전 《눈 튤립 얼음 주사위 Snow Tulip Ice Dice》",
+    "venue": "프라이머리 프랙티스 (Primary Practice)",
+    "city": "서울",
+    "lat": 37.5935,
+    "lon": 126.9645,
+    "genre": "기타",
+    "startDate": "2026-12-15",
+    "endDate": "2027-01-31",
+    "price": null,
+    "description": "부암동의 비영리 전시공간 프라이머리 프랙티스가 올겨울 여는 AHN Eunsaem 작가의 개인전. 《7 Stages》에 이어지는 전시로, 연말부터 1월 말까지 열린다.",
+    "url": "https://www.primarypractice.kr/exhibitions",
+    "address": "서울 종로구 창의문로11길 7",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-pack-yim-yeoeun-2026",
+    "title": "임여은 첫 개인전 《PAcK!》",
+    "venue": "갤러리 알지비큐브 (RGB Cube)",
+    "city": "서울",
+    "lat": 37.5537,
+    "lon": 126.9232,
+    "genre": "조각·설치",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-20",
+    "price": 0,
+    "description": "임여은 작가의 첫 개인전으로, 비닐봉지를 찢고 나오는 젤리곰을 통해 사회가 기대하는 역할과 틀에서 벗어나는 순간을 그린다. 봉지가 터지는 소리를 의성어로 옮겨 화면에 담았다. 사흘만 열리며 무료.",
+    "thumbnail": "https://www.urbanpluto.com/wp-content/uploads/2026/12/pack-yim-yeoeun-1080x1527-1.jpg",
+    "url": "https://www.urbanpluto.com/exhibition/rgbcube/6677-pack-yim-yeoeun",
+    "address": "서울 마포구 와우산로29라길 26",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-gwanak-creative-note-2026",
+    "title": "《젊은 예술가의 창작노트》 관악 신진예술인 20인 쇼케이스",
+    "venue": "관천로 문화플랫폼 S1472",
+    "city": "서울",
+    "lat": 37.4864,
+    "lon": 126.9283,
+    "genre": "기타",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-20",
+    "price": 0,
+    "description": "관악에서 활동하는 젊은 예술가 20명이 완성작 대신 작업 과정의 도구·재료·메모·스케치·사진을 보여 주는 관악문화재단 전시. '하나의 아이디어가 예술이 되기까지'를 따라가며, 관람객이 창작노트 속 질문에 카드로 답을 남길 수도 있다. 월요일 휴관.",
+    "thumbnail": "https://cdn.handmk.com/news/photo/202612/45772_109604_504.jpg",
+    "url": "https://www.handmk.com/news/articleView.html?idxno=45772",
+    "address": "서울 관악구 관천로 53",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-songpa-impact-flow-2026",
+    "title": "2026 더 임팩트 청년예술인 단체전 《The Impact FLOW》",
+    "venue": "문화실험공간 호수",
+    "city": "서울",
+    "lat": 37.508,
+    "lon": 127.103,
+    "genre": "기타",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-20",
+    "price": 0,
+    "description": "송파구 청년예술인 지원사업 '더 임팩트'에 참여한 시각예술 10팀이 회화·조각·영상 25점을 함께 보여 주는 단체전. 석촌호수 옆 작은 전시공간 2층에서 열리며 예약 없이 무료로 볼 수 있다.",
+    "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1448052",
+    "address": "서울 송파구 송파나루길 256",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
   }
 ]
