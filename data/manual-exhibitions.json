@@ -6910,5 +6910,45 @@
       "실험전시"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-leehanna-layer-2026",
+    "title": "이한나 개인전 《Layer : 두 개의 층위》",
+    "venue": "KT&G 상상마당 춘천 아트갤러리 I",
+    "city": "춘천",
+    "lat": 37.8693,
+    "lon": 127.7005,
+    "genre": "기타",
+    "startDate": "2026-12-17",
+    "endDate": "2027-01-02",
+    "price": 0,
+    "description": "서예가 이한나의 개인전. 작품이 완성되기 전 쌓이는 창작의 층과 완성 뒤에 겪는 변화를 함께 보여 주며, 작품과 삶에 겹겹이 쌓이는 시간을 들여다본다. 관람 무료, 11시~18시.",
+    "thumbnail": "https://www.sangsangmadang.com/feah/temp/2026/202612/7bcb06eb-66e4-48f7-84d1-46a8ec87a81b",
+    "url": "https://www.sangsangmadang.com/display/detail/3224",
+    "address": "강원 춘천시 스포츠타운길399번길 25",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-rakitki-dots-2026",
+    "title": "라킷키 개인전 《점을 놓는 방법》",
+    "venue": "KT&G 상상마당 춘천 아트갤러리 II",
+    "city": "춘천",
+    "lat": 37.8693,
+    "lon": 127.7005,
+    "genre": "회화",
+    "startDate": "2026-12-17",
+    "endDate": "2027-01-02",
+    "price": 0,
+    "description": "춘천 소양강의 빛과 물을 작은 점으로 기록해 온 작가가, 독일 뒤셀도르프에서 한 달 동안 라인강 주변과 일상을 투명 필름 위 점으로 옮겼다. 이를 겹친 아크릴 설치와 기존 회화를 함께 보여 주며, 장소가 바뀔 때 작업 방식과 감각이 어떻게 달라지는지 묻는다. 관람 무료.",
+    "thumbnail": "https://www.sangsangmadang.com/feah/temp/2026/202612/fb94d74a-4971-496d-a2c2-74940b8c75e7",
+    "url": "https://www.sangsangmadang.com/display/detail/3225",
+    "address": "강원 춘천시 스포츠타운길399번길 25",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
   }
 ]
