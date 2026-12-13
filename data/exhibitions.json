@@ -476,23 +476,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-407766",
-    "title": "[우리동네 MG갤러리] 유재희 작가 《잠깐 반짝였던 것들의 자리》",
-    "venue": "MG북울산새마을금고 우리동네 MG갤러리",
-    "city": "울산",
-    "lat": 35.555626524602,
-    "lon": 129.35656521305,
-    "genre": "기타",
-    "startDate": "2026-11-23",
-    "endDate": "2026-12-18",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/feefbf50865f4907bb2a39a24bf479a6.jpg",
-    "url": "https://mggallery.kr",
-    "address": "울산광역시 북구 명촌로 52 2층",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-407761",
     "title": "[우리동네 MG갤러리] 전재석 작가 《익숙한 풍경 다시 바라보기》",
     "venue": "MG초읍동새마을금고 본점 우리동네MG갤러리",
@@ -507,6 +490,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/964b2e9385584319872fbc4202c7ec6d.jpg",
     "url": "https://mggallery.kr/",
     "address": "부산광역시 부산진구 성지로 90 2층",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-407766",
+    "title": "[우리동네 MG갤러리] 유재희 작가 《잠깐 반짝였던 것들의 자리》",
+    "venue": "MG북울산새마을금고 우리동네 MG갤러리",
+    "city": "울산",
+    "lat": 35.555626524602,
+    "lon": 129.35656521305,
+    "genre": "기타",
+    "startDate": "2026-11-23",
+    "endDate": "2026-12-18",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/feefbf50865f4907bb2a39a24bf479a6.jpg",
+    "url": "https://mggallery.kr",
+    "address": "울산광역시 북구 명촌로 52 2층",
     "source": "culture.go.kr"
   },
   {
@@ -614,6 +614,23 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-412187",
+    "title": "2026 제26회 국민대학교 미술학부 회화전공 졸업전시 《때로는 ( )을 믿는 마음으로》",
+    "venue": "국민대학교 예술대학",
+    "city": "서울",
+    "lat": 37.6108694,
+    "lon": 126.99728890000006,
+    "genre": "회화",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-19",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2459278248b940a594f7fb7f2964558a.jpg",
+    "url": "https://archivist.kr/exi?m=gov&amp;i=1796164616",
+    "address": "서울특별시 성북구 정릉로 77 - 0 국민대학교 예술관 BM2층 대극장",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-412061",
     "title": "멈춰있는 것은 없다",
     "venue": "금산갤러리",
@@ -629,23 +646,6 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120321365290898.jpg",
     "url": "http://www.keumsangallery.com",
     "address": "서울특별시 중구 소공로 46 서울 중구 소공로 46",
-    "source": "culture.go.kr"
-  },
-  {
-    "id": "culture-412187",
-    "title": "2026 제26회 국민대학교 미술학부 회화전공 졸업전시 《때로는 ( )을 믿는 마음으로》",
-    "venue": "국민대학교 예술대학",
-    "city": "서울",
-    "lat": 37.6108694,
-    "lon": 126.99728890000006,
-    "genre": "회화",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-19",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2459278248b940a594f7fb7f2964558a.jpg",
-    "url": "https://archivist.kr/exi?m=gov&amp;i=1796164616",
-    "address": "서울특별시 성북구 정릉로 77 - 0 국민대학교 예술관 BM2층 대극장",
     "source": "culture.go.kr"
   },
   {
@@ -2993,23 +2993,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-409442",
-    "title": "《기계 인간 유령》",
-    "venue": "경남도립미술관",
-    "city": "창원",
-    "lat": 35.23946151632929,
-    "lon": 128.6908488376953,
-    "genre": "기타",
-    "startDate": "2026-11-25",
-    "endDate": "2027-02-14",
-    "price": 1000,
-    "priceText": "성인 1,000원 / 청소년, 군인 700원",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/7a1c86fada4f4eb0a4b908bf501e6d13.png",
-    "url": "https://www.gyeongnam.go.kr/gam/index.gyeong?menuCd=DOM_000003401001000000&amp;pageIndex=1&amp;exhibitKey=1586",
-    "address": "경상남도 창원시 의창구 용지로 296 경남도립미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-409463",
     "title": "의미는 그렇게 만들어진다",
     "venue": "경남도립미술관",
@@ -3023,6 +3006,23 @@
     "priceText": "성인 1,000원 / 청소년, 군인 700원",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/98273fae97024bfb822d49d14995726a.png",
     "url": "https://www.gyeongnam.go.kr/gam/index.gyeong?menuCd=DOM_000003401001000000&amp;pageIndex=1&amp;exhibitKey=1585",
+    "address": "경상남도 창원시 의창구 용지로 296 경남도립미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-409442",
+    "title": "《기계 인간 유령》",
+    "venue": "경남도립미술관",
+    "city": "창원",
+    "lat": 35.23946151632929,
+    "lon": 128.6908488376953,
+    "genre": "기타",
+    "startDate": "2026-11-25",
+    "endDate": "2027-02-14",
+    "price": 1000,
+    "priceText": "성인 1,000원 / 청소년, 군인 700원",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/7a1c86fada4f4eb0a4b908bf501e6d13.png",
+    "url": "https://www.gyeongnam.go.kr/gam/index.gyeong?menuCd=DOM_000003401001000000&amp;pageIndex=1&amp;exhibitKey=1586",
     "address": "경상남도 창원시 의창구 용지로 296 경남도립미술관",
     "source": "culture.go.kr"
   },
