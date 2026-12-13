@@ -4063,6 +4063,24 @@
     "source": "manual"
   },
   {
+    "id": "us-nmaa-louvre-islamic-2026",
+    "title": "From the Louvre: Masterpieces of Islamic Art",
+    "venue": "Smithsonian's National Museum of Asian Art",
+    "city": "워싱턴 D.C.",
+    "country": "US",
+    "lat": 38.888,
+    "lon": -77.0267,
+    "genre": "공예",
+    "startDate": "2026-09-26",
+    "endDate": "2027-01-18",
+    "price": 0,
+    "description": "루브르 박물관의 이슬람 미술 소장품 26점이 처음으로 미국에 건너와 스미스소니언 국립아시아미술관에서 선보이는 전시입니다. 7~19세기 스페인에서 인도까지 만들어진 상감 금속 대야, 안달루시아의 청동 사자, 페르시아 왕의 초상 등을 볼 수 있습니다.",
+    "thumbnail": "https://www.si.edu/sites/default/files/exhibitions/NMAA_From-the-Louvre.jpg",
+    "url": "https://my.si.edu/exhibitions/from-the-louvre-masterpieces-of-islamic-art",
+    "address": "1050 Independence Ave SW, Washington, DC 20560",
+    "source": "manual"
+  },
+  {
     "id": "jp-mariko-mori-2026",
     "title": "Mariko Mori: All That Shines",
     "venue": "Mori Art Museum",
@@ -4157,27 +4175,6 @@
     "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-11/a4e6973b/2829d241-115f-4bb2-b084-32a6d93f2c0b.jpg?w=1200",
     "url": "https://www.tokyoartbeat.com/events/-/Lou-Young-Bong-Silence/wabi/2026-12-16",
     "address": "4-11-5 Ginza, Chuo-ku, Tokyo 104-0061",
-    "tags": [
-      "작가전"
-    ],
-    "source": "manual"
-  },
-  {
-    "id": "jp-soejima-koganecho-2026",
-    "title": "副島しのぶ 「Animation Ritualities」",
-    "venue": "Site-A Gallery (Koganecho)",
-    "city": "요코하마",
-    "country": "JP",
-    "lat": 35.4413,
-    "lon": 139.6254,
-    "genre": "미디어",
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-13",
-    "price": 0,
-    "description": "요코하마 고가네초에서 몇 해 동안 살며 조사해 온 소에지마 시노부의 신작 스톱모션 인형 애니메이션 전시. 예전 홍등가였던 동네의 기억과 그곳에 살던 사람들의 이야기를 다시 들려준다. 고가 아래 작은 갤러리에서 일주일간.",
-    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-11/6519b672/34168a1f-a5f0-486a-98d1-62f78160d8f0.jpg?w=1200",
-    "url": "https://www.tokyoartbeat.com/events/-/Shinobu-Soejima-Animation-Ritualities/2-DCFAE5-A/2026-12-07",
-    "address": "1-6 Koganecho, Naka-ku, Yokohama, Kanagawa 231-0054",
     "tags": [
       "작가전"
     ],
