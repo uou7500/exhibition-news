@@ -2874,23 +2874,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-405146",
-    "title": "전북미술사 연구시리즈Ⅱ《참여의 미술, 온다라미술관》",
-    "venue": "전북도립미술관",
-    "city": "완주",
-    "lat": 35.72772282871498,
-    "lon": 127.10686658889357,
-    "genre": "기타",
-    "startDate": "2026-10-23",
-    "endDate": "2027-02-14",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/6faf22f1698b49fd8e23c81053647336.png",
-    "url": "https://www.jma.go.kr/web/page.php?pcode=AA02&amp;exhibit_code=26101919062984&amp;&amp;s_ecate=1",
-    "address": "전북특별자치도 완주군 구이면 모악산길 111-6 전북도립미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-405147",
     "title": "《징게 맹갱 외에밋들, 물이 있던 자리》",
     "venue": "전북도립미술관",
@@ -2904,6 +2887,23 @@
     "priceText": "무료",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/2db75224e69346ab9e5f9b711cca4bde.png",
     "url": "https://www.jma.go.kr/web/page.php?pcode=AA02&amp;exhibit_code=26101919100059&amp;&amp;s_ecate=1",
+    "address": "전북특별자치도 완주군 구이면 모악산길 111-6 전북도립미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-405146",
+    "title": "전북미술사 연구시리즈Ⅱ《참여의 미술, 온다라미술관》",
+    "venue": "전북도립미술관",
+    "city": "완주",
+    "lat": 35.72772282871498,
+    "lon": 127.10686658889357,
+    "genre": "기타",
+    "startDate": "2026-10-23",
+    "endDate": "2027-02-14",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/6faf22f1698b49fd8e23c81053647336.png",
+    "url": "https://www.jma.go.kr/web/page.php?pcode=AA02&amp;exhibit_code=26101919062984&amp;&amp;s_ecate=1",
     "address": "전북특별자치도 완주군 구이면 모악산길 111-6 전북도립미술관",
     "source": "culture.go.kr"
   },
@@ -3096,23 +3096,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-406392",
-    "title": "스페인 미술 거장전 - 피카소 | 미로 | 달리 : 20세기 그래픽 아트를 열다",
-    "venue": "고양시립 아람미술관",
-    "city": "고양",
-    "lat": 37.6614846053787,
-    "lon": 126.7744538751873,
-    "genre": "기타",
-    "startDate": "2026-10-21",
-    "endDate": "2027-02-21",
-    "price": 20000,
-    "priceText": "성인: 20,000원 &middot; 청소년 (만 14세~만 18세) 16,000원 &middot; 어린이(24개월~만 13세) 12,000원",
-    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/11/rdf_2026110521172497415.jpg",
-    "url": "https://www.artgy.or.kr/EH/EH0201V.aspx?showid=0000008497",
-    "address": "경기도 고양시 일산동구 중앙로 1286 고양시립 아람미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-402891",
     "title": "《린 허쉬만 리슨: 나의 [나]들》",
     "venue": "서울시립미술관",
@@ -3127,6 +3110,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/c66b151a834c4b20b02c4ed80d79b2b4.png",
     "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068",
     "address": "서울특별시 중구 덕수궁길 61 서울시립미술관 서소문본관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-406392",
+    "title": "스페인 미술 거장전 - 피카소 | 미로 | 달리 : 20세기 그래픽 아트를 열다",
+    "venue": "고양시립 아람미술관",
+    "city": "고양",
+    "lat": 37.6614846053787,
+    "lon": 126.7744538751873,
+    "genre": "기타",
+    "startDate": "2026-10-21",
+    "endDate": "2027-02-21",
+    "price": 20000,
+    "priceText": "성인: 20,000원 &middot; 청소년 (만 14세~만 18세) 16,000원 &middot; 어린이(24개월~만 13세) 12,000원",
+    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/11/rdf_2026110521172497415.jpg",
+    "url": "https://www.artgy.or.kr/EH/EH0201V.aspx?showid=0000008497",
+    "address": "경기도 고양시 일산동구 중앙로 1286 고양시립 아람미술관",
     "source": "culture.go.kr"
   },
   {
