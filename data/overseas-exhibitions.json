@@ -4061,5 +4061,23 @@
     "url": "https://www.205hudsongallery.org/calendar/know-how",
     "address": "205 Hudson St, New York, NY 10013",
     "source": "manual"
+  },
+  {
+    "id": "us-nmaa-louvre-islamic-2026",
+    "title": "From the Louvre: Masterpieces of Islamic Art",
+    "venue": "Smithsonian's National Museum of Asian Art",
+    "city": "워싱턴 D.C.",
+    "country": "US",
+    "lat": 38.888,
+    "lon": -77.0267,
+    "genre": "공예",
+    "startDate": "2026-09-26",
+    "endDate": "2027-01-18",
+    "price": 0,
+    "description": "루브르 박물관의 이슬람 미술 소장품 26점이 처음으로 미국에 건너와 스미스소니언 국립아시아미술관에서 선보이는 전시입니다. 7~19세기 스페인에서 인도까지 만들어진 상감 금속 대야, 안달루시아의 청동 사자, 페르시아 왕의 초상 등을 볼 수 있습니다.",
+    "thumbnail": "https://www.si.edu/sites/default/files/exhibitions/NMAA_From-the-Louvre.jpg",
+    "url": "https://my.si.edu/exhibitions/from-the-louvre-masterpieces-of-islamic-art",
+    "address": "1050 Independence Ave SW, Washington, DC 20560",
+    "source": "manual"
   }
 ]
