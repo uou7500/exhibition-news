@@ -1155,5 +1155,26 @@
     "lon": 127.0105,
     "url": "https://iah.kr/",
     "note": "신당동 이화빌딩 1층의 전시공간 (화요일 휴관)"
+  },
+  {
+    "id": "artcenter-yesului-sigan",
+    "name": "아트센터 예술의시간",
+    "search": "아트센터예술의시간 독산동",
+    "area": "범안로9길",
+    "lat": 37.4705,
+    "lon": 126.896,
+    "url": "https://artnet.kr/p/group-exhibitions/1472",
+    "instagram": "https://www.instagram.com/artmoment.doksan/",
+    "note": "금천구 독산동의 비영리 아트센터. 3·4층 전시장에서 신진·중견 작가 기획전과 참여형 프로그램을 연다(2026-12-19 《한 달, 예술학교 2026》 개막)."
+  },
+  {
+    "id": "small-art-museum-studio131-ulsan",
+    "name": "작은미술관 (창작스튜디오 131)",
+    "search": "창작스튜디오131 장생포",
+    "area": "장생포고래로",
+    "lat": 35.502,
+    "lon": 129.3693,
+    "url": "https://artnet.kr/p/solo-exhibitions/1667",
+    "note": "울산 남구 장생포의 레지던시 창작스튜디오 131 1층 작은미술관. 입주작가 결과 개인전이 열린다(2026-12 윤윤상 《남회귀선.zip》)."
   }
 ]
