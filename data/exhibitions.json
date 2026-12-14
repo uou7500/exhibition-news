@@ -685,6 +685,23 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-413382",
+    "title": "[청주 갤러리 원] A관 B관 한국도예협회 정기협회전",
+    "venue": "CGV청주(서문) 갤러리원 1층",
+    "city": "청주",
+    "lat": 36.63508289706297,
+    "lon": 127.4869596346555,
+    "genre": "공예",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-20",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/9f9ec3c163c54d939e68ea749f908621.jpg",
+    "url": "https://www.instagram.com/cheongju_gallery_one/",
+    "address": "충청북도 청주시 상당구 상당로81번길 63 CGV청주(서문)",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-412605",
     "title": "《풍경을 사유하는 감각》",
     "venue": "갤러리 지하",
@@ -887,6 +904,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/cf44ba4fd05d4faebd380cbfee3ae20c.jpg",
     "url": "https://tlent.imweb.me/",
     "address": "서울특별시 광진구 능동로 76 나루아트센터",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-413411",
+    "title": "대전광역시 서예진흥원 <2026 전통서예교육프로그램 수강생 작품전>",
+    "venue": "대전광역시 서예진흥원",
+    "city": "대전",
+    "lat": 36.3279462175106,
+    "lon": 127.422870350103,
+    "genre": "회화",
+    "startDate": "2026-12-21",
+    "endDate": "2026-12-24",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/fdea3069015f4381b02f91c4db3d5ca2.jpg",
+    "url": "https://www.daejeon.go.kr/djseoye",
+    "address": "대전광역시 중구 중앙로 119 7층",
     "source": "culture.go.kr"
   },
   {
@@ -1113,6 +1147,23 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-413352",
+    "title": "김태희 개인전 《망각의 서 Histories of Oblivion》",
+    "venue": "우리미술관",
+    "city": "인천",
+    "lat": 37.48568535890849,
+    "lon": 126.62340498771852,
+    "genre": "기타",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/0d020904f027468f9fc777d7958a20e9.jpg",
+    "url": "https://archivist.kr/exi?m=gov&amp;i=1796555980",
+    "address": "인천광역시 제물포구 화도진로186번길 10 우리미술관",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-413348",
     "title": "[아트플러그 연수] 홍해은 개인전《액자식 구성 2》",
     "venue": "연수문화재단",
@@ -1285,23 +1336,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-412985",
-    "title": "부평구문화재단 출범 20주년 기념 아카이브전",
-    "venue": "부평아트센터",
-    "city": "인천",
-    "lat": 37.48236906311486,
-    "lon": 126.70480121658659,
-    "genre": "기타",
-    "startDate": "2026-12-10",
-    "endDate": "2026-12-30",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/f4fbf4cd49964933b843b1bbc8c6ddbc.png",
-    "url": "https://www.bpcf.or.kr/bpcf/pgm/perform/display/view.do?menuNo=200032&amp;pageIndex=1&amp;year=2026&amp;month=12&amp;direction=&amp;prfrmIdx=5536&amp;ptyCd=&amp;kindCd=&amp;searchKeyword=",
-    "address": "인천광역시 부평구 아트센터로 166 부평아트센터",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-413202",
     "title": "2026 디지털아트 컬처랩 쇼케이스 《오픈 랩(OPEN LAB)》",
     "venue": "광주미디어아트 플랫폼",
@@ -1316,6 +1350,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/558d15fac53a477e9e733cdc817f71a5.png",
     "url": "https://gmap.gwangju.go.kr/",
     "address": "전남광주통합특별시 남구 천변좌로338번길 7 광주미디어아트 플랫폼",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-412985",
+    "title": "부평구문화재단 출범 20주년 기념 아카이브전",
+    "venue": "부평아트센터",
+    "city": "인천",
+    "lat": 37.48236906311486,
+    "lon": 126.70480121658659,
+    "genre": "기타",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-30",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/f4fbf4cd49964933b843b1bbc8c6ddbc.png",
+    "url": "https://www.bpcf.or.kr/bpcf/pgm/perform/display/view.do?menuNo=200032&amp;pageIndex=1&amp;year=2026&amp;month=12&amp;direction=&amp;prfrmIdx=5536&amp;ptyCd=&amp;kindCd=&amp;searchKeyword=",
+    "address": "인천광역시 부평구 아트센터로 166 부평아트센터",
     "source": "culture.go.kr"
   },
   {
