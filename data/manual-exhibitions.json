@@ -7027,5 +7027,21 @@
     "url": "https://artnet.kr/p/solo-exhibitions/1643",
     "address": "서울 종로구 율곡로3길 87",
     "source": "manual"
+  },
+  {
+    "id": "manual-ia-dream-studio-2026",
+    "title": "2026 꿈의 스튜디오 제주 결과보고전 《우리들의 꿈, 우리들의 미래》",
+    "venue": "예술공간 이아",
+    "city": "제주",
+    "lat": 33.5127,
+    "lon": 126.5262,
+    "genre": "기타",
+    "startDate": "2026-12-20",
+    "endDate": "2026-12-27",
+    "price": null,
+    "description": "제주문화예술재단의 문화예술교육 '꿈의 스튜디오 제주'에 7~11월 참여한 아동·청소년 34명과 지역 예술가 6명이 함께 만든 작업을 보여 주는 결과보고전입니다. 20일 오후 3시 개막식에서는 이현태 작가의 사운드아트 퍼포먼스가 열립니다. 오전 10시~오후 6시, 월요일·공휴일 휴관.",
+    "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603545",
+    "address": "제주 제주시 중앙로14길 21",
+    "source": "manual"
   }
 ]
