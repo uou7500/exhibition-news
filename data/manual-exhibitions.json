@@ -7194,5 +7194,172 @@
       "졸업전시"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-kimreeaa-things-we-brought-home-2026",
+    "title": "Kim Gideon · Lee Jieun 2인전 《Things We Brought Home》",
+    "venue": "김리아갤러리 (Kim Reeaa Gallery)",
+    "city": "서울",
+    "lat": 37.5252,
+    "lon": 127.0476,
+    "genre": "회화",
+    "startDate": "2026-11-26",
+    "endDate": "2026-12-23",
+    "price": 0,
+    "description": "두 작가 Kim Gideon과 Lee Jieun이 '집으로 가져온 것들'이라는 제목 아래 함께 꾸린 2인전입니다. 청담동의 작은 갤러리에서 열리며 관람은 무료입니다. 월·화요일은 쉽니다.",
+    "url": "https://seoulartradar.com/e/ext-exh-ext-user-kimreeaa-3.html",
+    "address": "서울 강남구 압구정로75길 5",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual",
+    "_note": "작가 한글 표기 미확인이라 영문 그대로. 공식 페이지 https://www.kimreeaa.com/exhibitions/55-kim-gideon-lee-jieun-things-we-brought-home/ (권한 문제로 직접 열지 못함, seoulartradar로 확인)"
+  },
+  {
+    "id": "manual-gallerywe-bappasuhaengdo-2026",
+    "title": "홍원표 개인전 《바빠수행도》",
+    "venue": "갤러리 위 (Gallery We)",
+    "city": "서울",
+    "lat": 37.5236,
+    "lon": 127.0427,
+    "genre": "회화",
+    "startDate": "2026-11-18",
+    "endDate": "2026-12-19",
+    "price": 0,
+    "description": "동양화를 공부한 홍원표 작가가 붓과 먹의 선을 즉흥적인 드로잉으로 풀어낸 개인전입니다. 바쁜 와중에도 희망을 잃지 않는 캐릭터 '바라바파'와 이름 없는 인물들이 화면 위를 자유롭게 떠다닙니다. 일·월요일 휴관, 관람 무료.",
+    "url": "https://www.gallerywe.com/exhibition/?uid=143663&mod=document",
+    "address": "서울 강남구 도산대로56길 15-1",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual",
+    "_note": "정보 출처는 seoulartradar 상세(https://seoulartradar.com/e/ext-exh-ext-user-gallerywe-3.html). 공식 url은 권한 문제로 직접 열지 못함. 12-19 종료로 기간 짧음."
+  },
+  {
+    "id": "manual-hongti-stealth-2026",
+    "title": "《스텔스 須照寿 - STEALTH》",
+    "venue": "홍티아트센터",
+    "city": "부산",
+    "lat": 35.0745,
+    "lon": 128.9765,
+    "genre": "조각·설치",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-23",
+    "price": 0,
+    "description": "전시장 안에 신사 모양의 가상 사당을 세우고, 스텔스 기술에 쓰이는 소재로 만든 지구본 'BLACK PLANET'을 모신 설치 전시입니다. 근대 이후 한국과 일본 사이의 문화·정치·종교적 긴장과, 오늘날 되살아나는 과거의 유산을 다룹니다. 관람 무료, 오전 10시~오후 6시.",
+    "thumbnail": "https://seoulartradar.com/og/e/ext-exh-ext-user-busan-ce50d9-4.jpg",
+    "url": "http://hongti.bscf.or.kr/exhibition/exhibition_view.php?sn=55",
+    "address": "부산 사하구 다산로106번길 6",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual",
+    "_note": "작가 이름은 출처에 없음. 홍티아트센터는 부산문화재단 레지던시(공공) — 큰 기관 여부 판단 필요. 정보 출처 seoulartradar 상세. 좌표는 추정."
+  },
+  {
+    "id": "manual-karin-gonghaengjae-pearl-2026",
+    "title": "공행재 개인전 《親愛하는 진주氏》",
+    "venue": "카린갤러리",
+    "city": "부산",
+    "lat": 35.1593,
+    "lon": 129.1762,
+    "genre": "공예",
+    "startDate": "2026-12-08",
+    "endDate": "2027-01-10",
+    "price": 0,
+    "description": "오랜 시간 모은 진주에 섬세한 금속 세공을 더한 공행재 작가의 장신구 전시입니다. 진주마다 다른 빛깔과 광택, 자연스러운 곡선을 억지로 다듬지 않고 그대로 살렸습니다. 해운대 달맞이길의 카린갤러리에서 열립니다.",
+    "url": "https://www.contemporaryartinstitute.com/dpbbs/board.php?bo_table=ex_current&wr_id=1967",
+    "address": "부산 해운대구 달맞이길65번길 154",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual",
+    "_note": "같은 건물 2층 윤종석 《BEYOND》는 이미 있음(층 정보는 출처에 없음). 정보 출처 seoulartradar 상세 https://seoulartradar.com/e/ext-exh-ext-user-busan-2b56ed-6.html. 좌표 추정."
+  },
+  {
+    "id": "manual-kyonggi-anim-patchwork-2026",
+    "title": "경기대학교 애니메이션학과 제25회 졸업전시회 《PATCHWORK》",
+    "venue": "갤러리은 2층",
+    "city": "서울",
+    "lat": 37.5743,
+    "lon": 126.9848,
+    "genre": "미디어",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-28",
+    "price": 0,
+    "description": "경기대학교 애니메이션학과 졸업 예정 작가 6명이 애니메이션·웹툰·게임 일러스트를 선보이는 졸업전시입니다. 서로 다른 조각이 모여 한 작품을 이룬다는 뜻을 제목에 담았습니다. 인사동 쌈지길 맞은편 갤러리은 2층, 매일 오전 10시~오후 7시, 무료.",
+    "thumbnail": "https://cdn.seoulcity.co.kr/news/thumbnail/202612/553337_384318_2119_v150.jpg",
+    "url": "https://www.newstap.co.kr/news/articleView.html?idxno=340147",
+    "address": "서울 종로구 인사동길 45-1",
+    "tags": [
+      "졸업전시"
+    ],
+    "keywords": [
+      "경기대 졸업전",
+      "경기대 애니메이션"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-dongguk-wise-culturedesign-grad-2026",
+    "title": "2026 동국대학교 WISE캠퍼스 디자인미술학과 문화산업디자인전공 졸업전시",
+    "venue": "마루아트센터",
+    "city": "서울",
+    "lat": 37.574,
+    "lon": 126.9853,
+    "genre": "디자인",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-21",
+    "price": null,
+    "description": "동국대 WISE캠퍼스(경주) 디자인미술학과 문화산업디자인전공 졸업 예정자들이 서울 인사동 마루아트센터에서 여는 졸업전시입니다. 같은 학과 불교미술전공은 12월 23일부터 동덕아트갤러리에서 따로 전시합니다.",
+    "url": "https://www.veritas-a.com/news/articleView.html?idxno=642520",
+    "address": "서울 종로구 인사동길 35-4",
+    "tags": [
+      "졸업전시"
+    ],
+    "keywords": [
+      "동국대 졸업전",
+      "동국대 경주"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-space548-seven-rooms-2026",
+    "title": "대구 청년작가 7인 기획전 《Seven rooms》",
+    "venue": "SPACE 548 (갤러리카페)",
+    "city": "합천",
+    "lat": 35.713,
+    "lon": 128.195,
+    "genre": "기타",
+    "startDate": "2026-12-16",
+    "endDate": "2027-02-14",
+    "price": 0,
+    "description": "대구에서 활동하는 청년작가 강유리·권효정·박예림·손형주·신주현·양수진·전관호 7명이 각자의 '방'을 꾸미듯 작업을 보여 주는 기획전입니다. 합천 가야산 자락 갤러리카페가 작가에게 공간을 무료로 내주고, 관람도 무료입니다.",
+    "thumbnail": "https://www.artinsight.co.kr/data/news/2612/20261215010804_a8ff22c6f5d5.jpg",
+    "url": "https://www.artinsight.co.kr/news/view2.php?no=83761",
+    "address": "경남 합천군 야로면 가야산로 548",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-galleryup-fallinline-2026",
+    "title": "김미현 · 이휘연 신진작가 2인전 《Fall in line · 緣》",
+    "venue": "워커힐 호텔 4층 오크룸 (갤러리 유피)",
+    "city": "서울",
+    "lat": 37.5555,
+    "lon": 127.1105,
+    "genre": "회화",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-27",
+    "price": null,
+    "description": "부산 갤러리 유피가 신진작가 김미현·이휘연을 소개하는 연말 2인전입니다. '제자리로 돌아온다'는 뜻의 제목 아래 두 작가의 작업을 워커힐 호텔 4층 오크룸에서 선보입니다. 오프닝은 12월 20일 오후 5시.",
+    "url": "https://www.fnnews.com/news/202611251054541273",
+    "address": "서울 광진구 워커힐로 177",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
   }
 ]
