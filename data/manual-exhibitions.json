@@ -7043,5 +7043,156 @@
     "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603545",
     "address": "제주 제주시 중앙로14길 21",
     "source": "manual"
+  },
+  {
+    "id": "manual-coso-gijuyeon-2026",
+    "title": "기주연 개인전 《섬은 뒤엎고 뒤덮여 뒤집힌다》",
+    "venue": "코소 (COSO)",
+    "city": "서울",
+    "lat": 37.5666,
+    "lon": 126.9963,
+    "genre": "조각·설치",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-23",
+    "price": null,
+    "description": "작가가 주말마다 아버지와 지낸 강화도와 그곳에서 자라는 식물을 바탕으로 한 전시입니다. 종이 모듈과 농업용 그물을 계단과 전시장 곳곳에 다시 엮어, 자라나고 놓아주는 과정을 보여 줍니다. 관람 시간은 오후 1시부터 7시까지입니다.",
+    "thumbnail": "https://cdn.imweb.me/thumbnail/20261212/c3498ed822125.jpg",
+    "url": "https://cosocoso.kr/exhibition/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176965027&t=board",
+    "address": "서울 중구 창경궁로5길 32",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-arko-leap-arko-2026",
+    "title": "지역예술도약지원 통합전시 《2026 ARKO LEAP》 (아르코미술관)",
+    "venue": "아르코미술관",
+    "city": "서울",
+    "lat": 37.5815,
+    "lon": 127.0036,
+    "genre": "기타",
+    "startDate": "2026-12-18",
+    "endDate": "2027-02-14",
+    "price": 0,
+    "description": "한국문화예술위원회의 지역예술도약지원 사업에 참여한 지역 작가들을 모은 통합전시입니다. 아르코미술관에서는 김영진·이하림·정민정·진주아 작가의 작업을 보여 줍니다. 서울 밖에서 활동하는 작가들을 만날 수 있는 자리입니다.",
+    "thumbnail": "https://oqrvbstopuppznxqoonp.supabase.co/storage/v1/object/public/exhibition-images/cms/e54b25a8-3d45-4a97-a2d2-19becc600efd/original.jpg",
+    "url": "https://gallrmap.com/exhibitions/2026-arko-leap-arko-art-center-8ea0/",
+    "address": "서울 종로구 동숭길 3",
+    "source": "manual"
+  },
+  {
+    "id": "manual-arko-leap-savina-2026",
+    "title": "지역예술도약지원 통합전시 《2026 ARKO LEAP》 (사비나미술관)",
+    "venue": "사비나미술관",
+    "city": "서울",
+    "lat": 37.6378,
+    "lon": 126.9187,
+    "genre": "기타",
+    "startDate": "2026-12-18",
+    "endDate": "2027-01-22",
+    "price": 0,
+    "description": "지역예술도약지원 사업 통합전시를 사비나미술관에서도 엽니다. 곽은지·권승찬·윤상정 작가가 참여합니다. 지역에서 자라 온 작가들의 작업을 은평 진관동에서 볼 수 있습니다.",
+    "thumbnail": "https://oqrvbstopuppznxqoonp.supabase.co/storage/v1/object/public/exhibition-images/cms/38599eae-3be6-4be1-8ab5-afa6bd0c8cf8/original.jpg",
+    "url": "https://gallrmap.com/exhibitions/2026-arko-leap-savina-museum-of-art-7cb5/",
+    "address": "서울 은평구 진관1로 93",
+    "source": "manual"
+  },
+  {
+    "id": "manual-nashinyoung-kimhongdo-2026",
+    "title": "나신영 개인전 《조용한 기록》",
+    "venue": "김홍도미술관 2관",
+    "city": "안산",
+    "lat": 37.3176,
+    "lon": 126.8486,
+    "genre": "회화",
+    "startDate": "2026-12-16",
+    "endDate": "2027-01-31",
+    "price": 0,
+    "description": "판화를 되풀이해 찍으면서 이미지가 바뀌고 닳아 가는 과정으로 기억과 장소, 기록을 살피는 전시입니다. 경기문화재단 '2026 경기예술지원 시각예술 첫 지원'으로 열립니다.",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781010",
+    "address": "경기 안산시 상록구 충장로 422",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-hinohyno-kimhongdo-2026",
+    "title": "히노-하이노 개인전 《검은풍경-0의 무게》",
+    "venue": "김홍도미술관 2관",
+    "city": "안산",
+    "lat": 37.3176,
+    "lon": 126.8486,
+    "genre": "조각·설치",
+    "startDate": "2026-12-16",
+    "endDate": "2027-01-31",
+    "price": 0,
+    "description": "인터넷의 혐오 표현을 외워 옮겨 적은 뒤 지우고, 그 지우개 찌꺼기로 사진·영상·콜라주·설치를 만든 전시입니다. 관람객이 참여하는 설치도 있고, 주말에는 1인 퍼포먼스 《추도》를 할 예정입니다.",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781010",
+    "address": "경기 안산시 상록구 충장로 422",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-redbox-kidari-2026",
+    "title": "키다리갤러리 기획전 《RED BOX 2026》",
+    "venue": "키다리갤러리",
+    "city": "대구",
+    "lat": 35.877,
+    "lon": 128.736,
+    "genre": "회화",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-30",
+    "price": null,
+    "description": "강민지·강지만·김규비·나연·씩씩·이기택·조은아 작가가 10호 이하의 작은 작품 20점으로 사랑을 이야기하는 연말 단체전입니다. 크리스마스 선물처럼 작은 위로를 건네려는 전시입니다.",
+    "url": "https://www.imaeil.com/page/view/2026121111141350584",
+    "address": "대구 동구 신서로21길 3-5",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-dead-letter-office-shinhan-2026",
+    "title": "《데드 레터 오피스 Dead Letter Office》 설고은 · 이주영 · 임희재 · 정철규",
+    "venue": "신한갤러리",
+    "city": "서울",
+    "lat": 37.4995,
+    "lon": 127.0447,
+    "genre": "회화",
+    "startDate": "2026-12-22",
+    "endDate": "2027-01-27",
+    "price": 0,
+    "description": "신한 영 아티스트 페스타 출신 작가 네 명의 단체전입니다. 주소 불명으로 돌아온 우편물(데드 레터)을 실패가 아니라 끝나지 않은 소통과 가능성으로 읽습니다. 모듈 회화, 텍스트·목탄 작업, 철새 디오라마 회화 등을 보여 줍니다. 일·월·공휴일 휴관.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-1f45e0fd16bd328dd6b29f989013b3a5_d4a5169399cf02eda8eaf9eeeaa36b7583979541_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1478",
+    "address": "서울 강남구 역삼로 251",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-gwangju-univ-unfold-2026",
+    "title": "광주대학교 사진영상미디어학과 제30회 졸업전시 《UNFOLD》",
+    "venue": "광주대학교 극기관 3층",
+    "city": "광주",
+    "lat": 35.11,
+    "lon": 126.877,
+    "genre": "사진",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-21",
+    "price": null,
+    "description": "졸업을 앞둔 학생 11명이 대학에서 익힌 감각으로 만든 사진·영상 작품을 선보입니다. '펼치다·드러내다'라는 뜻의 UNFOLD를 주제로 극기관 3층 스튜디오와 실습실, 복도에서 열립니다. 관람 시간은 오전 10시~오후 6시입니다.",
+    "thumbnail": "https://cdn.veritas-a.com/news/photo/202612/643040_557303_2111.jpg",
+    "url": "https://www.veritas-a.com/news/articleView.html?idxno=643040",
+    "address": "광주 남구 효덕로 277",
+    "tags": [
+      "졸업전시"
+    ],
+    "source": "manual"
   }
 ]
