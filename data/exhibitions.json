@@ -187,6 +187,23 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-413645",
+    "title": "마음에 피어난 민화의 풍경 - 두번째 양양 민화사랑회 회원전",
+    "venue": "양양문화복지회관",
+    "city": "양양",
+    "lat": 38.0770173957,
+    "lon": 128.626903467,
+    "genre": "기타",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-18",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/429d90dd8bc742ce85fbc21645f53a0b.jpg",
+    "url": "https://www.yycf.or.kr/contents/general_notices_view.html?idx=2011&amp;bbs_idx=1&amp;page=1&amp;key=",
+    "address": "강원특별자치도 양양군 양양읍 일출로 540 양양 문화복지회관",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-400464",
     "title": "2026년 경운박물관 특별기획전 <아름다운 기증, 소중한 모음Ⅴ>",
     "venue": "경운박물관",
@@ -274,6 +291,23 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-412187",
+    "title": "2026 제26회 국민대학교 미술학부 회화전공 졸업전시 《때로는 ( )을 믿는 마음으로》",
+    "venue": "국민대학교 예술대학",
+    "city": "서울",
+    "lat": 37.6108694,
+    "lon": 126.99728890000006,
+    "genre": "회화",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-19",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2459278248b940a594f7fb7f2964558a.jpg",
+    "url": "https://archivist.kr/exi?m=gov&amp;i=1796164616",
+    "address": "서울특별시 성북구 정릉로 77 - 0 국민대학교 예술관 BM2층 대극장",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-412061",
     "title": "멈춰있는 것은 없다",
     "venue": "금산갤러리",
@@ -289,23 +323,6 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120321365290898.jpg",
     "url": "http://www.keumsangallery.com",
     "address": "서울특별시 중구 소공로 46 서울 중구 소공로 46",
-    "source": "culture.go.kr"
-  },
-  {
-    "id": "culture-412187",
-    "title": "2026 제26회 국민대학교 미술학부 회화전공 졸업전시 《때로는 ( )을 믿는 마음으로》",
-    "venue": "국민대학교 예술대학",
-    "city": "서울",
-    "lat": 37.6108694,
-    "lon": 126.99728890000006,
-    "genre": "회화",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-19",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2459278248b940a594f7fb7f2964558a.jpg",
-    "url": "https://archivist.kr/exi?m=gov&amp;i=1796164616",
-    "address": "서울특별시 성북구 정릉로 77 - 0 국민대학교 예술관 BM2층 대극장",
     "source": "culture.go.kr"
   },
   {
@@ -631,6 +648,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/bb59c5f2929445fe8c1af8b4deedfabc.jpg",
     "url": "https://inartplatform.kr/program/view?no=1383",
     "address": "인천광역시 제물포구 제물량로218번길 3 인천아트플랫폼",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-413628",
+    "title": "한준 개인전 《 파생정의합설공간태 派生定義合說空間態 》",
+    "venue": "서학동사진미술관",
+    "city": "전주",
+    "lat": 35.8091922719513,
+    "lon": 127.151246591455,
+    "genre": "기타",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-20",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/19c574ed42a44d368e74b1d582fc7bca.jpg",
+    "url": "https://archivist.kr/exi?i=1797303033",
+    "address": "전북특별자치도 전주시 완산구 서학로 16-17 서학동사진미술관",
     "source": "culture.go.kr"
   },
   {
@@ -1113,23 +1147,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-412770",
-    "title": "김주원, 심다은, 이연미 <사실의 말투 According to>",
-    "venue": "16아카이브",
-    "city": "서울",
-    "lat": 37.5633707166453,
-    "lon": 126.998842453489,
-    "genre": "기타",
-    "startDate": "2026-12-09",
-    "endDate": "2026-12-27",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/3c0d37fbb1324e2f9bb37039f82580b6.png",
-    "url": "https://16akaiv.com/exhibitions/according-to",
-    "address": "서울특별시 중구 퇴계로45길 31-15 2층 16아카이브",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-413348",
     "title": "[아트플러그 연수] 홍해은 개인전《액자식 구성 2》",
     "venue": "연수문화재단",
@@ -1144,6 +1161,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121121282543641.jpg",
     "url": "https://www.ysfac.or.kr/user/cultural/events_view.php?sq=425&amp;search=YToxOntzOjEwOiJldmVudF9jb2RlIjtzOjk6IjAwMjAwMjAwMyI7fQ==",
     "address": "인천광역시 연수구 원인재로 115 연수구청 별관 3층",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-412770",
+    "title": "김주원, 심다은, 이연미 <사실의 말투 According to>",
+    "venue": "16아카이브",
+    "city": "서울",
+    "lat": 37.5633707166453,
+    "lon": 126.998842453489,
+    "genre": "기타",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/3c0d37fbb1324e2f9bb37039f82580b6.png",
+    "url": "https://16akaiv.com/exhibitions/according-to",
+    "address": "서울특별시 중구 퇴계로45길 31-15 2층 16아카이브",
     "source": "culture.go.kr"
   },
   {
@@ -1745,23 +1779,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-410137",
-    "title": "2026 K-뮤지엄 지역 순회 전시 및 투어 지원사업 <우주, 보이지 않는 것을 구성하는 방식 II>",
-    "venue": "국립중앙과학관",
-    "city": "대전",
-    "lat": 36.37620779663227,
-    "lon": 127.37523808598442,
-    "genre": "기타",
-    "startDate": "2026-11-25",
-    "endDate": "2026-12-31",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/b67ed833d69946ff8d26c19c6bfb1740.jpg",
-    "url": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&amp;mod=view&amp;no=2523882",
-    "address": "대전광역시 유성구 대덕대로 481 국립중앙과학관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-409649",
     "title": "Mountains as Mountains, Waters as Waters",
     "venue": "갤러리 팔조",
@@ -1777,6 +1794,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/11/show_2026112621172197322.jpg",
     "url": "http://www.gallerypalzo.com",
     "address": "대구광역시 수성구 용학로 145-3 대구 수성구 용학로 145-3",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-410137",
+    "title": "2026 K-뮤지엄 지역 순회 전시 및 투어 지원사업 <우주, 보이지 않는 것을 구성하는 방식 II>",
+    "venue": "국립중앙과학관",
+    "city": "대전",
+    "lat": 36.37620779663227,
+    "lon": 127.37523808598442,
+    "genre": "기타",
+    "startDate": "2026-11-25",
+    "endDate": "2026-12-31",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/b67ed833d69946ff8d26c19c6bfb1740.jpg",
+    "url": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&amp;mod=view&amp;no=2523882",
+    "address": "대전광역시 유성구 대덕대로 481 국립중앙과학관",
     "source": "culture.go.kr"
   },
   {
@@ -2807,23 +2841,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-410347",
-    "title": "지각의 층위와 그 지형 <Cartographies of the Seeing>",
-    "venue": "동강사진박물관",
-    "city": "영월",
-    "lat": 37.18203357235776,
-    "lon": 128.46138893603242,
-    "genre": "기타",
-    "startDate": "2026-11-13",
-    "endDate": "2027-02-14",
-    "price": 2000,
-    "priceText": "2,000원",
-    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026120121184701607.jpg",
-    "url": "https://www.dgphotomuseum.com/basic/view.do?n=611&amp;b=39&amp;k=1763&amp;p=1&amp;pu=4&amp;sortField=RGSDE&amp;n=611",
-    "address": "강원특별자치도 영월군 영월읍 영월로 1909-10 동강사진박물관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-410346",
     "title": "실재의 조건 <The Conditions of the Real>",
     "venue": "동강사진박물관",
@@ -2837,6 +2854,23 @@
     "priceText": "2,000원",
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026120121184775310.jpg",
     "url": "https://www.dgphotomuseum.com/basic/view.do?n=611&amp;b=39&amp;k=1761&amp;p=1&amp;pu=4&amp;sortField=RGSDE&amp;n=611",
+    "address": "강원특별자치도 영월군 영월읍 영월로 1909-10 동강사진박물관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-410347",
+    "title": "지각의 층위와 그 지형 <Cartographies of the Seeing>",
+    "venue": "동강사진박물관",
+    "city": "영월",
+    "lat": 37.18203357235776,
+    "lon": 128.46138893603242,
+    "genre": "기타",
+    "startDate": "2026-11-13",
+    "endDate": "2027-02-14",
+    "price": 2000,
+    "priceText": "2,000원",
+    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026120121184701607.jpg",
+    "url": "https://www.dgphotomuseum.com/basic/view.do?n=611&amp;b=39&amp;k=1763&amp;p=1&amp;pu=4&amp;sortField=RGSDE&amp;n=611",
     "address": "강원특별자치도 영월군 영월읍 영월로 1909-10 동강사진박물관",
     "source": "culture.go.kr"
   },
@@ -3320,23 +3354,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-412879",
-    "title": "2026 울산시립미술관 미디어 스크린 시민공모 《PLAY ▶ ULSAN》 선정작 상영",
-    "venue": "울산시립미술관",
-    "city": "울산",
-    "lat": 35.55790321816667,
-    "lon": 129.32079629369278,
-    "genre": "미디어",
-    "startDate": "2026-12-08",
-    "endDate": "2027-02-28",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026120921212935322.jpg",
-    "url": "https://www.ulsan.go.kr/s/uam/bbs/view.ulsan?bbsId=BBS_0000000000000174&amp;mId=001003001000000000&amp;dataId=61520&amp;page=1&amp;categoryCode1=1&amp;searchType=DATA_TITLE&amp;searchTxt=",
-    "address": "울산광역시 중구 미술관길 72 울산시립미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-412976",
     "title": "[이강하미술관] 국립현대미술관 보존처리 결과전시 《자아로부터》",
     "venue": "이강하 미술관",
@@ -3351,6 +3368,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/ebd6fce31b154482a07c10927fba54c6.png",
     "url": "https://booking.naver.com/booking/6/bizes/1795250",
     "address": "전남광주통합특별시 남구 3·1만세운동길 6 이강하 미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-412879",
+    "title": "2026 울산시립미술관 미디어 스크린 시민공모 《PLAY ▶ ULSAN》 선정작 상영",
+    "venue": "울산시립미술관",
+    "city": "울산",
+    "lat": 35.55790321816667,
+    "lon": 129.32079629369278,
+    "genre": "미디어",
+    "startDate": "2026-12-08",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026120921212935322.jpg",
+    "url": "https://www.ulsan.go.kr/s/uam/bbs/view.ulsan?bbsId=BBS_0000000000000174&amp;mId=001003001000000000&amp;dataId=61520&amp;page=1&amp;categoryCode1=1&amp;searchType=DATA_TITLE&amp;searchTxt=",
+    "address": "울산광역시 중구 미술관길 72 울산시립미술관",
     "source": "culture.go.kr"
   },
   {
@@ -3453,6 +3487,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202604/2e2d1b83578740d9b82c2323c7d78f92.jpg",
     "url": "https://gongju.museum.go.kr/prog/speclDspy/kor/sub02_02_03/view.do?dspyNo=97",
     "address": "충청남도 공주시 관광단지길 34 국립공주박물관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-413650",
+    "title": "《함께해, 양! -멀고도 가까운 양 이야기-》",
+    "venue": "국립민속박물관",
+    "city": "서울",
+    "lat": 37.58002383589378,
+    "lon": 126.97897680126626,
+    "genre": "기타",
+    "startDate": "2026-12-08",
+    "endDate": "2027-03-01",
+    "price": 0,
+    "priceText": "무료 / ※ 경복궁 관람료 별도",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/5ae63f00af344c0b998914bdfa4bc3c2.jpg",
+    "url": "https://www.nfm.go.kr/user/planexhibition/home/20/selectPlanExhibitionNView.do?planExhibitionIdx=1643&amp;page=1",
+    "address": "서울특별시 종로구 삼청로 37 국립민속박물관",
     "source": "culture.go.kr"
   },
   {
@@ -4029,7 +4080,7 @@
     "price": null,
     "priceText": "미정",
     "description": "한국전쟁 이후, 파리를 ‘현대예술의 수도’로 여긴 적지 않은 한국의 미술가들이 프랑스로 건너갔다. 이들은 2차 세계대전 이후 국제 미술의 중심을 두고 뉴욕과 경쟁하며 모더니즘의 영광을 되살리고자 했던 파리 미술계에서, 전 세계에서 건너온 미술가들과 교류하며 다양하고 새로운 현대미술을 경험하고 자신만의 세계를 구축해갔다. 이번 전시는 한국 미술가 최초로 1925년 파리로 건너간 이종우를 시작으로 1950-70년대 도불한 한국 미술가들의 예술세계를 입체적으로 조명한다. 전시는 낯선 장소에서 민족적 정체성을 모색하며 현대화를 추구하거나, 새로운 주제 탐구 및 매체 실험을 통해 미술의 경계를 확장한 도불(渡佛)작가들의 다양한 예술세계를 탐험하면서 이방인으로서 이들의 삶과 예술이 지닌 의미와 가치를 고찰한다.",
-    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/01/rdf_2026011421172749587.jpg",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/c78300c2c39741b580347d815d97428f.jpg",
     "url": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=2&amp;exhId=202601120002030",
     "address": "서울특별시 중구 세종대로 99 국립현대미술관 덕수궁관",
     "source": "culture.go.kr"
