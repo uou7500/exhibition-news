@@ -17,6 +17,23 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-412348",
+    "title": "와이아트갤러리 기획전 <Latent> 그룹전",
+    "venue": "와이아트갤러리",
+    "city": "서울",
+    "lat": 37.5623817630809,
+    "lon": 126.991642957434,
+    "genre": "기타",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-16",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/4e8192b7407049e78484f474fcc7908a.jpg",
+    "url": "https://blog.naver.com/gu5658/224507331632",
+    "address": "서울특별시 중구 퇴계로27길 28 한영빌딩 지하1층 3호 와이아트갤러리",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-413723",
     "title": "작은 허락, 긴 호흡",
     "venue": "고양어울림누리 어울림미술관",
@@ -84,23 +101,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-407761",
-    "title": "[우리동네 MG갤러리] 전재석 작가 《익숙한 풍경 다시 바라보기》",
-    "venue": "MG초읍동새마을금고 본점 우리동네MG갤러리",
-    "city": "부산",
-    "lat": 35.178652742064,
-    "lon": 129.053483079556,
-    "genre": "기타",
-    "startDate": "2026-11-23",
-    "endDate": "2026-12-18",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/964b2e9385584319872fbc4202c7ec6d.jpg",
-    "url": "https://mggallery.kr/",
-    "address": "부산광역시 부산진구 성지로 90 2층",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-407766",
     "title": "[우리동네 MG갤러리] 유재희 작가 《잠깐 반짝였던 것들의 자리》",
     "venue": "MG북울산새마을금고 우리동네 MG갤러리",
@@ -115,6 +115,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/feefbf50865f4907bb2a39a24bf479a6.jpg",
     "url": "https://mggallery.kr",
     "address": "울산광역시 북구 명촌로 52 2층",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-407761",
+    "title": "[우리동네 MG갤러리] 전재석 작가 《익숙한 풍경 다시 바라보기》",
+    "venue": "MG초읍동새마을금고 본점 우리동네MG갤러리",
+    "city": "부산",
+    "lat": 35.178652742064,
+    "lon": 129.053483079556,
+    "genre": "기타",
+    "startDate": "2026-11-23",
+    "endDate": "2026-12-18",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/964b2e9385584319872fbc4202c7ec6d.jpg",
+    "url": "https://mggallery.kr/",
+    "address": "부산광역시 부산진구 성지로 90 2층",
     "source": "culture.go.kr"
   },
   {
@@ -239,23 +256,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-412187",
-    "title": "2026 제26회 국민대학교 미술학부 회화전공 졸업전시 《때로는 ( )을 믿는 마음으로》",
-    "venue": "국민대학교 예술대학",
-    "city": "서울",
-    "lat": 37.6108694,
-    "lon": 126.99728890000006,
-    "genre": "회화",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-19",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2459278248b940a594f7fb7f2964558a.jpg",
-    "url": "https://archivist.kr/exi?m=gov&amp;i=1796164616",
-    "address": "서울특별시 성북구 정릉로 77 - 0 국민대학교 예술관 BM2층 대극장",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-412061",
     "title": "멈춰있는 것은 없다",
     "venue": "금산갤러리",
@@ -271,6 +271,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120321365290898.jpg",
     "url": "http://www.keumsangallery.com",
     "address": "서울특별시 중구 소공로 46 서울 중구 소공로 46",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-412187",
+    "title": "2026 제26회 국민대학교 미술학부 회화전공 졸업전시 《때로는 ( )을 믿는 마음으로》",
+    "venue": "국민대학교 예술대학",
+    "city": "서울",
+    "lat": 37.6108694,
+    "lon": 126.99728890000006,
+    "genre": "회화",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-19",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2459278248b940a594f7fb7f2964558a.jpg",
+    "url": "https://archivist.kr/exi?m=gov&amp;i=1796164616",
+    "address": "서울특별시 성북구 정릉로 77 - 0 국민대학교 예술관 BM2층 대극장",
     "source": "culture.go.kr"
   },
   {
@@ -719,6 +736,23 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-413106",
+    "title": "[충북갤러리 서울] 최규락 개인전 <합리적 급진주의자>",
+    "venue": "인사아트센터 충북갤러리",
+    "city": "서울",
+    "lat": 37.57384613490149,
+    "lon": 126.98460180735796,
+    "genre": "기타",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-21",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/7b95f689b824447691fc0b7f2e043873.jpg",
+    "url": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&amp;mod=view&amp;no=2537021",
+    "address": "서울특별시 종로구 인사동길 41-1 인사아트센터",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-410345",
     "title": "류이섭 RYU ISEUP, , 2026 초대전",
     "venue": "갤러리제이원",
@@ -1126,23 +1160,6 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121121282543641.jpg",
     "url": "https://www.ysfac.or.kr/user/cultural/events_view.php?sq=425&amp;search=YToxOntzOjEwOiJldmVudF9jb2RlIjtzOjk6IjAwMjAwMjAwMyI7fQ==",
     "address": "인천광역시 연수구 원인재로 115 연수구청 별관 3층",
-    "source": "culture.go.kr"
-  },
-  {
-    "id": "culture-412770",
-    "title": "김주원, 심다은, 이연미 <사실의 말투 According to>",
-    "venue": "16아카이브",
-    "city": "서울",
-    "lat": 37.5633707166453,
-    "lon": 126.998842453489,
-    "genre": "기타",
-    "startDate": "2026-12-09",
-    "endDate": "2026-12-27",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/3c0d37fbb1324e2f9bb37039f82580b6.png",
-    "url": "https://16akaiv.com/exhibitions/according-to",
-    "address": "서울특별시 중구 퇴계로45길 31-15 2층 16아카이브",
     "source": "culture.go.kr"
   },
   {
@@ -2019,24 +2036,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-412714",
-    "title": "멀티플 포커스 Multiple Focus",
-    "venue": "갤러리 플래닛",
-    "city": "서울",
-    "lat": 37.5275164514377,
-    "lon": 127.045900812708,
-    "genre": "사진",
-    "startDate": "2026-12-09",
-    "endDate": "2027-01-08",
-    "price": 0,
-    "priceText": "무료",
-    "description": "갤러리 플래닛은 2026년 12월 9일부터 2027년 1월 8일까지 홍세진 개인전 《멀티플 포커스 Multiple Focus》를 개최한다. 작가는 청각을 매개로 한 자신의 감각 경험에서 출발해, 기술과 신체, 환경이 맞물리며 세계가 구성되는 과정을 회화로 탐구해 왔다. 이번 전시는 하나의 초점으로 수렴하지 않는 감각의 구조를 제안하며, 금속판 작업을 더한 신작 회화를 선보인다\n\n초점이 맞지 않은 사진은 대개 버려지지만, 그 빗나간 자리에 미처 눈여겨보지 못한 풍경이 선명하게 담기기도 한다. 이번 전시 《멀티플 포커스》는 이처럼 초점이 어긋나는 자리에서 출발해, 감각을 하나의 중심으로 모으지 않는 태도를 제안한다. 제목에서 'multiple focus'는 여러 초점이 따로 존재한다는 뜻이 아니라, 하나의 초점이 맞춰지는 과정 자체에 다중성이 깃들어 있다는 의미이다. 초점은 대상과 빛, 그리고 장치의 관계 속에서 조율을 거쳐 생기며, 무언가를 선명하게 할수록 다른 무언가는 흐려지는 양가적인 것이다.\n\n청각을 매개로 한 자신의 감각 경험에서 출발한 홍세진은 감각을 고정된 능력이 아니라 기술과 신체, 환경의 조건에 따라 변하는 과정으로 인식한다. 작가에게 그림을 그리는 일은 소리를 찾아가는 과정과 닮아 있다. 탁하고 소란하게 들리는 소리가 색을 고르는 기준이 되고, 화면 위의 색과 형태가 다시 작가의 시선과 행위를 이끈다. 물감은 밀어내고 긁어내고 덧입혀져 평면성과 질감을 만들며, 마스킹으로 설정한 경계와 노이즈, 스크래치는 작업의 시간이 남긴 흔적이다.\n\n이번 전시는 신작 17점으로 구성된다. 신작 회화에서는 건축적 구조, 산업 풍경, 기계 사물, 식물 같은 형상이 한 화면에 겹쳐 놓인다. 기하학적인 건축 공간은 무한히 증식할 수 있는 뼈대를 암시한다. 그러나 현실의 건축은 중력과 재료, 기술의 한계 속에서만 세워진다. 각 형상은 저마다 방향과 깊이를 암시하지만, 어느 하나의 원근이나 물리 법칙도 화면 전체를 통합하지 못한다.\n\n〈납작한 그림자〉와 〈얇은 껍질〉 시리즈에서는 얇은 스테인리스 스틸 판이 캔버스에 붙고 그 위에 붓질이 더해진다. 여기서 금속은 재현의 대상이 아니라 실제 물질로서 화면에 개입하며, 회화적 깊이와 재료의 물리적 깊이가 교차한다. 같은 제목의 〈TYPE-1〉은 설치 작품과 회화로 함께 선보이며, 반복되는 식물의 형태 단위가 건축의 조형 원리와 안테나의 형상을 함께 떠올리게 한다.\n\n관객이 화면 앞에서 시선을 옮길 때마다 그림은 새롭게 읽힌다. 중심과 주변은 미리 정해져 있지 않으며, 한 형상에 머물던 눈이 움직이면 그 관계도 달라진다. 전시는 정확과 부정확을 가르는 기준을 잠시 내려놓고, 초점이 어긋나는 순간 비로소 드러나는 세계로 관객을 이끈다. 하나의 초점으로 수렴하지 않는 이 화면 앞에서, 보는 일은 정해진 답을 찾는 것이 아니라 세계를 여러 번 다시 맞추어 보는 일이 된다.",
-    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120821222064585.jpg",
-    "url": "http://www.galleryplanet.co.kr",
-    "address": "서울특별시 강남구 압구정로71길 14 서울 강남구 압구정로71길 14",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-413376",
     "title": "겨울 속 봄 Ⅱ",
     "venue": "호리아트스페이스",
@@ -2892,23 +2891,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-409463",
-    "title": "의미는 그렇게 만들어진다",
-    "venue": "경남도립미술관",
-    "city": "창원",
-    "lat": 35.23946151632929,
-    "lon": 128.6908488376953,
-    "genre": "기타",
-    "startDate": "2026-11-25",
-    "endDate": "2027-02-14",
-    "price": 1000,
-    "priceText": "성인 1,000원 / 청소년, 군인 700원",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/98273fae97024bfb822d49d14995726a.png",
-    "url": "https://www.gyeongnam.go.kr/gam/index.gyeong?menuCd=DOM_000003401001000000&amp;pageIndex=1&amp;exhibitKey=1585",
-    "address": "경상남도 창원시 의창구 용지로 296 경남도립미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-409442",
     "title": "《기계 인간 유령》",
     "venue": "경남도립미술관",
@@ -2922,6 +2904,23 @@
     "priceText": "성인 1,000원 / 청소년, 군인 700원",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/7a1c86fada4f4eb0a4b908bf501e6d13.png",
     "url": "https://www.gyeongnam.go.kr/gam/index.gyeong?menuCd=DOM_000003401001000000&amp;pageIndex=1&amp;exhibitKey=1586",
+    "address": "경상남도 창원시 의창구 용지로 296 경남도립미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-409463",
+    "title": "의미는 그렇게 만들어진다",
+    "venue": "경남도립미술관",
+    "city": "창원",
+    "lat": 35.23946151632929,
+    "lon": 128.6908488376953,
+    "genre": "기타",
+    "startDate": "2026-11-25",
+    "endDate": "2027-02-14",
+    "price": 1000,
+    "priceText": "성인 1,000원 / 청소년, 군인 700원",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/98273fae97024bfb822d49d14995726a.png",
+    "url": "https://www.gyeongnam.go.kr/gam/index.gyeong?menuCd=DOM_000003401001000000&amp;pageIndex=1&amp;exhibitKey=1585",
     "address": "경상남도 창원시 의창구 용지로 296 경남도립미술관",
     "source": "culture.go.kr"
   },
@@ -3269,6 +3268,23 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-405277",
+    "title": "2026 서서울미술관 뉴미디어 신진작가전 《탈피하지 못하는 뱀은》",
+    "venue": "서울시립 서서울미술관",
+    "city": "서울",
+    "lat": 37.45774042867782,
+    "lon": 126.89553577659741,
+    "genre": "미디어",
+    "startDate": "2026-11-05",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/b7efad978195469f9be66485cc3f14ae.jpg",
+    "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1604602",
+    "address": "서울특별시 금천구 시흥대로79길 65 서울시립 서서울미술관",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-407765",
     "title": "[광명업사이클아트센터] 2026 하반기 기획전시 비닐 리;뷰",
     "venue": "광명업사이클아트센터",
@@ -3354,23 +3370,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-412879",
-    "title": "2026 울산시립미술관 미디어 스크린 시민공모 《PLAY ▶ ULSAN》 선정작 상영",
-    "venue": "울산시립미술관",
-    "city": "울산",
-    "lat": 35.55790321816667,
-    "lon": 129.32079629369278,
-    "genre": "미디어",
-    "startDate": "2026-12-08",
-    "endDate": "2027-02-28",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026120921212935322.jpg",
-    "url": "https://www.ulsan.go.kr/s/uam/bbs/view.ulsan?bbsId=BBS_0000000000000174&amp;mId=001003001000000000&amp;dataId=61520&amp;page=1&amp;categoryCode1=1&amp;searchType=DATA_TITLE&amp;searchTxt=",
-    "address": "울산광역시 중구 미술관길 72 울산시립미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-412976",
     "title": "[이강하미술관] 국립현대미술관 보존처리 결과전시 《자아로부터》",
     "venue": "이강하 미술관",
@@ -3385,6 +3384,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/ebd6fce31b154482a07c10927fba54c6.png",
     "url": "https://booking.naver.com/booking/6/bizes/1795250",
     "address": "전남광주통합특별시 남구 3·1만세운동길 6 이강하 미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-412879",
+    "title": "2026 울산시립미술관 미디어 스크린 시민공모 《PLAY ▶ ULSAN》 선정작 상영",
+    "venue": "울산시립미술관",
+    "city": "울산",
+    "lat": 35.55790321816667,
+    "lon": 129.32079629369278,
+    "genre": "미디어",
+    "startDate": "2026-12-08",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026120921212935322.jpg",
+    "url": "https://www.ulsan.go.kr/s/uam/bbs/view.ulsan?bbsId=BBS_0000000000000174&amp;mId=001003001000000000&amp;dataId=61520&amp;page=1&amp;categoryCode1=1&amp;searchType=DATA_TITLE&amp;searchTxt=",
+    "address": "울산광역시 중구 미술관길 72 울산시립미술관",
     "source": "culture.go.kr"
   },
   {
@@ -3694,23 +3710,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-413108",
-    "title": "김순이 기증 작품 특별전《시인의 화실》",
-    "venue": "제주도립미술관",
-    "city": "제주",
-    "lat": 33.45259362658467,
-    "lon": 126.48963496144127,
-    "genre": "기타",
-    "startDate": "2026-12-08",
-    "endDate": "2027-03-14",
-    "price": 2000,
-    "priceText": "성인 2,000원 / 청소년, 군인 1,000원 / 어린이 500원",
-    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121021205537097.jpg",
-    "url": "https://www.jeju.go.kr/jmoa/show/current.htm?stat=ING&amp;act=view&amp;seq=19446",
-    "address": "제주특별자치도 제주시 1100로 2894-78 제주도립미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-413101",
     "title": "제주미술사 조명전 《살롱 드 제주》",
     "venue": "제주도립미술관",
@@ -3724,6 +3723,23 @@
     "priceText": "성인 2,000원 / 청소년, 군인 1,000원 / 어린이 500원",
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121021205181757.jpg",
     "url": "https://www.jeju.go.kr/jmoa/show/current.htm?stat=ING&amp;act=view&amp;seq=19445",
+    "address": "제주특별자치도 제주시 1100로 2894-78 제주도립미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-413108",
+    "title": "김순이 기증 작품 특별전《시인의 화실》",
+    "venue": "제주도립미술관",
+    "city": "제주",
+    "lat": 33.45259362658467,
+    "lon": 126.48963496144127,
+    "genre": "기타",
+    "startDate": "2026-12-08",
+    "endDate": "2027-03-14",
+    "price": 2000,
+    "priceText": "성인 2,000원 / 청소년, 군인 1,000원 / 어린이 500원",
+    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121021205537097.jpg",
+    "url": "https://www.jeju.go.kr/jmoa/show/current.htm?stat=ING&amp;act=view&amp;seq=19446",
     "address": "제주특별자치도 제주시 1100로 2894-78 제주도립미술관",
     "source": "culture.go.kr"
   },
@@ -3877,23 +3893,6 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/e7c38183004f4bd699db7c1294389eb1.png",
     "url": "https://www.yangju.go.kr/changucchin/selectBbsNttView.do?key=2002&amp;bbsNo=217&amp;nttNo=208299&amp;searchListTy=now&amp;searchCtgry=&amp;searchCnd=all&amp;searchKrwd=&amp;pageIndex=1&amp;integrDeptCode=",
     "address": "경기도 양주시 장흥면 권율로 193 양주시립장욱진미술관",
-    "source": "culture.go.kr"
-  },
-  {
-    "id": "culture-408061",
-    "title": "현대 트랜스로컬 시리즈: 하늘의 잔물결을 따라 - 달, 메아리, 모기, 그리고 밈",
-    "venue": "백남준아트센터",
-    "city": "용인",
-    "lat": 37.26927634736376,
-    "lon": 127.11037318643987,
-    "genre": "기타",
-    "startDate": "2026-11-05",
-    "endDate": "2027-03-28",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/a7492f5c802b403daca9bbada8451390.png",
-    "url": "https://njp.ggcf.kr/exhibitions/247",
-    "address": "경기도 용인시 기흥구 백남준로 10 백남준아트센터",
     "source": "culture.go.kr"
   },
   {
