@@ -4450,5 +4450,101 @@
     "url": "https://www.wingluke.org/displace",
     "address": "719 S King St, Seattle, WA 98104",
     "source": "manual"
+  },
+  {
+    "id": "us-georgetown-lozano-hemmer-2026",
+    "title": "Rafael Lozano-Hemmer: Look Alive",
+    "venue": "Georgetown University Art Galleries (Maria & Alberto de la Cruz Gallery · Spagnuolo Gallery)",
+    "city": "워싱턴 D.C.",
+    "country": "US",
+    "lat": 38.906,
+    "lon": -77.0698,
+    "genre": "미디어",
+    "startDate": "2026-09-18",
+    "endDate": "2027-04-11",
+    "price": null,
+    "description": "멕시코계 캐나다 작가 라파엘 로사노헤메르가 빛·소리·움직임에 반응하는 설치 작품을 선보이고, 관람객의 맥박을 모아 그리는 신작 'Pulse Map'을 처음 공개합니다. 기술이 사람을 어떻게 지켜보고 기록하는지 묻는 조지타운 대학교 갤러리 전시입니다. 12월 21일~1월 5일은 휴관합니다.",
+    "url": "https://guartgalleries.org/exhibitions/46-rafael-lozano-hemmer-look-alive/",
+    "address": "3535 Prospect St NW, Washington, DC 20007",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-onegrand-one-hundred-grand-2026",
+    "title": "One Hundred Grand",
+    "venue": "One Grand Gallery",
+    "city": "포틀랜드",
+    "country": "US",
+    "lat": 45.5226,
+    "lon": -122.6556,
+    "genre": "기타",
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-15",
+    "price": 0,
+    "description": "목공가 다카히로 모리키가 손수 만든 가로세로 10인치 액자 100개에 작가 100명이 한 점씩 작품을 채워 넣은 단체전입니다. 포틀랜드 작은 갤러리가 연말에 여는 지역 작가들의 잔치 같은 전시입니다.",
+    "thumbnail": "https://freight.cargo.site/w/1200/i/a38bf442a6764c79819f93948f921893a42fdf58284dbb8ffd8e0423eb2c5525/Group-Show-11x17-Printed-Flyer-Front.jpg",
+    "url": "https://onegrandgallery.com/One-Hundred-Grand",
+    "address": "1000 E Burnside St, Portland, OR 97214",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-elespacio23-nothing-is-linear-2026",
+    "title": "Nothing Is Linear: Relations Across Latin America and Its Diasporas",
+    "venue": "El Espacio 23",
+    "city": "마이애미",
+    "country": "US",
+    "lat": 25.7979,
+    "lon": -80.2331,
+    "genre": "기타",
+    "startDate": "2026-11-19",
+    "endDate": "2027-08-14",
+    "price": 0,
+    "description": "수집가 호르헤 M. 페레스가 알라파타 동네 옛 창고에 연 비영리 전시공간에서, 라틴아메리카와 그 디아스포라 미술을 네 갈래 주제로 묶어 보여 줍니다. 이주와 함께 나눈 역사가 작품에 어떻게 스며 있는지 살핍니다. 목~토요일만 열고 온라인 예약 후 무료입니다.",
+    "url": "https://elespacio23.org/2026/11/19/nothing-is-linear-relations-across-latin-america-and-its-diasporas-in-the-jorge-m-perez-collection/",
+    "address": "2270 NW 23rd St, Miami, FL 33142",
+    "source": "manual"
+  },
+  {
+    "id": "us-mocanomi-geoffrey-holder-2026",
+    "title": "Geoffrey Holder: Black Magic",
+    "venue": "Museum of Contemporary Art, North Miami (MOCA)",
+    "city": "마이애미",
+    "country": "US",
+    "lat": 25.8897,
+    "lon": -80.183,
+    "genre": "회화",
+    "startDate": "2026-11-18",
+    "endDate": "2027-04-04",
+    "price": null,
+    "description": "브로드웨이 무용가·연출가로 이름난 트리니다드 출신 제프리 홀더의 미술을 처음 크게 모은 미술관 전시입니다. 흑인을 주인공으로 그린 회화와 콜라주, 드로잉을 통해 '검은'과 '마법'이라는 말을 함께 들여다봅니다.",
+    "thumbnail": "https://cdn.prod.website-files.com/63efe5ac6caf6286501fdc3a/6abe7b36bb86083952537550_MOCA%20_%20VIEW%20AT%20MOCA%20_%20Fall%20Exhibitions%2026%20_%20GH_%206.jpg",
+    "url": "https://www.mocanomi.org/posts/geoffrey-holder-black-magic",
+    "address": "770 NE 125th St, North Miami, FL 33161",
+    "source": "manual"
+  },
+  {
+    "id": "us-skidrow-hotels-in-crisis-2026",
+    "title": "Hotels in Crisis (Again)",
+    "venue": "Skid Row History Museum & Archive (Los Angeles Poverty Department)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0511,
+    "lon": -118.2476,
+    "genre": "기타",
+    "startDate": "2026-04-25",
+    "endDate": "2026-12-26",
+    "price": null,
+    "description": "스키드로 지역의 1인실 호텔(SRO)이 어떻게 살아남았다가 다시 낡아 갔는지를 기록물과 주민 증언으로 엮은 전시입니다. 작가 로스텐 우가 지역 극단 LAPD(로스앤젤레스 빈곤부)와 함께 만들었습니다. 목·금·토 오후 2~5시에만 엽니다.",
+    "url": "https://www.lapovertydept.org/?p=17456",
+    "address": "250 S Broadway, Los Angeles, CA 90012",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
   }
 ]
