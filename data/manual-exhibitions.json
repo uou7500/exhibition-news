@@ -7361,5 +7361,119 @@
       "작가전"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-karts-fineart-grad-underhand-2026",
+    "title": "한국예술종합학교 미술원 조형예술과 제27회 졸업전 《언더핸드, 오버핸드 UNDER HAND, OVER HAND》",
+    "venue": "한국예술종합학교 미술원 (석관동캠퍼스)",
+    "city": "서울",
+    "lat": 37.6035,
+    "lon": 127.0566,
+    "genre": "기타",
+    "startDate": "2026-12-28",
+    "endDate": "2027-01-10",
+    "price": null,
+    "description": "한예종 미술원 조형예술과 졸업생들이 학교를 마치며 여는 제27회 졸업전시입니다. 회화·조각·설치 등 여러 매체를 다루는 학과라 갓 졸업하는 작가들의 다양한 실험을 한자리에서 볼 수 있어요. 해를 넘겨 1월 10일까지 이어집니다.",
+    "url": "https://neolook.com/archives/20261228a",
+    "address": "서울 성북구 화랑로32길 146-37",
+    "tags": [
+      "졸업전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-laheen-kimjeongin-yoonjeongmin-2026",
+    "title": "김정인 · 윤정민 2인전 《너는 너, 나는 나 You Are You, I Am Me》",
+    "venue": "라흰갤러리 (LAHEEN GALLERY)",
+    "city": "서울",
+    "lat": 37.5318,
+    "lon": 126.9707,
+    "genre": "기타",
+    "startDate": "2026-12-17",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "신용산 골목의 작은 갤러리 라흰갤러리에서 김정인·윤정민 두 작가가 함께 여는 2인전입니다. '너는 너, 나는 나'라는 제목처럼 서로 다른 두 작업 세계가 한 공간에 나란히 놓입니다.",
+    "url": "https://neolook.com/archives/20261217d",
+    "address": "서울 용산구 한강대로50길 38-7",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-eastxeast-nohjin-sculpting-wood-2026",
+    "title": "노진 개인전 《Sculpting Wood》",
+    "venue": "공간 EAST×EAST",
+    "city": "서울",
+    "lat": 37.5478,
+    "lon": 126.9785,
+    "genre": "조각·설치",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "나무를 직접 깎아 만든 조각을 보여 주는 노진 작가의 개인전입니다. 정해진 형태보다 깎아 나가는 과정과 도구가 남긴 자국에 집중해, 보는 자리를 옮길 때마다 윤곽과 부피가 다르게 보입니다.",
+    "thumbnail": "https://oqrvbstopuppznxqoonp.supabase.co/storage/v1/object/public/exhibition-images/cms/8ed7b5e0-0c8d-44d9-a790-b54c15faafce/original.jpg",
+    "url": "https://gallrmap.com/exhibitions/sculpting-wood-noh-jin-8ce6/",
+    "address": "서울 용산구 두텁바위로1길 68-1",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-gallerymac-kimhyunsoo-2026",
+    "title": "김현수 개인전 《빛이 머무르는 곳 Where Light Lingers》",
+    "venue": "맥화랑 (GALLERY MAC)",
+    "city": "부산",
+    "lat": 35.1585,
+    "lon": 129.1797,
+    "genre": "회화",
+    "startDate": "2026-12-17",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "제주에서 자란 김현수 작가가 직접 빚은 화병의 꽃, 손수 만든 찻잔 같은 일상의 식물과 그릇을 장지에 그린 개인전입니다. 식물을 돌보는 하루의 리듬과 위안을 담았어요.",
+    "thumbnail": "https://oqrvbstopuppznxqoonp.supabase.co/storage/v1/object/public/exhibition-images/cms/6dfd63da-4155-454c-8be4-e8cb8876a66c/original.jpg",
+    "url": "https://gallrmap.com/exhibitions/where-light-lingers-hyunsoo-kim-5945/",
+    "address": "부산 해운대구 달맞이길117번나길 162",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-hite-close-to-far-2026",
+    "title": "하이트컬렉션 젊은작가전 《모든 먼 것은 닫혀 있다 Close to Far》 김솔이 · 서영 · 송시영 · 임다울 · 잔쟈",
+    "venue": "하이트컬렉션 (HITE Collection)",
+    "city": "서울",
+    "lat": 37.5216,
+    "lon": 127.056,
+    "genre": "기타",
+    "startDate": "2026-10-24",
+    "endDate": "2026-12-19",
+    "price": null,
+    "description": "하이트컬렉션이 하반기마다 여는 젊은 작가 전시로, 올해는 다섯 작가의 작업을 모았습니다. 12월 19일에 끝나니 서둘러 들러 보세요.",
+    "thumbnail": "https://oqrvbstopuppznxqoonp.supabase.co/storage/v1/object/public/exhibition-images/cms/c6af177b-1135-44f7-a09f-c806a61f717d/original.jpg",
+    "url": "https://gallrmap.com/exhibitions/close-to-far-sollee-kim-seoyoung-siyoung-song-daul-rheem-janjaa-b6e7/",
+    "address": "서울 강남구 영동대로 714",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-gongju-meta-material-2026",
+    "title": "《Meta Material》 강주경 · 박세훈 · 야소다 · 윤여름 · 윤찬미 · 윤채은 · 이민혁 · 이시우 · 이환준 · 정수민 · 주장훈 · 최의영 · 최정애",
+    "venue": "공주문화예술촌",
+    "city": "공주",
+    "lat": 36.458,
+    "lon": 127.1216,
+    "genre": "기타",
+    "startDate": "2026-12-22",
+    "endDate": "2026-12-29",
+    "price": null,
+    "description": "공주문화예술촌에서 열리는 13인 그룹전입니다. 물질(material)을 넘어서는 것을 뜻하는 제목 아래 여러 작가가 각자의 작업을 내놓습니다.",
+    "url": "https://neolook.com/archives/20261222b",
+    "address": "충남 공주시 봉황로 134",
+    "source": "manual"
   }
 ]
