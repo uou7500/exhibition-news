@@ -7475,5 +7475,82 @@
     "url": "https://neolook.com/archives/20261222b",
     "address": "충남 공주시 봉황로 134",
     "source": "manual"
+  },
+  {
+    "id": "manual-the-reference-bokgo-saengsa-2026",
+    "title": "최형준 개인전 《복고사생》",
+    "venue": "더레퍼런스 (The Reference)",
+    "city": "서울",
+    "lat": 37.5815,
+    "lon": 126.9707,
+    "genre": "회화",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-19",
+    "price": null,
+    "description": "김홍도·정선 같은 옛 화가들이 그렸던 명승지를 직접 찾아가 지금의 풍경을 다시 사생한 작업을 보여 주는 개인전입니다. 두 달 동안 전국의 산과 강, 바닷가와 절을 다니며 그린 기록을 아홉 지역으로 묶은 도록 『한국명승도첩』도 함께 선보입니다. 사흘만 열리는 짧은 전시입니다.",
+    "thumbnail": "https://the-ref.kr/data/file/exhibition/1375736839_HQhYXTva_3476cc7cad4cf1ed83115955deafb445e2751883.png",
+    "url": "https://www.the-ref.kr/exhibition.current.php?sca=current",
+    "address": "서울 종로구 자하문로24길 44",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-holiday-was-yesterday-2026",
+    "title": "《홀리데이는 어제 Holiday was Yesterday》 이하늘 · 정희수 · 최지수",
+    "venue": "영공",
+    "city": "수원",
+    "lat": 37.2789,
+    "lon": 127.0237,
+    "genre": "조각·설치",
+    "startDate": "2026-12-19",
+    "endDate": "2027-01-10",
+    "price": null,
+    "description": "오키나와의 행복했던 기억과 지금도 이어지는 헤노코 기지 건설 반대 시위를 함께 다루는 3인전입니다. '휴일'이라는 말로 아름다움과 아픔이 겹친 시간을 들여다보며, 사운드 디자인이 더해진 설치로 꾸며집니다. 월·화요일은 쉽니다.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/958132640_17906341578674161_5064734425274890772_n.jpg",
+    "url": "https://www.artbava.com/exhibits/홀리데이는-어제-holiday-was-yesterday",
+    "address": "경기 수원시 팔달구 세지로421번길 37-1",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-omg-morph-morph-2026",
+    "title": "《morph(morph(》 카피탄 콜라치코프 · 박준우",
+    "venue": "OMG",
+    "city": "서울",
+    "lat": 37.5362,
+    "lon": 127.0005,
+    "genre": "회화",
+    "startDate": "2026-12-19",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "슬로베니아 작가 카피탄 콜라치코프와 박준우가 지난여름부터 드로잉을 주고받으며 서로의 그림에 덧그려 온 2인전입니다. 두 작가의 상상 속 기계와 손으로 만든 생물이 한 벽화 위에서 함께 자랍니다. 화~토 13~18시에 엽니다.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/954615690_17921137338580272_7709292964006819441_n.jpg",
+    "url": "https://www.artbava.com/exhibits/morphmorph",
+    "address": "서울 용산구 대사관로12길 8",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-seoulartnow-one-work-2026",
+    "title": "《One Work of the Year》 감민경 · 김은주 · 박종규 · 조이경 · 최례",
+    "venue": "서울아트나우 (Seoul Art Now)",
+    "city": "서울",
+    "lat": 37.4895,
+    "lon": 127.0105,
+    "genre": "회화",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-31",
+    "price": null,
+    "description": "서초동의 작은 갤러리 서울아트나우가 여는 연말 소품전으로, 작가 다섯 명의 작은 작품을 모았습니다. 손으로 다시 그린 디지털 노이즈 회화, 목탄 드로잉, 필름 사진 위 작업, 수성 목판화, 연필 꽃 드로잉을 볼 수 있습니다.",
+    "thumbnail": "https://files.ocula.com/ri/52/52b8cd78-89ce-4839-bacb-9605e01eac1e/1200/675/untitled.jpg",
+    "url": "https://ocula.com/art-galleries/seoul-art-now/exhibitions/one-work-of-the-year/",
+    "address": "서울 서초구 반포대로24길 41-14",
+    "source": "manual"
   }
 ]

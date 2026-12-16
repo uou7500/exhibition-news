@@ -4548,6 +4548,86 @@
     "source": "manual"
   },
   {
+    "id": "us-malaika-temba-kila-kitu-2026",
+    "title": "Malaika Temba: Kila Kitu",
+    "venue": "Make Room",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0855,
+    "lon": -118.3282,
+    "genre": "공예",
+    "startDate": "2026-12-12",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "탄자니아계 미국 작가 말라이카 템바의 개인전으로, 그림을 그린 천을 짜고 수놓아 평범한 노동의 장면을 크게 펼쳐 보입니다. 기계 생산과 손노동, 탄자니아 시장을 꾸려 가는 여성들의 일이 오랜 주제입니다.",
+    "url": "https://www.makeroom.la/exhibitions/",
+    "address": "6361 Waring Ave, Los Angeles, CA 90038",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-risd-visceral-2026",
+    "title": "Visceral",
+    "venue": "RISD Gelman Student Exhibitions Gallery (Chace Center)",
+    "city": "프로비던스",
+    "country": "US",
+    "lat": 41.8262,
+    "lon": -71.4083,
+    "genre": "기타",
+    "startDate": "2026-12-04",
+    "endDate": "2027-01-31",
+    "price": null,
+    "description": "로드아일랜드 디자인스쿨(RISD)이 학생 전시를 위해 운영하는 겔먼 갤러리의 겨울 전시입니다. RISD 미술관 체이스 센터 2층에 있어 누구나 볼 수 있습니다. 화~일 오전 10시~오후 5시.",
+    "url": "https://www.risd.edu/node/1256",
+    "address": "20 North Main Street, 2nd Floor, Providence, RI 02903",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-qc-alternate-alchemists-2026",
+    "title": "Alternate Alchemists: Photographic Craft in a Digital Age",
+    "venue": "Queens College Art Center",
+    "city": "퀸스",
+    "country": "US",
+    "lat": 40.7369,
+    "lon": -73.8181,
+    "genre": "사진",
+    "startDate": "2026-12-10",
+    "endDate": "2027-01-04",
+    "price": 0,
+    "description": "디지털 시대에 손으로 만드는 사진 기법을 다시 살펴보는 퀸스 칼리지 아트센터의 사진 단체전입니다. 대학이 여는 무료 공공 전시입니다.",
+    "url": "https://www.qc.cuny.edu/academics/soa/queens-college-art-center",
+    "address": "Queens College, 65-30 Kissena Blvd, Flushing, NY 11367",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-haam-migration-the-journey-2026",
+    "title": "Migration: The Journey (Haitian Artists Assembly of Massachusetts)",
+    "venue": "Boston City Hall, Mayor's Office Gallery (5th floor)",
+    "city": "보스턴",
+    "country": "US",
+    "lat": 42.3603,
+    "lon": -71.058,
+    "genre": "기타",
+    "startDate": "2026-12-07",
+    "endDate": "2027-02-26",
+    "price": 0,
+    "description": "매사추세츠 아이티 예술가 모임(HAAM) 작가 12명이 아이티 사람들의 미국 이주를 다룬 단체전입니다. 국경이 가족을 어떻게 갈라 놓는지, 이주민이 보스턴에서 겪는 적응과 기여를 보여 줍니다. 보스턴 시청 5층, 평일 오전 9시~오후 5시.",
+    "url": "https://boston.gov/departments/arts-and-culture/mayors-office-gallery-and-mayors-display-case",
+    "address": "1 City Hall Square, Boston, MA 02201",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
     "id": "jp-mariko-mori-2026",
     "title": "Mariko Mori: All That Shines",
     "venue": "Mori Art Museum",
