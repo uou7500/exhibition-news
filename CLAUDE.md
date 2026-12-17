@@ -74,10 +74,10 @@
 
 ## 개발 환경 메모
 
-- **배포: GitHub Pages** (2026-11-17 Netlify에서 이전). 주소 https://uou7500.github.io/exhibition-news/ . `.github/workflows/pages.yml`이 main push와 데이터 수집 완료 때마다 `next build`(output: export, basePath `/exhibition-news`)로 정적 파일을 만들어 올린다. 비용·크레딧 없음(월 100GB 대역폭 소프트 한도).
+- **배포: GitHub Pages** (2026-11-17 Netlify에서 이전). 주소 **https://andepandang.com/** (2026-12-17 도메인 구입·연결: Cloudflare Registrar에서 구입, 등록 정보는 Cloudflare가 가림. Cloudflare DNS에 A `@` 185.199.108~111.153 네 줄 + CNAME `www`→`uou7500.github.io`, 모두 회색 구름 DNS only — 주황(프록시)이면 GitHub https 인증서가 안 나옴. 저장소 Settings → Pages → Custom domain에 andepandang.com). 예전 주소 uou7500.github.io/exhibition-news/ 는 GitHub가 새 주소로 넘겨 준다. `lib/config.ts`의 `SITE_URL`이 공유·약관 링크·미리보기 카드의 기준 주소. `.github/workflows/pages.yml`이 main push와 데이터 수집 완료 때마다 `next build`(output: export, basePath 없음)로 정적 파일을 만들어 올린다. 비용·크레딧 없음(월 100GB 대역폭 소프트 한도).
 - Netlify(joyful-fairy-96889b.netlify.app)는 크레딧 요금제라 빌드를 끔(`netlify.toml` ignore = exit 0). 삭제해도 된다.
 - 서버 기능(API 라우트, 서버 렌더링)을 쓰면 정적 내보내기가 깨진다. 필요하면 Cloudflare 등 다른 방식을 먼저 정할 것.
 
 - Next.js·React는 보안 패치가 반영된 버전 범위(`^`)로 둔다. Netlify는 알려진 취약 버전(예: CVE-2025-55182)이면 배포를 막는다.
-- 카카오 JavaScript 키는 `lib/config.ts`에 들어 있다(공개 키, 도메인 제한). Netlify 환경변수 `NEXT_PUBLIC_KAKAO_MAP_KEY`가 있으면 그 값이 우선. 새 도메인(커스텀 도메인 등)을 쓰면 카카오 콘솔 [앱 > 플랫폼 키 > JavaScript 키 > JavaScript SDK 도메인]에 추가해야 한다. 카카오 개발자 콘솔에 사이트 도메인 등록 필수. 이 작업 공간에서는 카카오 SDK에 접속할 수 없어 실제 지도 확인은 사용자 화면으로 한다.
+- 카카오 JavaScript 키는 `lib/config.ts`에 들어 있다(공개 키, 도메인 제한). Netlify 환경변수 `NEXT_PUBLIC_KAKAO_MAP_KEY`가 있으면 그 값이 우선. 새 도메인(커스텀 도메인 등)을 쓰면 카카오 콘솔(andepandang.com·www.andepandang.com 등록 필요) [앱 > 플랫폼 키 > JavaScript 키 > JavaScript SDK 도메인]에 추가해야 한다. 카카오 개발자 콘솔에 사이트 도메인 등록 필수. 이 작업 공간에서는 카카오 SDK에 접속할 수 없어 실제 지도 확인은 사용자 화면으로 한다.
 - Claude 클라우드 작업 공간에서 npm 저장소 접근이 막힐 수 있다. 그 경우 로컬 빌드 대신 GitHub Actions의 Pages 빌드 로그로 확인한다.

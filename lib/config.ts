@@ -15,4 +15,4 @@ export const PRIVACY_OFFICER = "김동헌";
 export const CONTACT_EMAIL = "andepandang.app@gmail.com";
 
 // 공개 사이트 주소 (앱스토어 앱 안에서 새 창으로 여는 안내 페이지에 쓴다)
-export const SITE_URL = "https://uou7500.github.io/exhibition-news";
+export const SITE_URL = "https://andepandang.com";
