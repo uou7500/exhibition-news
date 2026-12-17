@@ -876,5 +876,322 @@
     "area": "새싹로",
     "url": "https://www.busan.com/view/busan/view.php?code=2026102119174767033",
     "note": "부산진구 새싹로 대양빌딩 지하 1층의 복합예술공간"
+  },
+  {
+    "id": "futura-seoul",
+    "name": "푸투라 서울 (FUTURA SEOUL)",
+    "search": "푸투라서울 북촌로",
+    "area": "북촌로",
+    "url": "https://www.futuraseoul.org/",
+    "instagram": "https://www.instagram.com/futuraseoul/",
+    "note": "북촌 가회동(북촌로 61)에 문을 연 350평 규모의 전시 공간, '시' 연작 전시"
+  },
+  {
+    "id": "night-shift-seoul",
+    "name": "나이트 쉬프트 (Night Shift)",
+    "search": "나이트쉬프트 창경궁로 58-2",
+    "area": "창경궁로",
+    "url": "https://www.artbava.com/exhibits/draft-05-%ED%83%9C%ED%98%84%EC%98%81-panoramique",
+    "instagram": "https://www.instagram.com/nightshift.seoul/",
+    "note": "세운상가 근처 2층의 작은 전시공간, 평일 밤 10시까지 여는 'Draft' 개인전 시리즈"
+  },
+  {
+    "id": "pocket-tales",
+    "name": "포켓테일즈 (Pocket Tales)",
+    "search": "포켓테일즈 대림상가",
+    "area": "을지로",
+    "url": "https://www.artbava.com/exhibits/%EC%9D%B4%EC%B1%84%EB%A6%BC-%EA%B0%9C%EC%9D%B8%EC%A0%84-the-backstage",
+    "instagram": "https://www.instagram.com/pokettales/",
+    "note": "을지로 대림상가 9층의 작은 전시공간, 젊은 작가 개인전"
+  },
+  {
+    "id": "jeonsigonggan-nakwon-busan",
+    "name": "전시공간 낙원",
+    "search": "전시공간 낙원 보수동",
+    "area": "책방골목길",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "note": "부산 보수동 책방골목 지하 1층의 작은 전시공간"
+  },
+  {
+    "id": "space167-busan",
+    "name": "스페이스167 (Space167)",
+    "search": "스페이스167 광안동",
+    "area": "광안로22번길",
+    "lat": 35.1538,
+    "lon": 129.1143,
+    "url": "https://artnet.kr/p/group-exhibitions/1435",
+    "instagram": "https://www.instagram.com/space167_official/",
+    "note": "부산 광안리 근처 2층의 작은 전시공간, 젊은 작가 2인전·기획전"
+  },
+  {
+    "id": "bongwontang-jinju",
+    "name": "봉원탕",
+    "search": "봉원탕 상봉동",
+    "area": "상봉동",
+    "lat": 35.1985,
+    "lon": 128.088,
+    "url": "https://www.busan.com/view/busan/view.php?code=2026111201145511903",
+    "note": "진주 원도심의 문 닫은 옛 공중목욕탕을 2026년부터 지역 청년 작가들이 전시공간으로 쓰는 곳"
+  },
+  {
+    "id": "tteul-openstudio-jeju",
+    "name": "창작오픈스튜디오 뜰",
+    "search": "창작오픈스튜디오 뜰 제주",
+    "area": "관덕로6길",
+    "lat": 33.5125,
+    "lon": 126.5225,
+    "url": "https://www.newsnjeju.com/news/articleView.html?idxno=306218",
+    "note": "제주 원도심(관덕정 근처) 건물 2층의 작업실 겸 전시공간, 청년 작가 초대전"
+  },
+  {
+    "id": "yesulgonggan-ia-jeju",
+    "name": "예술공간 이아 (Art Space IAA)",
+    "search": "예술공간 이아 제주",
+    "area": "중앙로14길",
+    "lat": 33.5127,
+    "lon": 126.5262,
+    "url": "https://www.newsnjeju.com/news/articleView.html?idxno=305001",
+    "note": "제주 원도심의 예술공간, 대학 졸업전시 등 전시가 열림"
+  },
+  {
+    "id": "chungjang22",
+    "name": "충장22 (Chungjang22)",
+    "search": "충장22",
+    "area": "충장로22번길",
+    "lat": 35.1516,
+    "lon": 126.9108,
+    "url": "https://www.ddnnews.kr/news/articleView.html?idxno=25446",
+    "note": "광주 충장로의 문화예술복합공간. 국내외 작가 레지던시와 갤러리를 운영"
+  },
+  {
+    "id": "seetangraum",
+    "name": "새탕라움 (Seetangraum)",
+    "search": "새탕라움",
+    "area": "동문로14길",
+    "url": "https://www.mediajeju.com/news/articleView.html?idxno=367720",
+    "instagram": "https://www.instagram.com/seetangraum",
+    "note": "제주 원도심 2층에 있는 작은 전시공간"
+  },
+  {
+    "id": "studio126-jeju",
+    "name": "스튜디오126 (Studio126)",
+    "search": "스튜디오126 제주",
+    "area": "북성로",
+    "url": "https://www.newsnjeju.com/news/articleView.html?idxno=305212",
+    "instagram": "https://www.instagram.com/studio126_jeju",
+    "note": "신진작가 공모 개인전을 여는 제주 대안공간"
+  },
+  {
+    "id": "viaart-jeju",
+    "name": "비아아트 (ViaArt)",
+    "search": "비아아트 제주",
+    "area": "관덕로15길",
+    "url": "https://www.jejusori.net/news/articleView.html?idxno=508762",
+    "note": "제주 원도심에서 건축·미술 전시를 여는 공간"
+  },
+  {
+    "id": "artspace-arum-suwon",
+    "name": "예술공간 아름 (Art Space ARUM)",
+    "search": "예술공간 아름 수원",
+    "area": "정조로",
+    "url": "https://www.kgnews.co.kr/news/article.html?no=921619",
+    "note": "사진갤러리에서 출발한 수원 행궁동 복합예술공간"
+  },
+  {
+    "id": "pco-seoul",
+    "name": "피코 (PCO)",
+    "search": "피코 서애로",
+    "area": "서애로",
+    "lat": 37.5606,
+    "lon": 126.9979,
+    "url": "https://www.artbava.com/exhibits/김대환-개인전-자연스러운-킴",
+    "note": "서울 중구 서애로 건물 3층의 전시공간"
+  },
+  {
+    "id": "artspace128",
+    "name": "아트스페이스128 (ArtSpace128)",
+    "search": "아트스페이스128 대전",
+    "area": "대전천동로",
+    "url": "https://artspace128.com/",
+    "instagram": "https://www.instagram.com/artspace128",
+    "note": "2013년 작가 운영 공간에서 출발한 대전 원도심의 대안 전시공간"
+  },
+  {
+    "id": "artspace-lumos",
+    "name": "아트스페이스 루모스 (Artspace Lumos)",
+    "search": "아트스페이스 루모스 대구 이천동",
+    "area": "이천",
+    "url": "https://www.imaeil.com/page/view/2026011914325518252",
+    "note": "대구 남구 이천로 139의 사진 전문 전시공간 (일·월 휴관, 무료). 2026년 1·3·12월 전시 확인"
+  },
+  {
+    "id": "anjjokui-ttang",
+    "name": "공간 안쪽의땅",
+    "search": "안쪽의땅 대구 내당동",
+    "area": "내당동",
+    "url": "https://www.imaeil.com/page/view/2026112300194248288",
+    "note": "대구 서구 내당동 반고개 무침회골목 입구의 옛 살림집 3층, 독립기획자 김현진이 운영하는 대안공간 (2026-11 구민지 개인전 'GRAND')"
+  },
+  {
+    "id": "black-house-jeju",
+    "name": "검은집예술문화공간",
+    "search": "검은집예술문화공간 협재",
+    "area": "협재",
+    "url": "https://www.newsjeju.net/news/articleView.html?idxno=428929",
+    "note": "제주시 한림읍 협재남6길 78-8의 예술문화공간. 2026년 11~12월 한일 신진작가 20인전 'NIJU 2026' 개최 (목~일 12-18시, 무료)"
+  },
+  {
+    "id": "seongsu-namu",
+    "name": "성수나무 갤러리 (Seongsu Namu)",
+    "search": "성수나무 갤러리 성수동",
+    "area": "성수동",
+    "url": "http://www.namu-seoul.com",
+    "instagram": "https://www.instagram.com/namu_seoul/",
+    "note": "1960년대 공장 기숙사를 고친 성수동 전시공간, 공모로 작가 전시를 엶"
+  },
+  {
+    "id": "space-sophora",
+    "name": "스페이스 소포라 (Space Sophora)",
+    "search": "스페이스 소포라 정동",
+    "area": "정동",
+    "lat": 37.5677,
+    "lon": 126.9732,
+    "url": "https://www.spacesophora.com/",
+    "instagram": "https://www.instagram.com/space_sophora/",
+    "note": "정동 정덕원 건물 안 전시공간, 2026년 내내 2인전·개인전·그룹전을 이어 옴 (덕수궁길 114)"
+  },
+  {
+    "id": "artspace-at",
+    "name": "아트스페이스엣 (Art Space AT)",
+    "search": "아트스페이스엣 신사동",
+    "area": "신사동",
+    "url": "http://artspaceat.com",
+    "instagram": "https://www.instagram.com/atstudio_/",
+    "note": "신사동의 작은 전시공간, 신진 작가 개인전을 엶"
+  },
+  {
+    "id": "gallery-sayu-haebangchon",
+    "name": "갤러리 사유 (Gallery Sayu)",
+    "search": "갤러리 사유 신흥로",
+    "area": "신흥로",
+    "url": "https://www.handmk.com/news/articleView.html?idxno=44378",
+    "note": "해방촌 신흥로 11 지하 1층의 작은 전시공간(2025-11 개관). 2026-10 아날로그 인베이전 개인전 《Locus-Response》처럼 소리·설치·퍼포먼스 작업도 연다."
+  },
+  {
+    "id": "sosulguem-gallery",
+    "name": "소슬금 갤러리 (Sosulguem Gallery)",
+    "search": "소슬금 갤러리 신흥로20길",
+    "area": "신흥로20길",
+    "url": "https://sosulguem.com/",
+    "instagram": "https://www.instagram.com/sosulguem_official/",
+    "note": "해방촌 신흥로20길 17 1층의 작은 갤러리. 작가와 관람객이 동등한 문화를 내세우며 신진 작가 개인전·연합전을 연다(2026-10~11 이한 개인전 《CONATIUM》)."
+  },
+  {
+    "id": "artspace-hyeong",
+    "name": "공간형 (ArtSpace HYEONG)",
+    "search": "공간형 이화동",
+    "area": "이화동",
+    "url": "https://sites.google.com/view/artspacehyeong",
+    "note": "을지로(을지로 105, 302호)에서 시작해 종로구 이화장1길 10 2층으로 옮긴 흰 벽 전시공간. 공모 기획전과 IRP 펠로십(2026–2027)을 운영"
+  },
+  {
+    "id": "hall1",
+    "name": "Hall1 (홀원)",
+    "search": "Hall1 양평동",
+    "area": "양평로22마길",
+    "lat": 37.538,
+    "lon": 126.893,
+    "url": "https://www.instagram.com/hallinfo2020",
+    "instagram": "https://www.instagram.com/hallinfo2020",
+    "note": "영등포 양평동의 작은 전시공간 (2026-12 그룹전 진행 중)"
+  },
+  {
+    "id": "junsijang",
+    "name": "아카이브스페이스 전시장 (JUNSIJANG)",
+    "search": "아카이브스페이스 전시장 연남동",
+    "area": "성미산로17길",
+    "lat": 37.564,
+    "lon": 126.9225,
+    "url": "http://junsijang.com/",
+    "note": "연남동 성미산로의 전시공간, 연말 소품 그룹전 《Alt + ( )》 운영"
+  },
+  {
+    "id": "cylinder2",
+    "name": "실린더2 (Cylinder 2)",
+    "search": "실린더2 한강로",
+    "area": "한강대로48길",
+    "lat": 37.534,
+    "lon": 126.9725,
+    "url": "https://www.instagram.com/cylinder_________",
+    "instagram": "https://www.instagram.com/cylinder_________",
+    "note": "용산 삼각지 부근의 작은 전시공간 (목~일 운영)"
+  },
+  {
+    "id": "cha-studio-incheon",
+    "name": "차 스튜디오 (Cha Studio)",
+    "search": "차 스튜디오 신포동",
+    "area": "신포로15번길",
+    "lat": 37.4735,
+    "lon": 126.6215,
+    "url": "https://www.artbava.com/exhibits/스크리닝-프로젝트-동시상영-23-사라진다-sarajinda",
+    "note": "인천 중구의 작은 공간, 영상 상영 전시 '동시상영' 시리즈 진행"
+  },
+  {
+    "id": "cync",
+    "name": "cync",
+    "search": "cync 녹번동",
+    "area": "통일로",
+    "lat": 37.6005,
+    "lon": 126.9355,
+    "url": "https://www.cync.art",
+    "note": "은평구 통일로의 전시공간, 2인전 등 소규모 전시"
+  },
+  {
+    "id": "iah",
+    "name": "IAH",
+    "search": "IAH 신당동",
+    "area": "다산로",
+    "lat": 37.553,
+    "lon": 127.0105,
+    "url": "https://iah.kr/",
+    "note": "신당동 이화빌딩 1층의 전시공간 (화요일 휴관)"
+  },
+  {
+    "id": "artcenter-yesului-sigan",
+    "name": "아트센터 예술의시간",
+    "search": "아트센터예술의시간 독산동",
+    "area": "범안로9길",
+    "lat": 37.4705,
+    "lon": 126.896,
+    "url": "https://artnet.kr/p/group-exhibitions/1472",
+    "instagram": "https://www.instagram.com/artmoment.doksan/",
+    "note": "금천구 독산동의 비영리 아트센터. 3·4층 전시장에서 신진·중견 작가 기획전과 참여형 프로그램을 연다(2026-12-19 《한 달, 예술학교 2026》 개막)."
+  },
+  {
+    "id": "small-art-museum-studio131-ulsan",
+    "name": "작은미술관 (창작스튜디오 131)",
+    "search": "창작스튜디오131 장생포",
+    "area": "장생포고래로",
+    "lat": 35.502,
+    "lon": 129.3693,
+    "url": "https://artnet.kr/p/solo-exhibitions/1667",
+    "note": "울산 남구 장생포의 레지던시 창작스튜디오 131 1층 작은미술관. 입주작가 결과 개인전이 열린다(2026-12 윤윤상 《남회귀선.zip》)."
+  },
+  {
+    "id": "gongso-incheon",
+    "name": "공소 (Gongso)",
+    "search": "공소 동인천",
+    "area": "우현로62번길",
+    "url": "https://www.artbava.com/exhibits/%EA%B8%B8%EB%8B%A4%EB%9E%98-%EA%B0%9C%EC%9D%B8%EC%A0%84-%EB%8F%99%EC%9D%B8%EC%B2%9C-%EC%95%A0%ED%98%B8%EA%B0%80-%EB%B0%9C%EB%9D%BC%EB%93%9C",
+    "instagram": "",
+    "note": "동인천 구도심의 작은 전시공간, 젊은 작가 개인전을 연다"
+  },
+  {
+    "id": "apieceapeace",
+    "name": "어피스어피스 (A Piece A Peace)",
+    "search": "어피스어피스 필운대로",
+    "area": "필운대로",
+    "url": "https://heypop.kr/place/107606",
+    "note": "서촌 건물 4층 다락방 같은 작은 전시공간(2021년 개관), 기획전과 대관 전시"
   }
 ]

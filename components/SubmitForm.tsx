@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { submitExhibition, type SubmissionInput } from "@/lib/submissions";
+import { SITE_URL } from "@/lib/config";
 import { supabaseReady } from "@/lib/supabase";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -20,7 +21,7 @@ function geocode(address: string): Promise<{ lat: number; lon: number } | null> 
 
 const EMPTY = {
   title: "", artist: "", venue: "", address: "", start_date: "", end_date: "",
-  free: true, price: "", kind: "작가전" as SubmissionInput["kind"], link: "", poster_url: "", description: "", contact: "",
+  free: true, price: "", kind: "작가전" as SubmissionInput["kind"], link: "", poster_url: "", description: "", contact: "", agree: false,
 };
 
 export default function SubmitForm({ onClose }: { onClose: () => void }) {
@@ -39,6 +40,10 @@ export default function SubmitForm({ onClose }: { onClose: () => void }) {
     }
     if (f.end_date < f.start_date) {
       setError("끝나는 날이 시작하는 날보다 빨라요. 기간을 확인해 주세요.");
+      return;
+    }
+    if (f.contact.trim() && !f.agree) {
+      setError("연락처를 남기려면 아래 동의에 체크해 주세요. 연락처는 비워 둬도 돼요.");
       return;
     }
     setSending(true);
@@ -116,6 +121,10 @@ export default function SubmitForm({ onClose }: { onClose: () => void }) {
             <label>포스터 이미지 링크<input id="sf-poster" type="url" value={f.poster_url} onChange={(e) => set("poster_url", e.target.value.slice(0, 500))} placeholder="https:// (있으면)" /></label>
             <label>전시 소개<textarea id="sf-desc" rows={4} value={f.description} onChange={(e) => set("description", e.target.value.slice(0, 1000))} placeholder="어떤 전시인지 짧게 소개해 주세요" /></label>
             <label>연락처 (공개되지 않아요)<input id="sf-contact" value={f.contact} onChange={(e) => set("contact", e.target.value.slice(0, 120))} placeholder="확인이 필요할 때 연락드릴 이메일 또는 인스타그램" /></label>
+            {f.contact.trim() && (
+              <label className="sf-check"><input id="sf-agree" type="checkbox" checked={f.agree} onChange={(e) => set("agree", e.target.checked)} /> <span>연락처 수집에 동의해요 (전시 확인 목적, 직접 지울 때까지 보관). 동의하지 않아도 연락처를 비우고 요청할 수 있어요.</span></label>
+            )}
+            <p className="rv-terms">보내면 <a href={`${SITE_URL}/terms/`} target="_blank" rel="noopener noreferrer">이용약관</a>에 동의하는 것으로 봐요. 정보 처리 방법은 <a href={`${SITE_URL}/privacy/`} target="_blank" rel="noopener noreferrer">개인정보처리방침</a>에 있어요.</p>
             {error && <p className="rv-error" role="alert">{error}</p>}
             <button type="submit" className="btn" disabled={sending}>{sending ? "보내는 중…" : "등록 요청 보내기"}</button>
           </form>
