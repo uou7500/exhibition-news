@@ -1193,5 +1193,16 @@
     "area": "필운대로",
     "url": "https://heypop.kr/place/107606",
     "note": "서촌 건물 4층 다락방 같은 작은 전시공간(2021년 개관), 기획전과 대관 전시"
+  },
+  {
+    "id": "bangdo-ydp",
+    "name": "방도 (Bangdo)",
+    "search": "방도 영등포 영중로14길",
+    "area": "영중로14길",
+    "lat": 37.5195,
+    "lon": 126.906,
+    "url": "https://www.bangdo-ydp.com/",
+    "instagram": "https://www.instagram.com/bangdo.ydp/",
+    "note": "영등포 기계공구상가 골목 1974년 주택을 그대로 쓰는 독립예술공간 — 기획 공모 전시, 방도 테이프 음악 축제(BTMF)"
   }
 ]

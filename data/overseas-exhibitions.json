@@ -4626,5 +4626,67 @@
       "작가전"
     ],
     "source": "manual"
+  },
+  {
+    "id": "us-williamsburg-biannual-lisa-corinne-davis-2026",
+    "title": "Lisa Corinne Davis: What's Going On?",
+    "venue": "The Williamsburg Biannual",
+    "city": "브루클린",
+    "country": "US",
+    "lat": 40.713,
+    "lon": -73.9667,
+    "genre": "회화",
+    "startDate": "2026-09-26",
+    "endDate": "2027-01-30",
+    "price": 0,
+    "description": "작가들이 꾸려 가는 브루클린 윌리엄스버그의 작은 비영리 공간에서 열리는 리사 코린 데이비스의 개인전입니다. 2017년부터 2026년까지의 회화와 종이 작업을 모아, 지도처럼 겹겹이 얽힌 추상 화면 속에 인종·역사·문화, 질서와 혼돈에 대한 질문을 담았습니다. 토요일 오후 1~4시는 예약 없이, 목·금요일은 예약제로 볼 수 있습니다.",
+    "thumbnail": "https://img.artrabbit.com/events/lisa-corinne-davis-whats-going-on/images/KWQHP8tPjQj8/1500x834/c78205-779bd082c4a149a6bdc3088539da0cf7-mv2.jpg",
+    "url": "https://www.williamsburgbiannual.org/",
+    "address": "20 South 4th Street, Brooklyn, NY 11249",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-amant-sentient-earth-2026",
+    "title": "Sentient Earth",
+    "venue": "Amant",
+    "city": "브루클린",
+    "country": "US",
+    "lat": 40.7128,
+    "lon": -73.9355,
+    "genre": "조각·설치",
+    "startDate": "2026-09-17",
+    "endDate": "2027-02-14",
+    "price": null,
+    "description": "브루클린 이스트 윌리엄스버그의 비영리 예술 공간 아망(Amant) 캠퍼스 여러 건물에서 열리는 단체전입니다. 베허 부부, 마크 디온, 니나 카넬 등 28명 작가의 60여 점이 광산 개발 같은 '채굴' 기술이 땅과 우리의 감각, 그리고 오늘의 금융·알고리즘 체계와 어떻게 이어지는지 묻습니다. 움직이는 조각, 왜상 회화, 다큐멘터리 영상, 실시간 데이터 지도 등 형식이 다양합니다.",
+    "thumbnail": "https://dcld85wa7rf0u.cloudfront.net/auto_image/resize=width:1200,fit:max/X8uI46SOSf3KeSdP6IAr",
+    "url": "https://www.amant.org/exhibitions/360-sentient-earth",
+    "address": "315 Maujer Street, Brooklyn, NY 11206",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-tam-exile-2027",
+    "title": "Defending Ethical Integrity, Part II: Exile",
+    "venue": "Torrance Art Museum (Main Gallery)",
+    "city": "토런스",
+    "country": "US",
+    "lat": 33.8387,
+    "lon": -118.3427,
+    "genre": "기타",
+    "startDate": "2027-01-16",
+    "endDate": "2027-02-27",
+    "price": 0,
+    "description": "로스앤젤레스 남쪽 토런스 시립 미술관(무료)이 2026년 검열·표현의 자유를 다룬 전시에 이어 여는 두 번째 전시로, '망명·추방'을 주제로 합니다. 알리아 모흐세닌, 베나즈 파라히, 샤디 유세피안, 타라바트 탈레파산드 등 18명이 참여합니다. 같은 기간 2전시실에서는 마이애미의 콜롬비아 출신 작가 페데리코 우리베의 'On The Move'도 열립니다.",
+    "url": "https://www.torranceartmuseum.com/upcoming-exhibitions",
+    "address": "3320 Civic Center Drive, Torrance, CA 90503",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
   }
 ]

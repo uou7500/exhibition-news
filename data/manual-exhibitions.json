@@ -7552,5 +7552,64 @@
     "url": "https://ocula.com/art-galleries/seoul-art-now/exhibitions/one-work-of-the-year/",
     "address": "서울 서초구 반포대로24길 41-14",
     "source": "manual"
+  },
+  {
+    "id": "manual-genocide-memory-index-2026",
+    "title": "김봉규 사진전 《제노사이드의 기억》",
+    "venue": "갤러리 인덱스 (인덕빌딩 3층)",
+    "city": "서울",
+    "lat": 37.5741967,
+    "lon": 126.9844305,
+    "genre": "사진",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-30",
+    "price": 0,
+    "description": "한겨레 사진기자 출신 김봉규가 15년 넘게 국내외 민간인 학살 현장을 찾아 찍은 사진을 모은 전시. 참혹한 장면 대신 풀이 우거진 조용한 현장 풍경으로 잊힌 희생자를 기억하자고 말한다. 같은 이름의 사진집 출간에 맞춰 열린다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_VBXF0v9r_b6c63f13706126bc66abe3901cbbc0f86742e1d0_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1676",
+    "address": "서울 종로구 인사동길 45 인덕빌딩 3층",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kkalse-uzkk-jeonju-2026",
+    "title": "우지끈 특공대 다원예술 프로젝트 《깔세 : 외상반입(外狀半入)》",
+    "venue": "풍남문 인근 유휴공간 (1·2층)",
+    "city": "전주",
+    "lat": 35.8142208,
+    "lon": 127.1476472,
+    "genre": "기타",
+    "startDate": "2026-12-20",
+    "endDate": "2026-12-20",
+    "price": 0,
+    "description": "전주 풍남문 근처 비어 있는 건물 1·2층에서 하루(오후 2~6시)만 열리는 다원예술 프로젝트. 김태연·노진아·박현진·오승한·정유진의 전시에 ZAKHO·매드김·차창욱·한준의 라이브 페인팅, 워니·응의 사운드 퍼포먼스가 더해진다.",
+    "thumbnail": "https://artnet.kr/data/editor/2612/thumb-f9f9a1a866f71ad4c9dd19c47903ed17_768x1086.webp",
+    "url": "https://artnet.kr/p/group-exhibitions/1479",
+    "address": "전북특별자치도 전주시 완산구 풍남문3길 2-5",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-murietalja-bangdo-2027",
+    "title": "《무리이탈자 : 탈주선을 잊은 양들에게》",
+    "venue": "방도 (Bangdo)",
+    "city": "서울",
+    "lat": 37.5195,
+    "lon": 126.906,
+    "genre": "회화",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-14",
+    "price": null,
+    "description": "영등포 영중로 기계공구 골목의 1974년 주택을 그대로 쓰는 독립예술공간 방도에서 열리는 단체전. 방도 공식 사이트 일정에 홍익대학교 회화과 ‘야함’의 전시로 소개되어 있다.",
+    "url": "https://www.bangdo-ydp.com/",
+    "address": "서울 영등포구 영중로14길 33-1",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
   }
 ]
