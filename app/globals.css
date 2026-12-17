@@ -485,9 +485,10 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .legal li+li{margin-top:5px}
 .legal a{color:var(--accent)}
 .legal .btn{width:100%;margin-top:6px}
+.legal a.btn{color:var(--accent-ink)}
 .legal-confirm{background:var(--soft);border-radius:12px;padding:12px}
 .legal-date{color:var(--muted);font-size:13px}
-.legal-links{display:flex;justify-content:center;gap:16px;padding:8px 0 10px;font-size:12px}
+.legal-links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;padding:8px 0 10px;font-size:12px}
 .legal-links a,.rv-terms a{color:var(--muted)}
 .rv-terms{margin:0;font-size:12px;color:var(--muted);line-height:1.5}
 
