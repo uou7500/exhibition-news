@@ -7876,5 +7876,66 @@
     ],
     "city": "서울",
     "source": "manual"
+  },
+  {
+    "id": "manual-ryan-gander-esther-schipper-2026",
+    "title": "라이언 갠더 개인전 《Joy / The Structure of Feeling / Be with Me Always, Take Any Form》",
+    "venue": "에스더쉬퍼 서울",
+    "city": "서울",
+    "lat": 37.534,
+    "lon": 127.008,
+    "genre": "조각·설치",
+    "startDate": "2026-11-21",
+    "endDate": "2027-01-16",
+    "price": 0,
+    "description": "영국 작가 라이언 갠더의 개인전으로 13점이 나온다. 서울 곳곳에 동전을 숨겼던 공공 프로젝트의 동전을 크게 키운 작품, 말을 하는 다람쥐·두꺼비·작가 인형, 자폐가 있는 아들의 스티커 놀이로 만든 악보 등이 있다.",
+    "url": "https://supple.kr/news/cmwo32vlvrj5ckwp8ungfwdut",
+    "address": "서울 용산구 한남대로 24",
+    "keywords": [
+      "에스터쉬퍼",
+      "에스더 쉬퍼",
+      "Esther Schipper",
+      "Ryan Gander"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-totatoga-archive-2026",
+    "title": "2026 또따또가 홈커밍데이 《또따또가 아카이브 TOTATOGA ARCHIVE》",
+    "venue": "또따또가 스페이스 닻",
+    "city": "부산",
+    "lat": 35.1015,
+    "lon": 129.0345,
+    "genre": "기타",
+    "startDate": "2026-12-21",
+    "endDate": "2027-01-14",
+    "price": 0,
+    "description": "부산 원도심 예술가 창작공간 또따또가의 17년(1~6기)을 돌아보는 참여형 아카이브 전시입니다. 역대 입주 작가 인명록, 사진 기록, 옛 작업실 지도와 온라인 모임 공간을 함께 보여 주고, 상영회와 이야기 자리도 열립니다. 주말·공휴일은 쉽니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/0ce1de32d26bc1dcdf6ab610768e9e15_393980d7c3c3f34229d92654edb8f1f62f30fe6d.gif",
+    "url": "https://artnet.kr/p/group-exhibitions/1486",
+    "address": "부산 중구 대청로135번길 3-1",
+    "keywords": [
+      "또따또가",
+      "스페이스 닻",
+      "TOTATOGA"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-dogye-mining-village-2026",
+    "title": "《광산마을읽기》",
+    "venue": "도계 작은미술관 앤드",
+    "city": "삼척",
+    "lat": 37.2316,
+    "lon": 129.0436,
+    "genre": "기타",
+    "startDate": "2026-12-09",
+    "endDate": "2027-01-29",
+    "price": 0,
+    "description": "옛 탄광 마을 도계의 노동과 시간의 기억을 작가 7명(강재희·기슬기·김선·박노신·이주리·손경숙·김재홍)의 작품으로 다시 읽는 전시입니다. 국립현대미술관 미술은행 소장품인 한국화·서양화·사진·판화가 걸리며, 월요일은 쉽니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-12c4a7d553ddcfe89950d42a3f641f27_9CoIxjgq_dee2b8c822f41fb806554021bc4a02b6eb31d844_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1490",
+    "address": "강원 삼척시 도계읍 도계로 47",
+    "source": "manual"
   }
 ]
