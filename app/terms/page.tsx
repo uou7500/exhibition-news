@@ -33,7 +33,7 @@ export default function Terms() {
         <h2>문의</h2>
         <p>잘못된 전시 정보, 그림·글의 저작권, 신고, 그 밖의 궁금한 점을 알려 주세요.</p>
         <Contact />
-        <p><Link href="/privacy/">개인정보처리방침</Link> · <Link href="/partners/">전시·공간 관계자 안내</Link></p>
+        <p><Link href="/privacy/">개인정보처리방침</Link> · <Link href="/partners/">전시 등록 요청·관계자 안내</Link></p>
         <p className="legal-date">2026년 12월 7일 작성</p>
       </article>
     </main>
