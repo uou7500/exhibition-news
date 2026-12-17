@@ -258,6 +258,12 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .install-guide{margin:0;padding:10px 14px 10px 30px;font-size:13px;line-height:1.6;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px}
 .install-guide li+li{margin-top:2px}
 .install-share{width:16px;height:16px;vertical-align:-3px;margin:0 2px;color:var(--accent)}
+/* 시작 화면 아래 작은 글자 버튼 줄: 홈 화면에 추가 · 친구에게 공유하기 (안내문은 아래 한 줄을 다 씀) */
+.w-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 12px}
+.w-links .install{display:contents}
+.w-links .install-btn{align-self:auto}
+.w-links .install-guide{order:3;flex-basis:100%}
+.share-ico{width:17px;height:17px}
 .w-actions .btn.ghost{background:color-mix(in srgb, var(--soft) 55%, transparent);box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
 @keyframes w-in{from{opacity:0}to{opacity:1}}
 @media (prefers-reduced-motion: reduce){.welcome{animation:none}}

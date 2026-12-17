@@ -1,11 +1,25 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { SITE_URL } from "@/lib/config";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const DESCRIPTION = "누구의 전시든, 지도 위에 평등하게. 전국의 미술 전시와 독립공간, 졸업전시를 지도에서 찾아보세요.";
+// 공유했을 때 카톡·문자에 보이는 미리보기 그림 (1200x630, 받는 쪽 서버가 읽으므로 전체 주소로)
+const OG_IMAGE = { url: `${SITE_URL}/og.jpg`, width: 1200, height: 630, alt: "앙데팡당 — 누구의 전시든, 지도 위에 평등하게" };
 
 export const metadata: Metadata = {
   title: "앙데팡당",
-  description: "누구의 전시든, 지도 위에 평등하게. 전국의 미술 전시와 독립공간, 졸업전시를 지도에서 찾아보세요.",
+  description: DESCRIPTION,
+  openGraph: {
+    type: "website",
+    locale: "ko_KR",
+    siteName: "앙데팡당",
+    title: "앙데팡당",
+    description: DESCRIPTION,
+    url: `${SITE_URL}/`,
+    images: [OG_IMAGE],
+  },
+  twitter: { card: "summary_large_image", title: "앙데팡당", description: DESCRIPTION, images: [OG_IMAGE.url] },
   applicationName: "앙데팡당",
   // 홈 화면에 추가(PWA): 앱 이름·아이콘·전체 화면
   manifest: `${BASE}/manifest.webmanifest`,
