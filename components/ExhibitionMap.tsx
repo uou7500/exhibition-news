@@ -258,6 +258,13 @@ export default function ExhibitionMap({
       if (sessionStorage.getItem("welcome-dismissed")) setShowWelcome(false);
     } catch {}
   }, []);
+  // 관계자 안내(/partners)의 '전시 등록 요청하기'로 들어오면(?submit=1) 시작 화면 없이 등록 창을 바로 연다
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("submit") !== "1") return;
+    setShowWelcome(false);
+    setShowSubmit(true);
+    window.history.replaceState(null, "", window.location.pathname);
+  }, []);
   const dismissWelcome = () => {
     setShowWelcome(false);
     try {
@@ -856,7 +863,7 @@ export default function ExhibitionMap({
           <button type="button" className="submit-link" onClick={() => setShowSubmit(true)}>
             찾는 전시가 없나요? <b>전시 등록 요청하기</b>
           </button>
-          <LegalLinks />
+          <LegalLinks partnersLabel="전시 정보 수정·문의" />
           {isSample && <div className="note">지금은 화면 확인용 예시 데이터가 표시돼요. 공공데이터 수집이 시작되면 실제 전시로 바뀝니다.</div>}
         </div>
       </section>

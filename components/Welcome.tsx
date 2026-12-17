@@ -5,6 +5,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import LegalLinks from "./LegalLinks";
 import InstallApp from "./InstallApp";
+import ShareApp from "./ShareApp";
 import type { Exhibition } from "@/lib/types";
 import { topPopular, type PopularityData } from "@/lib/picks";
 import { FUTURE_KINDS, futureKindOf, type FutureKind } from "@/lib/future";
@@ -263,7 +264,10 @@ export default function Welcome({
         </section>
 
         <footer ref={footRef} className="w-actions">
-          <InstallApp />
+          <div className="w-links">
+            <InstallApp />
+            <ShareApp />
+          </div>
           <button type="button" className="btn" onClick={onNear}>내 주변 전시 보기</button>
           <button type="button" className="btn ghost" onClick={onBrowse}>전국 지도 둘러보기</button>
         </footer>
