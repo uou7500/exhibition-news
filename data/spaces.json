@@ -1204,5 +1204,38 @@
     "url": "https://www.bangdo-ydp.com/",
     "instagram": "https://www.instagram.com/bangdo.ydp/",
     "note": "영등포 기계공구상가 골목 1974년 주택을 그대로 쓰는 독립예술공간 — 기획 공모 전시, 방도 테이프 음악 축제(BTMF)"
+  },
+  {
+    "id": "shower-huam",
+    "name": "샤워 (Shower)",
+    "search": "샤워 갤러리 후암동",
+    "area": "후암동",
+    "lat": 37.5487,
+    "lon": 126.9789,
+    "url": "https://www.esquirekorea.co.kr/article/1882621",
+    "instagram": "https://www.instagram.com/shower199sqm/",
+    "note": "설치 제작팀 '샴푸'가 운영하는 후암동 지하 전시공간. 설치·조각·영상 작가 위주 (2026-12-18~2027-01-30 매그너스 피터슨 호너전)"
+  },
+  {
+    "id": "a-o-y-wonnam",
+    "name": "A-O-Y (아-오-예)",
+    "search": "아오예 원남동",
+    "area": "원남동",
+    "lat": 37.5755,
+    "lon": 126.9975,
+    "url": "https://www.artbava.com/exhibits/%EB%A7%88%EC%9D%8C%EC%97%90-%EB%BC%88-%EB%85%B8%EB%9E%98-%EC%97%86%EC%9D%B4-without-a-lively-bone-or-a-song-in-the-heart",
+    "instagram": "https://www.instagram.com/a_o_y_seoul/",
+    "note": "종로 원남동 199의 예약제 전시공간 (2026-12-18~2027-01-17 박신영·이민지 2인전)"
+  },
+  {
+    "id": "project-space-kosmos-incheon",
+    "name": "프로젝트 스페이스 코스모스 (Project Space Kosmos)",
+    "search": "프로젝트 스페이스 코스모스 인천",
+    "area": "내동",
+    "lat": 37.4733,
+    "lon": 126.6303,
+    "url": "https://www.artbava.com/exhibits/%EB%B0%95%EC%B6%98%ED%99%94-%EA%B0%9C%EC%9D%B8%EC%A0%84-%EB%AA%A8%EC%96%91%EA%B3%BC-%EC%83%81%ED%83%9C-shape-and-condition-continuity",
+    "instagram": "https://www.instagram.com/project_space_kosmos/",
+    "note": "인천 중구 우현로67번길 13 2층(내동)의 프로젝트 공간. 2026-09 김지현전, 2026-12 박춘화전"
   }
 ]
