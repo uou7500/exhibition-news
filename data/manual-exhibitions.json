@@ -8093,5 +8093,213 @@
       "갤러리 플레이리스트"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-kimdongbi-red-globe-2026",
+    "title": "김동비 개인전 《RED GLOBE》",
+    "venue": "별관 (outhouse)",
+    "city": "서울",
+    "lat": 37.5562,
+    "lon": 126.904,
+    "genre": "회화",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-24",
+    "price": null,
+    "description": "세상을 낯선 땅에 처음 닿듯 새로 바라보는 일을 주제로 한 김동비의 개인전. 좌절과 솟구치는 생명력을 함께 품은 '가능성의 색'으로서 빨강을 다루며, 붉은 화면을 가르는 선과 비워 둔 틈을 보여 준다. 매일 13~20시.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_bjGXDgl.jpg",
+    "url": "https://www.artbava.com/exhibits/김동비-개인전-red-globe",
+    "address": "서울 마포구 망원로 74 2층",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-parkchunhwa-kosmos-2026",
+    "title": "박춘화 개인전 《모양과 상태, shape and condition, continuity》",
+    "venue": "프로젝트 스페이스 코스모스",
+    "city": "인천",
+    "lat": 37.4737,
+    "lon": 126.6285,
+    "genre": "기타",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-22",
+    "price": null,
+    "description": "인천문화재단 2026 예술창작지원 선정으로 열리는 박춘화의 개인전. 인천 중구의 작은 프로젝트 공간 2층에서 일주일 동안 열린다. 화~일 11~18시, 월요일 휴관.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_uoH3gvy.jpg",
+    "url": "https://www.artbava.com/exhibits/박춘화-개인전-모양과-상태-shape-and-condition-continuity",
+    "address": "인천 중구 우현로67번길 13 2층",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "Project Space Kosmos",
+      "코스모스"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-aoy-without-a-lively-bone-2026",
+    "title": "《마음에 뼈 노래 없이 Without a lively bone or a song in the heart》 박신영 · 이민지",
+    "venue": "A-O-Y (아-오-예)",
+    "city": "서울",
+    "lat": 37.5752,
+    "lon": 126.9975,
+    "genre": "조각·설치",
+    "startDate": "2026-12-18",
+    "endDate": "2027-01-17",
+    "price": null,
+    "description": "벗어 둔 허물, 낡은 옷, 반투명한 껍질처럼 몸이 머물다 간 흔적을 모아 보여 주는 박신영·이민지 2인전. 꿈같은 검은 문과 재가 되어 가는 물질로 사람이 재가 되기까지의 시간을 떠올리게 한다.",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/941307611_18581196388076782_7188290689490198469_n.webp",
+    "url": "https://www.artbava.com/exhibits/마음에-뼈-노래-없이-without-a-lively-bone-or-a-song-in-the-heart",
+    "address": "서울 종로구 원남동 199",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "AOY",
+      "아오예"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-shower-magnus-philadelphia-2026",
+    "title": "매그너스 피터슨 호너 개인전 《필라델피아 Philadelphia》",
+    "venue": "샤워 (Shower)",
+    "city": "서울",
+    "lat": 37.5452,
+    "lon": 126.9772,
+    "genre": "조각·설치",
+    "startDate": "2026-12-18",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "사춘기의 설렘을 '키치'한 초상화 언어로 그려 온 매그너스 피터슨 호너가 이번에는 조각을 선보인다. 캔버스에서 먼저 다듬은 둥글고 부푼 형태를 반짝이는 크롬으로 만들어 회화와 나란히 놓는다. 목~일 13~19시.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/952323719_18024339503950587_3211170047741971399_n.jpg",
+    "url": "https://www.artbava.com/exhibits/매그너스-피터슨-호너-필라델피아",
+    "address": "서울 용산구 두텁바위로 61 지하",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "Magnus Peterson Horner",
+      "Shower"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-ykpresents-la-duree-2026",
+    "title": "《La Durée》 김수민 · 김하연 · 허성준",
+    "venue": "YK PRESENTS (대화빌딩)",
+    "city": "서울",
+    "lat": 37.5664,
+    "lon": 127.0058,
+    "genre": "회화",
+    "startDate": "2026-12-18",
+    "endDate": "2027-01-20",
+    "price": null,
+    "description": "김수민·김하연·허성준 세 작가가 함께하는 겨울 그룹전. 을지로 대화빌딩의 YK PRESENTS에서 열린다. 화~토 13~18시, 일·월 휴관.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_V7GsxHL.jpg",
+    "url": "https://www.artbava.com/exhibits/la-durée",
+    "address": "서울 중구 을지로43길 13",
+    "keywords": [
+      "와이케이 프레젠츠",
+      "라 뒤레"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-audioguy-doong-2026",
+    "title": "임재현 《둥-두웅-둥 DOONG-DOOONG-DOONG》 (SOUNDSCAPE 2026)",
+    "venue": "오디오가이 스튜디오 (지하 1층)",
+    "city": "서울",
+    "lat": 37.5788,
+    "lon": 126.9735,
+    "genre": "미디어",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-23",
+    "price": 0,
+    "description": "관객이 무대에 올라 움직이면 소리·빛·영상이 반응하는 참여형 설치 전시입니다. 드로잉·사운드·퍼포먼스를 오가는 임재현 작가의 작업으로, 갈 때마다 다른 소리가 만들어집니다. 매일 10~18시, 무료.",
+    "thumbnail": "https://cdn.specialtimes.co.kr/news/thumbnail/202612/498617_480159_3358_v150.jpg",
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=498617",
+    "address": "서울 종로구 효자로 23",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "오디오가이",
+      "Audioguy",
+      "둥두웅둥",
+      "사운드스케이프"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-yemi-kim-mimon-2026",
+    "title": "예미킴 개인전 《MiMoN》",
+    "venue": "다이아몬드 G 갤러리",
+    "city": "서울",
+    "lat": 37.5498,
+    "lon": 126.984,
+    "genre": "기타",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-26",
+    "price": null,
+    "description": "장자의 나비 꿈에서 따온 캐릭터 '미몽이'로 동양 사상과 현대미술을 엮은 예미킴 작가의 개인전입니다. 해방촌의 오래된 집을 고친 작은 갤러리에서 열리며, 13~17시(일·월 휴관)에 볼 수 있습니다.",
+    "thumbnail": "https://cdn.nnewss.com/news/photo/202611/9233_25652_5127.jpg",
+    "url": "https://www.nnewss.com/news/articleView.html?idxno=9233",
+    "address": "서울 용산구 후암동 406-59",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "다이아몬드G갤러리",
+      "해방촌",
+      "미몽이"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-huh-daljae-baton-2026",
+    "title": "허달재 개인전 《Stillness in Red》",
+    "venue": "갤러리바톤",
+    "city": "서울",
+    "lat": 37.5357,
+    "lon": 126.9986,
+    "genre": "회화",
+    "startDate": "2026-12-18",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "남종화 전통을 오늘의 화면으로 이어 온 허달재 작가가 갤러리바톤에서 여는 첫 개인전입니다. 붉은 먹과 금분으로 그린 새 산수 연작과 매화 연작을 함께 보여 주며, '고요함 속의 움직임, 옛것 속의 새로움'을 실마리로 전통을 새롭게 읽어 냅니다.",
+    "thumbnail": "https://files.ocula.com/ri/20/2017e624-2187-4af4-967f-6f9f5645a996/1200/800/untitled.jpg",
+    "url": "https://ocula.com/art-galleries/gallery-baton/exhibitions/huh-dal-jae-stillness-in-red/",
+    "address": "서울 용산구 이태원로 223-9",
+    "keywords": [
+      "Gallery Baton",
+      "바톤갤러리",
+      "Huh Dal Jae"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-hashizume-whitestone-2026",
+    "title": "하시즈메 유야 개인전 《Me, eyewater, The cat, and etc...》",
+    "venue": "화이트스톤 갤러리 서울",
+    "city": "서울",
+    "lat": 37.5487,
+    "lon": 126.9817,
+    "genre": "회화",
+    "startDate": "2026-12-06",
+    "endDate": "2027-01-24",
+    "price": null,
+    "description": "일본 작가 하시즈메 유야가 10년 가까이 이어 온 'eyewater' 회화 연작과 새로 만든 그림 의자들을 함께 선보입니다. 단단한 곳을 좋아하는 자기 고양이를 위해 만든 'CAT BREAK' 의자 연작처럼, 모방과 독창성에 대한 오랜 관심을 작가 자신의 일상으로 끌어온 전시입니다.",
+    "thumbnail": "https://files.ocula.com/ri/14/142be6a6-b61f-428b-b32a-ebb572d646c4/1200/800/untitled.jpg",
+    "url": "https://ocula.com/art-galleries/whitestone-gallery/exhibitions/yuya-hashizume-meeyewaterthe-catand-etc/",
+    "address": "서울 용산구 소월로 70",
+    "keywords": [
+      "Whitestone Gallery",
+      "화이트스톤갤러리",
+      "Yuya Hashizume"
+    ],
+    "source": "manual"
   }
 ]
