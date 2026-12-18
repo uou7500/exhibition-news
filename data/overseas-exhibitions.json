@@ -5156,6 +5156,188 @@
     "source": "manual"
   },
   {
+    "id": "us-white-cube-doris-salcedo-2026",
+    "title": "Doris Salcedo",
+    "venue": "White Cube New York",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7753,
+    "lon": -73.9629,
+    "genre": "조각·설치",
+    "startDate": "2026-11-13",
+    "endDate": "2027-02-06",
+    "price": null,
+    "description": "콜롬비아 작가 도리스 살세도가 3년에 걸쳐 만든 두 신작 연작을 선보인다. 사람 머리카락으로 엮은 섬세한 집 구조물과, 쌀과 머리카락으로 빚은 그릇 47점 '슬픔의 낟알'이 실향과 집, 먹고사는 일의 절실함을 이야기한다.",
+    "url": "https://www.whitecube.com/gallery-exhibitions/doris-salcedo-new-york-2026",
+    "address": "1002 Madison Avenue, New York, NY 10075",
+    "keywords": [
+      "화이트큐브",
+      "화이트 큐브",
+      "White Cube"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-marian-goodman-nairy-baghramian-2026",
+    "title": "Nairy Baghramian: nameless",
+    "venue": "Marian Goodman Gallery New York",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7183,
+    "lon": -74.0034,
+    "genre": "조각·설치",
+    "startDate": "2026-11-11",
+    "endDate": "2027-01-16",
+    "price": null,
+    "description": "이란 출신으로 베를린에서 활동하는 나이리 바그라미안의 조각·설치전으로, 벨기에 WIELS에서 처음 선보인 작업의 미국 첫 전시다. 1930년대 유럽에서 망명한 아방가르드 작가들을 실마리로, 위기의 시대에 조각이 놓이는 불안한 자리를 묻는다.",
+    "thumbnail": "https://img.artrabbit.com/events/nairy-baghramian-nameless/images/O9FBEDi6O844/1071x1500/image-1.jpg",
+    "url": "https://ocula.com/art-galleries/marian-goodman-gallery/exhibitions/nairy-baghramian-nameless/",
+    "address": "385 Broadway, New York, NY 10013",
+    "keywords": [
+      "마리안 굿맨",
+      "매리언 굿맨",
+      "Marian Goodman"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-lisson-yu-hong-2026",
+    "title": "Yu Hong: Field of Asura",
+    "venue": "Lisson Gallery New York",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7484,
+    "lon": -74.0046,
+    "genre": "회화",
+    "startDate": "2026-11-04",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "중국 화가 위훙이 리슨 뉴욕에서 여는 첫 개인전이다. 유럽 제단화 형식을 빌린 여러 폭의 큰 그림에 뒤틀린 인물과 거친 붓질로 현대인의 불안과 서로 기대어 버티는 모습을 그렸다. 제목은 끝없이 싸우는 세계 '아수라'에서 따왔다.",
+    "url": "https://mymodernmet.com/yu-hong-field-of-asura-lisson-gallery-new-york/",
+    "address": "504 West 24th Street, New York, NY 10011",
+    "keywords": [
+      "리슨갤러리",
+      "리슨 갤러리",
+      "Lisson"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-gladstone-je-pense-2026",
+    "title": "Je Pense: Sarah Lucas and Cerith Wyn Evans",
+    "venue": "Gladstone Gallery, 21st Street",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7469,
+    "lon": -74.0066,
+    "genre": "조각·설치",
+    "startDate": "2026-11-12",
+    "endDate": "2027-01-16",
+    "price": null,
+    "description": "오랜 친구 사이인 영국 작가 세라 루커스와 세리스 윈 에번스의 2인전이다. 서로 아주 다른 형식으로 작업해 왔지만 감각하고 욕망하는 몸이라는 관심사를 나눈다. 추상과 관능 사이의 긴장을 조각과 설치로 보여 준다.",
+    "thumbnail": "https://files.ocula.com/ri/24/248a634a-1676-4f9d-a394-53d8d64135a6/1200/900/untitled.jpeg",
+    "url": "https://ocula.com/art-galleries/gladstone-gallery/exhibitions/je-pense/",
+    "address": "530 West 21st Street, New York, NY 10011",
+    "keywords": [
+      "글래드스톤",
+      "글래드스톤 갤러리",
+      "Gladstone"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-matthew-marks-her-trail-was-crimson-2026",
+    "title": "Her Trail Was Crimson",
+    "venue": "Matthew Marks Gallery Los Angeles",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0886,
+    "lon": -118.3568,
+    "genre": "기타",
+    "startDate": "2026-11-21",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "로버트 고버, 재클린 험프리스, 캐디 놀랜드, 줄리아 필립스 네 작가의 그룹전이다. 공포영화, 범죄 현장, 타블로이드와 대중매체를 통해 폭력과 공포가 어떻게 오늘의 사회와 문화에 스며들었는지 살핀다.",
+    "thumbnail": "https://img.artrabbit.com/events/her-trail-was-crimson/images/gqFJz15nI6EZ/613x460/image-1.jpg",
+    "url": "https://www.artrabbit.com/events/her-trail-was-crimson",
+    "address": "1062 North Orange Grove Avenue, Los Angeles, CA 90046",
+    "keywords": [
+      "매튜 막스",
+      "매슈 마크스",
+      "Matthew Marks"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-perrotin-la-asuka-ogawa-2026",
+    "title": "Asuka Anastacia Ogawa: Yume",
+    "venue": "Perrotin Los Angeles",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0477,
+    "lon": -118.3427,
+    "genre": "회화",
+    "startDate": "2026-11-13",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "도쿄에서 태어나 브라질에서 자란 화가 아스카 아나스타샤 오가와의 개인전으로, 제목 '유메'는 일본어로 꿈이라는 뜻이다. 같은 기간 같은 갤러리에서 쥘리앵 샤리에르의 개인전도 함께 열린다.",
+    "thumbnail": "https://img.artrabbit.com/events/asuka-anastacia-ogawa-yume/images/R2xIaPI5pFMv/779x460/image-1.jpg",
+    "url": "https://www.artrabbit.com/events/asuka-anastacia-ogawa-yume",
+    "address": "5036 W Pico Blvd, Los Angeles, CA 90019",
+    "keywords": [
+      "페로탕",
+      "페로탱",
+      "Perrotin"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-shoshana-wayne-jiha-moon-2026",
+    "title": "Jiha Moon: The Berries, the Wanderers, and the Beasts",
+    "venue": "Shoshana Wayne Gallery",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0333,
+    "lon": -118.3545,
+    "genre": "공예",
+    "startDate": "2026-11-14",
+    "endDate": "2027-01-16",
+    "price": 0,
+    "description": "한국 출신으로 미국에서 활동하는 문지하 작가가 이 갤러리에서 여는 두 번째 개인전이다. 해태와 복숭아 같은 한국의 상징을 빌린 도자 조각으로 빨강이 지닌 아름다움과 경고의 뜻을 함께 다루고, 종이 공방과 만든 펄프 페인팅 신작도 선보인다.",
+    "thumbnail": "https://img.artrabbit.com/events/jiha-moon-the-berries-the-wanderers-and-the-beasts/images/vwzsa8zbqoWX/1500x1000/Haetae-with-seven-peaches-2.jpg",
+    "url": "https://www.artrabbit.com/events/jiha-moon-the-berries-the-wanderers-and-the-beasts",
+    "address": "5247 W Adams Blvd, Los Angeles, CA 90016",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "문지하"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-moca-cecilia-vicuna-2026",
+    "title": "Cecilia Vicuña: Quipu of Encounters: The Dream of Water",
+    "venue": "The Museum of Contemporary Art, Los Angeles (MOCA Grand Avenue)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0533,
+    "lon": -118.2503,
+    "genre": "조각·설치",
+    "startDate": "2026-11-15",
+    "endDate": "2027-06-06",
+    "price": null,
+    "description": "칠레 출신 작가 세실리아 비쿠냐가 새로 의뢰받아 진행하는 여러 단계의 공동 프로젝트다. 칠레와 LA의 작가, 청소년, 과학자, 원주민 물 지킴이가 함께하며, 매듭으로 기록하던 안데스의 끈 '키푸'를 엮는 의식으로 마무리된다.",
+    "url": "https://www.moca.org/exhibitions/cecilia-vicuna",
+    "address": "250 S Grand Ave, Los Angeles, CA 90012",
+    "keywords": [
+      "모카",
+      "LA 현대미술관",
+      "MOCA"
+    ],
+    "source": "manual"
+  },
+  {
     "id": "jp-mariko-mori-2026",
     "title": "Mariko Mori: All That Shines",
     "venue": "Mori Art Museum",

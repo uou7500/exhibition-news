@@ -257,6 +257,9 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .install-ico{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:5px;border:1.5px solid currentColor;font-size:12px;line-height:1}
 .install-guide{margin:0;padding:10px 14px 10px 30px;font-size:13px;line-height:1.6;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px}
 .install-guide li+li{margin-top:2px}
+div.install-guide{padding:10px 14px;display:flex;flex-direction:column;gap:8px}
+.install-note{margin:0}
+.install-open{align-self:flex-start;border:0;border-radius:8px;padding:6px 12px;font-size:13px;font-weight:600;background:var(--accent);color:var(--accent-ink)}
 .install-share{width:16px;height:16px;vertical-align:-3px;margin:0 2px;color:var(--accent)}
 /* 시작 화면 아래 작은 글자 버튼 줄: 홈 화면에 추가 · 친구에게 공유하기 (안내문은 아래 한 줄을 다 씀) */
 .w-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 12px}
