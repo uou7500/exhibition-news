@@ -7937,5 +7937,161 @@
     "url": "https://artnet.kr/p/group-exhibitions/1490",
     "address": "강원 삼척시 도계읍 도계로 47",
     "source": "manual"
+  },
+  {
+    "id": "manual-gladstone-paik-2026",
+    "title": "백승아 개인전 《Floating Islands》",
+    "venue": "글래드스톤 서울",
+    "city": "서울",
+    "lat": 37.5381,
+    "lon": 127.0004,
+    "genre": "회화",
+    "startDate": "2026-11-12",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "작가가 자기 몸을 위에서 찍고 팔다리와 몸통 이미지를 잘라 다시 짜 맞춘 신작 회화를 보여 준다. 얼굴 없이 조각난 몸이 색면 위에 놓여 낯선 풍경처럼 보인다. 여러 패널로 된 대형 연작 'Self Configuration'이 중심이다.",
+    "thumbnail": "https://files.ocula.com/ri/86/86d4fea9-8cb4-4553-949d-b22fba86b17b/1510/850/seung-ah-paik-floating-islands-at-gladstone.jpg",
+    "url": "https://www.artrabbit.com/events/seung-ah-paik-floating-islands",
+    "address": "서울 용산구 이태원로55가길 1",
+    "keywords": [
+      "글래드스톤",
+      "글래드스톤 갤러리",
+      "Gladstone",
+      "Gladstone Gallery",
+      "Seung Ah Paik"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-arario-ahnchanghong-2026",
+    "title": "안창홍 개인전 《Paradise》",
+    "venue": "아라리오갤러리 서울",
+    "city": "서울",
+    "lat": 37.5762,
+    "lon": 126.9884,
+    "genre": "회화",
+    "startDate": "2026-11-04",
+    "endDate": "2026-12-26",
+    "price": null,
+    "description": "한국의 역사·정치·사회 상황 속에서 비극으로 내몰린 사람들을 그려 온 안창홍의 개인전이다. 제목 '파라다이스'는 문명사회의 겉모습 아래 숨은 폭력과 부조리를 비꼰다. 여러 재료와 기법을 실험한 작업을 함께 보여 준다.",
+    "thumbnail": "https://files.ocula.com/ri/b1/b1adc2ca-465d-4fb1-8d63-6058a45d3c73/1200/900/untitled.jpg",
+    "url": "https://ocula.com/art-galleries/arario-gallery/exhibitions/ahn-chang-hong-paradise/",
+    "address": "서울 종로구 율곡로 85",
+    "keywords": [
+      "아라리오",
+      "아라리오 갤러리",
+      "Arario Gallery",
+      "ARARIO",
+      "Ahn Chang Hong"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-jegalsun-daphne-wwnn-2026",
+    "title": "제갈선 개인전 《다프네, 다프네, 다프네 Daphne Daphne Daphne》",
+    "venue": "WWNN",
+    "city": "서울",
+    "lat": 37.5815,
+    "lon": 126.981,
+    "genre": "회화",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-30",
+    "price": null,
+    "description": "아폴론을 피해 월계수가 된 다프네 신화를 여성의 몸으로 자라 온 작가 자신의 경험과 겹쳐 읽는 개인전입니다. 신화 속 문장과 작가의 말이 화면 위에 글자로 얹히고, 큰 회화와 노트 속 글, 글씨를 새긴 거울 오브제, 사진이 함께 놓입니다. 화~토 12~18시.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/945415098_18455523589133596_3523753588138043909_n.jpg",
+    "url": "https://www.artbava.com/exhibits/제갈선-개인전-다프네-다프네-다프네-daphne-daphne-daphne",
+    "address": "서울 종로구 삼청로5길 20",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-leejiyoung-aporia-yangja-2026",
+    "title": "이지영 개인전 《아포리아 : 살아있는 신호》",
+    "venue": "양자 (YANGJA)",
+    "city": "서울",
+    "lat": 37.569,
+    "lon": 127.0525,
+    "genre": "기타",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-29",
+    "price": null,
+    "description": "기술 변화가 빠르게 밀려오는 가까운 미래를 배경으로, 사람과 기술·생명·윤리의 경계를 여러 재료로 보여 주는 개인전입니다. 정체를 알 수 없는 낯선 존재와 그 신호를 통해 둘로 나누던 익숙한 구분을 흔들어 봅니다. 매일 12~19시.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/IMG_7988_copy.jpg",
+    "url": "https://www.artbava.com/exhibits/이지영-개인전-아포리아-살아있는-신호",
+    "address": "서울 동대문구 사가정로2길 135",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-banghyobin-round-pscenter-2026",
+    "title": "방효빈 개인전 《ROUND AND ROUND : 둥글게 둥글게》",
+    "venue": "PS CENTER",
+    "city": "서울",
+    "lat": 37.5677,
+    "lon": 126.9966,
+    "genre": "기타",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-31",
+    "price": null,
+    "description": "을지로 공구 골목 3층의 현대미술 공간 PS CENTER에서 여는 방효빈 작가의 개인전입니다. 서울문화재단 2026 창작활동 지원사업으로 열립니다. 화~토 11~18시, 일·월 휴관.",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/966320830_18120188828325164_6505453738863858455_n.webp",
+    "url": "https://www.artbava.com/exhibits/방효빈-개인전-round-and-round-둥글게-둥글게",
+    "address": "서울 중구 창경궁로5다길 18",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "피에스센터",
+      "피에스 센터"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-leeju-logisville-yesulsigan-2026",
+    "title": "이쥬 개인전 《웰컴 로지스빌_일용 노동자의 서사 WELCOME LOGIS-VILLE》",
+    "venue": "아트센터 예술의시간",
+    "city": "서울",
+    "lat": 37.4703,
+    "lon": 126.8962,
+    "genre": "미디어",
+    "startDate": "2026-12-19",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "일용 노동자의 삶을 다루는 이쥬(이주희) 작가의 전시입니다. 작가가 직접 하는 노동 퍼포먼스와 영상 퍼포먼스, AI로 만든 이미지로 구성됩니다. 2027년 1월 16일에 심포지엄 '노동과 예술'이 열리고, 일요일·공휴일은 휴관합니다.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/15_zs9vDsN.jpg",
+    "url": "https://www.artbava.com/exhibits/이쥬-웰컴-로지스빌_일용-노동자의-서사-welcome-logis-ville",
+    "address": "서울 금천구 범안로9길 23",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-park-sebin-afterglow-2026",
+    "title": "박세빈 개인전 《Afterglow》",
+    "venue": "플레이리스트 부산 (Playlist Busan)",
+    "city": "부산",
+    "lat": 35.1032,
+    "lon": 129.0345,
+    "genre": "회화",
+    "startDate": "2026-12-12",
+    "endDate": "2027-01-16",
+    "price": null,
+    "description": "해가 진 뒤에도 남아 있는 빛처럼, 어떤 순간이나 사람이 떠난 뒤 곁에 머무는 것을 다룬 개인전입니다. 실제 풍경이나 상상한 풍경 위에 감정과 기억을 겹쳐 그리고, 과슈와 분채를 얇게 여러 번 쌓아 은은한 빛을 만듭니다.",
+    "thumbnail": "http://www.artmail.com/infor-2026/20261212-parksebin/1.jpg",
+    "url": "https://www.artmail.com/db/2026/20261212-parksebin.htm",
+    "address": "부산 중구 대청로138번길 3",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "Playlist Busan",
+      "갤러리 플레이리스트"
+    ],
+    "source": "manual"
   }
 ]
