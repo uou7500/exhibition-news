@@ -1237,5 +1237,25 @@
     "url": "https://www.artbava.com/exhibits/%EB%B0%95%EC%B6%98%ED%99%94-%EA%B0%9C%EC%9D%B8%EC%A0%84-%EB%AA%A8%EC%96%91%EA%B3%BC-%EC%83%81%ED%83%9C-shape-and-condition-continuity",
     "instagram": "https://www.instagram.com/project_space_kosmos/",
     "note": "인천 중구 우현로67번길 13 2층(내동)의 프로젝트 공간. 2026-09 김지현전, 2026-12 박춘화전"
+  },
+  {
+    "id": "damso-studio-gallery",
+    "name": "담소창작스튜디오갤러리",
+    "search": "담소창작스튜디오 제주",
+    "area": "은남4길",
+    "lat": 33.488,
+    "lon": 126.4925,
+    "url": "https://artnet.kr/p/group-exhibitions/1494",
+    "note": "제주시 은남동의 작가 창작스튜디오 겸 갤러리. 2026-12 연말 기획전 《인+간》 개최"
+  },
+  {
+    "id": "space-mijo",
+    "name": "스페이스 미조 (Space Mijo)",
+    "search": "스페이스미조 남해",
+    "area": "미조로",
+    "lat": 34.7149,
+    "lon": 128.0478,
+    "url": "https://www.naewoeilbo.com/news/articleView.html?idxno=2426091",
+    "note": "남해 미조항 앞 옛 수협 냉동창고를 고친 비영리 전시공간. 2026-10~12 배지영 개인전 등 지역작가 기획전"
   }
 ]

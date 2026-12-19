@@ -8301,5 +8301,182 @@
       "Yuya Hashizume"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-ckaf-animation-grad-2026",
+    "title": "2026 청강문화산업대학교 애니메이션스쿨 졸업전시 《Everything Is Okay!》",
+    "venue": "아라아트센터 2층·5층",
+    "city": "서울",
+    "lat": 37.5731,
+    "lon": 126.9845,
+    "genre": "미디어",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-20",
+    "price": null,
+    "description": "청강문화산업대학교 애니메이션스쿨 학생들의 졸업 작품을 서울에서 상영·전시합니다. 완성된 결과보다 작업 과정에서 남은 고민과 흔적을 응원한다는 뜻을 담았습니다. 마지막 날(20일)은 오후 4시 30분에 닫습니다.",
+    "thumbnail": "https://www.araart.co.kr/wp/wp-content/uploads/2026/12/청강문화산업-850x1517.png",
+    "url": "https://www.araart.co.kr/14129",
+    "address": "서울 종로구 인사동9길 26",
+    "tags": [
+      "졸업전시"
+    ],
+    "keywords": [
+      "청강대",
+      "CKAF"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-jung-hangyeol-grayzone-2026",
+    "title": "정한결 개인전 《The Open Field Manual: Gray Zone》",
+    "venue": "광주미술관 청년예술센터 전시실",
+    "city": "광주",
+    "lat": 35.15,
+    "lon": 126.921,
+    "genre": "사진",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "description": "단편적인 이미지만으로 타인을 판단하는 시대를 추천 알고리즘에 빗대어 묻는 사진·영상 설치 약 10점을 선보입니다. 천에 인쇄한 이미지 연작도 함께 놓입니다. 광주미술관 과정 중심 전시 지원의 두 번째 결과 발표입니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_3xHzPbXj_1f30619fb085f09f31ea61c23e9829f7e010478a_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1680",
+    "address": "광주 동구 제봉로 137",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-yoon-hojun-electric-sheep-2026",
+    "title": "윤호준 개인전 《전기양은 안드로이드의 꿈을 꾸고 있다》",
+    "venue": "문래예술공장 1층 갤러리M30",
+    "city": "서울",
+    "lat": 37.5132,
+    "lon": 126.9001,
+    "genre": "미디어",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-20",
+    "price": 0,
+    "description": "관람객과 로봇 머리가 번갈아 고개를 움직이며 몸짓을 주고받는 인터랙티브 작업을 보여 주는 작가의 첫 개인전입니다. 만남이 끝나면 두 움직임이 그린 궤적이 영수증으로 출력됩니다. 정오부터 저녁 8시까지 엽니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_1iIwuelC_731251a4679c8e038301a1caaf2ea2a793a6a7b2_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1686",
+    "address": "서울 영등포구 경인로88길 5-4",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-lee-yeonju-still-life-2026",
+    "title": "이연주 개인전 《Still, Life》",
+    "venue": "하랑갤러리",
+    "city": "서울",
+    "lat": 37.5925,
+    "lon": 126.9655,
+    "genre": "회화",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "description": "램프와 거울, 가구가 놓인 실내에 조용히 머무는 인물과 개를 그린 회화를 선보입니다. 정물(still life)에 쉼표를 넣은 제목처럼, 고요하지만 계속 이어지는 삶을 그립니다. 월·화요일은 쉽니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-0c6de3eb93354de2bc4e4faa6093770f_aa3215f76f617b02d6e608d3e62851e23af9ac8e_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1678",
+    "address": "서울 종로구 자하문로38길 45",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-bae-jiyoung-outside-mijo-2026",
+    "title": "배지영 개인전 《바깥》",
+    "venue": "스페이스 미조",
+    "city": "남해",
+    "lat": 34.7149,
+    "lon": 128.0478,
+    "genre": "기타",
+    "startDate": "2026-10-09",
+    "endDate": "2026-12-31",
+    "price": 0,
+    "description": "남해 미조항 앞 옛 수협 냉동창고를 고친 전시공간 스페이스 미조의 지역작가 기획전입니다. 남해 작가 배지영의 개인전으로, 오전 10시부터 오후 6시까지 열고 화요일은 쉽니다.",
+    "url": "https://www.naewoeilbo.com/news/articleView.html?idxno=2426091",
+    "address": "경남 남해군 미조면 미조로 254",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-damso-human-person-2026",
+    "title": "담소창작스튜디오 연말 기획전 《인+간(人+間) Human+Person》",
+    "venue": "담소창작스튜디오갤러리",
+    "city": "제주",
+    "lat": 33.488,
+    "lon": 126.4925,
+    "genre": "기타",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-28",
+    "price": 0,
+    "description": "작가 16명이 회화·조각·설치로, 디지털로 연결은 쉬워졌지만 고립은 깊어진 시대에 예술이 사람과 사람을 어떻게 이어 줄 수 있는지 묻습니다. 제목은 '인간(人間)'을 사람(人)과 사이(間)로 나눈 것입니다. 전시 기간 동안 매일 엽니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-12c4a7d553ddcfe89950d42a3f641f27_HSsnzlPc_f1251b9000259727801ed7ce583385eacde18c12_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1494",
+    "address": "제주 제주시 은남4길 22",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kwon-sunwook-memory-2026",
+    "title": "권순욱 개인전 《기억의 축적》",
+    "venue": "인사아트센터 1층",
+    "city": "서울",
+    "lat": 37.5739,
+    "lon": 126.9846,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-28",
+    "price": 0,
+    "description": "서로 다른 때와 곳의 풍경이 기억 속에서 겹쳐 새로운 장면으로 다시 지어지는 과정을 그린 회화전입니다. 작가의 열세 번째 개인전입니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_svhPLKxO_9c0ebd7e267604adf7d818404f40a57e9b3b448b_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1682",
+    "address": "서울 종로구 인사동길 41-1",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-one-more-christmas-paris-2026",
+    "title": "《하루 더 크리스마스 파리: 빛으로부터 남은 것》",
+    "venue": "클로즈 온 먼데이 (Close on Monday) 2층",
+    "city": "서울",
+    "lat": 37.5662,
+    "lon": 126.9915,
+    "genre": "사진",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-31",
+    "price": 0,
+    "description": "다큐멘터리 사진가 성남훈 등 사진가 11명이 파리를 찍은 사진을 모은 연말 사진전입니다. 서명한 사진 인화본을 판매하고 수익은 모두 기부합니다. 월요일은 쉽니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-f4bd31b66c401e77f66157104a45b64e_0be49ed1f5a99e481704f80039c181f0dbe20ed0_600x0_jpg.jpg",
+    "url": "https://sites.google.com/view/harudeo-christmas-paris",
+    "address": "서울 중구 을지로 108",
+    "source": "manual"
+  },
+  {
+    "id": "manual-earth-code-gimhae-2026",
+    "title": "《EARTH CODE: 물질의 파동과 마음의 공명》 신용운 · 최재필 · 이서정 · 이경철",
+    "venue": "김해서부문화센터 스페이스 가율",
+    "city": "김해",
+    "lat": 35.1726,
+    "lon": 128.8209,
+    "genre": "미디어",
+    "startDate": "2026-12-19",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "description": "숨과 바람, AI로 읽은 감정 신호, 관람객과 함께 자라는 터프팅, 흙과 소리로 다시 본 분청까지 보고 듣고 만지는 겨울 참여형 전시입니다. 로비에는 휴대폰 없이 쉬는 공간도 있습니다. 매월 둘째·넷째 일요일은 쉽니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-12c4a7d553ddcfe89950d42a3f641f27_zVwTXZG5_e75080b1b80da820dfe6fd591a6b98e79ed485ec_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1485",
+    "address": "경남 김해시 율하2로 210",
+    "source": "manual"
   }
 ]
