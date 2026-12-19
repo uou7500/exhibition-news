@@ -5785,6 +5785,250 @@
     "source": "manual"
   },
   {
+    "id": "us-ps122-ineffable-wonder-2026",
+    "title": "Ineffable Wonder",
+    "venue": "PS122 Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7285,
+    "lon": -73.9843,
+    "genre": "기타",
+    "startDate": "2026-12-10",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "이스트빌리지의 작가 운영 비영리 공간 PS122 갤러리에서 LAMINAproject 소속 작가 네 명(Jody Rasch, Shanthi Chandrasekar, Michal Gavish, Ann Parkin)이 함께하는 전시입니다. 입자물리·우주론·세포생물학 같은 과학 이미지를 사람의 경험을 비추는 은유로 씁니다. 목~토 오후 1~6시에 열고, 1월 16일 작가와의 대화가 있습니다.",
+    "thumbnail": "https://img.artrabbit.com/events/ineffable-wonder/images/YWIUXFfoagQz/1281x460/image-1.jpg",
+    "url": "https://ps122gallery.org/2026/11/ineffable-wonder/",
+    "address": "150 First Avenue, New York, NY 10009",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-440-under-a-changing-sky-2027",
+    "title": "Janet Pedersen and Sohn Plenefisch: Under a Changing Sky",
+    "venue": "440 Gallery",
+    "city": "브루클린",
+    "country": "US",
+    "lat": 40.67,
+    "lon": -73.9823,
+    "genre": "기타",
+    "startDate": "2027-01-07",
+    "endDate": "2027-02-07",
+    "price": null,
+    "description": "브루클린 파크슬로프의 작가 협동 갤러리 440 Gallery에서 열리는 Janet Pedersen과 Sohn Plenefisch의 2인전입니다. 1월 9일 오후 4~6시 오프닝, 1월 24일 작가와의 대화가 예정돼 있습니다. 목·금 오후 4~7시, 토·일 낮 12~6시에 엽니다.",
+    "url": "https://440gallery.com/exhibitions",
+    "address": "440 6th Avenue, Brooklyn, NY 11215",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-parent-company-trinket-2026",
+    "title": "trinket",
+    "venue": "Parent Company",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7138,
+    "lon": -73.988,
+    "genre": "기타",
+    "startDate": "2026-11-05",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "로어이스트사이드 지하의 작은 공간 Parent Company에서 Anne-Laure Lemaitre가 기획한 그룹전으로, 대부분 5cm 남짓한 아주 작은 작품 90여 점을 손으로 만든 선반에 늘어놓았습니다. 작은 물건이 담는 큰 의미와 간직하는 물건의 감정을 다룹니다.",
+    "thumbnail": "https://img.artrabbit.com/events/trinket/images/YtCJRjEIaCFs/1500x1500/image-1.jpg",
+    "url": "https://www.parentcompany.net/trinket",
+    "address": "154 East Broadway, Basement, New York, NY 10002",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-goca-unfixed-2026",
+    "title": "UNFIXED",
+    "venue": "GOCA by Garde",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7477,
+    "lon": -74.006,
+    "genre": "회화",
+    "startDate": "2026-12-17",
+    "endDate": "2027-01-28",
+    "price": null,
+    "description": "첼시의 GOCA by Garde에서 NEUNOA, Masaya Nakayama, Alex Kukai Shinohara 세 작가의 회화와 조각을 보여 줍니다. 두꺼운 물감으로 가린 초상, 테이프 스텐실로 남긴 색면 사이의 선, 도시 조각을 다시 짜 맞춘 작업이 나란히 놓입니다.",
+    "thumbnail": "https://www.galleriesnow.net/wp-content/uploads/2026/12/GOCA-UNFIXED-header.webp",
+    "url": "https://www.galleriesnow.net/shows/unfixed/",
+    "address": "515 W 23rd Street, New York, NY 10011",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-grelier-a-common-thread-2026",
+    "title": "A Common Thread",
+    "venue": "Galerie Emmanuelle Grelier",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7504,
+    "lon": -74.0058,
+    "genre": "공예",
+    "startDate": "2026-12-10",
+    "endDate": "2027-02-13",
+    "price": null,
+    "description": "Peter Mayer의 추상 구성을 카슈미르 장인 Parvaze Ahmad와 공방이 전통 체인 자수(잘락도지)로 옮긴 작품들을 보여 주는 전시입니다. 한 점에 서너 달씩 손으로 수놓은 양모 작품이 회화·직물·조각의 경계를 넘나듭니다.",
+    "thumbnail": "https://www.galleriesnow.net/wp-content/uploads/2026/12/IMG_8906.jpeg",
+    "url": "https://www.galleriesnow.net/shows/a-common-thread/",
+    "address": "555 W 25th Street, New York, NY 10001",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-ortuzar-takako-yamaguchi-2026",
+    "title": "Takako Yamaguchi: New Paintings",
+    "venue": "Ortuzar Projects",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7195,
+    "lon": -74.0058,
+    "genre": "회화",
+    "startDate": "2026-11-05",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "트라이베카의 Ortuzar에서 열리는 다카코 야마구치의 세 번째 개인전입니다. 다른 작가가 만든 석고 부조 사진을 손으로 옮겨 그린 흰색 위 흰색의 기하학 회화 연작으로, 모더니즘 추상처럼 보이지만 실은 눈속임 그림입니다.",
+    "thumbnail": "https://img.artrabbit.com/events/takako-yamaguchi-new-paintings-2026/images/EQOxMQZKMaIH/614x460/fa329b9a5108148f1bc26e688bea83e8.jpg",
+    "url": "https://www.ortuzar.com/exhibitions/takako-yamaguchi3",
+    "address": "5 White Street, New York, NY 10013",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-icp-japanese-women-photographers-2026",
+    "title": "I'm So Happy You Are Here: Japanese Women Photographers from the 1950s to Now",
+    "venue": "International Center of Photography (ICP)",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7188,
+    "lon": -73.9894,
+    "genre": "사진",
+    "startDate": "2026-10-15",
+    "endDate": "2027-01-11",
+    "price": null,
+    "description": "1950년대부터 지금까지 일본 여성 사진가 28명의 사진·설치·사진집을 모은 전시로, 아를·런던·도쿄 등을 거쳐 미국에서는 처음 열립니다. 여성의 일상과 역할, 사진 매체의 한계를 넓힌 작업을 통해 일본 사진사를 다시 씁니다.",
+    "thumbnail": "https://img.artrabbit.com/events/im-so-happy-you-are-here-japanese-women-photographers-from-the-1950s-to-now/images/uzcKvuut7iG1/1101x1500/Ishikawa-JWP-280-04.jpg",
+    "url": "https://www.icp.org/exhibitions/im-so-happy-you-are-here-japanese-women-photographers-1950s-now",
+    "address": "84 Ludlow Street, New York, NY 10002",
+    "source": "manual"
+  },
+  {
+    "id": "us-newmuseum-ho-tzu-nyen-2026",
+    "title": "Hyundai Translocal Series: Ho Tzu Nyen",
+    "venue": "New Museum",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7224,
+    "lon": -73.993,
+    "genre": "미디어",
+    "startDate": "2026-09-25",
+    "endDate": "2027-01-24",
+    "price": null,
+    "description": "싱가포르 작가 호추니엔이 뉴뮤지엄의 엘리베이터 안에 설치한 영상 작업입니다. 디지털로 만든 싱가포르 아이들이 권력에 관한 질문과 주문, 수수께끼를 들려주는 신작 'P for Power: Up Down'(2026)을 오르내리며 봅니다. 현대자동차 후원 시리즈입니다.",
+    "thumbnail": "https://img.artrabbit.com/events/hyundai-translocal-series-ho-tzu-nyen/images/oUZOU9KCDyOT/812x460/THUMBNAIL-Ho-Tzu-Nyen-P-for-Power-2026-ongoing-Video-still-courtesy-of-the-artist-Kiang-Malingue-and-neugerriemschneider-878-1.jpg",
+    "url": "https://www.newmuseum.org/exhibition/hyundai-translocal-series-ho-tzu-nyen/",
+    "address": "235 Bowery, New York, NY 10002",
+    "keywords": [
+      "뉴뮤지엄",
+      "현대 트랜스로컬"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-artcenter-conejo-negro-2026",
+    "title": "Torolab: Conejo Negro: Tortilleria and Print Shop",
+    "venue": "Peter and Merle Mullin Gallery, ArtCenter College of Design (South Campus)",
+    "city": "패서디나",
+    "country": "US",
+    "lat": 34.1305,
+    "lon": -118.1477,
+    "genre": "조각·설치",
+    "startDate": "2026-10-10",
+    "endDate": "2027-03-13",
+    "price": null,
+    "description": "멕시코 티후아나의 작가 집단 토로랩이 이동식 토르티야 가게를 실험 공간으로 바꿔 미국·멕시코 국경의 삶을 음식으로 풀어낸 전시입니다. 아트센터 디자인대학 남쪽 캠퍼스 갤러리(패서디나)에서 수~일 낮 12~5시에 엽니다.",
+    "thumbnail": "https://cms.artcenter.edu/image/25031/b24/",
+    "url": "https://cms.artcenter.edu/connect/events/conejo-negro-tortilleria-and-print-shop.html",
+    "address": "1111 S. Arroyo Parkway, Pasadena, CA 91105",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-fowler-mountain-spirits-2026",
+    "title": "Mountain Spirits: Rice and Indigeneity in the Northern Luzon Highlands, Philippines",
+    "venue": "Fowler Museum at UCLA",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.073,
+    "lon": -118.443,
+    "genre": "기타",
+    "startDate": "2026-04-12",
+    "endDate": "2027-01-31",
+    "price": 0,
+    "description": "UCLA 파울러 박물관에서 필리핀 북부 루손 고원 원주민 공동체의 쌀농사 문화와 그 속에서 만들어진 물건들을 보여 주는 전시입니다. 입장은 무료이고 수~일요일에 엽니다.",
+    "url": "https://fowler.ucla.edu/",
+    "address": "308 Charles E. Young Dr N, Los Angeles, CA 90024",
+    "source": "manual"
+  },
+  {
+    "id": "us-maybaum-kirk-maxson-2026",
+    "title": "Kirk Maxson: Into The Woods",
+    "venue": "Maybaum Gallery",
+    "city": "샌프란시스코",
+    "country": "US",
+    "lat": 37.7878,
+    "lon": -122.4038,
+    "genre": "조각·설치",
+    "startDate": "2026-12-18",
+    "endDate": "2027-01-30",
+    "price": 0,
+    "description": "커크 맥슨이 오리건 유진 근처에서 보낸 어린 시절과 가족에게 나무가 지닌 의미에서 출발한 신작 조각전입니다. 돌에서 솟은 철사 나무와 구리·놋쇠 가지와 잎이 갤러리 벽을 타고 뻗어 나갑니다.",
+    "thumbnail": "https://img.artrabbit.com/events/kirk-maxson-into-the-woods/images/6ncZtnL5BIkk/336x460/IMG-7405.png",
+    "url": "https://www.maybaumgallery.com/exhibitions/120-kirk-maxson-into-the-woods-artist-reception-december-19th-5-7/",
+    "address": "49 Geary Street, Suite 416, San Francisco, CA 94108",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-kucera-ed-wicklander-2026",
+    "title": "Ed Wicklander: My Labors",
+    "venue": "Greg Kucera Gallery",
+    "city": "시애틀",
+    "country": "US",
+    "lat": 47.6007,
+    "lon": -122.3307,
+    "genre": "기타",
+    "startDate": "2026-10-29",
+    "endDate": "2026-12-23",
+    "price": null,
+    "description": "시애틀 파이오니어 스퀘어의 그레그 쿠체라 갤러리에서 열리는 에드 위클랜더의 개인전입니다. 같은 기간 연말 소품전 'Deck the Walls'도 함께 볼 수 있으며, 화~토 오전 10시 30분~오후 5시 30분에 엽니다.",
+    "url": "https://www.gregkucera.com/exhibitions-2",
+    "address": "212 3rd Avenue S, Seattle, WA 98104",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
     "id": "jp-mariko-mori-2026",
     "title": "Mariko Mori: All That Shines",
     "venue": "Mori Art Museum",
@@ -5839,27 +6083,6 @@
     "address": "2-4-16 Hongo, Bunkyo-ku, Tokyo 113-0033",
     "tags": [
       "실험전시"
-    ],
-    "source": "manual"
-  },
-  {
-    "id": "jp-scai-tsuchiya-2026",
-    "title": "Nobuko Tsuchiya: Ace of Hearts",
-    "venue": "SCAI THE BATHHOUSE",
-    "city": "도쿄",
-    "country": "JP",
-    "lat": 35.7217,
-    "lon": 139.7705,
-    "genre": "조각·설치",
-    "startDate": "2026-11-04",
-    "endDate": "2026-12-19",
-    "price": 0,
-    "description": "200년 된 대중목욕탕을 고친 야나카의 갤러리에서 열리는 쓰치야 노부코 개인전. 유기적인 형태와 공업 부품을 엮은 조각들이 하나의 살아 있는 환경처럼 공간을 채운다. 일·월·공휴일 휴관.",
-    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-10/6c0db646/52a0367e-a162-4d16-ba14-7604a98e98f3.jpg?w=1200",
-    "url": "https://www.scaithebathhouse.com/ja/exhibitions/2026/11/nobuko_tsuchiyaace_of_hearts/",
-    "address": "6-1-23 Yanaka, Taito-ku, Tokyo 110-0001",
-    "tags": [
-      "작가전"
     ],
     "source": "manual"
   },
