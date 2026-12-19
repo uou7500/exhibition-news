@@ -8478,5 +8478,150 @@
     "url": "https://artnet.kr/p/group-exhibitions/1485",
     "address": "경남 김해시 율하2로 210",
     "source": "manual"
+  },
+  {
+    "id": "manual-namdong-hwaso-strength-weakness-2026",
+    "title": "남가현 · 이예지 2인전 《강함과 약함 사이: 우리가 우리 자신을 바라보는 방식》",
+    "venue": "남동소래아트홀 갤러리 화·소",
+    "city": "인천",
+    "lat": 37.3875,
+    "lon": 126.7246,
+    "genre": "조각·설치",
+    "startDate": "2026-12-21",
+    "endDate": "2027-02-24",
+    "price": 0,
+    "description": "남동문화재단의 2026 갤러리 화·소 전시공간 지원사업으로 열리는 신진 작가 2인전입니다. 남가현은 물빛·바람·연기 같은 자연 현상을 금속·거즈·석고로 옮기고, 이예지는 자개·옻칠·레진·유리와 드로잉으로 남의 시선이 만든 '껍질' 아래의 내면을 다룹니다. 일요일·공휴일 휴관.",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3786705",
+    "address": "인천 남동구 아암대로1437번길 32",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-artcube2r2-familiar-strange-2026",
+    "title": "성태진 · 미미 · 진환민 《익숙하지만 낯선》",
+    "venue": "아트큐브투알투 (ArtCube2R2)",
+    "city": "서울",
+    "lat": 37.5069,
+    "lon": 127.0438,
+    "genre": "회화",
+    "startDate": "2026-11-12",
+    "endDate": "2026-12-31",
+    "price": 0,
+    "description": "태권V, 달항아리, 캐릭터 PIGME처럼 낯익은 이미지를 세 작가가 손과 몸, 숨으로 다시 만든 3인전입니다. 성태진은 추리닝 입은 태권V를, 진환민은 물감 섞은 비눗방울로 '숨의 기록'을 보여 줍니다. 월·화요일 휴관.",
+    "url": "https://seoulartradar.com/e/ext-exh-artcube2r2-3.html",
+    "address": "서울 강남구 선릉로 563",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-igong-kim-wookyung-2026",
+    "title": "김우경 개인전 《아름다운 순간》",
+    "venue": "이공갤러리",
+    "city": "대전",
+    "lat": 36.3253,
+    "lon": 127.4231,
+    "genre": "회화",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-23",
+    "price": 0,
+    "description": "서로 다른 계절에 피는 꽃들이 한 화환 안에 함께 놓이는 그림으로, 직선으로 흐르지 않는 시간을 이야기하는 개인전입니다. 환영의 상징인 화환에 따뜻함과 나누는 기쁨을 담았습니다.",
+    "thumbnail": "https://gongjeon.kr/web/product/big/202612/a10958a1036d67ee4c1e22d8fc86b440.jpg",
+    "url": "https://gongjeon.kr/product/detail.html?product_no=7440&cate_no=42&display_group=1",
+    "address": "대전 중구 대흥로139번길 36",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-maerchen-park-rajeong-2026",
+    "title": "박라정 기획초대 개인전",
+    "venue": "갤러리메르헨",
+    "city": "대전",
+    "lat": 36.374,
+    "lon": 127.387,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-12",
+    "price": null,
+    "description": "서산 원도심에서 작은 갤러리를 꾸려 온 화가 박라정의 열여섯 번째 개인전으로, 30여 점을 선보입니다. 그림을 걱정에서 벗어나 자신을 돌아보는 '달콤한 은신처'라고 말하는 작가의 작품 세계를 만날 수 있습니다. 일요일 휴관.",
+    "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295694",
+    "address": "대전 유성구 대덕대로556번길 87",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-arario-cheonan-ryuin-2026",
+    "title": "류인 개인전 《이중성 Duality》",
+    "venue": "아라리오갤러리 천안",
+    "city": "천안",
+    "lat": 36.8196,
+    "lon": 127.1556,
+    "genre": "조각·설치",
+    "startDate": "2026-04-14",
+    "endDate": "2027-04-11",
+    "price": null,
+    "description": "한국 구상조각에서 독자적인 자리를 세운 조각가 류인(1956–1999)의 개인전입니다. 대표작과 그동안 잘 소개되지 않았던 작품까지 조각·설치 23점과 드로잉·마케트 27점, 모두 50점을 보여 줍니다. 입방체와 뒤틀린 몸, 과장된 손으로 사람과 사회 사이의 긴장을 드러냅니다.",
+    "thumbnail": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-arario/usr/images/exhibitions/main_image_override/375/installation-view_ryu-in_duality_arario-gallery-cheonan_3f_2026-5-.jpg",
+    "url": "https://www.arariogallery.com/exhibitions/375-solo-exhibition/",
+    "address": "충남 천안시 동남구 만남로 43",
+    "keywords": [
+      "아라리오 천안",
+      "아라리오갤러리",
+      "Arario Gallery Cheonan",
+      "류인"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-leeahn-daegu-scully-2026",
+    "title": "션 스컬리 개인전",
+    "venue": "리안갤러리 대구",
+    "city": "대구",
+    "lat": 35.8565,
+    "lon": 128.603,
+    "genre": "회화",
+    "startDate": "2026-11-12",
+    "endDate": "2026-12-31",
+    "price": null,
+    "description": "아일랜드 출신 미국 화가 션 스컬리의 개인전으로, 대표 연작 'Wall of Light'를 중심으로 회화 7점 안팎을 선보입니다. 가로·세로 사각형 색면을 쌓아 올린 화면은 반듯해 보이지만 조금씩 어긋나며 손의 온기와 기억을 담습니다.",
+    "thumbnail": "https://cdn.idaegu.co.kr/news/photo/202611/566692_262204_938.jpeg",
+    "url": "https://www.idaegu.com/news/articleView.html?idxno=666993",
+    "address": "대구 중구 이천로 184-31",
+    "keywords": [
+      "리안갤러리",
+      "Leeahn Gallery",
+      "리안 갤러리 대구",
+      "Sean Scully"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-johyun-dalmaji-eachtime-2026",
+    "title": "《각자의 시절 Each in Their Time; 7 Painters with Gallery 2》",
+    "venue": "조현화랑 달맞이",
+    "city": "부산",
+    "lat": 35.159,
+    "lon": 129.179,
+    "genre": "회화",
+    "startDate": "2026-12-19",
+    "endDate": "2027-02-21",
+    "price": null,
+    "description": "조현화랑 달맞이에서 열리는 회화 그룹전으로 김수연·손동현·이소정·이은새·장재민·장종완·전현선 일곱 작가가 참여합니다. 각자 다른 시기와 방식으로 그림을 이어 온 젊은 화가들의 지금을 한자리에서 볼 수 있습니다.",
+    "url": "https://www.johyungallery.com/exhibitions",
+    "address": "부산 해운대구 달맞이길65번길 171",
+    "keywords": [
+      "조현화랑",
+      "조현갤러리",
+      "Johyun Gallery",
+      "조현화랑 해운대"
+    ],
+    "source": "manual"
   }
 ]
