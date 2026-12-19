@@ -213,9 +213,13 @@ export default function WorldMapView({ items, selectedId, onSelect, onVisibleCha
     meRef.current = { dot, circle };
   }, [ready, myLoc, radius]);
 
-  // 내 위치 버튼을 누르면 내 위치(반경)로 맞춘다
+  // 내 위치 버튼을 누르면 내 위치(반경)로 맞춘다.
+  // 지도가 열리기 전에 누른 것(예: 시작 화면의 '내 주변 전시 보기')은 무시한다.
+  // 그러지 않으면 미국 지도를 열자마자 한국의 내 위치로 옮겨 가 버린다.
+  const seenLocate = useRef(locateSeq);
   useEffect(() => {
-    if (!ready || !locateSeq || !myLoc) return;
+    if (!ready || !locateSeq || !myLoc || locateSeq === seenLocate.current) return;
+    seenLocate.current = locateSeq;
     const map = mapRef.current;
     if (meRef.current?.circle) map.fitBounds(meRef.current.circle.getBounds(), { padding: [24, 24] });
     else map.setView([myLoc.lat, myLoc.lon], 13);
