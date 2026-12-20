@@ -8745,5 +8745,206 @@
       "작가전"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-koizumi-meiro-artsonje-2026",
+    "title": "《고이즈미 메이로: 불, 어느 아카이브》",
+    "venue": "아트선재센터",
+    "city": "서울",
+    "lat": 37.5797,
+    "lon": 126.9814,
+    "genre": "미디어",
+    "startDate": "2026-10-27",
+    "endDate": "2026-12-27",
+    "price": 10000,
+    "description": "일본 작가 고이즈미 메이로가 잊혀서는 안 될 폭력의 역사와 기억을 영상·VR 작업으로 되짚는 개인전입니다. 기록에서 지워진 장면들을 지금의 감각으로 다시 불러냅니다. VR 작품은 네이버 사전 예약(추가 요금)이 필요합니다.",
+    "url": "https://www.marieclairekorea.com/culture/2026/10/meiro-koizumi/",
+    "address": "서울 종로구 율곡로3길 87",
+    "keywords": [
+      "Meiro Koizumi",
+      "고이즈미 메이로",
+      "아트선재",
+      "Art Sonje Center"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-darren-almond-whitecube-2027",
+    "title": "대런 아몬드 개인전 《Day by Day》",
+    "venue": "화이트 큐브 서울",
+    "city": "서울",
+    "lat": 37.5245,
+    "lon": 127.0383,
+    "genre": "기타",
+    "startDate": "2027-01-20",
+    "endDate": "2027-03-06",
+    "price": null,
+    "description": "영국 작가 대런 아몬드가 화이트 큐브에서 첫 전시를 연 지 30년이 되는 해에 맞춰 신작을 선보입니다. 시간의 흐름과 반복을 다뤄 온 작가의 작업 세계를 새로 만나 볼 수 있습니다.",
+    "url": "https://www.whitecube.com/ko/locations/white-cube-seoul",
+    "address": "서울 강남구 도산대로45길 6",
+    "keywords": [
+      "Darren Almond",
+      "화이트큐브",
+      "White Cube Seoul"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-mana-ilmin-2026",
+    "title": "《MANA》 고요손 · 곽지수 · 구동희 · Murphy Yum · 이형구 · 정금형",
+    "venue": "일민미술관",
+    "city": "서울",
+    "lat": 37.5703,
+    "lon": 126.9776,
+    "genre": "조각·설치",
+    "startDate": "2026-11-25",
+    "endDate": "2027-01-24",
+    "price": null,
+    "description": "사물 속에 깃든 비인격적인 힘을 뜻하는 오세아니아의 말 '마나'에서 제목을 따온 그룹전입니다. 사람과 사물이 힘을 주고받는 방식, 움직임을 시작하는 힘과 이어 가는 수고의 관계를 조각·설치·영상으로 살핍니다.",
+    "thumbnail": "https://images-eflux.b-cdn.net/assets/66c2c1c8-6f23-4dba-b447-cec226bf3d98.jpg",
+    "url": "https://www.e-flux.com/announcements/6788567/mana",
+    "address": "서울 종로구 세종대로 152",
+    "keywords": [
+      "일민",
+      "Ilmin Museum of Art",
+      "마나"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-roger-ballen-hanmi-2026",
+    "title": "《로저 발렌. 더 워크스: 드로잉 미츠 포토그래피》",
+    "venue": "뮤지엄한미 삼청별관",
+    "city": "서울",
+    "lat": 37.584,
+    "lon": 126.9815,
+    "genre": "사진",
+    "startDate": "2026-10-16",
+    "endDate": "2027-02-21",
+    "price": 15000,
+    "description": "요하네스버그에서 활동하는 로저 발렌이 사진·드로잉·에칭으로 마음 깊은 곳과 무의식, 사회의 가장자리를 들여다본 작업을 모았습니다. 사진과 드로잉이 한 화면에서 만나는 독특한 세계를 볼 수 있습니다.",
+    "thumbnail": "https://www.harpersbazaar.co.kr/resources/online/thumbnail/fw/2026/11/01/f775472c-a5c6-4c09-af59-b81e21af2c37.jpg",
+    "url": "https://www.harpersbazaar.co.kr/artwalk/exhibitions/detail/1912388",
+    "address": "서울 종로구 삼청로11길 11",
+    "keywords": [
+      "Roger Ballen",
+      "뮤지엄한미",
+      "한미사진미술관",
+      "Museum Hanmi"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-wayne-thiebaud-ddp-2026",
+    "title": "현대카드 컬처프로젝트 31 웨인 티보 《The Order of Things》",
+    "venue": "DDP 뮤지엄 전시1관",
+    "city": "서울",
+    "lat": 37.5671,
+    "lon": 127.0095,
+    "genre": "회화",
+    "startDate": "2026-09-19",
+    "endDate": "2027-02-21",
+    "price": null,
+    "description": "케이크·파이 같은 일상 사물을 그린 미국 화가 웨인 티보의 국내 첫 회고전입니다. 70여 년에 걸친 회화와 드로잉 대표작 105점으로 반복 속의 질서와 기하학을 보여 줍니다.",
+    "url": "https://design.co.kr/article/174824/",
+    "address": "서울 중구 을지로 281",
+    "keywords": [
+      "Wayne Thiebaud",
+      "웨인티보",
+      "동대문디자인플라자",
+      "현대카드"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-parkseobo-dodinh-2026",
+    "title": "《박서보와 흐엉 도딘: 비움 그 충만》",
+    "venue": "박서보미술관",
+    "city": "서울",
+    "lat": 37.569,
+    "lon": 126.9305,
+    "genre": "회화",
+    "startDate": "2026-08-21",
+    "endDate": "2027-01-03",
+    "price": null,
+    "description": "연희동 작업실 옆에 문을 연 박서보미술관의 개관전으로, 단색화가 박서보와 프랑스에서 활동하는 베트남 출신 작가 흐엉 도딘의 2인전입니다. 두 작가의 회화 42점이 지하부터 꼭대기 층까지 이어집니다.",
+    "url": "https://design.co.kr/article/171614/",
+    "address": "서울 서대문구 연희로24길 9-54",
+    "keywords": [
+      "Park Seo-bo",
+      "Huong Dodinh",
+      "Emptiness Fullness",
+      "박서보 미술관"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kian84-giwon-ddp-2027",
+    "title": "기안84 개인전 《기원(奇願)》",
+    "venue": "DDP 이간수문전시장",
+    "city": "서울",
+    "lat": 37.5663,
+    "lon": 127.0098,
+    "genre": "회화",
+    "startDate": "2027-01-09",
+    "endDate": "2027-03-11",
+    "price": 8400,
+    "description": "화가로도 활동하는 기안84가 3년 만에 여는 세 번째 개인전입니다. 회화 신작을 중심으로 62일 동안 매일 오전 11시부터 오후 8시까지 열립니다. 표는 관람일별로 KREAM에서 판매합니다.",
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=488226",
+    "address": "서울 중구 을지로 281",
+    "keywords": [
+      "기안84",
+      "Kian84",
+      "김희민",
+      "동대문디자인플라자",
+      "DDP"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-leejisuk-bloom-gallery27-2026",
+    "title": "이지숙 개인전 《Bloom beyond – 피어남 그 너머의 이야기》",
+    "venue": "GALLERY27",
+    "city": "서울",
+    "lat": 37.537,
+    "lon": 127.061,
+    "genre": "회화",
+    "startDate": "2026-12-04",
+    "endDate": "2027-01-15",
+    "price": null,
+    "description": "꽃이 피어나는 순간과 그 너머의 이야기를 담은 이지숙 작가의 개인전입니다. 성수동 근처 작은 갤러리에서 겨울 동안 열립니다.",
+    "url": "https://lady.khan.co.kr/culture/article/202611301428011",
+    "address": "서울 성동구 동일로 27",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "갤러리27",
+      "갤러리 27"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-makiba-alice-tiaart-2026",
+    "title": "《이상한 나라의 앨리스: 크리스티나 마키바》",
+    "venue": "띠아트뮤지엄 홍대",
+    "city": "서울",
+    "lat": 37.554,
+    "lon": 126.921,
+    "genre": "사진",
+    "startDate": "2026-11-20",
+    "endDate": "2027-04-18",
+    "price": 20000,
+    "description": "런던에서 활동하는 러시아 출신 사진가 크리스티나 마키바가 실제 풍경 속 드레스 차림 인물로 동화 같은 장면을 만든 작업을 『이상한 나라의 앨리스』에 맞춰 여섯 부분으로 보여 줍니다. 지하에는 관람객이 색칠한 그림이 화면 속에서 움직이는 체험 공간도 있습니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_tzTOPEfS_a0d441cd168043323a0477576853d1fafe7dcb48_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1660",
+    "address": "서울 마포구 양화로16길 14-16",
+    "keywords": [
+      "Christina Makiba",
+      "띠아트",
+      "Tia Art Museum",
+      "앨리스"
+    ],
+    "source": "manual"
   }
 ]
