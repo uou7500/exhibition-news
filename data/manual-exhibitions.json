@@ -3318,7 +3318,7 @@
     "lat": 35.1765,
     "lon": 129.1135,
     "genre": "조각·설치",
-    "startDate": "2026-10-28",
+    "startDate": "2026-08-28",
     "endDate": "2026-12-31",
     "price": null,
     "description": "프랑스 작가 장 미셸 오토니엘의 최근 2년 신작과 주요 작품 약 100점을 모은 전시입니다. 유리구슬·유리 벽돌·금박 연꽃 작품으로 사랑의 경험이 자연과 우주에 대한 상상으로 넓어지는 과정을 보여 줍니다. 옛 와이어 공장의 야외 정원 달빛가든에서 시작해 석천홀로 이어지며, 월요일은 쉽니다.",
@@ -8621,6 +8621,128 @@
       "조현갤러리",
       "Johyun Gallery",
       "조현화랑 해운대"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-baselitz-sehwa-2026",
+    "title": "《게오르그 바젤리츠》 회고전",
+    "venue": "세화미술관",
+    "city": "서울",
+    "lat": 37.5701,
+    "lon": 126.9716,
+    "genre": "회화",
+    "startDate": "2026-08-13",
+    "endDate": "2026-12-27",
+    "price": 15000,
+    "description": "독일 신표현주의 화가 게오르그 바젤리츠의 1960년대 초기작부터 말년 작품까지 모은 회고전입니다. 국내에서 처음 공개되는 작품이 많고, 인간의 불안과 회화의 본질을 함께 살핍니다.",
+    "thumbnail": "https://www.harpersbazaar.co.kr/resources/online/online_image/2026/08/25/06a4a981-78ae-4ff3-964b-21cf6e784d6f.jpg",
+    "url": "https://www.harpersbazaar.co.kr/artwalk/exhibitions/detail/1908586",
+    "address": "서울 종로구 새문안로 68",
+    "keywords": [
+      "바젤리츠",
+      "Georg Baselitz",
+      "Sehwa Museum of Art"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-koojeonga-leeum-2026",
+    "title": "《구정아: 우스모스 OUSSSMOS》",
+    "venue": "리움미술관",
+    "city": "서울",
+    "lat": 37.5383,
+    "lon": 126.9993,
+    "genre": "조각·설치",
+    "startDate": "2026-09-05",
+    "endDate": "2026-12-27",
+    "price": null,
+    "description": "작고 보이지 않는 것을 공간 전체로 펼쳐 온 작가 구정아의 대규모 개인전입니다. 리움미술관 전시 공간을 하나의 우주처럼 엮어 보여 줍니다.",
+    "url": "https://www.e-flux.com/announcements/6785707/koo-jeong-a-ousssmos",
+    "address": "서울 용산구 이태원로55길 60-16",
+    "keywords": [
+      "리움",
+      "Leeum",
+      "Koo Jeong A",
+      "구정아"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-a-personal-landscape-hiddenm-2026",
+    "title": "《A Personal Landscape》 권봄이 · 유해나 · 윤의진 · 이미희 · 이지선 · 이지은 · 한차연 · 코타 홈마",
+    "venue": "히든엠갤러리 (Hidden M Gallery)",
+    "city": "서울",
+    "lat": 37.501,
+    "lon": 127.0395,
+    "genre": "회화",
+    "startDate": "2026-12-22",
+    "endDate": "2027-01-21",
+    "price": null,
+    "description": "여덟 작가가 각자의 개인적인 풍경을 보여 주는 단체전입니다. 일본 작가 코타 홈마도 함께합니다.",
+    "url": "https://www.gangnam.go.kr/office/gfac/board/gfac_artcube_02/521/view.do?mid=gfac_artcube_02",
+    "address": "서울 강남구 논현로86길 16",
+    "source": "manual"
+  },
+  {
+    "id": "manual-kimseohyun-passengers-2026",
+    "title": "김서현 개인전 《PASSENGERS》",
+    "venue": "갤러리 느와 송지오 (Galerie Noir Songzio)",
+    "city": "서울",
+    "lat": 37.5245,
+    "lon": 127.036,
+    "genre": "회화",
+    "startDate": "2026-12-18",
+    "endDate": "2027-02-28",
+    "price": null,
+    "description": "흐려진 기억이 남기는 이미지를 묻는 개인전입니다. 연필·파스텔·물감 튜브를 담은 나무 상자, 겹겹이 찢은 천, 두껍게 바른 청록 물감으로 지나간 시간의 흔적을 그립니다.",
+    "thumbnail": "https://igcazquhkwxtqsaqpznx.supabase.co/storage/v1/object/public/media/ig-articles/18198692254401079/0.jpg",
+    "url": "https://www.pap-magazine.com/article/seohyun-kim-passengers-galerie-noir-songzio",
+    "address": "서울 강남구 압구정로42길 54",
+    "keywords": [
+      "송지오",
+      "느와 송지오",
+      "Galerie Noir"
+    ],
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-santa-gift-artcode-2026",
+    "title": "《산타가 맡겨둔 선물》",
+    "venue": "아트코드갤러리",
+    "city": "서울",
+    "lat": 37.5175,
+    "lon": 127.035,
+    "genre": "기타",
+    "startDate": "2026-12-16",
+    "endDate": "2027-01-15",
+    "price": 0,
+    "description": "관람객이 '선물 보관증'을 받아 자기 몫으로 맡겨진 작품 하나를 찾아보는 연말 기획전입니다. 강준영·하태임·윤위동 등 15명이 회화·조각·도자·찻그릇을 선보입니다.",
+    "thumbnail": "https://www.gangnam.go.kr/upload/editor/2026/12/17/f371eadb-48e5-4acd-8868-5e00d1a3cca9.jpg",
+    "url": "https://www.gangnam.go.kr/office/gfac/board/gfac_artcube_02/523/view.do?mid=gfac_artcube_02",
+    "address": "서울 강남구 언주로130길 14",
+    "source": "manual"
+  },
+  {
+    "id": "manual-soonyoung-other-side-2026",
+    "title": "순영 초대개인전 《이면: 두 번째 서사》",
+    "venue": "갤러리엘르 (Gallery Elle)",
+    "city": "서울",
+    "lat": 37.5075,
+    "lon": 127.037,
+    "genre": "회화",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-24",
+    "price": null,
+    "description": "보이는 것과 그 너머의 틈을 묻는 개인전입니다. 고전 회화, 디지털 픽셀, 거울에 비친 자화상을 섞고, 찢긴 화면 아래로 다른 이미지가 드러나게 합니다.",
+    "thumbnail": "https://www.gangnam.go.kr/upload/editor/2026/12/09/ed3aa02a-fc79-4bb1-a253-e9d807fe0380.jpg",
+    "url": "https://www.gangnam.go.kr/office/gfac/board/gfac_artcube_02/517/view.do?mid=gfac_artcube_02",
+    "address": "서울 강남구 봉은사로 224",
+    "tags": [
+      "작가전"
     ],
     "source": "manual"
   }
