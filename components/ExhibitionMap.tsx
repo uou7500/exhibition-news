@@ -36,18 +36,25 @@ const DESKTOP = 900;
 const NO_POI = new Set<PoiCode>();
 const NO_SPACES: Space[] = [];
 
-/** 지도 위에서 고르는 지역. 일본은 country "JP", 미국은 경도로 서부(로키산맥 서쪽)·동부를 나눈다 */
-type Region = "kr" | "jp" | "usw" | "use";
+/**
+ * 지도 위에서 고르는 지역. 해외 전시는 나라 코드(country)로 나눈다:
+ * US는 경도로 미국 서부(로키산맥 서쪽)·동부, JP는 일본, 그 밖(FR·GB·DE·IT 등 유럽 나라)은 유럽.
+ */
+type Region = "kr" | "usw" | "use" | "jp" | "eu";
+type Abroad = Exclude<Region, "kr">;
 const US_WEST_MAX_LON = -104;
-const REGION_INFO: Record<Exclude<Region, "kr">, { label: string; bounds: [[number, number], [number, number]] }> = {
-  usw: { label: "미국 서부", bounds: [[32.4, -124.8], [48.2, -116.5]] },
-  use: { label: "미국 동부", bounds: [[25.4, -81.2], [42.6, -70.8]] },
-  // 처음 화면: 후쿠오카~도쿄 (전시가 많은 곳). 홋카이도·오키나와도 지도를 움직이면 보인다
-  jp: { label: "일본", bounds: [[33.2, 130.2], [36.2, 140.2]] },
+const REGION_INFO: Record<Abroad, { label: string; short: string; bounds: [[number, number], [number, number]] }> = {
+  usw: { label: "미국 서부", short: "서부", bounds: [[32.4, -124.8], [48.2, -116.5]] },
+  use: { label: "미국 동부", short: "동부", bounds: [[25.4, -81.2], [42.6, -70.8]] },
+  jp: { label: "일본", short: "일본", bounds: [[33.0, 130.0], [36.2, 140.2]] },
+  eu: { label: "유럽", short: "유럽", bounds: [[47.8, -2.0], [53.6, 14.5]] },
 };
-function regionOf(x: Exhibition): Exclude<Region, "kr"> {
+/** '국외' 펼침 목록의 묶음 (제목이 있으면 그 아래에 짧은 이름으로) */
+const ABROAD_GROUPS: { title?: string; regions: Abroad[] }[] = [{ title: "미국", regions: ["usw", "use"] }, { regions: ["jp"] }, { regions: ["eu"] }];
+function regionOf(x: Exhibition): Abroad {
   if (x.country === "JP") return "jp";
-  return x.lon < US_WEST_MAX_LON ? "usw" : "use";
+  if (x.country === "US") return x.lon < US_WEST_MAX_LON ? "usw" : "use";
+  return "eu";
 }
 /** 내려간 대화창 띠의 높이(px). globals.css의 --ai-peek과 같게 */
 const AI_PEEK = 64;
@@ -148,7 +155,7 @@ export default function ExhibitionMap({
   initialArt,
 }: {
   exhibitions: Exhibition[];
-  /** 해외(일본·미국) 전시. '미국 서부' 버튼을 누르면 이 목록과 세계 지도로 바뀐다 */
+  /** 해외(미국·일본·유럽) 전시. '국외'에서 지역을 고르면 이 목록과 세계 지도로 바뀐다 */
   overseas?: Exhibition[];
   isSample: boolean;
   popularity: PopularityData;
@@ -160,7 +167,7 @@ export default function ExhibitionMap({
   const [exhibitions, setExhibitions] = useState(initialExhibitions);
   const [popularity, setPopularity] = useState(initialPopularity);
   const [overseas, setOverseas] = useState(initialOverseas);
-  // 지금 보는 지역: 국내(카카오맵) / 일본·미국 서부·동부(세계 지도)
+  // 지금 보는 지역: 국내(카카오맵) / 해외 지역(세계 지도)
   const [region, setRegion] = useState<Region>("kr");
   // 운영자가 승인한 '전시 등록 요청'은 Supabase에서 받아 함께 보여준다
   const [approved, setApproved] = useState<Exhibition[]>([]);
@@ -198,10 +205,12 @@ export default function ExhibitionMap({
   }, []);
   const allExhibitions = useMemo(() => (approved.length ? [...exhibitions, ...approved] : exhibitions), [exhibitions, approved]);
   // 지도·목록·필터가 쓰는 전시: 고른 지역의 것만. (시작 화면·전시 도우미는 국내 전시만 쓴다)
-  const usWest = useMemo(() => overseas.filter((x) => regionOf(x) === "usw"), [overseas]);
-  const usEast = useMemo(() => overseas.filter((x) => regionOf(x) === "use"), [overseas]);
-  const japan = useMemo(() => overseas.filter((x) => regionOf(x) === "jp"), [overseas]);
-  const regionItems = region === "usw" ? usWest : region === "use" ? usEast : region === "jp" ? japan : allExhibitions;
+  const byRegion = useMemo(() => {
+    const m: Record<Abroad, Exhibition[]> = { usw: [], use: [], jp: [], eu: [] };
+    for (const x of overseas) m[regionOf(x)].push(x);
+    return m;
+  }, [overseas]);
+  const regionItems = region === "kr" ? allExhibitions : byRegion[region];
 
   // 관심 전시 (이 기기에 저장)
   const { saved, toggle: toggleBookmark } = useBookmarks();
@@ -659,49 +668,53 @@ export default function ExhibitionMap({
           {overseas.length > 0 && (
             <>
               <button className="chip region-chip" aria-pressed={region === "kr"} onClick={() => chooseRegion("kr")}>국내</button>
-              {/* 국외: 누르면 일본·미국 서부·동부 목록이 아래로 펼쳐진다 (나중에 다른 나라도 여기에) */}
+              {/* 국외: 누르면 미국(서부·동부)·일본·유럽 목록이 아래로 펼쳐진다. 다른 나라는 REGION_INFO·ABROAD_GROUPS에 추가 */}
               <DropMenu fixed className="region-drop" label={region === "kr" ? "국외" : REGION_INFO[region].label} active={region !== "kr"}>
-                {(close) => (
-                  <>
-                    {japan.length > 0 && (
-                      <>
-                        <p className="drop-h">일본</p>
-                        <button
-                          type="button"
-                          className="drop-item"
-                          aria-pressed={region === "jp"}
-                          onClick={() => {
-                            chooseRegion("jp");
-                            close();
-                          }}
-                        >
-                          일본 전체
-                        </button>
-                      </>
-                    )}
-                    <p className="drop-h">미국</p>
-                    {([["usw", usWest.length], ["use", usEast.length]] as [Exclude<Region, "kr">, number][])
-                      .filter(([, n]) => n > 0)
-                      .map(([r]) => (
-                        <button
-                          key={r}
-                          type="button"
-                          className="drop-item"
-                          aria-pressed={region === r}
-                          onClick={() => {
-                            chooseRegion(r);
-                            close();
-                          }}
-                        >
-                          {REGION_INFO[r].label.replace(/^미국 /, "")}
-                        </button>
-                      ))}
-                  </>
-                )}
+                {(close) =>
+                  ABROAD_GROUPS.map((g) => {
+                    const rs = g.regions.filter((r) => byRegion[r].length > 0);
+                    if (!rs.length) return null;
+                    return (
+                      <div key={rs.join()}>
+                        {g.title && <p className="drop-h">{g.title}</p>}
+                        {rs.map((r) => (
+                          <button
+                            key={r}
+                            type="button"
+                            className={"drop-item" + (g.title ? " sub" : "")}
+                            aria-pressed={region === r}
+                            onClick={() => {
+                              chooseRegion(r);
+                              close();
+                            }}
+                          >
+                            {g.title ? REGION_INFO[r].short : REGION_INFO[r].label}
+                          </button>
+                        ))}
+                      </div>
+                    );
+                  })
+                }
               </DropMenu>
               <span className="sep" />
             </>
           )}
+          {/* 장르: 누르면 장르 목록이 펼쳐지고 여러 개를 고를 수 있다 */}
+          <DropMenu fixed className="genre-drop" label={genres.size === 0 ? "장르" : genres.size === 1 ? [...genres][0] : `장르 ${genres.size}`} active={genres.size > 0}>
+            {() => (
+              <>
+                <button type="button" className="drop-item" aria-pressed={genres.size === 0} onClick={() => setGenres(new Set())}>
+                  모든 장르
+                </button>
+                {GENRES.map((g) => (
+                  <button key={g} type="button" className="drop-item" aria-pressed={genres.has(g)} onClick={() => toggle(setGenres, g)}>
+                    {g}
+                  </button>
+                ))}
+              </>
+            )}
+          </DropMenu>
+          <span className="sep" />
           {([["all", "전체"], ["on", "진행 중"], ["upcoming", "개막 예정"]] as [StatusFilter, string][]).map(([k, l]) => (
             <button key={k} className="chip" aria-pressed={status === k} onClick={() => setStatus((cur) => (cur === k ? null : k))}>{l}</button>
           ))}
@@ -709,10 +722,6 @@ export default function ExhibitionMap({
           <button className="chip free" aria-pressed={freeOnly} onClick={() => setFreeOnly((v) => !v)}>무료만</button>
           <button className="chip future" aria-pressed={futureOnly} onClick={toggleFuture}>예술의 미래</button>
           <button className="chip saved" aria-pressed={savedOnly} onClick={() => setSavedOnly((v) => !v)}>♥ 저장한 전시{saved.size ? ` ${saved.size}` : ""}</button>
-          <span className="sep" />
-          {GENRES.map((g) => (
-            <button key={g} className="chip" aria-pressed={genres.has(g)} onClick={() => toggle(setGenres, g)}>{g}</button>
-          ))}
         </div>
         <div className="drops">
           <DropMenu label={inRadius && radius ? `거리 ${radiusLabel(radius)}` : "거리"} active={inRadius}>
