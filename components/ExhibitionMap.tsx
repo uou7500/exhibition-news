@@ -16,6 +16,7 @@ import { loadLatest } from "@/lib/remote";
 import { fetchApproved } from "@/lib/submissions";
 import { useBookmarks } from "@/lib/bookmarks";
 import { Guestbook, GuestbookLink } from "./Reviews";
+import { SIDO, SEOUL_AREAS, sidoMap, seoulAreaOf, areaLabel } from "@/lib/regions";
 import DropMenu from "./DropMenu";
 import { askReminderPermission, onReminderTap, syncReminders } from "@/lib/reminders";
 import LegalLinks from "./LegalLinks";
@@ -210,7 +211,30 @@ export default function ExhibitionMap({
     for (const x of overseas) m[regionOf(x)].push(x);
     return m;
   }, [overseas]);
-  const regionItems = region === "kr" ? allExhibitions : byRegion[region];
+  // 국내에서 고른 지역: null(전국) / 시·도 key("busan") / 서울 동네 key("seoul:seongsu") — lib/regions.ts
+  const [area, setArea] = useState<string | null>(null);
+  const sidoOf = useMemo(() => sidoMap(allExhibitions), [allExhibitions]);
+  const domesticItems = useMemo(() => {
+    if (!area) return allExhibitions;
+    if (area.startsWith("seoul:")) return allExhibitions.filter((x) => sidoOf.get(x.id) === "seoul" && seoulAreaOf(x) === area);
+    return allExhibitions.filter((x) => sidoOf.get(x.id) === area);
+  }, [allExhibitions, area, sidoOf]);
+  // 펼침 목록에는 전시가 있는 지역만 보인다
+  const areaHas = useMemo(() => {
+    const set = new Set<string>();
+    for (const x of allExhibitions) {
+      if (statusOf(x).kind === "over") continue;
+      const k = sidoOf.get(x.id);
+      if (!k) continue;
+      set.add(k);
+      if (k === "seoul") {
+        const a = seoulAreaOf(x);
+        if (a) set.add(a);
+      }
+    }
+    return set;
+  }, [allExhibitions, sidoOf]);
+  const regionItems = region === "kr" ? domesticItems : byRegion[region];
 
   // 관심 전시 (이 기기에 저장)
   const { saved, toggle: toggleBookmark } = useBookmarks();
@@ -405,6 +429,8 @@ export default function ExhibitionMap({
           const ds = baseFiltered.map((x) => distanceM(loc.lat, loc.lon, x.lat, x.lon));
           r = RADIUS_STEPS.find((step) => ds.filter((d) => d <= step).length >= 3) ?? RADIUS_STEPS[RADIUS_STEPS.length - 1];
         }
+        // 내 주변을 볼 때는 고른 지역(예: 부산)을 풀어야 주변 전시가 보인다
+        setArea(null);
         setRadius(r);
         setLocateSeq((n) => n + 1);
       },
@@ -427,6 +453,7 @@ export default function ExhibitionMap({
       locate(r);
       return;
     }
+    setArea(null);
     setRadius((cur) => (cur === r ? null : r));
     setLocateSeq((n) => n + 1);
   };
@@ -590,6 +617,17 @@ export default function ExhibitionMap({
     setListOpen(false);
   };
 
+  // 국내 지역 고르기: 지도를 그 지역 전시에 맞추고, 반경·도우미 결과·고른 전시는 비운다
+  const chooseArea = (a: string | null) => {
+    setRegion("kr");
+    setArea(a);
+    setSelectedId(null);
+    setRadius(null);
+    setAiPick(null);
+    setListOpen(false);
+    setFitSeq((n) => n + 1);
+  };
+
   const toggle = <T,>(set: React.Dispatch<React.SetStateAction<Set<T>>>, v: T) =>
     set((prev) => {
       const n = new Set(prev);
@@ -665,9 +703,35 @@ export default function ExhibitionMap({
           </form>
         </div>
         <div className="chips">
+          {/* 국내: 누르면 전국 / 서울(동네 4곳) / 시·도 목록이 아래로 펼쳐진다 (lib/regions.ts) */}
+          <DropMenu fixed className="region-drop" label={region === "kr" && area ? areaLabel(area) : "국내"} active={region === "kr"}>
+            {(close) => {
+              const pick = (k: string | null) => {
+                chooseArea(k);
+                close();
+              };
+              const on = (k: string | null) => region === "kr" && area === k;
+              return (
+                <>
+                  <button type="button" className="drop-item" aria-pressed={on(null)} onClick={() => pick(null)}>전국</button>
+                  {SIDO.filter((sd) => areaHas.has(sd.key)).map((sd) =>
+                    sd.key === "seoul" ? (
+                      <div key="seoul">
+                        <button type="button" className="drop-item" aria-pressed={on("seoul")} onClick={() => pick("seoul")}>서울 전체</button>
+                        {SEOUL_AREAS.filter((sa) => areaHas.has(sa.key)).map((sa) => (
+                          <button key={sa.key} type="button" className="drop-item sub" aria-pressed={on(sa.key)} onClick={() => pick(sa.key)}>{sa.label}</button>
+                        ))}
+                      </div>
+                    ) : (
+                      <button key={sd.key} type="button" className="drop-item" aria-pressed={on(sd.key)} onClick={() => pick(sd.key)}>{sd.label}</button>
+                    ),
+                  )}
+                </>
+              );
+            }}
+          </DropMenu>
           {overseas.length > 0 && (
             <>
-              <button className="chip region-chip" aria-pressed={region === "kr"} onClick={() => chooseRegion("kr")}>국내</button>
               {/* 국외: 누르면 미국(서부·동부)·일본·유럽 목록이 아래로 펼쳐진다. 다른 나라는 REGION_INFO·ABROAD_GROUPS에 추가 */}
               <DropMenu fixed className="region-drop" label={region === "kr" ? "국외" : REGION_INFO[region].label} active={region !== "kr"}>
                 {(close) =>
@@ -869,7 +933,7 @@ export default function ExhibitionMap({
         >
           <span className="grab" />
           <span className="list-title">
-            <h2>{inRadius && radius ? `내 위치 ${radiusLabel(radius)} 안 전시` : hasFilter ? "조건에 맞는 전시" : region !== "kr" ? `${REGION_INFO[region].label} 전시` : "전국 전시"}</h2>
+            <h2>{inRadius && radius ? `내 위치 ${radiusLabel(radius)} 안 전시` : hasFilter ? "조건에 맞는 전시" : region !== "kr" ? `${REGION_INFO[region].label} 전시` : area ? `${areaLabel(area)} 전시` : "전국 전시"}</h2>
             <small>
               {`${visible.length}개 · ${dist.size ? "가까운 순" : "마감 임박 순"}`}
               <span className="list-toggle">{listOpen ? "접기 ▾" : "펼치기 ▴"}</span>
@@ -939,6 +1003,7 @@ export default function ExhibitionMap({
         pickKey={aiPick?.key ?? null}
         onShowOnMap={(ids, label) => {
           setRegion("kr");
+          setArea(null);
           setSelectedId(null);
           setListOpen(false);
           setRouteReq(null);
@@ -951,6 +1016,7 @@ export default function ExhibitionMap({
         onShowRoute={(ids) => {
           setAiPick(null);
           setRegion("kr");
+          setArea(null);
           setSelectedId(null);
           setListOpen(false);
           // 반경 원이 남아 있으면 동선이 원 밖으로 나가 헷갈리니 풀어 둔다

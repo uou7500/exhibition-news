@@ -9,12 +9,12 @@ import { useEffect, useRef, useState } from "react";
  */
 export default function DropMenu({ label, active, children, fixed = false, className = "" }: { label: string; active: boolean; children: (close: () => void) => React.ReactNode; fixed?: boolean; className?: string }) {
   const [open, setOpen] = useState(false);
-  const [pos, setPos] = useState<{ top: number; left: number } | null>(null);
+  const [pos, setPos] = useState<{ top: number; left: number; maxHeight: number } | null>(null);
   const ref = useRef<HTMLDivElement>(null);
   const toggle = () => {
     if (!open && fixed && ref.current) {
       const r = ref.current.getBoundingClientRect();
-      setPos({ top: r.bottom + 6, left: Math.max(8, Math.min(r.left, window.innerWidth - 190)) });
+      setPos({ top: r.bottom + 6, left: Math.max(8, Math.min(r.left, window.innerWidth - 190)), maxHeight: Math.max(160, window.innerHeight - r.bottom - 18) });
     }
     setOpen((v) => !v);
   };
@@ -50,7 +50,7 @@ export default function DropMenu({ label, active, children, fixed = false, class
           <path d={open ? "M2 6.5 5 3.5 8 6.5" : "M2 3.5 5 6.5 8 3.5"} />
         </svg>
       </button>
-      {open && <div className={"drop-menu" + (fixed ? " fixed" : "")} style={fixed && pos ? { top: pos.top, left: pos.left } : undefined} role="group" aria-label={label}>{children(() => setOpen(false))}</div>}
+      {open && <div className={"drop-menu" + (fixed ? " fixed" : "")} style={fixed && pos ? { top: pos.top, left: pos.left, maxHeight: pos.maxHeight } : undefined} role="group" aria-label={label}>{children(() => setOpen(false))}</div>}
     </div>
   );
 }
