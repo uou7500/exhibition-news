@@ -32,8 +32,9 @@ jobs:
       - run: npm install --no-audit --no-fund
       - name: 정적 사이트 만들기
         env:
-          PAGES_BASE_PATH: /exhibition-news
-          NEXT_PUBLIC_BASE_PATH: /exhibition-news
+          # 2026-12-17부터 내 도메인(andepandang.com)으로 주소 맨 앞에서 열린다
+          PAGES_BASE_PATH: ""
+          NEXT_PUBLIC_BASE_PATH: ""
         run: npm run build
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3

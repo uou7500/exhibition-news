@@ -1,6 +1,6 @@
 "use client";
 
-// 해외(미국 서부·동부) 전시 지도. 카카오맵은 한국 밖 지도가 거의 그려지지 않아 따로 쓴다.
+// 해외(미국 서부·동부, 일본, 유럽) 전시 지도. 카카오맵은 한국 밖 지도가 거의 그려지지 않아 따로 쓴다.
 // Leaflet(지도 라이브러리)을 unpkg에서 불러오고, 바탕 지도는 OpenStreetMap(무료, 출처 표시 필수).
 // 주변 장소·독립공간·동선은 국내 지도에만 있다.
 
@@ -213,9 +213,13 @@ export default function WorldMapView({ items, selectedId, onSelect, onVisibleCha
     meRef.current = { dot, circle };
   }, [ready, myLoc, radius]);
 
-  // 내 위치 버튼을 누르면 내 위치(반경)로 맞춘다
+  // 내 위치 버튼을 누르면 내 위치(반경)로 맞춘다.
+  // 지도가 열리기 전에 누른 것(예: 시작 화면의 '내 주변 전시 보기')은 무시한다.
+  // 그러지 않으면 미국 지도를 열자마자 한국의 내 위치로 옮겨 가 버린다.
+  const seenLocate = useRef(locateSeq);
   useEffect(() => {
-    if (!ready || !locateSeq || !myLoc) return;
+    if (!ready || !locateSeq || !myLoc || locateSeq === seenLocate.current) return;
+    seenLocate.current = locateSeq;
     const map = mapRef.current;
     if (meRef.current?.circle) map.fitBounds(meRef.current.circle.getBounds(), { padding: [24, 24] });
     else map.setView([myLoc.lat, myLoc.lon], 13);
