@@ -9259,5 +9259,70 @@
       "실험전시"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-choi-jaeyoung-gyeol-2026",
+    "title": "최재영 개인전 《결》",
+    "venue": "아트로직 스페이스 (Artlogic Space)",
+    "city": "서울",
+    "lat": 37.5779,
+    "lon": 126.984,
+    "genre": "회화",
+    "startDate": "2026-12-22",
+    "endDate": "2026-12-27",
+    "price": null,
+    "description": "한지 조각을 겹치고 꿰매어 만든 평면 작업과 설치를 선보이는 개인전이에요. 종이의 '결'을 상처와 기억의 언어로 삼아, 상처를 지우기보다 함께 살아가는 방법을 이야기합니다.",
+    "thumbnail": "https://cdn.d-art.co.kr/news/thumbnail/202612/6834_24195_5345_v150.jpg",
+    "url": "https://www.d-art.co.kr/news/articleView.html?idxno=6834",
+    "address": "서울 종로구 윤보선길 28",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-reseoul-new-focus-2026",
+    "title": "《26-27 New focus 11 Artists》 젊은 작가 11인 소품전",
+    "venue": "리서울갤러리",
+    "city": "인천",
+    "lat": 37.5363,
+    "lon": 126.648,
+    "genre": "회화",
+    "startDate": "2026-12-15",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "2026년 전시와 아트페어에서 활발히 활동한 40대 이하 젊은 작가 11명(정우재·이후신·다다즈·우세희·조원득·박서혜·이시아·조은영·더카이로스·최예니·이규영)의 연말연시 소품전이에요. 50호 이하 회화와 작은 조각을 새해 인사처럼 모았습니다.",
+    "thumbnail": "https://cdn.d-art.co.kr/news/thumbnail/202612/6841_24253_76_v150.jpg",
+    "url": "https://www.d-art.co.kr/news/articleView.html?idxno=6841",
+    "address": "인천 서해구 청라커낼로288번길 26",
+    "keywords": [
+      "리서울",
+      "LeeSeoul Gallery",
+      "현대썬앤빌더테라스"
+    ],
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-private-histories-of-art-2026",
+    "title": "《사적인 예술사 PRIVATE HISTORIES OF ART》 6인 기획전",
+    "venue": "유진아트스페이스",
+    "city": "서울",
+    "lat": 37.4528,
+    "lon": 127.0548,
+    "genre": "회화",
+    "startDate": "2026-12-26",
+    "endDate": "2027-01-08",
+    "price": 0,
+    "description": "김예린·조정숙·김다은·김유진·박소윤·유송화 6명이 참여하는 작은 기획전이에요. 교과서 속 하나뿐인 미술사 대신, 저마다의 경험으로 쌓인 '나만의 미술사'가 있다는 생각에서 출발했습니다. 관람은 무료예요.",
+    "thumbnail": "https://cdn.newskorea.ne.kr/news/photo/202612/22386_57275_293.jpg",
+    "url": "https://www.newskorea.ne.kr/news/articleView.html?idxno=22386",
+    "address": "서울 서초구 청룡마을4길 11-3",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
   }
 ]
