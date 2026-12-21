@@ -34,6 +34,8 @@ export const SEOUL_AREAS: { key: string; label: string; lat: number; lon: number
   { key: "seoul:hannam", label: "한남·이태원", lat: 37.5365, lon: 126.999, r: 1400 },
   { key: "seoul:seongsu", label: "성수", lat: 37.5445, lon: 127.0555, r: 1300 },
   { key: "seoul:euljiro", label: "을지로·충무로", lat: 37.5655, lon: 126.9925, r: 1000 },
+  { key: "seoul:hongdae", label: "홍대·연남", lat: 37.556, lon: 126.9235, r: 1400 },
+  { key: "seoul:gangnam", label: "강남·청담", lat: 37.5235, lon: 127.037, r: 1500 },
 ];
 
 function sidoFromText(t: string | undefined | null): string | null {
