@@ -8946,5 +8946,318 @@
       "앨리스"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-lehmann-binion-2027",
+    "title": "맥아서 비니언 개인전 (McArthur Binion)",
+    "venue": "리만머핀 서울",
+    "city": "서울",
+    "lat": 37.5373,
+    "lon": 126.9996,
+    "genre": "회화",
+    "startDate": "2027-01-14",
+    "endDate": "2027-03-06",
+    "price": null,
+    "description": "시카고에서 활동하는 미국 작가 맥아서 비니언의 개인전입니다. 비니언은 오일 스틱으로 촘촘한 격자를 손으로 그어 쌓고, 그 밑에 자기 삶의 기록을 깔아 두는 추상 회화로 알려져 있습니다.",
+    "url": "https://www.frieze.com/ko/on-view/shows?page=10",
+    "address": "서울 용산구 이태원로 213",
+    "keywords": [
+      "리만 머핀",
+      "Lehmann Maupin",
+      "레만머핀",
+      "McArthur Binion",
+      "맥아더 비니언"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-tang-imagination-2026",
+    "title": "《Imagination · Begegnung · Asombro》 올가 에스테르 · 이형구 · 이브 셰러",
+    "venue": "탕 컨템포러리 아트 서울 (B2)",
+    "city": "서울",
+    "lat": 37.5268,
+    "lon": 127.0455,
+    "genre": "조각·설치",
+    "startDate": "2026-11-28",
+    "endDate": "2026-12-26",
+    "price": null,
+    "description": "세 작가가 우리가 당연하게 여기는 분류와 고정관념을 되묻는 3인전입니다. 이형구는 상상 속 생명체의 해부 드로잉과 조각을, 이브 셰러는 사람·동물·사물이 한자리에 놓인 장면을, 올가 에스테르는 동화를 다시 써서 아름다움과 역할에 대한 통념을 비틉니다.",
+    "thumbnail": "https://files.ocula.com/ri/cb/cbb62b1d-2dea-4360-a1a6-f95719147a1a/1200/1011/untitled.jpg",
+    "url": "https://ocula.com/art-galleries/tang-contemporary-art/exhibitions/imagination-begegnung-asombro/",
+    "address": "서울 강남구 압구정로75길 6",
+    "keywords": [
+      "Tang Contemporary Art",
+      "탕컨템포러리",
+      "탕 갤러리",
+      "이형구",
+      "Hyungkoo Lee",
+      "Yves Scherer",
+      "Olga Esther"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-lkif-breslin-2026",
+    "title": "시네이드 브레슬린 개인전 《The Other Side of Here》",
+    "venue": "LKIF 갤러리",
+    "city": "서울",
+    "lat": 37.5236,
+    "lon": 127.0499,
+    "genre": "회화",
+    "startDate": "2026-12-16",
+    "endDate": "2027-01-16",
+    "price": null,
+    "description": "아일랜드 출신 화가 시네이드 브레슬린의 회화전입니다. 가족과 친구, 일상의 기억에 상징적이고 꿈같은 장면을 섞은 그림들로, 부모가 된 경험에서 시작해 함께함과 성장의 기억을 돌아봅니다. 화~토 12~18시.",
+    "thumbnail": "https://www.galleriesnow.net/wp-content/uploads/2026/12/LKIF-Gallery-Sinead-Breslin-2.webp",
+    "url": "https://www.galleriesnow.net/shows/sinead-breslin/",
+    "address": "서울 강남구 삼성로149길 3-11",
+    "keywords": [
+      "LKIF Gallery",
+      "엘케이아이에프 갤러리",
+      "Sinéad Breslin",
+      "Sinead Breslin"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-parksaeyoung-parasol-2026",
+    "title": "박세영 개인전 《Entity Generates Experience》",
+    "venue": "파라솔 갤러리",
+    "city": "의왕",
+    "lat": 37.388,
+    "lon": 127.004,
+    "genre": "기타",
+    "startDate": "2026-12-20",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "description": "한국과 일본을 오가며 회화·음악·설치·디자인을 넘나드는 박세영 작가의 개인전입니다. 있음과 없음, 자연과 기술, 삶과 죽음처럼 맞서는 것들의 경계를 나누는 선이 아니라 만나는 자리로 바라봅니다. 오전 11시~오후 6시.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-aeeda4b91a9ad68839c98233a8bd8bd5_c74651cc7ea06dbcc032953103aaf615bae3705a_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1695",
+    "address": "경기 의왕시 바라산로 28 102호",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kimsujin-cn-2026",
+    "title": "김수진 개인전 《보이지 않는 시간들》",
+    "venue": "CN갤러리",
+    "city": "서울",
+    "lat": 37.5815,
+    "lon": 126.9825,
+    "genre": "공예",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-03",
+    "price": 0,
+    "description": "옻칠을 주재료로, 완성된 모양 뒤에 쌓인 보이지 않는 시간을 다룬 전시입니다. 작은 산호 폴립이 모여 큰 산호초가 되듯 낱낱의 요소가 하나로 모이는 과정을 여러 색과 질감으로 보여 줍니다. 월요일·공휴일 휴관.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-34520424d6d89bef327938eb55c7d6fd_2d906b79578aa5124434e4c260966a876768a1c1_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1689",
+    "address": "서울 종로구 북촌로5길 56-7",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-lintlint-noon-2026",
+    "title": "장한원 · 이도엽 2인전 《Lint?Lint.》",
+    "venue": "눈 컨템포러리 (Noon Contemporary)",
+    "city": "서울",
+    "lat": 37.553,
+    "lon": 126.979,
+    "genre": "조각·설치",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "대학 작업실을 함께 쓴 두 작가가 작품을 같이 고르고 설치한 2인전입니다. 장한원은 제스모나이트·라텍스·왁스 등으로 만든 조각 5점을, 이도엽은 흔적이 생기고 흩어지고 돌아오는 과정을 따라간 유화 3점을 보여 줍니다.",
+    "thumbnail": "https://oqrvbstopuppznxqoonp.supabase.co/storage/v1/object/public/exhibition-images/cms/bd90f00d-b79e-4a82-9404-4e84e2119c46/original.png",
+    "url": "https://gallrmap.com/exhibitions/lint-lint-hanwon-jang-lee-doyub-80c6",
+    "address": "서울 용산구 소월로 72",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-arkoleap-sungkok-2026",
+    "title": "지역예술도약지원 통합전시 《2026 ARKO LEAP》 (성곡미술관)",
+    "venue": "성곡미술관",
+    "city": "서울",
+    "lat": 37.5714,
+    "lon": 126.969,
+    "genre": "기타",
+    "startDate": "2026-12-29",
+    "endDate": "2027-01-24",
+    "price": 0,
+    "description": "한국문화예술위원회 지역예술도약지원 사업에 참여한 작가들의 통합전시 가운데 성곡미술관 전시입니다. 김소라·박경진·사윤택·윤희수·최수환 다섯 작가가 참여합니다. 아르코미술관·사비나미술관에서도 같은 이름의 전시가 열립니다.",
+    "thumbnail": "https://oqrvbstopuppznxqoonp.supabase.co/storage/v1/object/public/exhibition-images/cms/f7292a19-5841-4b34-bb08-aa10e5407d56/original.jpg",
+    "url": "https://gallrmap.com/exhibitions/2026-arko-leap-sungkok-art-museum-1dd4",
+    "address": "서울 종로구 경희궁길 42",
+    "keywords": [
+      "아르코 리프",
+      "ARKO LEAP"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-onpaper-samwon-2026",
+    "title": "삼원갤러리 특별기획전 《ONPAPER: link》",
+    "venue": "삼원갤러리",
+    "city": "서울",
+    "lat": 37.5625,
+    "lon": 127.078,
+    "genre": "회화",
+    "startDate": "2026-12-15",
+    "endDate": "2027-01-22",
+    "price": null,
+    "description": "작가 18명이 삼원페이퍼의 종이 가운데 하나씩 골라 수채·아크릴·드로잉·바느질로 작업한 전시입니다. 모든 작품이 30×30cm 액자라 종이의 결·색·스며듦의 차이가 잘 드러납니다.",
+    "thumbnail": "https://oqrvbstopuppznxqoonp.supabase.co/storage/v1/object/public/exhibition-images/cms/7322bf74-b97b-4529-ae65-c59c672868cf/original.jpg",
+    "url": "https://gallrmap.com/exhibitions/onpaper-link-3d4b",
+    "address": "서울 광진구 천호대로 549",
+    "keywords": [
+      "삼원페이퍼",
+      "SAMWON GALLERY"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-collectivemass-songeun-2026",
+    "title": "콜렉티브 매스 《On the desk》",
+    "venue": "송은 2층 웰컴룸",
+    "city": "서울",
+    "lat": 37.5245,
+    "lon": 127.046,
+    "genre": "디자인",
+    "startDate": "2026-12-16",
+    "endDate": "2027-02-20",
+    "price": null,
+    "description": "디자인 그룹 콜렉티브 매스가 읽고 쓰고 만드는 책상 위 물건들을 보여 주는 작은 전시입니다. 재료·형태·쓰임이 어떻게 맞물리는지 살피며, 두 겹으로 3D 프린팅한 조명 갓 같은 작품이 나옵니다.",
+    "thumbnail": "https://oqrvbstopuppznxqoonp.supabase.co/storage/v1/object/public/exhibition-images/cms/c6ca2aad-a495-4872-b312-91f4762a5979/original.jpg",
+    "url": "https://gallrmap.com/exhibitions/on-the-desk-collective-mass-7b0a",
+    "address": "서울 강남구 도산대로 441",
+    "keywords": [
+      "송은",
+      "SONGEUN",
+      "Collective Mass"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-koosangmo-taean-2026",
+    "title": "구상모 개인전",
+    "venue": "맑은누리화랑",
+    "city": "태안",
+    "lat": 36.893,
+    "lon": 126.241,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2027-02-12",
+    "price": 0,
+    "description": "3년 동안 그린 연필 드로잉 44점을 모은 개인전으로, 인물화와 새 그림이 중심입니다. 농협 건물 2층의 작은 화랑이며 평일 오전 10시~오후 5시(주말 휴관)에 엽니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-33351f52aafd2d552fe66bba86dd6c55_74aa10e60f5e992a5cee05196fdfa7736fed3f0b_600x0.webp",
+    "url": "https://artnet.kr/p/solo-exhibitions/1693",
+    "address": "충남 태안군 이원면 원이로 1531-4",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kimhangyu-bando-2026",
+    "title": "김한규 사진전 《원시의 숨결》",
+    "venue": "반도갤러리",
+    "city": "서울",
+    "lat": 37.5615,
+    "lon": 126.988,
+    "genre": "사진",
+    "startDate": "2027-01-04",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "description": "중국 쓰촨성 서부 다오청 야딩의 설산과 초원, 그곳의 생명을 담은 사진전입니다. 첫 달에는 4:3 사진 12점, 둘째 달에는 16:9 파노라마 6점으로 바뀝니다. 일요일 휴관.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_0M4cfLe8_66b3bd21d442288101314e6b7ec5e3d64665b697_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1687",
+    "address": "서울 중구 삼일대로4길 16",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-parkmyunghee-mg-busan-2026",
+    "title": "[우리동네 MG갤러리] 박명희 작가 《여백의 여운》",
+    "venue": "MG초읍동새마을금고 본점 우리동네 MG갤러리",
+    "city": "부산",
+    "lat": 35.171,
+    "lon": 129.051,
+    "genre": "회화",
+    "startDate": "2026-12-29",
+    "endDate": "2027-01-29",
+    "price": 0,
+    "description": "수채 색연필로 민화를 새롭게 그린 박명희 작가의 개인전입니다. 민화의 해학과 상징, 강한 색을 살리면서 요즘 감각을 더했습니다. 평일 오전 9시~오후 6시(주말·공휴일 휴관).",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-b6cd114e8a17a1a4091732f7b07d68d9_f2902622bbf71b98e1f9fe19c272875caa38c7e4_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1694",
+    "address": "부산 부산진구 성지로 90",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-leeyoungran-guri-2026",
+    "title": "이영란 《가루나무모래흙》",
+    "venue": "구리아트홀 아트갤러리",
+    "city": "구리",
+    "lat": 37.596,
+    "lon": 127.13,
+    "genre": "조각·설치",
+    "startDate": "2026-12-19",
+    "endDate": "2027-03-01",
+    "price": null,
+    "description": "밀가루·색모래·흙·나무를 방 네 곳에서 직접 걷고 만져 보는 체험형 설치 전시입니다. 24개월 이상 어린이와 보호자를 위한 전시이며 유료입니다(금액은 출처에 없음). 월요일 휴관.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_Lje5Y9T4_9315447d9ece6ba78591dbbb1e4ecc3c87cbf50b_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1688",
+    "address": "경기 구리시 아차산로 453",
+    "source": "manual"
+  },
+  {
+    "id": "manual-mujingyeong-jeju-2026",
+    "title": "《무진경(無盡景)》 강부언 · 김용주 · 박성진 · 백성원 · 현민자",
+    "venue": "오백장군갤러리 (제주돌문화공원)",
+    "city": "제주",
+    "lat": 33.444,
+    "lon": 126.661,
+    "genre": "회화",
+    "startDate": "2026-12-18",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "description": "제주의 중견 작가 다섯 명이 제주의 산·숲·바다를 저마다의 재료와 방식으로 그린 한국화·서양화 40여 점을 보여 주는 초대전입니다. 제1~5전시실, 월요일 휴관.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-12c4a7d553ddcfe89950d42a3f641f27_4yid8Zaz_a6aedb215e64d19116e211216891fd80522801a0_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1491",
+    "address": "제주 제주시 조천읍 남조로 2023",
+    "keywords": [
+      "제주돌문화공원"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-intimategarden-kkukkum-2026",
+    "title": "《내밀한 정원 An Intimate Garden》",
+    "venue": "꾸꿈아트센터",
+    "city": "대구",
+    "lat": 35.864,
+    "lon": 128.5985,
+    "genre": "조각·설치",
+    "startDate": "2026-12-22",
+    "endDate": "2027-03-21",
+    "price": 0,
+    "description": "설계부터 공사, 기억까지 한 건물의 삶을 건축·조경·설치·회화·사진으로 살핀 단체전입니다. 전시장인 꾸꿈아트센터 건물 자체가 주제이며 김건철·노민지·신명준·이대영·정성태가 참여합니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-12c4a7d553ddcfe89950d42a3f641f27_TEZbcFeA_d40ab747c6e632d55dae72a381ca290eb9dea40d_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1498",
+    "address": "대구 중구 봉산문화길 29-2",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
   }
 ]
