@@ -798,6 +798,8 @@ export default function ExhibitionMap({
               ))
             }
           </DropMenu>
+          {/* 첫 줄 끝에 들어가게 하트만 (휴대폰 폭에서 글자까지 넣으면 잘림) */}
+          <button className="chip saved" aria-pressed={savedOnly} aria-label="저장한 전시만 보기" title="저장한 전시" onClick={() => setSavedOnly((v) => !v)}>♥{saved.size ? ` ${saved.size}` : ""}</button>
         </div>
         <div className="drops">
           <DropMenu fixed label={inRadius && radius ? `거리 ${radiusLabel(radius)}` : "거리"} active={inRadius}>
@@ -843,10 +845,9 @@ export default function ExhibitionMap({
               }
             </DropMenu>
           )}
-          {/* 2026-12-21 사용자 요청: 무료만·예술의 미래·저장한 전시는 편의시설 오른쪽 줄로 */}
+          {/* 2026-12-21 사용자 요청: 무료만·예술의 미래는 편의시설 오른쪽 줄로 (저장한 전시는 첫 줄 끝) */}
           <button className="chip free" aria-pressed={freeOnly} onClick={() => setFreeOnly((v) => !v)}>무료만</button>
           <button className="chip future" aria-pressed={futureOnly} onClick={toggleFuture}>예술의 미래</button>
-          <button className="chip saved" aria-pressed={savedOnly} onClick={() => setSavedOnly((v) => !v)}>♥ 저장한 전시{saved.size ? ` ${saved.size}` : ""}</button>
         </div>
         <div className="legend-row">
           <button type="button" className="future-legend" aria-pressed={futureOnly} onClick={toggleFuture} title="누르면 이 전시들만 지도에 남아요">
