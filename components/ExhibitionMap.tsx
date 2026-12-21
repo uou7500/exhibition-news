@@ -323,6 +323,8 @@ export default function ExhibitionMap({
   const dist = useMemo(() => {
     const m = new Map<string, number>();
     if (myLoc) for (const x of regionItems) m.set(x.id, distanceM(myLoc.lat, myLoc.lon, x.lat, x.lon));
+    // 다른 나라 지도를 볼 때(가장 가까운 전시도 500km 넘게 떨어짐)는 거리가 의미 없으니 쓰지 않는다
+    if (m.size && Math.min(...m.values()) > 500_000) return new Map<string, number>();
     return m;
   }, [regionItems, myLoc]);
 
@@ -346,11 +348,11 @@ export default function ExhibitionMap({
   // 검색어가 있으면 정확히 맞는 전시를 먼저, 비슷한 전시를 그 뒤에.
   const visible = useMemo(() => {
     const arr = [...filtered];
-    if (myLoc) arr.sort((a, b) => (dist.get(a.id) ?? 0) - (dist.get(b.id) ?? 0));
+    if (dist.size) arr.sort((a, b) => (dist.get(a.id) ?? 0) - (dist.get(b.id) ?? 0));
     else arr.sort((a, b) => +parseDate(a.endDate) - +parseDate(b.endDate));
     if (searchLevels) arr.sort((a, b) => (searchLevels.get(b.id) ?? 0) - (searchLevels.get(a.id) ?? 0));
     return arr;
-  }, [filtered, myLoc, dist, searchLevels]);
+  }, [filtered, dist, searchLevels]);
   // 목록을 나눠 그리기: 조건이 바뀌면 처음 30개부터, 아래 끝이 보이면 30개씩 더
   const [listLimit, setListLimit] = useState(LIST_PAGE);
   const moreRef = useRef<HTMLDivElement>(null);
@@ -653,8 +655,30 @@ export default function ExhibitionMap({
           {overseas.length > 0 && (
             <>
               <button className="chip region-chip" aria-pressed={region === "kr"} onClick={() => chooseRegion("kr")}>국내</button>
-              {usWest.length > 0 && <button className="chip region-chip" aria-pressed={region === "usw"} onClick={() => chooseRegion("usw")}>미국 서부</button>}
-              {usEast.length > 0 && <button className="chip region-chip" aria-pressed={region === "use"} onClick={() => chooseRegion("use")}>미국 동부</button>}
+              {/* 국외: 누르면 미국 서부·동부 목록이 아래로 펼쳐진다 (나중에 다른 나라도 여기에) */}
+              <DropMenu fixed className="region-drop" label={region === "kr" ? "국외" : REGION_INFO[region].label} active={region !== "kr"}>
+                {(close) => (
+                  <>
+                    <p className="drop-h">미국</p>
+                    {([["usw", usWest.length], ["use", usEast.length]] as [Exclude<Region, "kr">, number][])
+                      .filter(([, n]) => n > 0)
+                      .map(([r]) => (
+                        <button
+                          key={r}
+                          type="button"
+                          className="drop-item"
+                          aria-pressed={region === r}
+                          onClick={() => {
+                            chooseRegion(r);
+                            close();
+                          }}
+                        >
+                          {REGION_INFO[r].label.replace(/^미국 /, "")}
+                        </button>
+                      ))}
+                  </>
+                )}
+              </DropMenu>
               <span className="sep" />
             </>
           )}
@@ -818,7 +842,7 @@ export default function ExhibitionMap({
           <span className="list-title">
             <h2>{inRadius && radius ? `내 위치 ${radiusLabel(radius)} 안 전시` : hasFilter ? "조건에 맞는 전시" : region !== "kr" ? `${REGION_INFO[region].label} 전시` : "전국 전시"}</h2>
             <small>
-              {`${visible.length}개 · ${myLoc ? "가까운 순" : "마감 임박 순"}`}
+              {`${visible.length}개 · ${dist.size ? "가까운 순" : "마감 임박 순"}`}
               <span className="list-toggle">{listOpen ? "접기 ▾" : "펼치기 ▴"}</span>
             </small>
           </span>
