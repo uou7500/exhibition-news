@@ -510,6 +510,7 @@ div.install-guide{padding:10px 14px;display:flex;flex-direction:column;gap:8px}
 .drop-btn{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .drop-btn.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .drop-menu.fixed{position:fixed;z-index:60}
+.drop-item.sub{padding-left:22px}
 .drop-menu{position:absolute;top:calc(100% + 6px);left:0;min-width:150px;max-height:calc(100dvh - 190px);overflow-y:auto;overscroll-behavior:contain;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:4px}
 .drop-h{margin:0;padding:8px 12px 4px;font-size:12px;font-weight:600;color:var(--muted)}
 .drop-item{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:42px;border:0;background:none;border-radius:8px;padding:0 12px;font-size:15px;text-align:left;white-space:nowrap}
