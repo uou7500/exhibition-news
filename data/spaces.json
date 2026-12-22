@@ -1268,5 +1268,26 @@
     "url": "https://oaoa.imweb.me/23",
     "instagram": "https://instagram.com/oaoa_gallery",
     "note": "'평범한 예술, 고유한 예술'을 내건 작은 전시공간 (최근: 호상근 《자리》 ~2026-12-19)"
+  },
+  {
+    "id": "mo-seoul",
+    "name": "MO",
+    "search": "MO 갤러리 한남동",
+    "area": "한남동",
+    "lat": 37.5376,
+    "lon": 126.999,
+    "url": "https://www.artbava.com/exhibits/joshua-gordon-shrine",
+    "instagram": "https://www.instagram.com/mogalleryseoul/",
+    "note": "이태원로55길 건물 지하의 작은 전시공간 (최근: 《FaMily Business》 2026-11, Joshua Gordon 《SHRINE》 ~2027-01-03)"
+  },
+  {
+    "id": "sanagarden-jeonju",
+    "name": "공간 산아가든",
+    "search": "산아가든 전주 완산구",
+    "area": "완산구",
+    "lat": 35.8085,
+    "lon": 127.147,
+    "url": "https://www.artbava.com/exhibits/박두리-붉은-단어",
+    "note": "전주 완산구 방마길의 작은 전시공간 (최근: 박두리 《붉은 단어》 2026-12-22~27)"
   }
 ]
