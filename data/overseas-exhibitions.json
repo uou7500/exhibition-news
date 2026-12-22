@@ -7430,6 +7430,30 @@
     "source": "manual"
   },
   {
+    "id": "eu-prix-marcel-duchamp-mam-2026",
+    "title": "Prix Marcel Duchamp 2026",
+    "venue": "Musée d'Art Moderne de Paris",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8645,
+    "lon": 2.2977,
+    "genre": "기타",
+    "startDate": "2026-10-02",
+    "endDate": "2027-02-07",
+    "price": null,
+    "description": "프랑스 현대미술상 마르셀 뒤샹 상의 후보 작가 넷, 조엘 안드리아노메아리소아·브로뇽 롤랭·로라 엔노·조세파 은잠의 작업을 함께 보여 주는 전시예요. 설치·영상·사진 등 서로 다른 방식의 작업을 한 공간에서 만날 수 있어요.",
+    "thumbnail": "https://files.ocula.com/ri/20/20fe0a3d-06cf-4769-9b54-563e7f4603cd/1511/850/group-exhibition-prix-marcel-duchamp-2026-at-musee-dart-moderne-de-paris-mam-paris.jpg",
+    "url": "https://ocula.com/institutions/musee-dart-moderne-de-paris/exhibitions/prix-marcel-duchamp-2026/",
+    "address": "11 Avenue du Président Wilson, 75116 Paris",
+    "keywords": [
+      "파리시립현대미술관",
+      "파리 시립 현대미술관",
+      "MAM Paris",
+      "마르셀 뒤샹 상"
+    ],
+    "source": "manual"
+  },
+  {
     "id": "jp-top-assembling-anew-2026",
     "title": "Assembling Anew: Memories, Materials, Context, Technology (Contemporary Japanese Photography vol. 23)",
     "venue": "Tokyo Photographic Art Museum",
