@@ -795,16 +795,30 @@ export default function ExhibitionMap({
             )}
           </DropMenu>
           <span className="sep" />
-          {([["all", "전체"], ["on", "진행 중"], ["upcoming", "개막 예정"]] as [StatusFilter, string][]).map(([k, l]) => (
-            <button key={k} className="chip" aria-pressed={status === k} onClick={() => setStatus((cur) => (cur === k ? null : k))}>{l}</button>
-          ))}
-          <span className="sep" />
-          <button className="chip free" aria-pressed={freeOnly} onClick={() => setFreeOnly((v) => !v)}>무료만</button>
-          <button className="chip future" aria-pressed={futureOnly} onClick={toggleFuture}>예술의 미래</button>
-          <button className="chip saved" aria-pressed={savedOnly} onClick={() => setSavedOnly((v) => !v)}>♥ 저장한 전시{saved.size ? ` ${saved.size}` : ""}</button>
+          {/* 기간: '진행 중'을 누르면 아래로 진행 중 / 개막 예정 / 모두 보기가 펼쳐진다 (안 고르면 모두 보임) */}
+          <DropMenu fixed className="status-drop" label={status === "upcoming" ? "개막 예정" : "진행 중"} active={status === "on" || status === "upcoming"}>
+            {(close) =>
+              ([["on", "진행 중"], ["upcoming", "개막 예정"], [null, "모두 보기"]] as [StatusFilter | null, string][]).map(([k, l]) => (
+                <button
+                  key={l}
+                  type="button"
+                  className="drop-item"
+                  aria-pressed={k === null ? status === null || status === "all" : status === k}
+                  onClick={() => {
+                    setStatus(k);
+                    close();
+                  }}
+                >
+                  {l}
+                </button>
+              ))
+            }
+          </DropMenu>
+          {/* 첫 줄 끝에 들어가게 하트만 (휴대폰 폭에서 글자까지 넣으면 잘림) */}
+          <button className="chip saved" aria-pressed={savedOnly} aria-label="저장한 전시만 보기" title="저장한 전시" onClick={() => setSavedOnly((v) => !v)}>♥{saved.size ? ` ${saved.size}` : ""}</button>
         </div>
         <div className="drops">
-          <DropMenu label={inRadius && radius ? `거리 ${radiusLabel(radius)}` : "거리"} active={inRadius}>
+          <DropMenu fixed label={inRadius && radius ? `거리 ${radiusLabel(radius)}` : "거리"} active={inRadius}>
             {(close) => (
               <>
                 <p className="drop-h">내 위치에서</p>
@@ -837,7 +851,7 @@ export default function ExhibitionMap({
             )}
           </DropMenu>
           {KAKAO_KEY && region === "kr" && (
-            <DropMenu label={poi.size ? `편의시설 ${poi.size}` : "편의시설"} active={poi.size > 0}>
+            <DropMenu fixed label={poi.size ? `편의시설 ${poi.size}` : "편의시설"} active={poi.size > 0}>
               {() =>
                 POI_CODES.map((c) => (
                   <button key={c} type="button" className={`drop-item poi-item poi-${c}-item`} aria-pressed={poi.has(c)} onClick={() => toggle(setPoi, c)}>
@@ -847,6 +861,9 @@ export default function ExhibitionMap({
               }
             </DropMenu>
           )}
+          {/* 2026-12-21 사용자 요청: 무료만·예술의 미래는 편의시설 오른쪽 줄로 (저장한 전시는 첫 줄 끝) */}
+          <button className="chip free" aria-pressed={freeOnly} onClick={() => setFreeOnly((v) => !v)}>무료만</button>
+          <button className="chip future" aria-pressed={futureOnly} onClick={toggleFuture}>예술의 미래</button>
         </div>
         <div className="legend-row">
           <button type="button" className="future-legend" aria-pressed={futureOnly} onClick={toggleFuture} title="누르면 이 전시들만 지도에 남아요">

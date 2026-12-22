@@ -515,7 +515,9 @@ div.install-guide{padding:10px 14px;display:flex;flex-direction:column;gap:8px}
 @media (min-width:900px){.app:has(.route-banner) .map-hint,.app:has(.route-banner) .map-msg{top:104px}}
 
 /* ---------- 거리·편의시설: 누르면 아래로 펼쳐진다 ---------- */
-.drops{display:flex;gap:6px;position:relative;z-index:2;pointer-events:none}
+.drops{display:flex;gap:6px;position:relative;z-index:2;pointer-events:auto;width:max-content;max-width:100%;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.drops::-webkit-scrollbar{display:none}
+.drops>.chip{flex:none}
 .drop{position:relative;pointer-events:auto;flex:none}
 .drop-btn{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .drop-btn.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
