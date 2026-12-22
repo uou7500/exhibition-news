@@ -1289,5 +1289,60 @@
     "lon": 127.147,
     "url": "https://www.artbava.com/exhibits/박두리-붉은-단어",
     "note": "전주 완산구 방마길의 작은 전시공간 (최근: 박두리 《붉은 단어》 2026-12-22~27)"
+  },
+  {
+    "id": "space-ink",
+    "name": "스페이스 잉크 (Space Ink)",
+    "search": "스페이스 잉크 왕산로47길",
+    "area": "왕산로47길",
+    "lat": 37.583,
+    "lon": 127.04,
+    "url": "https://artnet.kr/p/group-exhibitions/1451",
+    "instagram": "https://www.instagram.com/space._nk",
+    "note": "동대문구 지하 1층의 작은 전시공간, 목~일 운영 (2026-12 단체전 《환자K의 진료 기록》)"
+  },
+  {
+    "id": "space-2045-dangjin",
+    "name": "스페이스 2045 (Space 2045)",
+    "search": "스페이스2045 당진 천변1길",
+    "area": "천변1길",
+    "lat": 36.893,
+    "lon": 126.629,
+    "url": "https://artnet.kr/p/solo-exhibitions/1702",
+    "instagram": "",
+    "note": "당진 주택가 빌라 1층의 작은 전시공간 (2026-12 권은비 개인전)"
+  },
+  {
+    "id": "close-on-monday",
+    "name": "클로즈 온 먼데이 (Close on Monday)",
+    "search": "클로즈 온 먼데이 을지로",
+    "area": "을지로",
+    "lat": 37.5662,
+    "lon": 126.991,
+    "url": "https://artnet.kr/p/group-exhibitions/1497",
+    "instagram": "",
+    "note": "을지로3가 건물 2층의 작은 갤러리 (2026-12 단체전 《하루 더 크리스마스 파리》)"
+  },
+  {
+    "id": "the-third-seoul",
+    "name": "더써드 (THE THIRD SEOUL)",
+    "search": "더써드 갤러리 왕십리로10길",
+    "area": "왕십리로10길",
+    "lat": 37.545,
+    "lon": 127.043,
+    "url": "https://www.artbava.com/exhibits/momo-kim-%EB%B3%80%EC%9D%B4%EC%9D%98-%EC%8B%9C%ED%95%99-the-poetics-of-mutation",
+    "instagram": "https://www.instagram.com/the3rdgallery",
+    "note": "성수동(서울숲 근처) 3층의 작은 갤러리 (2026-09~10 MOMO KIM 개인전)"
+  },
+  {
+    "id": "space-heem-busan",
+    "name": "공간힘 (Space Heem)",
+    "search": "공간힘 수미로50번가길",
+    "area": "수미로50번가길",
+    "lat": 35.176,
+    "lon": 129.112,
+    "url": "http://www.spaceheem.com",
+    "instagram": "",
+    "note": "부산 수영구 지하의 전시공간 (2026-10 부산국제비디오아트페스티발 협력 공간)"
   }
 ]

@@ -9541,5 +9541,257 @@
       "표셀렉션"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-kimsiheun-faces-ubermensch-2026",
+    "title": "김시흔 개인전 《Faces》",
+    "venue": "스페이스 위버멘쉬",
+    "city": "부산",
+    "lat": 35.0584257,
+    "lon": 128.9673463,
+    "genre": "미디어",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-28",
+    "price": null,
+    "description": "기술이 세계를 감각하고 옮겨 적는 방식을 몸의 형태와 액체 같은 물질로 풀어 보는 개인전입니다. 현장 조사로 모은 생태·역사의 흔적을 게임 엔진 영상, 3D 프린팅, 센서와 키네틱 장치로 다시 짜 맞춘 복합 설치를 선보입니다. 부산문화재단과 부산광역시가 후원합니다.",
+    "thumbnail": "https://static.wixstatic.com/media/6d393d_d3139c776ce54a6eb8dd6a96919339cd~mv2.jpg",
+    "url": "https://www.over-man.com/exhibition/siheunkim",
+    "address": "부산 사하구 윤공단로75번길 19",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-leesanghyun-sun-reference-2026",
+    "title": "이상현 개인전 《sun, a little more, I think》",
+    "venue": "더레퍼런스 (The Reference)",
+    "city": "서울",
+    "lat": 37.5812,
+    "lon": 126.9695,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-31",
+    "price": null,
+    "description": "인천의 간척지와 도시 가장자리를 소재로 한 회화 연작을 서촌에서 이어 보여 주는 개인전으로, 11월 인천 shhh 전시에 이은 두 번째 장입니다. 사진 전사와 손으로 덧칠한 층을 겹친 화면에서, 햇볕이 땅을 말리고 갈라지게 하는 일과 그림이 마르는 일을 나란히 놓습니다.",
+    "thumbnail": "https://the-ref.kr/data/file/exhibition/1375734278_wf7FrtWe_5787c3b75e01125565782c0bf8d7ac0421671847.png",
+    "url": "https://the-ref.kr/exhibition.current.php?sca=current",
+    "address": "서울 종로구 자하문로24길 44",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-komplex-rehearsal-2026",
+    "title": "《Rehearsal》 유영선 · 김나현 · 김준아 · 이페로",
+    "venue": "콤플렉스갤러리 (Komplex Gallery)",
+    "city": "서울",
+    "lat": 37.5498,
+    "lon": 126.9773,
+    "genre": "기타",
+    "startDate": "2026-12-26",
+    "endDate": "2027-01-02",
+    "price": null,
+    "description": "작가 네 명이 저마다의 시각 언어로 자기를 허물고 되돌아보는 과정을 다룬 단체전이에요. 자신의 작음을 마주하는 어렵고 두려운 순간을 작업으로 풀어냅니다. 강승지 기획, 후암동 콤플렉스 4층에서 일주일 동안 열려요.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_4KGb5ID.jpg",
+    "url": "https://www.artbava.com/exhibits/rehearsal",
+    "address": "서울 용산구 후암로 59",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-nangman-jinaon-2026",
+    "title": "《지나온 뒤에 남은 것》 권미정 · 김현정 · 박소형 · 천정민 4인전",
+    "venue": "낭만시간연구소",
+    "city": "부산",
+    "lat": 35.1187,
+    "lon": 129.0388,
+    "genre": "회화",
+    "startDate": "2026-12-20",
+    "endDate": "2026-12-30",
+    "price": 0,
+    "description": "2025년 2월 베를린에서 한 달을 함께 지낸 작가 네 명이 각자의 기억과 달라진 관계를 드로잉과 글로 다시 꺼내 놓아요. 하나의 이야기로 합치지 않고 서로 다른 시선을 나란히 보여 주며, 편지와 작가 노트도 함께 전시됩니다. 네이버 예약이 필요해요.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-34f96ed88ed2b2a84831271f4881712c_9b06f4bc7bd53cc8d363232a01770b9fb19c662f_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1503",
+    "address": "부산 동구 초량로 79-6",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-park-woosuri-bollard-2026",
+    "title": "박우수리 개인전 〈볼라드와 펜스〉",
+    "venue": "창작스튜디오131 (장생포 작은미술관)",
+    "city": "울산",
+    "lat": 35.4997,
+    "lon": 129.3826,
+    "genre": "기타",
+    "startDate": "2026-12-22",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "description": "사람이 떠난 뒤에도 도시 구석에 남아 있는 볼라드와 펜스 같은 사물을 들여다보는 개인전입니다. 이런 구조물이 어떻게 경계를 만들고 공간을 나누는지 다시 생각해 보게 합니다. 2026 울산 청년예술 지원사업 선정 전시로, 12월 25일은 쉽니다.",
+    "thumbnail": "https://www.uwcf.or.kr/namguart/file/displayFile?fileName=/poster/20261222171158b0daa37edcef456ba46a4969e916bac0.png",
+    "url": "https://www.uwcf.or.kr/namguart/event/all_list?prc=view&prg_id=P0000246&searchWrd=&last_date=&first_date=2026-12-16&MEM_ID=&PRG_DIV=&pg=1",
+    "address": "울산 남구 장생포고래로 131",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-ppeodeoganeun-maldeul-2026",
+    "title": "뻗어가는 말들",
+    "venue": "서울숲 언더스탠드에비뉴 아트스탠드",
+    "city": "서울",
+    "lat": 37.5443,
+    "lon": 127.0446,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-28",
+    "price": 0,
+    "description": "발달장애 작가 김주하·박성호·최서은의 회화와 판화를 함께 보여 주는 3인전입니다. '순수하다' 같은 뻔한 칭찬 대신 작품의 형태와 만드는 과정에서 출발해 이들의 그림을 이야기할 말을 찾아보려 합니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-12c4a7d553ddcfe89950d42a3f641f27_eJFLmonR_db1d5934a16c0f71a1181fccae9c922112ccf8dc_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1504",
+    "address": "서울 성동구 왕십리로 63",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "언더스탠드에비뉴",
+      "아트스탠드",
+      "김주하",
+      "박성호",
+      "최서은"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-chosun-geureonikka-urineun-2026",
+    "title": "그러니까, 우리는",
+    "venue": "조선대학교 미술관",
+    "city": "광주",
+    "lat": 35.1427,
+    "lon": 126.932,
+    "genre": "조각·설치",
+    "startDate": "2026-12-21",
+    "endDate": "2026-12-24",
+    "price": 0,
+    "description": "조선대 미술대학 시각문화큐레이터 전공 학부생 11명이 직접 기획하고 작가 28명이 참여한 전시입니다. 여섯 개 섹션에서 '성장'을 주제로 다루며, 버려진 섬유를 다시 쓰는 일과 지속 가능한 소비를 함께 생각해 봅니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-12c4a7d553ddcfe89950d42a3f641f27_CPj4vAG3_f30bb9e67a06863c37a948e04ce2cd85753147aa_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1499",
+    "address": "전남광주통합특별시 동구 조선대길 73",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "조선대 미술관",
+      "조선대학교",
+      "큐레이터 전공"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-lee-seonggeon-gaeun-2026",
+    "title": "이성건 개인전 《개운》",
+    "venue": "소슬금 갤러리",
+    "city": "서울",
+    "lat": 37.5446,
+    "lon": 126.9849,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-03",
+    "price": 0,
+    "description": "작가와 함께 사는 두 강아지 해솔과 성탄의 일상을 펜 드로잉과 입체 작업으로 담았습니다. 털 한 올 한 올을 그리는 일을 건강을 비는 의식처럼 여겼다고 하며, 판매 수익 일부는 동물보호소에 기부됩니다. 월·화요일과 12월 28·29일은 쉽니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-bf43528222449459a7cad9248d8162a2_d6cb933d67211dd8933e3ac426acbb62e55e95cb_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1705",
+    "address": "서울 용산구 신흥로20길 17",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "소슬금",
+      "Sosulguem",
+      "해방촌"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kwon-eunbi-tacit-knowledge-2026",
+    "title": "권은비 개인전 《암묵지의 고고학 The Archaeology of Tacit Knowledge》",
+    "venue": "스페이스 2045",
+    "city": "당진",
+    "lat": 36.893,
+    "lon": 126.629,
+    "genre": "미디어",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "description": "이주 여성 노동자, 재난 피해자처럼 기록 밖에 놓인 사람들의 목소리를 함께 기록해 온 권은비의 개인전입니다. 당진 주민 17명의 삶을 도시의 역사와 겹친 74분짜리 영상과 역할극 워크숍의 흔적을 담은 설치를 보여 줍니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_iN1ETruG_84861f85937560d52ef09cf3ae3bfeab51b9d568_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1702",
+    "address": "충남 당진시 천변1길 204-2",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "스페이스2045",
+      "Space 2045",
+      "권은비"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kim-nari-like-a-dream-2026",
+    "title": "김나리 개인전 《꿈도 깸도 Like A Dream, or Not》",
+    "venue": "아트스페이스엑스 (ART SPACE X)",
+    "city": "서울",
+    "lat": 37.4588,
+    "lon": 127.049,
+    "genre": "조각·설치",
+    "startDate": "2026-12-10",
+    "endDate": "2027-01-14",
+    "price": 0,
+    "description": "흙을 주로 다루는 김나리가 꿈에서 만난 사람·동물·도깨비 같은 얼굴들을 깨어난 뒤 기억에 기대어 빚었습니다. 지하 전시실부터 옥상까지 건물 전체에 흙 작업과 식물, 가구, 철 구조물이 어우러집니다. 월요일 휴관.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_NgX6YPHd_2e0831563697826aaff00e8fc7a323cf47e3b73b_600x0.webp",
+    "url": "https://artnet.kr/p/solo-exhibitions/1696",
+    "address": "서울 서초구 청룡마을길 31",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "아트스페이스X",
+      "아트스페이스 엑스",
+      "Art Space X",
+      "김나리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-hajungwoong-young-artists-2026",
+    "title": "제26회 하정웅청년작가초대전 《빛 2026: 오래 머문 시선》",
+    "venue": "광주미술관 하정웅미술관",
+    "city": "광주",
+    "lat": 35.1525,
+    "lon": 126.877,
+    "genre": "회화",
+    "startDate": "2026-12-16",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "description": "광주·창원·강릉·전주에서 활동하는 청년작가 서영기, 이정희, 최윤정, 서완호 네 사람을 초대한 전시입니다. 밤 풍경에서 사회적 기억까지, 익숙한 일상에 오래 머문 눈길로 찾아낸 장면들을 1~5전시실에서 보여 줍니다.",
+    "thumbnail": "https://www.newssunday.co.kr/data/editor/2612/20261217152234_bhsvlwcq.png",
+    "url": "https://www.newssunday.co.kr/news/view.php?no=257550",
+    "address": "전남광주통합특별시 서구 상무대로 1165",
+    "keywords": [
+      "하정웅미술관",
+      "광주시립미술관",
+      "광주미술관",
+      "하정웅청년작가초대전",
+      "빛 2026"
+    ],
+    "source": "manual"
   }
 ]
