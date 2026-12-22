@@ -9347,5 +9347,199 @@
       "송은미술대상"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-bgn-park-jinha-2026",
+    "title": "박진하 개인전 《차고 기우는 달에 남은 시간》",
+    "venue": "BGN갤러리 (롯데월드타워 11층)",
+    "city": "서울",
+    "lat": 37.5126,
+    "lon": 127.1026,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-19",
+    "price": null,
+    "description": "기다림과 이별, 성장처럼 지나간 시간이 지금의 나에게 어떻게 남아 있는지를 그린 박진하의 개인전입니다. 금박으로 그린 둥근 달이 차고 기울며 되풀이되고, 금빛 점과 선이 겹친 면과 인물을 이어 줍니다. 월~토 10~18시.",
+    "thumbnail": "https://cdn.newsfreezone.co.kr/news/thumbnail/202612/725390_775817_4124_v150.jpg",
+    "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725390",
+    "address": "서울 송파구 올림픽로 300",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "BGN갤러리",
+      "비지엔갤러리",
+      "롯데월드타워 메디컬센터"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-ara-gallery-kim-miji-2026",
+    "title": "김미지 초대 개인전 《contemporary landscape-ara》",
+    "venue": "아라갤러리",
+    "city": "제주",
+    "lat": 33.4695,
+    "lon": 126.5462,
+    "genre": "회화",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-28",
+    "price": null,
+    "description": "제주에 와서 처음 본 눈 덮인 아라갤러리 정원에서 출발해, 전시장 자체를 하나의 풍경으로 다룬 김미지의 개인전입니다. 회화와 설치 20점으로 제주의 삶과 기억, 자연을 새로운 화면 언어로 풀어냅니다. 전시 기간 매일 10~18시.",
+    "thumbnail": "https://cdn.jejusori.net/news/photo/202612/509503_516285_2627.png",
+    "url": "https://www.jejusori.net/news/articleView.html?idxno=509503",
+    "address": "제주 제주시 간월동로 39",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "아라갤러리",
+      "Ara Gallery"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-sanagarden-park-duri-2026",
+    "title": "박두리 개인전 《붉은 단어》",
+    "venue": "공간 산아가든",
+    "city": "전주",
+    "lat": 35.8085,
+    "lon": 127.147,
+    "genre": "회화",
+    "startDate": "2026-12-22",
+    "endDate": "2026-12-27",
+    "price": null,
+    "description": "세 번에 걸친 개인전 연작의 마지막 전시로, 새기고 찍는 행위를 회화의 질문으로 다룹니다. 돌에 거꾸로 새긴 글자가 붉은 인주로 찍혀야 읽히는 도장처럼, 말이 닿지 못한 자리에 남는 흔적을 보여 줍니다. 화~일 12시 30분~17시 30분, 월요일 휴관.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_BJivCcJ.jpg",
+    "url": "https://www.artbava.com/exhibits/박두리-붉은-단어",
+    "address": "전북 전주시 완산구 방마길 8",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "산아가든"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-geumcheon-ahn-sungseok-ttl-2026",
+    "title": "안성석 개인전 《Night Call : TTL》",
+    "venue": "금천예술공장 3층 PS333",
+    "city": "서울",
+    "lat": 37.4686,
+    "lon": 126.8935,
+    "genre": "미디어",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-31",
+    "price": 0,
+    "description": "밤마다 플랫폼의 호출에 응답하고 가까운 사람에게는 늦게 답하는, 어긋난 시간 감각을 다룬 안성석의 개인전입니다. 배달 노동자의 사고와 도시 야경을 담은 영상, 애니메이션 우화, 우레탄·LED·에어필름 조형물 등 신작 다섯 점을 선보입니다. 매일 13~18시, 무료.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_copy_boEhXnV.jpg",
+    "url": "https://www.artbava.com/exhibits/안성석-개인전-night-call-ttl",
+    "address": "서울 금천구 범안로15길 57",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "금천예술공장",
+      "PS333",
+      "나이트콜"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-daegu-young-artist-of-year-2026",
+    "title": "《2026 올해의 청년작가》 권세진 · 방정호 · 서현규 · 이성경 · 이혜진",
+    "venue": "대구문화예술회관 미술관 스페이스 하이브",
+    "city": "대구",
+    "lat": 35.8414,
+    "lon": 128.5594,
+    "genre": "기타",
+    "startDate": "2026-11-12",
+    "endDate": "2027-01-10",
+    "price": null,
+    "description": "1998년부터 이어진 대구문화예술회관의 청년작가 전시로, 올해 고른 작가 다섯 명이 회화와 영상·설치 작업을 함께 보여 줍니다. 한국화 재료와 목탄으로 미술관 안팎의 빛과 그림자를 그린 이성경 작가의 작업 등을 볼 수 있습니다. 10~18시, 월요일 휴관.",
+    "thumbnail": "https://umq1gm7a8386.edge.naverncp.com/data2/content/image/2026/12/06/.cache/512/20261206500307.jpg",
+    "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=564788",
+    "address": "대구 달서구 공원순환로 201",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "올해의 청년작가",
+      "스페이스하이브",
+      "Space Hive"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-mo-joshua-gordon-shrine-2026",
+    "title": "Joshua Gordon 개인전 《SHRINE》",
+    "venue": "MO",
+    "city": "서울",
+    "lat": 37.537563961375135,
+    "lon": 126.99900714098952,
+    "genre": "기타",
+    "startDate": "2026-12-18",
+    "endDate": "2027-01-03",
+    "price": null,
+    "description": "이태원 골목 지하의 작은 전시공간 MO에서 열리는 조슈아 고든(Joshua Gordon)의 개인전입니다. 연말연시에도 매일 11~20시 문을 엽니다.",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/958108003_18125912114013973_7340701989152296574_n.webp",
+    "url": "https://www.artbava.com/exhibits/joshua-gordon-shrine",
+    "address": "서울 용산구 이태원로55길 37-10",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "MO",
+      "모갤러리",
+      "조슈아 고든",
+      "슈라인"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-whitestone-hashizume-2026",
+    "title": "하시즈메 유야 개인전 《Me,eyewater,The cat,and etc...》",
+    "venue": "화이트스톤 갤러리 서울",
+    "city": "서울",
+    "lat": 37.5447,
+    "lon": 126.9876,
+    "genre": "회화",
+    "startDate": "2026-12-06",
+    "endDate": "2027-01-24",
+    "price": null,
+    "description": "이유를 밝히지 않은 채 눈물 한 방울이 떨어지는 얼굴을 그려 온 'eyewater' 연작과, 작가가 기르는 고양이를 위해 만든 의자에 얼굴과 글귀를 그려 넣은 새 작업을 함께 보여 준다. 연작이 열 해째를 맞는 시점에서 따라 그리기와 원본의 관계를 되묻는 전시로, 갤러리의 2026년 마지막 전시다.",
+    "thumbnail": "https://files.ocula.com/ri/14/142be6a6-b61f-428b-b32a-ebb572d646c4/1274/850/yuya-hashizume-meeyewaterthe-catand-etc.jpg",
+    "url": "https://ocula.com/art-galleries/whitestone-gallery/exhibitions/yuya-hashizume-meeyewaterthe-catand-etc/",
+    "address": "서울 용산구 소월로 70",
+    "keywords": [
+      "화이트스톤",
+      "화이트스톤갤러리",
+      "Whitestone Gallery",
+      "Yuya Hashizume",
+      "橋爪悠也"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-pyogallery-selection-2026",
+    "title": "《PYO SELECTION 표셀렉션》",
+    "venue": "표갤러리",
+    "city": "서울",
+    "lat": 37.5781,
+    "lon": 126.9706,
+    "genre": "회화",
+    "startDate": "2026-12-18",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "서촌 체부동의 표갤러리가 연말연시에 여는 기획전 '표셀렉션'이다. 갤러리가 고른 작품들을 한자리에서 볼 수 있으며, 참여 작가와 구성은 갤러리 누리집에서 확인할 수 있다.",
+    "url": "https://www.pyogallery.com/",
+    "address": "서울 종로구 자하문로5길 18-4",
+    "keywords": [
+      "표 갤러리",
+      "PYO Gallery",
+      "PYO SELECTION",
+      "표셀렉션"
+    ],
+    "source": "manual"
   }
 ]
