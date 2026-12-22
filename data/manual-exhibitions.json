@@ -9324,5 +9324,28 @@
       "실험전시"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-songeun-art-award-26-2026",
+    "title": "《제26회 송은미술대상전》",
+    "venue": "송은",
+    "city": "서울",
+    "lat": 37.5246,
+    "lon": 127.0446,
+    "genre": "기타",
+    "startDate": "2026-12-16",
+    "endDate": "2027-02-20",
+    "price": 0,
+    "description": "702명의 지원자 가운데 본선에 오른 작가 20인의 신작을 한자리에 모은 전시입니다. 회화·조각·영상·설치 등 다양한 매체로 지금 한국 미술의 흐름을 살펴볼 수 있습니다. 관람은 무료이며 네이버 사전 예약을 받고, 일요일·공휴일은 쉽니다.",
+    "thumbnail": "https://cdn.culturelamp.kr/news/thumbnail/202612/3786_14178_3632_v150.jpg",
+    "url": "https://www.culturelamp.kr/news/articleView.html?idxno=3786",
+    "address": "서울 강남구 도산대로 441",
+    "keywords": [
+      "송은아트스페이스",
+      "송은문화재단",
+      "SONGEUN",
+      "송은미술대상"
+    ],
+    "source": "manual"
   }
 ]
