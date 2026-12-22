@@ -7902,5 +7902,500 @@
       "Museo del Prado"
     ],
     "source": "manual"
+  },
+  {
+    "id": "us-fou-i-and-you-2026",
+    "title": "I and You: Ming Wang & Joanne Kim",
+    "venue": "Fou Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7374,
+    "lon": -73.9925,
+    "genre": "회화",
+    "startDate": "2026-12-10",
+    "endDate": "2027-02-21",
+    "price": null,
+    "description": "뉴욕에서 활동하는 중국 작가 밍 왕과 한국계 미국인 작가 조앤 김의 2인 회화전이에요. 일상의 장면을 현실과 환상 사이의 조용한 마음속 공간으로 바꾼 그림들로, AI 시대의 '나와 너'의 관계를 묻습니다. 12월 21일부터 1월 6일까지는 휴관하고 1월 7일에 다시 열어요.",
+    "url": "https://www.fougallery.com/exhibition-list/i-and-you",
+    "address": "89 Fifth Avenue, Suite 701, New York, NY 10003",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "푸 갤러리",
+      "조앤 김",
+      "Joanne Kim"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-carvalho-nascent-bodies-2026",
+    "title": "Maximilian Rödel + Gabriele Beveridge: Nascent Bodies",
+    "venue": "CARVALHO",
+    "city": "브루클린",
+    "country": "US",
+    "lat": 40.7115,
+    "lon": -73.9377,
+    "genre": "회화",
+    "startDate": "2026-11-07",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "베를린의 화가 막시밀리안 뢰델의 아득한 공간감의 회화와 런던에서 활동하는 가브리엘 베버리지의 입으로 불어 만든 유리·강철 조각을 함께 놓은 2인전이에요. 넓은 풍경 같은 그림과 깨질 듯한 유리 형태가 몸의 연약함과 숭고함을 함께 떠올리게 합니다.",
+    "url": "https://www.galleriesnow.net/shows/maximilian-rodel-gabriele-beveridge/",
+    "address": "112 Waterbury Street, Brooklyn, NY 11206",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "카르발류"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-luis-de-jesus-delgado-zuniga-2027",
+    "title": "José Delgado Zúñiga: Otherwise",
+    "venue": "Luis De Jesus Los Angeles",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0302,
+    "lon": -118.2321,
+    "genre": "회화",
+    "startDate": "2027-01-16",
+    "endDate": "2027-02-27",
+    "price": null,
+    "description": "마이애미에서 활동하는 화가 호세 델가도 수니가의 첫 로스앤젤레스 개인전이에요. 사실화와 추상, 인물화를 섞고 메소아메리카·유럽·멕시코·미국의 상징을 매듭처럼 엮어 치카노의 '사이에 있는 삶'을 그립니다. 일그러진 몸의 표현에서 멕시코 벽화 운동의 흔적도 볼 수 있어요.",
+    "url": "https://www.galleriesnow.net/shows/jose-delgado-zuniga-otherwise/",
+    "address": "1110 Mateo Street, Los Angeles, CA 90021",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-carpenters-afterglow-2026",
+    "title": "Afterglow",
+    "venue": "Carpenters Workshop Gallery Los Angeles",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0908,
+    "lon": -118.343,
+    "genre": "디자인",
+    "startDate": "2026-10-22",
+    "endDate": "2027-02-15",
+    "price": null,
+    "description": "가마의 불, 유리, 금속처럼 열과 빛이 오늘날 공예와 디자인을 어떻게 빚는지 살피는 단체전이에요. 나초 카르보넬, 폴 콕세지 등 세계 여러 작가의 작품을 모았습니다.",
+    "url": "https://www.galleriesnow.net/shows/afterglow/",
+    "address": "7070 Santa Monica Boulevard, Los Angeles, CA 90038",
+    "keywords": [
+      "카펜터스 워크숍 갤러리",
+      "Carpenters Workshop"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-louis-stern-ynez-johnston-2026",
+    "title": "Ynez Johnston: In Search of the Oracle",
+    "venue": "Louis Stern Fine Arts",
+    "city": "웨스트할리우드",
+    "country": "US",
+    "lat": 34.0812,
+    "lon": -118.3872,
+    "genre": "회화",
+    "startDate": "2026-10-03",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "70년 가까이 회화·드로잉·판화·조각을 오가며 작업한 캘리포니아 작가 이네즈 존스턴(1920–2019)의 전시예요. 고대와 근대의 여러 문화에서 길어 올린 상징들로 신화 같은 화면을 만든 그의 작업을 모아 보여 줍니다.",
+    "url": "https://www.galleriesnow.net/shows/ynez-johnston-in-search-of-the-oracle/",
+    "address": "9002 Melrose Avenue, West Hollywood, CA 90069",
+    "source": "manual"
+  },
+  {
+    "id": "us-wattis-3345-postcards-2027",
+    "title": "3,345 Postcards: An Untimely Conversation with Rayyane Tabet and Jay DeFeo",
+    "venue": "CCA Wattis Institute for Contemporary Arts",
+    "city": "샌프란시스코",
+    "country": "US",
+    "lat": 37.7681,
+    "lon": -122.3999,
+    "genre": "조각·설치",
+    "startDate": "2027-01-19",
+    "endDate": "2027-04-17",
+    "price": 0,
+    "description": "레바논 출신 작가 라얀 타벳이 모은 엽서와 화가 제이 디페오가 남긴 엽서를 나란히 놓아, 두 사람이 함께 가진 이미지로 몰입형 설치를 만든 전시예요. 시대가 다른 두 작가가 엽서로 나누는 '때 아닌 대화'를 볼 수 있어요. 캘리포니아 예술대학(CCA)의 전시 공간이고 무료예요.",
+    "url": "https://wattis.org/our-program/on-view/3345-postcards-an-untimely-conversation-with-rayyane-tabet-and-jay-defeo",
+    "address": "145 Hooper Street, Level 2, San Francisco, CA 94107",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "와티스",
+      "CCA"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-omca-syjuco-after-images-2027",
+    "title": "Stephanie Syjuco: After/Images",
+    "venue": "Oakland Museum of California (OMCA)",
+    "city": "오클랜드",
+    "country": "US",
+    "lat": 37.7986,
+    "lon": -122.2638,
+    "genre": "사진",
+    "startDate": "2027-01-15",
+    "endDate": "2027-05-23",
+    "price": null,
+    "priceText": "일반 $25",
+    "description": "오클랜드의 작가 스테파니 사이주코가 고향에서 여는 첫 대규모 전시예요. 미국 기록 보관소의 사진을 자르고 구기고 다시 찍어 사진·콜라주·설치로 만들며, 이미지가 역사를 어떻게 만드는지 묻습니다. 시애틀 프라이 미술관이 기획했고 오클랜드에서는 새 영상 작품이 더해져요.",
+    "url": "https://museumca.org/on-view/stephanie-syjuco-after-images/",
+    "address": "1000 Oak Street, Oakland, CA 94607",
+    "keywords": [
+      "오클랜드 미술관",
+      "스테파니 사이주코"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-fort-mason-attentive-earth-2026",
+    "title": "FOR-SITE: Muzae Sesay & Alexcia Sundra at the Guardhouse: Attentive Earth",
+    "venue": "Fort Mason Center for Arts & Culture, The Guardhouse",
+    "city": "샌프란시스코",
+    "country": "US",
+    "lat": 37.8059,
+    "lon": -122.432,
+    "genre": "조각·설치",
+    "startDate": "2026-09-17",
+    "endDate": "2027-01-24",
+    "price": 0,
+    "description": "옛 군 초소 건물을 '지구가 살아 있다'고 결론 내린 가상의 연구소 현장 사무실로 꾸민 설치예요. 영상·회화·기록물로 자연과 멀어진 미래를 그립니다. 안에 들어갈 수는 없고 창문 너머로 24시간 무료로 볼 수 있어요.",
+    "url": "https://fortmason.org/event/for-site-muzae-sesay-alexcia-sundra-at-the-guardhouse-attentive-earth/",
+    "address": "Fort Mason Center, 2 Marina Blvd (Marina Blvd & Buchanan St entrance), San Francisco, CA 94123",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "포트 메이슨"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-carpenter-sonia-almeida-2027",
+    "title": "Sónia Almeida: Margins of Error",
+    "venue": "Carpenter Center for the Visual Arts, Harvard University",
+    "city": "케임브리지",
+    "country": "US",
+    "lat": 42.3742,
+    "lon": -71.1143,
+    "genre": "기타",
+    "startDate": "2027-01-21",
+    "endDate": "2027-04-04",
+    "price": 0,
+    "description": "회화·조각·직물·판화·아티스트 북을 넘나드는 소니아 알메이다의 전시예요. 디지털 작업과 자카드 직기를 쓰며 지시와 즉흥, 반복과 변주 사이에서 생기는 '오류'를 새로움이 태어나는 자리로 봅니다. 하버드 대학교 안의 미술관으로 무료이고, 일부 설치 작품은 와그너 갤러리에서 함께 보여요.",
+    "url": "https://carpenter.center/exhibitions/s%C3%B3nia-almeida-margins-of-error",
+    "address": "24 Quincy Street, Cambridge, MA 02138",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "하버드",
+      "카펜터 센터"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-alexandre-emily-nelligan-2026",
+    "title": "Emily Nelligan: Cranberry Island",
+    "venue": "ALEXANDRE",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7725,
+    "lon": -73.9659,
+    "genre": "회화",
+    "startDate": "2026-11-21",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "에밀리 넬리건(1924–2018)이 1958년부터 2011년 무렵까지 그린 목탄·잉크 드로잉 40여 점을 모은 전시예요. 수십 년 여름을 보낸 메인주의 그레이트 크랜베리 섬 풍경이 대부분으로, 흑백만으로 빛과 안개, 바다를 담았습니다.",
+    "url": "https://www.galleriesnow.net/shows/emily-nelligan/",
+    "address": "25 East 73rd Street, New York, NY 10021",
+    "keywords": [
+      "알렉상드르 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-suntory-lotus-sutra-2026",
+    "title": "The Art of the Lotus Sutra: To Create Is To Pray (法華経の美術――つくるとは、願うこと)",
+    "venue": "Suntory Museum of Art",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6662,
+    "lon": 139.7303,
+    "genre": "회화",
+    "startDate": "2026-12-12",
+    "endDate": "2027-02-07",
+    "price": null,
+    "priceText": "일반 ¥1,800",
+    "description": "누구나 부처가 될 수 있다고 가르치는 법화경을 둘러싼 고대부터 근세까지의 불교 미술을 모은 전시입니다. 탑 세우기, 경전 베껴 쓰기, 불상·불화 만들기를 '바람을 담은 만들기'로 묶어 보여 주고, 근세 화가들이 법화경 신앙과 어떻게 만났는지도 살핍니다. 화요일과 12월 29일~1월 1일은 쉬고, 기간 중 작품이 바뀝니다.",
+    "thumbnail": "https://www.suntory.com/sma/exhibition/visual/2026_4/main.jpg",
+    "url": "https://www.suntory.co.jp/sma/exhibition/2026_4/",
+    "address": "Tokyo Midtown Galleria 3F, 9-7-4 Akasaka, Minato-ku, Tokyo 107-8643",
+    "keywords": [
+      "산토리미술관",
+      "サントリー美術館",
+      "롯폰기",
+      "도쿄 미드타운",
+      "법화경"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-nezu-carved-lacquer-2026",
+    "title": "Lacquerware with Carvings (彫る漆)",
+    "venue": "Nezu Museum",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6623,
+    "lon": 139.7173,
+    "genre": "공예",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-17",
+    "price": null,
+    "priceText": "일반 ¥1,600",
+    "description": "옻칠을 두껍게 올린 뒤 새기는 조칠, 나무를 새긴 뒤 칠하는 가마쿠라보리, 새긴 자리에 금이나 색칠을 메우는 기법 등 '새기는 칠기'를 모은 전시입니다. 동아시아와 동남아시아에서 발달한 기법으로, 일본에서는 중국에서 건너온 귀한 물건으로 사랑받았습니다. 미술관 소장품이 중심이며 12월 26일~1월 4일은 쉽니다(온라인 예매 ¥1,400).",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-10/30192815/5e7eba84-44b3-4ac6-a4ef-0b101264a438.jpg?w=1200",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Lacquerware-with-Carvings/53-ACE-7-A1/2026-12-05",
+    "address": "6-5-1 Minami-Aoyama, Minato-ku, Tokyo 107-0062",
+    "keywords": [
+      "네즈미술관",
+      "根津美術館",
+      "오모테산도",
+      "아오야마",
+      "칠기"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-koyanagi-suda-2026",
+    "title": "Yoshihiro Suda (須田悦弘)",
+    "venue": "Gallery Koyanagi",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6742,
+    "lon": 139.7678,
+    "genre": "조각·설치",
+    "startDate": "2026-11-04",
+    "endDate": "2027-01-16",
+    "price": 0,
+    "description": "나무를 깎아 실물 같은 풀과 꽃을 만들고 뜻밖의 구석에 놓아 공간 전체를 작품으로 바꾸는 스다 요시히로의 개인전입니다. 3년 만의 이 갤러리 전시로 대부분 새 작품이며, 갤러리 공간에 맞춰 놓인 작은 꽃을 찾아보는 재미가 있습니다. 일·월요일·공휴일과 12월 27일~1월 7일은 쉽니다.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-11/bd119c20/b51cb40d-bc20-484f-93cd-00a8e505ab11.jpg?w=1200",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Yoshihiro-Suda-Exhibition/5693-F25-A/2026-11-04",
+    "address": "9F Koyanagi Bldg., 1-7-5 Ginza, Chuo-ku, Tokyo 104-0061",
+    "keywords": [
+      "갤러리 고야나기",
+      "ギャラリー小柳",
+      "스다 요시히로",
+      "긴자"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-kyohaku-sheep-2026",
+    "title": "New Year's Feature Exhibition: Goats and Lambs, Ewes and Rams: Celebrating the Year of the Sheep (新春特集展示 ひつじづくし―干支を愛でる―)",
+    "venue": "Kyoto National Museum (Heisei Chishinkan Wing, Gallery 2F-2)",
+    "city": "교토",
+    "country": "JP",
+    "lat": 34.99,
+    "lon": 135.7731,
+    "genre": "회화",
+    "startDate": "2026-12-22",
+    "endDate": "2027-02-07",
+    "price": null,
+    "priceText": "일반 ¥700",
+    "description": "2027년 양띠 해를 맞아 양과 염소를 그린 그림과 공예품을 모은 새해 특집 전시입니다. 양이 드물었던 일본에서는 중국 그림을 보고 따라 그린 경우가 많아, 일본과 중국 작품을 나란히 두고 낯선 동물을 어떻게 그렸는지 견줘 볼 수 있습니다.",
+    "thumbnail": "https://www.kyohaku.go.jp/jp/exhibitions/assets/feature/2026_sheep/20261222_sheep.jpg",
+    "url": "https://www.kyohaku.go.jp/eng/exhibitions/feature/b/2026_sheep/",
+    "address": "527 Chaya-machi, Higashiyama-ku, Kyoto 605-0931",
+    "keywords": [
+      "교토국립박물관",
+      "京都国立博物館",
+      "교하쿠",
+      "양띠"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-kanazawa21-noto-landscape-2026",
+    "title": "Hitoshi Ushijima & Hiraki Sawa: With a Landscape (シリーズ「能登と」 牛嶋均 さわひらき ともにある風景)",
+    "venue": "21st Century Museum of Contemporary Art, Kanazawa (Long-term Project Room, Project Room)",
+    "city": "가나자와",
+    "country": "JP",
+    "lat": 36.5609,
+    "lon": 136.6582,
+    "genre": "조각·설치",
+    "startDate": "2026-09-08",
+    "endDate": "2027-04-18",
+    "price": 0,
+    "description": "오쿠노토 트리엔날레에 참여했던 두 작가가 2024년 노토반도 지진 이후의 풍경을 다룬 무료 전시입니다. 우시지마 히토시는 산사태로 부서진 야외 조각을 미술관으로 옮겨 다시 세우고, 사와 히라키는 스즈 지역을 조사해 만든 영상 설치를 보여 줍니다. 재난 뒤 사람이 장소와 기억에 다시 이어지는 방식을 생각하게 합니다.",
+    "thumbnail": "http://www.kanazawa21.jp/file.php?g=78&d=257&n=main_image&gp=&lng=j&p=1",
+    "url": "https://www.kanazawa21.jp/data_list.php?g=78&d=257",
+    "address": "1-2-1 Hirosaka, Kanazawa, Ishikawa 920-8509",
+    "keywords": [
+      "가나자와 21세기 미술관",
+      "金沢21世紀美術館",
+      "사와 히라키",
+      "노토"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-ra-peggy-guggenheim-2026",
+    "title": "Peggy Guggenheim in London: The Making of a Collector",
+    "venue": "Royal Academy of Arts",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5094,
+    "lon": -0.1395,
+    "genre": "회화",
+    "startDate": "2026-11-21",
+    "endDate": "2027-03-14",
+    "price": null,
+    "priceText": "일반 £17",
+    "description": "페기 구겐하임이 영국에서 보낸 젊은 시절과 런던에 처음 연 화랑 '구겐하임 죈'을 따라가며 컬렉터가 되어 간 과정을 보여 주는 전시입니다. 칸딘스키, 몬드리안, 달리, 헵워스, 헨리 무어, 토이버아르프 등 그가 소개한 작가들의 작품이 함께 나옵니다.",
+    "url": "https://www.artfund.org/explore/exhibitions/2026/11/21/peggy-guggenheim-in-london-the-making-of-a-collector",
+    "address": "Burlington House, Piccadilly, London W1J 0BD",
+    "keywords": [
+      "로열 아카데미",
+      "왕립미술원",
+      "RA",
+      "페기 구겐하임"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-kccuk-the-unclassified-2026",
+    "title": "The Unclassified",
+    "venue": "Korean Cultural Centre UK (KCCUK)",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5075,
+    "lon": -0.1276,
+    "genre": "기타",
+    "startDate": "2026-09-25",
+    "endDate": "2026-12-31",
+    "price": 0,
+    "description": "신미경, 김아영, 정은영, 갈라 포라스-김 네 작가가 박물관이 무엇을 모으고 분류하고 지키는지, 그리고 그 바깥에 무엇이 남는지를 묻는 그룹전입니다. 주영한국문화원이 서머셋 하우스 스튜디오 등과 함께 꾸몄고, 평일(월~금)에만 열립니다.",
+    "thumbnail": "https://img.artrabbit.com/events/the-unclassified/images/AD5S0VInISJ3/1304x460/pc-1520x536.jpg",
+    "url": "https://www.artrabbit.com/events/the-unclassified",
+    "address": "Ground Floor, Grand Buildings, 1-3 Strand, London WC2N 5BW",
+    "keywords": [
+      "주영한국문화원",
+      "런던 한국문화원",
+      "신미경",
+      "김아영",
+      "정은영",
+      "트라팔가 광장"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-grandpalais-mika-ninagawa-2026",
+    "title": "Mika Ninagawa with EiM: Alive with Shadows",
+    "venue": "Grand Palais",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8661,
+    "lon": 2.3125,
+    "genre": "사진",
+    "startDate": "2026-12-16",
+    "endDate": "2027-03-21",
+    "price": null,
+    "description": "일본 사진가·영화감독 니나가와 미카가 유럽에서 처음 여는 대규모 전시로, 커다란 사진과 영상, 설치가 어우러집니다. 창작 집단 EiM(Eternity in a Moment)과 함께 만든 몰입형 공간에서 도시와 인공 환경 속에 피어난 자연을 보여 줍니다. 12월 25일은 쉬고, 예매를 권합니다.",
+    "thumbnail": "https://cdn.paris.fr/qfapv4/2026/11/04/huge-036941b46ba8ba5c12c104f26f7aa4b9.png",
+    "url": "https://www.paris.fr/evenements/alive-with-shadows-de-mika-ninagawa-au-grand-palais-127061",
+    "address": "Grand Palais, Avenue Winston Churchill, 75008 Paris",
+    "keywords": [
+      "그랑 팔레",
+      "그랑팔레",
+      "니나가와 미카",
+      "蜷川実花"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-slow-galerie-esmorzar-2026",
+    "title": "Esmorzar: Sandrine Torredemer (La Filature) and friends",
+    "venue": "SLOW Galerie Luxembourg",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.847,
+    "lon": 2.34,
+    "genre": "공예",
+    "startDate": "2026-11-26",
+    "endDate": "2027-01-09",
+    "price": 0,
+    "description": "자수 작가 상드린 토레드메르(La Filature)가 카탈루냐의 늦은 아침 식사 '에스모르자르'를 떠올리며 꾸민 환상의 식탁 그룹전입니다. 그가 10년 동안 만난 작가·장인 여섯 명이 도자기, 뜨개 유리잔과 수저, 꽃 장식, 수놓은 냅킨, 향까지 새로 만들어 한 상을 차렸습니다. 뤽상부르 공원 근처 작은 갤러리이며 무료입니다.",
+    "thumbnail": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-0ce7fd14075762a7103e760bcb27c231.jpg",
+    "url": "https://www.paris.fr/evenements/esmorzar-la-tablee-fantasmagorique-de-sandrine-torredemer-a-la-slow-galerie-127144",
+    "address": "60 Rue Monsieur le Prince, 75006 Paris",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "슬로우 갤러리",
+      "슬로 갤러리",
+      "자수"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-neue-nationalgalerie-ulay-2026",
+    "title": "Ulay, Ulay & Abramović",
+    "venue": "Neue Nationalgalerie",
+    "city": "베를린",
+    "country": "DE",
+    "lat": 52.5069,
+    "lon": 13.3676,
+    "genre": "사진",
+    "startDate": "2026-11-28",
+    "endDate": "2027-05-02",
+    "price": null,
+    "priceText": "일반 €12",
+    "description": "울라이가 1976년 이 미술관에서 슈피츠베크의 그림 〈가난한 시인〉을 떼어 크로이츠베르크의 이주 노동자 가족 집에 걸었던 행위 50주년에 맞춘 전시입니다. 그의 초기 사진 작업과 마리나 아브라모비치와 함께한 12년(1976~1988)의 퍼포먼스를 함께 보여 줍니다.",
+    "thumbnail": "https://www.smb.museum/uploads/tx_smb/exhibitions/exhibition_90083/ulay-still-2_xl.jpg",
+    "url": "https://www.smb.museum/en/museums-institutions/nationalgalerie/exhibitions/detail/ulay-ulay-abramovic/",
+    "address": "Potsdamer Straße 50, 10785 Berlin",
+    "keywords": [
+      "신국립미술관",
+      "노이에 나치오날갈레리",
+      "울라이",
+      "마리나 아브라모비치"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-kunsthalle-wien-preis-2026",
+    "title": "Kunsthalle Wien Preis 2026: Lotti Brockmann and Valentino Skarwan",
+    "venue": "Kunsthalle Wien Karlsplatz",
+    "city": "빈",
+    "country": "AT",
+    "lat": 48.2003,
+    "lon": 16.3667,
+    "genre": "조각·설치",
+    "startDate": "2026-12-03",
+    "endDate": "2027-02-07",
+    "price": null,
+    "description": "빈의 두 미술대학을 갓 졸업한 작가 로티 브로크만과 발렌티노 스카르완의 첫 기관 전시입니다. 브로크만은 습도·온도에 따라 움직임이 바뀌는 퍼포먼스 설치를, 스카르완은 사진 한 장을 바탕으로 철거된 과테말라 주유소 조각들을 소리와 함께 다시 지은 설치를 선보입니다. 카를스플라츠의 유리 건물에서 열립니다.",
+    "thumbnail": "https://img.artrabbit.com/events/kunsthalle-wien-preis-2026-lotti-brockmann-valentino-skarwan/images/bHLVyOldP48B/690x460/khw-preis-2026-portraits.jpg",
+    "url": "https://kunsthallewien.at/assets/exhibitions/2026-12-khw-preis-2026/PT_Kunsthalle-Wien-Preis-2026_EN.pdf",
+    "address": "Treitlstraße 2, 1040 Wien",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "쿤스트할레 빈",
+      "빈 쿤스트할레",
+      "카를스플라츠"
+    ],
+    "source": "manual"
   }
 ]
