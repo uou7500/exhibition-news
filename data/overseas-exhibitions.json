@@ -4940,7 +4940,7 @@
     "lon": -73.9637,
     "genre": "회화",
     "startDate": "2026-11-14",
-    "endDate": "2026-12-22",
+    "endDate": "2027-01-30",
     "price": null,
     "description": "레스토랑 '미스터 차우'의 창업자 마이클 차우가 60년 가까이 모은 소장품 가운데 대표작을 보여 주는 전시입니다. 바스키아·워홀·키스 해링·데이비드 호크니·에드 루샤 등이 그린 차우의 초상화와, 식당을 찾은 작가들이 그림과 글을 남긴 드로잉북이 함께 나옵니다. 매디슨 애비뉴 76번가 1층 전시장에서 열리며, 전시 기간이 1월 30일까지 늘어났습니다.",
     "url": "https://gagosian.com/exhibitions/",
@@ -8735,6 +8735,571 @@
     "keywords": [
       "쿤스트할레 바젤",
       "바젤 쿤스트할레"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-hiba-kalache-catharine-clark-2027",
+    "title": "Hiba Kalache: By the Waters, Yet",
+    "venue": "Catharine Clark Gallery",
+    "city": "샌프란시스코",
+    "country": "US",
+    "lat": 37.7669,
+    "lon": -122.4077,
+    "genre": "회화",
+    "startDate": "2027-01-09",
+    "endDate": "2027-02-27",
+    "price": null,
+    "description": "레바논계 미국 작가 히바 칼라셰의 신작 회화 개인전. 2025년 베이루트에 다녀온 경험을 바탕으로 전쟁 속의 기억·모성·소속감을 잉크와 유채를 겹쳐 그린 화면에 담았고, 코바늘 뜨개와 이슬람 필사본 회화에서 따온 무늬가 보인다.",
+    "thumbnail": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1971/usr/images/exhibitions/main_image_override/82/untitled-design-8-.jpg",
+    "url": "https://cclarkgallery.com/exhibitions/82-hiba-kalache-by-the-waters-yet/overview/",
+    "address": "248 Utah Street, San Francisco, CA 94103",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "캐서린 클라크 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-here-nor-there-jane-lombard-2027",
+    "title": "Here nor There",
+    "venue": "Jane Lombard Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7187,
+    "lon": -74.0034,
+    "genre": "기타",
+    "startDate": "2027-01-15",
+    "endDate": "2027-02-27",
+    "price": 0,
+    "description": "트라이베카의 제인 롬바드 갤러리가 여는 6인 그룹전. 후마이라 아비드, 셸리 장, 데이비드 안토니오 크루즈 등이 조각·회화·여러 매체 작업으로 '여기도 저기도 아닌' 자리를 보여 준다.",
+    "thumbnail": "https://img.artrabbit.com/events/here-nor-there-jane-lombard-gallery-new-york/images/huDeoFaTxCnI/580x1216/Andrius-Alvarez-Backus-This-Lack-in-Me-2026-1.png",
+    "url": "https://www.artrabbit.com/events/here-nor-there-jane-lombard-gallery-new-york",
+    "address": "58 White Street, Ground Floor, New York, NY 10013",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "제인 롬바드 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-assemble-with-care-dfn-2027",
+    "title": "Assemble (Cut, Burn, Stitch) with Care",
+    "venue": "DFN Projects",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7627,
+    "lon": -73.9725,
+    "genre": "조각·설치",
+    "startDate": "2027-01-20",
+    "endDate": "2027-02-19",
+    "price": 0,
+    "description": "버려진 나무, 구덩이 가마로 구운 자기, 바느질한 금속판처럼 부수고 다시 짜 맞춘 재료로 작업하는 세 작가(로라 페트로비치-체니, 트리스탄 피치, 캐럴린 밀스타인)의 그룹전. 파괴와 변형을 회복과 기억의 은유로 다룬다.",
+    "thumbnail": "https://img.artrabbit.com/events/assemble-cut-burn-stitch-with-care-laura-petrovichcheney-tristan-fitch-carolyn-millstein/images/GaA9b6NxMXqE/460x460/MillstFidelia37-5x37-5.jpg",
+    "url": "https://www.artrabbit.com/events/assemble-cut-burn-stitch-with-care-laura-petrovichcheney-tristan-fitch-carolyn-millstein",
+    "address": "41 E 57th Street, Suite 1103, New York, NY 10022",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-pablo-helguera-bronx-museum-2027",
+    "title": "Pablo Helguera: School of Panamerican Unrest",
+    "venue": "The Bronx Museum of the Arts",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.8306,
+    "lon": -73.9201,
+    "genre": "조각·설치",
+    "startDate": "2027-01-15",
+    "endDate": "2027-04-04",
+    "price": null,
+    "description": "2006년 알래스카에서 칠레까지 팬아메리칸 하이웨이를 따라 천막 이동 학교를 끌고 다닌 파블로 엘게라의 프로젝트를 다시 보는 전시. 실제 쓰였던 천막과 36장짜리 여행 일지가 나온다.",
+    "thumbnail": "https://img.artrabbit.com/events/pablo-helguera-school-of-panamerican-unrest/images/dtExtLb50eKL/1500x1125/image-1.jpg",
+    "url": "https://www.artrabbit.com/events/pablo-helguera-school-of-panamerican-unrest",
+    "address": "1040 Grand Concourse, Bronx, NY 10456",
+    "keywords": [
+      "브롱크스 미술관",
+      "브롱크스 뮤지엄"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-tyler-mitchell-gagosian-bh-2027",
+    "title": "Tyler Mitchell: Higher Water",
+    "venue": "Gagosian Beverly Hills",
+    "city": "베벌리힐스",
+    "country": "US",
+    "lat": 34.0703,
+    "lon": -118.4029,
+    "genre": "사진",
+    "startDate": "2027-01-14",
+    "endDate": "2027-02-27",
+    "price": null,
+    "description": "사진가 타일러 미첼의 캘리포니아 첫 개인전. 고향 조지아의 인물을 찍은 신작 사진과 함께, 거울 같은 판에 사진을 띄운 대야 조각, 빨랫줄에 건 천 작업, 창마다 실루엣이 비치는 인형의 집 정면도 선보인다.",
+    "thumbnail": "https://gagosian.com/media/images/exhibitions/2027/tyler-mitchell-higher-water/tsqcJOAy7_Rv_1200x1200.jpg",
+    "url": "https://gagosian.com/exhibitions/2027/tyler-mitchell-higher-water/",
+    "address": "456 North Camden Drive, Beverly Hills, CA 90210",
+    "keywords": [
+      "가고시안",
+      "Gagosian"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-katharina-grosse-gagosian-ny-2027",
+    "title": "Katharina Grosse",
+    "venue": "Gagosian, 541 West 24th Street",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7491,
+    "lon": -74.0062,
+    "genre": "회화",
+    "startDate": "2027-01-21",
+    "endDate": "2027-02-27",
+    "price": null,
+    "description": "공간 전체에 스프레이로 색을 뿌리는 대형 회화로 알려진 독일 작가 카타리나 그로세의 개인전. 첼시 541 웨스트 24번가 전시장에서 열린다.",
+    "thumbnail": "https://gagosian.com/media/images/exhibitions/2027/katharina-grosse/5eEG1mMJoTH9_1200x1200.jpg",
+    "url": "https://gagosian.com/exhibitions/2027/katharina-grosse/",
+    "address": "541 West 24th Street, New York, NY 10011",
+    "keywords": [
+      "가고시안",
+      "Gagosian"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-michaux-jaeheon-lee-david-nolan-2027",
+    "title": "Henri Michaux | Jaeheon Lee: Ordeals of the Mind",
+    "venue": "David Nolan Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7179,
+    "lon": -74.0049,
+    "genre": "회화",
+    "startDate": "2027-01-08",
+    "endDate": "2027-02-20",
+    "price": null,
+    "description": "프랑스 시인·화가 앙리 미쇼의 그림과 한국 작가 이재헌(1976년생)의 최근 흑백 드로잉을 나란히 놓은 2인전. 케이팝 아이돌 같은 화려한 의상에 얼굴이 흐릿한 인물로 정체성과 문화적 거리감을 그리는 이재헌의 작업을 초현실주의 자동기술과 함께 읽는다.",
+    "thumbnail": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-davidnolan/usr/images/exhibitions/main_image_override/308/hm10358_cropped.jpg",
+    "url": "https://www.davidnolangallery.com/exhibitions/308-henri-michaux-jaeheon-lee-ordeals-of-the-mind/",
+    "address": "74 Leonard Street, New York, NY 10013",
+    "keywords": [
+      "데이비드 놀란 갤러리",
+      "이재헌"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-armando-cortes-pace-university-2026",
+    "title": "Armando Guadalupe Cortés: What Lives Forever",
+    "venue": "Pace University Art Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7116,
+    "lon": -74.0066,
+    "genre": "조각·설치",
+    "startDate": "2026-11-06",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "멕시코 미초아칸 출신으로 브루클린에서 활동하는 아르만도 과달루페 코르테스의 개인전. 구전 역사와 농촌·도시의 삶에서 끌어온 조각과 지구력 퍼포먼스로, 흔히 지나치는 이야기를 신화처럼 다시 짓는다. 페이스 대학교 미술관에서 열린다.",
+    "url": "https://www.pace.edu/dyson/art-gallery/about",
+    "address": "41 Park Row, New York, NY 10038",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "페이스 대학교 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-busy-busy-towns-asia-society-2026",
+    "title": "Busy, Busy Towns: Moving Images of a Changing Asia",
+    "venue": "Asia Society",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7698,
+    "lon": -73.9645,
+    "genre": "미디어",
+    "startDate": "2026-03-18",
+    "endDate": "2027-01-03",
+    "price": null,
+    "priceText": "일반 $15 (미술관 입장료에 포함)",
+    "description": "중국·인도네시아·대만 도시의 빠른 변화를 다룬 영상 작품 7점을 모은 전시. 쑹둥, 천사오슝, 트로마라마, 천제런의 작업이 나온다.",
+    "url": "https://www.musa.guide/en/discover/new-york/exhibitions/asia-society/busy-busy-towns-moving-images-of-a-changing-asia",
+    "address": "725 Park Avenue, New York, NY 10021",
+    "keywords": [
+      "아시아 소사이어티"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-nine-women-artists-portland-art-museum-2026",
+    "title": "Nine Women Artists",
+    "venue": "Portland Art Museum",
+    "city": "포틀랜드",
+    "country": "US",
+    "lat": 45.5163,
+    "lon": -122.6834,
+    "genre": "회화",
+    "startDate": "2026-06-20",
+    "endDate": "2027-02-21",
+    "price": null,
+    "priceText": "일반 $27.50, 65세 이상 $24.50, 학생 $22.50, 17세 이하 무료 (매달 첫 목요일 무료)",
+    "description": "캐서린 에이스의 그림 '9 Portraits'(2019)에 그려진, 태평양 북서부에서 오래 활동한 여성 작가 아홉 명의 작품을 모은 전시. 역사 속에 여성 작가의 자화상이 드물다는 데서 출발한 그림을 따라 구상부터 추상까지 두루 보여 준다.",
+    "thumbnail": "https://portlandartmuseum.org/wp-content/uploads/2026/05/ACE279_9Portraits-1894x1080.jpg",
+    "url": "https://portlandartmuseum.org/event/nine-women-artists/",
+    "address": "1219 SW Park Avenue, Portland, OR 97205",
+    "keywords": [
+      "포틀랜드 미술관"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-john-divola-luisotti-2026",
+    "title": "John Divola: Sheila",
+    "venue": "Gallery Luisotti",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0443,
+    "lon": -118.2552,
+    "genre": "사진",
+    "startDate": "2026-11-07",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "사진가 존 디볼라가 1976~1984년 당시 아내 실라를 베니스 해변, 빈집, 주마 해변 등에서 찍은 초상 사진전. 기록과 개입, 연출의 경계를 오가는 작업으로, 새 사진집 출간과 함께 열린다.",
+    "thumbnail": "https://img.artrabbit.com/events/john-divola-sheila/images/4qzYvozyVXtF/1500x1500/image-1.jpg",
+    "url": "https://www.artrabbit.com/events/john-divola-sheila",
+    "address": "818 South Broadway, Suite 1001, Los Angeles, CA 90014",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "갤러리 루이소티"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-now-then-forever-massart-sowa-2026",
+    "title": "now then forever",
+    "venue": "MassArt x SoWa",
+    "city": "보스턴",
+    "country": "US",
+    "lat": 42.3428,
+    "lon": -71.0662,
+    "genre": "기타",
+    "startDate": "2026-12-12",
+    "endDate": "2027-02-07",
+    "price": 0,
+    "description": "매사추세츠 미술디자인대학(MassArt) 대학원 큐레이팅 수업 학생들이 기획한 그룹전. 보스턴 지역 작가 16명이 몸과 마음, 자연과 기술, 시간 사이의 흐려진 경계를 다룬다.",
+    "url": "https://oazis.app/en/event/now-then-forever-opening-reception-at-massart-x-sowa",
+    "address": "460 Harrison Avenue, Suite C-08, Boston, MA 02118",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "매스아트",
+      "매사추세츠 미술대학"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-turner-nmwa-2026",
+    "title": "Tate Turner: Painting the Sublime, in Dialogue with Contemporary Art (テート美術館 ターナー展──崇高の絵画、現代美術との対話)",
+    "venue": "The National Museum of Western Art, Tokyo",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.7155,
+    "lon": 139.7758,
+    "genre": "회화",
+    "startDate": "2026-10-24",
+    "endDate": "2027-02-21",
+    "price": null,
+    "priceText": "일반 ¥2,400",
+    "description": "영국 테이트 미술관이 가진 윌리엄 터너의 유화와 수채화 80여 점을 주제별로 모은 대규모 회고전입니다. 터너가 그린 빛과 대기, 숭고한 풍경을 오늘날 현대미술 작품과 나란히 놓아 그 울림을 살펴봅니다.",
+    "thumbnail": "https://www.museum.or.jp/storage/article_objects/2026/05/14/8b1ca52d1de7.jpg",
+    "url": "https://turner2026-27.exhibit.jp/",
+    "address": "7-7 Ueno-koen, Taito-ku, Tokyo 110-0007",
+    "keywords": [
+      "국립서양미술관",
+      "国立西洋美術館",
+      "터너",
+      "테이트"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-janssens-hermes-2026",
+    "title": "Ann Veronica Janssens: 5-4-1 Ginza, Tokyo (アン・ヴェロニカ・ヤンセン「東京、銀座5丁目4-1」)",
+    "venue": "Ginza Maison Hermès Le Forum",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6718,
+    "lon": 139.764,
+    "genre": "조각·설치",
+    "startDate": "2026-09-11",
+    "endDate": "2027-01-11",
+    "price": 0,
+    "description": "브뤼셀에서 활동하는 벨기에 작가 안 베로니카 얀선스의 일본 첫 개인전으로, 1990년대부터의 작품 10여 점과 새 사운드 작업을 선보입니다. 전시 제목은 건물 주소에서 따왔고, 빛과 공기, 지각을 공간 전체로 체험하게 합니다. 수요일과 연말연시는 쉽니다.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-09/9246e056/MAIN%20.jpg?w=1200",
+    "url": "https://www.hermes.com/jp/ja/content/401713-mgeditopagearticleforumf74/",
+    "address": "5-4-1 Ginza, Chuo-ku, Tokyo 104-0061",
+    "keywords": [
+      "긴자 메종 에르메스",
+      "에르메스 포럼",
+      "銀座メゾンエルメス"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-fujii-artizon-2026",
+    "title": "Jam Session: Ishibashi Foundation Collection × FUJII Hikaru — WHOSE LIGHT? (ジャム・セッション 石橋財団コレクション×藤井光 WHOSE LIGHT? —だれのひかりか)",
+    "venue": "Artizon Museum",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6786,
+    "lon": 139.7703,
+    "genre": "미디어",
+    "startDate": "2026-10-24",
+    "endDate": "2027-01-31",
+    "price": null,
+    "priceText": "일반 ¥1,500 (온라인 예약 ¥1,200)",
+    "description": "이시바시 재단 소장품과 현대 작가를 짝지어 온 '잼 세션'의 일곱 번째 전시로, 사회와 역사를 파고드는 작업을 해 온 후지이 히카루가 참여합니다. 플라톤의 '동굴의 비유'에서 출발해 '빛을 비추는 사람은 누구인가'를 묻고, 고대부터 전후까지의 소장품과 작가의 신작을 함께 보여 줍니다. 학생은 무료입니다.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/transferred/images.ctfassets.net/j05yk38inose/2RIDl42zuGjQksuzviQYH/a169cf1e94e71e55270c9fcf42320730/0024769c-894c-4605-bf5f-b5272f748220.jpg?w=1200",
+    "url": "https://www.artizon.museum/exhibition/detail/608",
+    "address": "1-7-2 Kyobashi, Chuo-ku, Tokyo 104-0031",
+    "keywords": [
+      "아티존 미술관",
+      "アーティゾン美術館",
+      "브리지스톤 미술관"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-we-are-the-house-what-2027",
+    "title": "WE ARE THE HOUSE: Tomoko Mukaiyama + Fuyuhiko Takada (WE ARE THE HOUSE―向井山朋子＋高田冬彦（居候）)",
+    "venue": "WHAT MUSEUM",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.623,
+    "lon": 139.748,
+    "genre": "조각·설치",
+    "startDate": "2027-01-19",
+    "endDate": "2027-03-22",
+    "price": null,
+    "priceText": "일반 ¥1,500",
+    "description": "네덜란드에서 활동하는 피아니스트이자 작가 무카이야마 도모코와 영상 작가 다카다 후유히코의 2인전으로, 창고 전시장을 하나의 커다란 '집'으로 바꿉니다. 업라이트 피아노를 쌓아 올린 신작과 라푼젤 이야기를 빌린 영상 작품 등을 볼 수 있습니다. 월요일 휴관(일부 공휴일 제외).",
+    "thumbnail": "https://www.museum.or.jp/storage/article_objects/2026/11/20/ca469581fa3e.jpg",
+    "url": "https://what.warehouseofart.org/exhibitions/we_are_the_house",
+    "address": "Terada Soko G, 2-6-10 Higashi-Shinagawa, Shinagawa-ku, Tokyo",
+    "keywords": [
+      "왓 뮤지엄",
+      "寺田倉庫",
+      "데라다 창고",
+      "덴노즈"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-genji-tnm-2027",
+    "title": "The Tale of Genji: Radiance of the Heian Court (特別展「源氏物語 王朝のかがやき」)",
+    "venue": "Tokyo National Museum (Heiseikan)",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.7196,
+    "lon": 139.7757,
+    "genre": "회화",
+    "startDate": "2027-01-19",
+    "endDate": "2027-03-14",
+    "price": null,
+    "priceText": "일반 ¥2,400",
+    "description": "도쿄국립박물관이 처음으로 『겐지 이야기』 하나만을 주제로 여는 특별전으로, 헤이안부터 다이쇼 시대까지 약 200점을 모았습니다. 현존하는 가장 오래된 겐지 그림인 『겐지 이야기 에마키』와 미국에서 돌아오는 54첩 화첩, 도쿄 전시만의 우키요에 등을 볼 수 있습니다. 월요일 휴관.",
+    "thumbnail": "https://www.museum.or.jp/storage/article_objects/2026/12/22/81ef4a260c56.jpg",
+    "url": "https://genjiten.jp/",
+    "address": "13-9 Ueno-koen, Taito-ku, Tokyo 110-8712",
+    "keywords": [
+      "도쿄국립박물관",
+      "東京国立博物館",
+      "겐지 이야기",
+      "源氏物語"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-lithuania-teien-2027",
+    "title": "Weaving Love, Carving Prayers: Lithuanian Handicrafts (愛を紡ぎ、祈りを刻む―リトアニアの手仕事―)",
+    "venue": "Tokyo Metropolitan Teien Art Museum",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6366,
+    "lon": 139.7189,
+    "genre": "공예",
+    "startDate": "2027-01-16",
+    "endDate": "2027-03-28",
+    "price": null,
+    "priceText": "일반 ¥1,400",
+    "description": "베틀 도구와 직물, 목공품 같은 생활용품부터 십자가와 성화 같은 신앙의 물건까지, 리투아니아 손일을 폭넓게 소개하는 일본 첫 전시입니다. 아르데코 양식의 옛 아사카노미야 저택을 전시장으로 써서 건물과 함께 둘러보는 재미가 있습니다.",
+    "thumbnail": "https://www.museum.or.jp/storage/article_objects/2026/10/22/0ca2a1b6c040.jpg",
+    "url": "https://www.teien-art-museum.ne.jp/",
+    "address": "5-21-9 Shirokanedai, Minato-ku, Tokyo 108-0071",
+    "keywords": [
+      "도쿄도 정원미술관",
+      "東京都庭園美術館",
+      "테이엔 미술관"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-jeewi-lee-berlinische-2026",
+    "title": "Jeewi Lee: Residual Memories (GASAG Art Prize 2026)",
+    "venue": "Berlinische Galerie",
+    "city": "베를린",
+    "country": "DE",
+    "lat": 52.5032,
+    "lon": 13.3979,
+    "genre": "조각·설치",
+    "startDate": "2026-09-11",
+    "endDate": "2027-04-05",
+    "price": null,
+    "priceText": "일반 €14",
+    "description": "베를린에서 활동하는 한국 작가 이지위의 베를린 첫 미술관 개인전으로, 2026년 가자그 미술상과 함께 열립니다. 흔하지만 세계적으로 중요한 재료인 모래를 중심으로 연작 회화와 조각, 장소 특정 설치를 보여 줍니다. 화요일 휴관.",
+    "thumbnail": "https://images-eflux.b-cdn.net/assets/3faa5153-1f5e-4840-8a21-452ff7998747.jpg",
+    "url": "https://berlinischegalerie.de/en/exhibitions/preview/gasag-art-prize-2026/",
+    "address": "Alte Jakobstraße 124-128, 10969 Berlin",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "베를리니셰 갤러리",
+      "베를린 갤러리",
+      "이지위"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-mirae-kh-rhee-humboldt-2026",
+    "title": "Mirae kh Rhee: Hand-Me-Down (Weiterreichen)",
+    "venue": "Humboldt Forum – Museum für Asiatische Kunst (Rooms 318–319)",
+    "city": "베를린",
+    "country": "DE",
+    "lat": 52.517,
+    "lon": 13.4022,
+    "genre": "조각·설치",
+    "startDate": "2026-06-18",
+    "endDate": "2027-02-15",
+    "price": null,
+    "priceText": "일반 €9",
+    "description": "한국 출신 작가 이미래(Mirae kh Rhee)가 박물관 소장품이 어떻게 지금의 진열장에 오게 되었는지를 묻는 전시입니다. 누가 무엇을 왜 모았는지, 유럽과 아시아 사이의 불균등한 수집과 전시 방식을 페미니즘과 탈식민의 시선으로 살펴봅니다. 18세 미만 무료.",
+    "thumbnail": "https://www.smb.museum/uploads/tx_smb/exhibitions/exhibition_89849/mirae-kh-rhee-the-artist-and-her-books-2022_xl.jpg",
+    "url": "https://www.smb.museum/en/museums-institutions/humboldt-forum/exhibitions/detail/mirae-kh-rhee/",
+    "address": "Schlossplatz, 10178 Berlin",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "훔볼트 포럼",
+      "아시아 미술관",
+      "이미래"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-kim-chong-hak-neugerriemschneider-2026",
+    "title": "Kim Chong Hak and Andreas Eriksson: Painting the Path",
+    "venue": "neugerriemschneider",
+    "city": "베를린",
+    "country": "DE",
+    "lat": 52.5303,
+    "lon": 13.4082,
+    "genre": "회화",
+    "startDate": "2026-09-11",
+    "endDate": "2027-03-06",
+    "price": null,
+    "description": "설악산을 그려 온 김종학과 스웨덴 키네쿨레 산자락에서 작업하는 안드레아스 에릭손의 2인전입니다. 두 작가 모두 고향의 산과 자연의 리듬에서 출발해 구상과 추상 사이를 오가는 회화를 보여 줍니다.",
+    "url": "https://www.berlin.de/en/tickets/exhibitions/kim-chong-hak-and-andreas-eriksson-painting-the-path-cf3080bd-e37f-49fb-822e-668cce0dad44/",
+    "address": "Christinenstraße 18-19, 10119 Berlin",
+    "keywords": [
+      "노이게리엠슈나이더",
+      "김종학",
+      "설악산 화가"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-li-binyuan-judin-2026",
+    "title": "Li Binyuan: Weightlessness",
+    "venue": "Galerie Judin",
+    "city": "베를린",
+    "country": "DE",
+    "lat": 52.5006,
+    "lon": 13.3636,
+    "genre": "미디어",
+    "startDate": "2026-11-21",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "중국 퍼포먼스 작가 리빈위안이 20년 가까이 자기 몸을 방법이자 대상으로 삼아 땅·돌·환경과의 관계를 탐구해 온 작업을 보여 줍니다. 제목의 '무중력'은 지구를 벗어나는 것이 아니라 익숙한 습관과 이해 방식에서 잠시 벗어나는 상태를 뜻합니다. 화~토요일에 엽니다.",
+    "thumbnail": "https://img.artrabbit.com/events/li-binyuan-weightlessness/images/DXyRduZopXu1/1500x979/image-1.jpg",
+    "url": "https://www.galeriejudin.com/2026-li-binyuan-weightlessness/",
+    "address": "Potsdamer Straße 83, 10785 Berlin",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "갤러리 유딘",
+      "유딘 갤러리",
+      "메르카토어 회페"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-the-90s-tate-britain-2026",
+    "title": "The 90s: Art and Fashion",
+    "venue": "Tate Britain",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.4911,
+    "lon": -0.1274,
+    "genre": "디자인",
+    "startDate": "2026-10-08",
+    "endDate": "2027-02-14",
+    "price": null,
+    "priceText": "일반 £22",
+    "description": "대담한 창의성과 반항 정신이 넘쳤던 1990년대 영국의 미술과 패션을 함께 돌아보는 전시입니다. 사진, 의상, 미술 작품을 통해 그 시대 문화의 흐름을 살펴봅니다.",
+    "thumbnail": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Juergen_Teller_Young_Pink_Kate_London_1998_Jue.width-600.jpg",
+    "url": "https://www.tate.org.uk/whats-on/tate-britain/the-90s",
+    "address": "Millbank, London SW1P 4RG",
+    "keywords": [
+      "테이트 브리튼",
+      "테이트브리튼"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-julio-le-parc-tate-modern-2026",
+    "title": "Julio Le Parc: Light. Colour. Action.",
+    "venue": "Tate Modern",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5076,
+    "lon": -0.0994,
+    "genre": "조각·설치",
+    "startDate": "2026-06-08",
+    "endDate": "2027-05-03",
+    "price": null,
+    "priceText": "일반 £15",
+    "description": "아르헨티나 출신 작가 훌리오 르 파르크의 빛 조각과 관객이 참여하는 설치, 기하학 회화를 1950년대 말부터 2020년대까지 아우르는 전시입니다. 빛과 움직임 속으로 걸어 들어가 몸으로 체험하는 작품이 많습니다.",
+    "thumbnail": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Julio_Le_Parc_Instability_19591991_Lent_by_the.width-600.jpg",
+    "url": "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc",
+    "address": "Bankside, London SE1 9TG",
+    "keywords": [
+      "테이트 모던",
+      "테이트모던"
     ],
     "source": "manual"
   },
