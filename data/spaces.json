@@ -1344,5 +1344,26 @@
     "url": "http://www.spaceheem.com",
     "instagram": "",
     "note": "부산 수영구 지하의 전시공간 (2026-10 부산국제비디오아트페스티발 협력 공간)"
+  },
+  {
+    "id": "na-nslasha",
+    "name": "엔에이 (N/A)",
+    "search": "엔에이 창경궁로5길",
+    "area": "창경궁로5길",
+    "lat": 37.567,
+    "lon": 126.999,
+    "url": "https://nslasha.kr/",
+    "note": "을지로4가 골목 오래된 건물 2층의 작은 현대미술 전시공간(목~일 운영). 2026년 12월 그룹전 《Mouth to Mouth》 개최(한겨레 2026-12-17 보도), 주소 서울 중구 창경궁로5길 27"
+  },
+  {
+    "id": "horanggasy",
+    "name": "호랑가시나무창작소 (Horanggasy)",
+    "search": "호랑가시나무창작소 양림동",
+    "area": "제중로47번길",
+    "lat": 35.1385,
+    "lon": 126.915,
+    "url": "https://www.horang.art/art-polygon/exhibition",
+    "instagram": "https://www.instagram.com/horanggasy_official/",
+    "note": "광주 양림동의 창작 레지던시 겸 전시공간(아트폴리곤). 국내외 입주 작가 전시를 꾸준히 열고 2026년 12월에도 전시 진행, 주소 광주 남구 제중로47번길 22"
   }
 ]
