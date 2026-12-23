@@ -9793,5 +9793,113 @@
       "빛 2026"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-shin-sangjun-elixir-16akaiv-2027",
+    "title": "신상준 개인전 《An Elixir for Truth》",
+    "venue": "16아카이브 (16akaiv)",
+    "city": "서울",
+    "lat": 37.5652,
+    "lon": 126.9993,
+    "genre": "회화",
+    "startDate": "2027-01-07",
+    "endDate": "2027-01-31",
+    "price": 0,
+    "description": "신상준 작가의 첫 개인전입니다. 한때 부끄럽게 여겼던 사투리의 기억에서 출발해, 종이를 겹겹이 배접한 흔적이 색면 사이로 드러나는 풍경 회화를 보여 줍니다. 멀리서는 풍경으로, 가까이서는 종이의 층으로 읽히는 그림입니다.",
+    "url": "https://16akaiv.com/exhibitions/an-elixir-for-truth",
+    "address": "서울 중구 퇴계로45길 31-15",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-dominique-de-beir-accompany-2026",
+    "title": "도미니크 드 비어 개인전 《파괴의 숭고: 뚫린 표면》",
+    "venue": "어컴퍼니 (accompany)",
+    "city": "부산",
+    "lat": 35.1655,
+    "lon": 129.1795,
+    "genre": "조각·설치",
+    "startDate": "2026-11-14",
+    "endDate": "2026-12-26",
+    "price": null,
+    "description": "프랑스에서 활동하는 도미니크 드 비어가 캔버스·종이·벨벳·사포 같은 부드러운 바탕을 직접 만든 도구와 불로 뚫고 찢어 흉터 같은 구멍을 남긴 작업을 선보입니다. 어컴퍼니의 2026년 연속 기획 '수집된 관습, 해방된 재료'의 마지막 3부로, 작가가 부산에 머물며 만든 장소 특정 설치도 함께 놓입니다.",
+    "thumbnail": "https://static.wixstatic.com/media/686a9a_265e6ff66f9b4d81be27cbdb3688fe96~mv2.jpg/v1/fill/w_763,h_511,q_90,enc_avif,quality_auto/686a9a_265e6ff66f9b4d81be27cbdb3688fe96~mv2.jpg",
+    "url": "https://www.ac-company.co.kr/dominiquedebeir-1",
+    "address": "부산 해운대구 좌동순환로433번길 38-15 2층",
+    "keywords": [
+      "어컴퍼니",
+      "accompany",
+      "Dominique de Beir"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-mr-doodle-placec-gyeongju-2026",
+    "title": "미스터 두들 개인전 《DOODLE GYEONGJU 두들 경주》",
+    "venue": "플레이스씨 (PLACE C)",
+    "city": "경주",
+    "lat": 35.8195,
+    "lon": 129.213,
+    "genre": "회화",
+    "startDate": "2026-09-18",
+    "endDate": "2027-03-14",
+    "price": null,
+    "description": "벽과 가구, 공간 전체를 낙서 같은 선으로 채우는 영국 작가 미스터 두들(샘 콕스)의 대규모 개인전입니다. 경주를 위해 새로 만든 작품 약 70점과 플레이스씨 소장품 약 90점 등 160여 점을 통해 초기 흑백 드로잉부터 최근의 색채 작업까지 보여 줍니다. 유료 전시입니다.",
+    "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=560707",
+    "address": "경북 경주시 국당2길 2",
+    "keywords": [
+      "플레이스씨",
+      "Place C",
+      "Mr Doodle",
+      "미스터두들"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-museumsan-intern-2026",
+    "title": "뮤지엄 SAN 학예인턴 전시기획 프로젝트 《빈 면에 깃든 것들》",
+    "venue": "뮤지엄 산 (Museum SAN)",
+    "city": "원주",
+    "lat": 37.4146,
+    "lon": 127.8288,
+    "genre": "기타",
+    "startDate": "2026-12-19",
+    "endDate": "2027-03-21",
+    "price": null,
+    "description": "뮤지엄 산의 학예인턴들이 직접 기획한 전시다. 일을 막 시작한 기획자들이 꾸린 전시라는 점이 특징이다.",
+    "url": "https://artnet.kr/p/group-exhibitions/1506",
+    "address": "강원특별자치도 원주시 지정면 오크밸리2길 260",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "뮤지엄산",
+      "뮤지엄 SAN",
+      "한솔뮤지엄"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-museumsan-paper-2026",
+    "title": "《발길이 종이에 닿을 때》",
+    "venue": "뮤지엄 산 (Museum SAN)",
+    "city": "원주",
+    "lat": 37.4146,
+    "lon": 127.8288,
+    "genre": "기타",
+    "startDate": "2026-12-19",
+    "endDate": "2027-03-21",
+    "price": null,
+    "description": "원주 뮤지엄 산에서 새로 열린 기획전이다. 같은 날 문을 연 학예인턴 기획전 《빈 면에 깃든 것들》과 함께 둘러볼 수 있다.",
+    "url": "https://artnet.kr/p/group-exhibitions/1505",
+    "address": "강원특별자치도 원주시 지정면 오크밸리2길 260",
+    "keywords": [
+      "뮤지엄산",
+      "뮤지엄 SAN",
+      "한솔뮤지엄"
+    ],
+    "source": "manual"
   }
 ]
