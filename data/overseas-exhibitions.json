@@ -9804,6 +9804,541 @@
     "source": "manual"
   },
   {
+    "id": "us-fred-wilson-reflections-2026",
+    "title": "Fred Wilson: Reflections",
+    "venue": "California African American Museum (CAAM)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0174,
+    "lon": -118.2859,
+    "genre": "조각·설치",
+    "startDate": "2026-11-17",
+    "endDate": "2027-04-04",
+    "price": null,
+    "description": "미술관이 과거를 보여 주는 방식을 되묻는 작업으로 알려진 프레드 윌슨의 10여 년 만의 대규모 미술관 개관전입니다. 검은 무라노 유리 샹들리에와 거울, 아프리카·디아스포라 국가 깃발을 바탕으로 한 큰 흑백 회화, '검은색'과 관련된 수천 개의 물건을 모은 새 설치 「Black Now!」를 볼 수 있습니다. 브랜다이스대학교 로즈 미술관이 기획한 순회전입니다.",
+    "url": "https://www.artrabbit.com/events/fred-wilson-reflections",
+    "address": "600 State Drive, Exposition Park, Los Angeles, CA 90037",
+    "keywords": [
+      "캘리포니아 아프리카계 미국인 박물관",
+      "CAAM",
+      "프레드 윌슨"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-laura-aguilar-day-of-the-dead-2026",
+    "title": "Laura Aguilar: Day of the Dead",
+    "venue": "The Huntington Library, Art Museum, and Botanical Gardens (Virginia Steele Scott Galleries)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.1268,
+    "lon": -118.1144,
+    "genre": "사진",
+    "startDate": "2026-09-20",
+    "endDate": "2027-03-01",
+    "price": null,
+    "description": "로스앤젤레스의 사진가 로라 아길라가 1984~1992년에 찍은 '죽은 자의 날(디아 데 로스 무에르토스)' 사진을 모은 전시입니다. 거리 행사부터 집 안에서 연출한 장면까지 담겼고, 작가에게 바치는 제단(오프렌다)이 전시의 중심에 놓입니다. 헌팅턴이 작가 유족에게서 새로 들인 소장품으로 꾸렸습니다.",
+    "url": "https://www.huntington.org/exhibitions/laura-aguilar-day-dead",
+    "address": "1151 Oxford Road, San Marino, CA 91108",
+    "keywords": [
+      "헌팅턴",
+      "헌팅턴 라이브러리",
+      "Huntington",
+      "로라 아길라"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-lauren-ys-ten-years-to-sharpen-a-sword-2026",
+    "title": "Lauren YS: Ten Years to Sharpen a Sword (featuring Makoto)",
+    "venue": "USC Pacific Asia Museum",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.1462,
+    "lon": -118.1388,
+    "genre": "회화",
+    "startDate": "2026-12-12",
+    "endDate": "2027-07-03",
+    "price": null,
+    "description": "벽화와 회화로 알려진 로렌 YS의 첫 미술관 개인전으로, 오랜 협업자 마코토와 함께 만든 현장 벽화·회화·조각·렌티큘러 작품을 선보입니다. 동아시아 신화 속 수호신과 괴물, 연인과 장난꾸러기를 빌려 정체성과 변신, 소속감을 이야기합니다. 한국계 독립 큐레이터 손성희(Sung-Hee Son)가 기획했습니다.",
+    "url": "https://www.artrabbit.com/events/ten-years-to-sharpen-a-sword-lauren-ys-featuring-makoto",
+    "address": "46 North Los Robles Avenue, Pasadena, CA 91101",
+    "keywords": [
+      "USC 퍼시픽 아시아 뮤지엄",
+      "퍼시픽아시아박물관",
+      "로렌 YS"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-andor-show-39-jodi-amy-alexander-2026",
+    "title": "Show #39: Joan Heemskerk, Dirk Paesmans, and Amy Alexander",
+    "venue": "And/Or Gallery",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.1292,
+    "lon": -118.147,
+    "genre": "미디어",
+    "startDate": "2026-11-14",
+    "endDate": "2027-01-16",
+    "price": 0,
+    "description": "넷아트 1세대 그룹 JODI(요안 헤임스케르크·디르크 파스망스)와 UC 샌디에이고 교수 에이미 알렉산더의 컴퓨터 아트를 함께 보여 주는 작은 갤러리 전시입니다. 양자 컴퓨팅, 인공지능, 증강현실, 소셜미디어를 전쟁이라는 맥락에서 다룹니다. 관람 무료.",
+    "url": "https://www.artrabbit.com/events/show-39-joan-heemskerk-dirk-paesmans-and-amy-alexander",
+    "address": "980 South Arroyo Parkway, #200, Pasadena, CA 91105",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "앤드오어 갤러리",
+      "JODI"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-sabina-yannone-impossibility-of-permanence-2026",
+    "title": "Sabina K. Yannone: Impossibility of Permanence",
+    "venue": "Artists & Makers Studios - San Gabriel",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0972,
+    "lon": -118.0906,
+    "genre": "기타",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-16",
+    "price": 0,
+    "description": "되풀이되는 꿈 속 감정의 풍경에서 출발해 '영원할 수 없을 때 무엇이 어디에 속하는가'를 묻는 사비나 K. 야노네의 개인전입니다. 빛나는 열성형 조각, 집 안 물건처럼 부드러운 섬유 작업, 흐르는 형태에서 얼굴과 인물을 끌어낸 유화를 함께 보여 줍니다. 작가 작업실이 모인 공간의 갤러리로, 관람 무료.",
+    "url": "https://www.artrabbit.com/events/sabina-k-yannone-impossibility-of-permanence",
+    "address": "414 South San Gabriel Boulevard, Suite B-150, San Gabriel, CA 91776",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "아티스츠 앤 메이커스 스튜디오"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-naoko-matsubara-woodblock-worlds-2026",
+    "title": "Naoko Matsubara's Woodblock Worlds",
+    "venue": "Museum of Fine Arts, Boston (Clementine Brown Gallery, Gallery 170)",
+    "city": "보스턴",
+    "country": "US",
+    "lat": 42.3394,
+    "lon": -71.094,
+    "genre": "기타",
+    "startDate": "2026-09-05",
+    "endDate": "2027-05-16",
+    "price": null,
+    "description": "70년 가까이 목판화를 새겨 온 마쓰바라 나오코의 작업을 그가 살았던 교토·보스턴·토론토·티베트라는 장소를 따라 보여 주는 전시입니다. 자연, 모성, 음악과 춤, 연극을 담은 판화를 만날 수 있습니다. 보스턴 미술관은 작가의 판화 40점 가까이를 소장하고 있습니다.",
+    "url": "https://www.mfa.org/exhibition/naoko-matsubaras-woodblock-worlds",
+    "address": "465 Huntington Avenue, Boston, MA 02115",
+    "keywords": [
+      "보스턴 미술관",
+      "보스턴미술관",
+      "MFA Boston",
+      "마쓰바라 나오코"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-panopticon-bradford-washburn-2026",
+    "title": "Mountain Photography of Bradford Washburn",
+    "venue": "Panopticon Gallery",
+    "city": "보스턴",
+    "country": "US",
+    "lat": 42.3485,
+    "lon": -71.0955,
+    "genre": "사진",
+    "startDate": "2026-12-10",
+    "endDate": "2027-02-10",
+    "price": 0,
+    "description": "산악 항공사진으로 이름난 브래드퍼드 워시번의 산 사진을 은염 젤라틴 원판 인화로 보여 주는 사진 갤러리 전시입니다. 워시번과 오래 함께 일한 파놉티콘 이미징이 직접 인화한 사진들로, 전통 암실 인화의 손맛도 함께 느낄 수 있습니다. 관람 무료.",
+    "url": "https://www.artrabbit.com/events/panopticon-gallery-photography-of-bradford-washburn",
+    "address": "502c Commonwealth Avenue, Boston, MA 02115",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "파놉티콘 갤러리",
+      "브래드퍼드 워시번"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-ibrahim-said-shaping-time-2026",
+    "title": "Ibrahim Said: Shaping Time",
+    "venue": "Yossi Milo",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7488,
+    "lon": -74.0038,
+    "genre": "공예",
+    "startDate": "2026-10-22",
+    "endDate": "2027-01-09",
+    "price": 0,
+    "description": "이집트 출신 도예가 이브라힘 사이드의 개인전으로, 이슬람 도자와 고대 이집트 그릇(푸스타트 도기)에서 영감을 받은 흰 토기 조각을 선보입니다. 그릇들을 오목한 기둥이나 곡선 띠로 잇고 격자 무늬를 새겨, 시간을 한 줄이 아니라 겹겹이 쌓이는 것으로 표현합니다. 관람 무료.",
+    "url": "https://www.artrabbit.com/events/ibrahim-said-shaping-time",
+    "address": "245 Tenth Avenue, New York, NY 10001",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "요시 밀로",
+      "요시밀로 갤러리",
+      "Yossi Milo Gallery"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-carroll-dunham-ica-miami-2026",
+    "title": "Carroll Dunham",
+    "venue": "Institute of Contemporary Art, Miami (ICA Miami)",
+    "city": "마이애미",
+    "country": "US",
+    "lat": 25.8144,
+    "lon": -80.1943,
+    "genre": "회화",
+    "startDate": "2026-12-01",
+    "endDate": "2027-03-14",
+    "price": 0,
+    "description": "화가 캐럴 던햄의 약 50년 작업을 돌아보는 대규모 미술관 개관전입니다. 에너지 넘치는 추상에서 심리적으로 복잡한 인물 회화로 옮겨 간 흐름을 따라갑니다. 관람 무료.",
+    "url": "https://www.artrabbit.com/events/carroll-dunham",
+    "address": "61 NE 41st Street, Miami, FL 33137",
+    "keywords": [
+      "ICA 마이애미",
+      "마이애미 현대미술관",
+      "캐럴 던햄"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-john-baldessari-end-of-the-line-2026",
+    "title": "John Baldessari: The End of the Line",
+    "venue": "Pérez Art Museum Miami (PAMM)",
+    "city": "마이애미",
+    "country": "US",
+    "lat": 25.7859,
+    "lon": -80.1866,
+    "genre": "기타",
+    "startDate": "2026-08-20",
+    "endDate": "2027-05-09",
+    "price": null,
+    "description": "개념미술의 개척자 존 발데사리(1931~2020)를 남플로리다에서 처음 크게 소개하는 전시입니다. 회화·사진·영상·설치 약 40점으로, 1960~70년대 작업과 자기 그림을 태워 버린 일, 연작 사진, 글과 이미지의 관계를 탐구한 작업을 보여 줍니다.",
+    "url": "https://www.pamm.org/?p=57249",
+    "address": "1103 Biscayne Boulevard, Miami, FL 33132",
+    "keywords": [
+      "페레즈 미술관",
+      "PAMM",
+      "존 발데사리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-ana-benaroya-hide-and-seek-2026",
+    "title": "Ana Benaroya: Hide and Seek",
+    "venue": "Nina Johnson",
+    "city": "마이애미",
+    "country": "US",
+    "lat": 25.833,
+    "lon": -80.1998,
+    "genre": "회화",
+    "startDate": "2026-11-30",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "근육질의 양식화된 여성 인물을 그리는 아나 베나로야의 새 회화와 종이 드로잉 개인전입니다. 퀴어의 욕망과 레즈비언의 드러남, 몸에 대한 낯섦을 판타지와 자화상 사이에서 그려 냅니다. 리틀 아이티 동네의 갤러리에서 열립니다.",
+    "url": "https://www.artrabbit.com/events/hide-and-seek-ana-benaroya",
+    "address": "6315 NW 2nd Avenue, Miami, FL 33150",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "니나 존슨",
+      "니나존슨 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-yonetani-electric-sheep-mizuma-2027",
+    "title": "Ken + Julia Yonetani: Dreaming of Electric Sheep (米谷健+ジュリア展「電気羊の夢」)",
+    "venue": "Mizuma Art Gallery - Ichigaya",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6966,
+    "lon": 139.7393,
+    "genre": "조각·설치",
+    "startDate": "2027-01-13",
+    "endDate": "2027-02-13",
+    "price": 0,
+    "description": "부부 작가 요네타니 겐·줄리아가 우라늄 유리로 만든 샹들리에 연작 '크리스털 팰리스'의 새 작품과 회화 연작을 함께 선보입니다. 제목은 필립 K. 딕의 소설 『안드로이드는 전기양의 꿈을 꾸는가?』에서 따왔고, 에너지·환경·기술과 흔들리는 세계 질서를 이야기합니다. 입장 무료(12:00–19:00, 일·월·공휴일 휴관).",
+    "thumbnail": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/817e3b09/1ebe57f9-0ef4-494b-9db8-01bc47ac013b.webp?w=2454&h=1920&q=70&fm=webp",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Ken-Yonetani-Julia-Dreaming-of-Electric-Sheep/33-F93416/2027-01-13",
+    "address": "2F Kagura Bldg., 3-13 Ichigayatamachi, Shinjuku-ku, Tokyo 162-0843",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "미즈마 아트 갤러리",
+      "미즈마갤러리",
+      "ミヅマアートギャラリー",
+      "요네타니"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-takahashi-before-light-token-2027",
+    "title": "Daisuke Takahashi: before Light (高橋大輔「before Light」)",
+    "venue": "Token Art Center",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.7231,
+    "lon": 139.8137,
+    "genre": "회화",
+    "startDate": "2027-01-16",
+    "endDate": "2027-02-14",
+    "price": 0,
+    "description": "스미다구 히가시무코지마의 작은 전시공간에서 열리는 화가 다카하시 다이스케의 개인전입니다. 정해진 색 규칙과 마스킹테이프 선으로 그리는 'Open MAP' 연작이 자리 잡기 전, 2021~2023년 무렵의 작품을 모아 보여 줍니다. 주말에만 열고(13:00–19:00) 입장은 무료입니다.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-12/7446f7c4/15d73d42-0848-4eda-8e2c-4fad655c526e.jpeg?w=1200",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Daisuke-Takahashi-Before-Light/ECEAFA40/2027-01-16",
+    "address": "3-31-14 Higashi Mukojima, Sumida-ku, Tokyo 131-0032",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "토큰 아트 센터",
+      "토큰아트센터",
+      "다카하시 다이스케"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-kamoji-everyday-life-take-ninagawa-2026",
+    "title": "Koji Kamoji: Everyday Life (〈AWT FOCUS〉鴨治晃次：Everyday Life)",
+    "venue": "Take Ninagawa",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6571,
+    "lon": 139.7406,
+    "genre": "회화",
+    "startDate": "2026-11-04",
+    "endDate": "2027-01-09",
+    "price": 0,
+    "description": "1935년 도쿄에서 태어나 1959년 폴란드로 건너가 그곳 아방가르드 미술의 주요 인물이 된 가모지 고지의 개인전입니다. 바르샤바의 큐레이터 마리아 브레빈스카가 91세 작가와 함께 '예술과 살아남기'의 관계를 주제로 꾸몄습니다. 아자부주반역 근처, 입장 무료(11:00–19:00, 일·월·공휴일 휴관).",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-10/6ebb1f8e/c9883c7c-7355-4ffd-ae88-2d582c11bc9b.jpg?w=1200",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Koji-Kamoji-Everyday-Life/FA8-AE572/2026-11-04",
+    "address": "2-14-8 Higashi Azabu, Minato-ku, Tokyo 106-0044",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "타케 니나가와",
+      "다케 니나가와",
+      "가모지 고지",
+      "鴨治晃次"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-julianknxx-space-un-2026",
+    "title": "Julianknxx: How Much Light Must I Consume?",
+    "venue": "Space Un",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6709,
+    "lon": 139.7231,
+    "genre": "미디어",
+    "startDate": "2026-11-04",
+    "endDate": "2027-01-24",
+    "price": 0,
+    "description": "시에라리온 출신으로 런던에서 활동하는 작가 줄리안녹스의 일본 첫 개인전으로, 영상·조각·소리 설치를 보여 줍니다. 코모로 제도의 자장가를 바탕으로 합창과 시를 엮은 새 영상이 중심이며, 이주와 소속, 아프리카 디아스포라의 기억을 다룹니다. 미나미아오야마, 입장 무료(12:00–19:00, 월·화 휴관).",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-10/89afe49e/14328ff9-f0b5-4cc1-b6a9-c49165b371eb.png?w=1200",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Julianknxx-How-Much-Light-Must-I-Consume/space-un/2026-11-04",
+    "address": "1F KLO Minami Aoyama Bldg., 2-4-9 Minami Aoyama, Minato-ku, Tokyo 107-0062",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "스페이스 언",
+      "스페이스언",
+      "줄리안녹스"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-nitten-kyoto-119-2026",
+    "title": "The 119th Nitten-Kyoto Exhibition (第119回 日展京都展)",
+    "venue": "Kyoto City KYOCERA Museum of Art",
+    "city": "교토",
+    "country": "JP",
+    "lat": 35.0128,
+    "lon": 135.7823,
+    "genre": "기타",
+    "startDate": "2026-12-19",
+    "endDate": "2027-01-16",
+    "price": null,
+    "priceText": "일반 ¥1,200",
+    "description": "일본에서 가장 큰 공모 미술전 '닛텐'의 전국 순회 가운데 교토 전시입니다. 일본화·서양화·조각·공예·서예 다섯 분야에서 교토·시가와 인연 있는 작품 약 500점을 한자리에서 볼 수 있습니다. 중학생 이하 무료.",
+    "thumbnail": "https://kyotocity-kyocera.museum/wp-content/uploads/ac6e738e1787f34c3f2dae62694c146f-scaled.jpeg",
+    "url": "https://kyotocity-kyocera.museum/en/exhibition/20261219-20270116",
+    "address": "124 Okazaki Enshoji-cho, Sakyo-ku, Kyoto 606-8344",
+    "keywords": [
+      "교토시 교세라 미술관",
+      "교세라미술관",
+      "京都市京セラ美術館",
+      "닛텐",
+      "일전",
+      "日展"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-kyoto-art-for-tomorrow-2027",
+    "title": "Kyoto Art for Tomorrow 2027 (Kyoto Art for Tomorrow 2027 －京都府新鋭選抜展－)",
+    "venue": "The Museum of Kyoto",
+    "city": "교토",
+    "country": "JP",
+    "lat": 35.009,
+    "lon": 135.7623,
+    "genre": "기타",
+    "startDate": "2027-01-23",
+    "endDate": "2027-02-07",
+    "price": null,
+    "priceText": "일반 ¥600",
+    "description": "교토에서 활동하는 40세 이하 젊은 작가 42명의 작품 42점을 모은 신진 작가전입니다. 미술대학·갤러리·학예사가 추천한 작가 가운데서 골랐고, 회화·설치·조각·공예·텍스타일까지 폭넓게 볼 수 있습니다. 1월 25일·2월 1일 휴관, 고등학생 이하 무료.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-11/5d0f5da7/355f1885-37a2-45f1-9a3d-a0cef375ab89.png?w=1200",
+    "url": "https://www.pref.kyoto.jp/bungei/shinei.html",
+    "address": "623-1 Higashikatamachi, Nakagyo-ku, Kyoto 604-8183",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "교토문화박물관",
+      "교토 문화박물관",
+      "京都文化博物館",
+      "교토부 신예 선발전",
+      "京都府新鋭選抜展"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-remember-me-bourse-de-commerce-2026",
+    "title": "Remember Me",
+    "venue": "Bourse de Commerce – Pinault Collection",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8628,
+    "lon": 2.3426,
+    "genre": "사진",
+    "startDate": "2026-10-07",
+    "endDate": "2027-01-18",
+    "price": null,
+    "priceText": "일반 €15",
+    "description": "피노 컬렉션이 가진 사진 8,000여 점 가운데 약 700점을 '기억'이라는 주제로 엮은 대규모 사진전입니다. 어빙 펜, 신디 셔먼, 앙리 카르티에브레송, 리 밀러, 스기모토 히로시, 자넬레 무홀리 등 70명 넘는 작가가 참여하고, 원형 홀에는 바버라 크루거의 설치 'The History of Tears'가 펼쳐집니다.",
+    "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/346413-remember-me-the-masterpieces-of-photography-from-the-pinault-collection-are-on-display-at-the-bourse-de-commerce",
+    "address": "2 Rue de Viarmes, 75001 Paris",
+    "keywords": [
+      "부르스 드 코메르스",
+      "피노 컬렉션",
+      "피노컬렉션"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-yuko-mohri-barbican-curve-2026",
+    "title": "Yuko Mohri: In Concert",
+    "venue": "Barbican Centre, The Curve",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5202,
+    "lon": -0.0937,
+    "genre": "조각·설치",
+    "startDate": "2026-10-01",
+    "endDate": "2027-01-24",
+    "price": 0,
+    "description": "일본 작가 모리 유코가 바비칸의 곡선 전시장 '더 커브'를 위해 새로 만든 설치 작품입니다. 우산·먼지떨이·사과 같은 일상 사물에 자기력·습도·공기·물·중력을 엮어, 빛과 소리와 움직임이 계속 바뀌는 공간을 만듭니다. 입장 무료.",
+    "thumbnail": "https://img.artrabbit.com/events/yuko-mohri/images/KMTyEZ26NvCr/1500x847/image-1.jpg",
+    "url": "https://ocula.com/institutions/barbican-london/exhibitions/yuko-mohri-in-concert/",
+    "address": "Silk Street, London EC2Y 8DS",
+    "keywords": [
+      "바비칸",
+      "바비칸 센터",
+      "바비칸센터",
+      "모리 유코"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-eggleston-photographers-gallery-2026",
+    "title": "William Eggleston: All that goes unnoticed",
+    "venue": "The Photographers' Gallery",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5153,
+    "lon": -0.1386,
+    "genre": "사진",
+    "startDate": "2026-10-14",
+    "endDate": "2027-02-21",
+    "price": null,
+    "priceText": "일반 £14",
+    "description": "컬러 사진의 길을 연 윌리엄 이글스턴의 『William Eggleston's Guide』(1976) 출간 50년을 맞은 전시입니다. 잘 알려진 다이 트랜스퍼 컬러 사진과 함께 1960~70년대 흑백·브라우니 카메라 사진까지, 길가 식당·교외 거리·집 안 같은 평범한 풍경을 담은 작품을 보여 줍니다. 옥스퍼드 서커스역 근처.",
+    "thumbnail": "https://thephotographersgallery.org.uk/sites/default/files/styles/meta_facebook/public/images/eggleston%20william%20banner%20image%20for%20website%20%287%29.jpg.webp?itok=wk6xYhE9",
+    "url": "https://thephotographersgallery.org.uk/node/2845",
+    "address": "16-18 Ramillies Street, London W1F 7LW",
+    "keywords": [
+      "포토그래퍼스 갤러리",
+      "사진가 갤러리",
+      "포토그래퍼스갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-kim-hankyul-leeward-nagel-draxler-2026",
+    "title": "Kim Hankyul: Leeward",
+    "venue": "Nagel Draxler Kabinett",
+    "city": "베를린",
+    "country": "DE",
+    "lat": 52.5262,
+    "lon": 13.4098,
+    "genre": "기타",
+    "startDate": "2026-11-21",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "작가 Kim Hankyul의 개인전으로, 베를린 미테 로자룩셈부르크 광장 근처 갤러리 나겔 드락슬러의 작은 전시실 '카비네트'에서 열립니다. 제목 'Leeward'는 바람이 비켜 가는 쪽, 바람그늘을 뜻합니다(화–금 11:00–18:00, 토 12:00–18:00).",
+    "thumbnail": "https://img.artrabbit.com/events/kim-hankyul-leeward/images/JPsOUfUZeLjT/345x460/image-1.jpg",
+    "url": "https://nagel-draxler.de/city/kabinett/",
+    "address": "Rosa-Luxemburg-Straße 33, 10178 Berlin",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "나겔 드락슬러",
+      "나겔드락슬러",
+      "Galerie Nagel Draxler"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-portia-zvavahera-wiels-2026",
+    "title": "Portia Zvavahera: Kuzviramba Mamuri",
+    "venue": "WIELS Contemporary Art Centre",
+    "city": "브뤼셀",
+    "country": "BE",
+    "lat": 50.8244,
+    "lon": 4.3258,
+    "genre": "회화",
+    "startDate": "2026-10-31",
+    "endDate": "2027-03-07",
+    "price": null,
+    "description": "짐바브웨 화가 포르티아 즈바바헤라의 개인전으로, 초기 회화부터 나뭇잎·레이스를 찍어 넣은 꿈 풍경 그림, 최근의 도자 작업까지 모았습니다. 짐바브웨의 인물화 전통과 직물 무늬, 종교 도상이 어우러진 화면을 볼 수 있습니다. 옛 맥주 공장을 고친 현대미술센터에서 열립니다.",
+    "url": "https://www.davidzwirner.com/news/2026/portia-zvavahera-solo-exhibition-at-wiels",
+    "address": "Avenue Van Volxem 354, 1190 Forest, Brussels",
+    "keywords": [
+      "비엘스",
+      "위엘스",
+      "WIELS 현대미술센터"
+    ],
+    "source": "manual"
+  },
+  {
     "id": "jp-top-assembling-anew-2026",
     "title": "Assembling Anew: Memories, Materials, Context, Technology (Contemporary Japanese Photography vol. 23)",
     "venue": "Tokyo Photographic Art Museum",

@@ -10261,5 +10261,197 @@
       "김민주"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-modu-this-side-that-side-2027",
+    "title": "《이쪽, 저쪽》 김초롱 · 정수효 · 신화삼",
+    "venue": "모두미술공간 2전시실",
+    "city": "서울",
+    "lat": 37.5558,
+    "lon": 126.9727,
+    "genre": "사진",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-16",
+    "price": 0,
+    "description": "시각장애 육상선수이자 촉각 부조 작가인 김초롱과 가이드 러너 정수효가 끈 하나로 함께 달린 2026년 훈련의 기록입니다. 사진 25점과, 같은 장면을 손끝으로 느낄 수 있게 옮긴 촉각 부조 25점이 나란히 놓입니다.",
+    "thumbnail": "https://moduartspace.or.kr/uploads/exhibition/2026/12/e913c54e23a8c2019aa6e9e136622a1d.png",
+    "url": "https://moduartspace.or.kr/exhibition/view/66",
+    "address": "서울 중구 한강대로 416 별관 5층",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "모두미술공간",
+      "한국장애인문화예술원",
+      "김초롱"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-nangman-furry-sona-2027",
+    "title": "슈라이벤 개인전 《404개의 퍼리-소나》",
+    "venue": "낭만시간연구소",
+    "city": "부산",
+    "lat": 35.117,
+    "lon": 129.039,
+    "genre": "기타",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-31",
+    "price": 0,
+    "description": "퍼리 팬덤을 SNS 속 자기 연출에 빗대어, 오늘날 우리가 쓰는 '페르소나'를 들여다보는 개인전입니다. 가상의 인물 캘럼을 따라가는 사고실험을 짧은 소설과 함께 보여 주며, 고정된 '진짜 나'는 없고 모든 페르소나가 그 사람의 일부라고 말합니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-2215713a38372f45236d15f6b4763c16_e23b792f70384d9653fe06abcc6bbde8aa9367b0_600x0.webp",
+    "url": "https://artnet.kr/p/solo-exhibitions/1706",
+    "address": "부산 동구 초량로 79-6 1층",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "낭만시간연구소",
+      "Nangman Lab",
+      "Schreiben"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-youthlab-anyang-wangddong-2026",
+    "title": "이한비 개인전 《왕똥뼝미술대회》",
+    "venue": "청년랩",
+    "city": "안양",
+    "lat": 37.3985,
+    "lon": 126.9195,
+    "genre": "기타",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-30",
+    "price": 0,
+    "description": "공모전에서 떨어지고 붙어 본 경험을 바탕으로 작가가 직접 꾸린 '미술대회'를 전시로 보여 주는 이한비의 아홉 번째 개인전입니다. 참가비·액자비·도록비가 없는 대회를 열어, 공모전의 잘 보이지 않는 뒷면을 유쾌하게 되묻습니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-895851a6155e04c6797b5dd72ca55d57_91227ecc3119d09b27a12d1236789d53fec2dfeb_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1590",
+    "address": "경기 안양시 만안구 냉천로 197 3층",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "청년랩",
+      "안양 청년랩",
+      "이한비"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-seohae-it-exists-here-2026",
+    "title": "문희주 개인전 《IT EXISTS HERE》",
+    "venue": "서해미술관",
+    "city": "서산",
+    "lat": 36.7266,
+    "lon": 126.384,
+    "genre": "회화",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "description": "식당 수조 속 물고기와 사람의 모습을 한 화면에 겹쳐, 쉽게 지나치는 생명의 무게를 묻는 회화 개인전입니다. 물고기와 사람의 경계를 흐리는 그림들로, 2026 K-아트 청년창작자 지원사업으로 열립니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_i2chQS3U_15c710c3ed0bb200094dc899174d84e2ed486c08_600x0.webp",
+    "url": "https://artnet.kr/p/solo-exhibitions/1698",
+    "address": "충남 서산시 부석면 무학로 152-13",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "서해미술관",
+      "문희주"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-eum1977-seijang-2026",
+    "title": "《김수근의 주택 3제 : 세이장》",
+    "venue": "이음 1977",
+    "city": "인천",
+    "lat": 37.4745,
+    "lon": 126.6195,
+    "genre": "디자인",
+    "startDate": "2026-12-22",
+    "endDate": "2027-01-24",
+    "price": 0,
+    "description": "건축가 김수근의 주택 작업을 살피는 연속 전시의 첫 편으로, 음악평론가 박용구를 위해 지은 집 '세이장'을 기록 사진과 도면으로 소개합니다. 2027년 1월 22일에는 이 집의 보존과 기록을 다루는 심포지엄도 열립니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_4TH7rawE_4666f65ef9ce87fe7b55662809c4ad4fbb45a842_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1708",
+    "address": "인천 제물포구 신포로39번길 66",
+    "keywords": [
+      "이음1977",
+      "김수근",
+      "세이장"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-dia-nocturne-in-black-2026",
+    "title": "《Nocturne: In Black》",
+    "venue": "디아 컨템포러리 (Dia Contemporary)",
+    "city": "서울",
+    "lat": 37.5355,
+    "lon": 127.006,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "휘슬러의 1875년작 〈검은색과 금색의 녹턴: 떨어지는 불꽃〉에서 출발해, 빛이 꺼진 뒤의 잔상이나 소리가 멎은 뒤의 울림처럼 사라진 뒤에 남는 감각을 다루는 기획전입니다. 디아 컨템포러리와 CDA가 각자의 버전으로 함께 엽니다.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/958125066_18603708679067898_461564681951272475_n.jpg",
+    "url": "https://www.artbava.com/exhibits/nocturne-in-black",
+    "address": "서울 용산구 한남대로10길 12",
+    "keywords": [
+      "디아컨템포러리",
+      "Dia Contemporary",
+      "녹턴 인 블랙"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-lee-sukyoung-s1472-2026",
+    "title": "이숙영 개인전 《낙성, 별의 흔적》",
+    "venue": "관천로 문화플랫폼 S1472",
+    "city": "서울",
+    "lat": 37.4818,
+    "lon": 126.9283,
+    "genre": "공예",
+    "startDate": "2026-12-24",
+    "endDate": "2027-01-17",
+    "price": 0,
+    "description": "낙성대와 강감찬 탄생 때 별이 떨어졌다는 전설에서 출발한 도자 작업을 선보이는 개인전입니다. 사건·흔적·전설·현재의 네 갈래로 구성되며 〈낙성〉, 〈설화〉 등이 나옵니다. 관악문화재단 '젊은 예술가의 창작노트' 후속 프로그램 '창작실험실' 선정작으로, 사전 예약 없이 무료로 볼 수 있습니다.",
+    "url": "https://sports.khan.co.kr/article/202612180510003/amp",
+    "address": "서울 관악구 관천로 53",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "S1472",
+      "관악문화재단",
+      "창작실험실",
+      "Nakseong"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kim-nahyeon-undo-2027",
+    "title": "김나현 개인전 《Undo》",
+    "venue": "관천로 문화플랫폼 S1472",
+    "city": "서울",
+    "lat": 37.4818,
+    "lon": 126.9283,
+    "genre": "기타",
+    "startDate": "2027-01-20",
+    "endDate": "2027-01-31",
+    "price": 0,
+    "description": "젊은 작가들과의 인터뷰를 바탕으로 작가의 '작업'과 '제작'이 어떻게 다른지 묻는 개인전입니다. 어시스턴트·제작자와 함께 일하며 역할과 크레딧, 보수를 나누는 과정을 기록해 보여 줍니다. 관악문화재단 '창작실험실' 선정작으로, 무료로 볼 수 있습니다.",
+    "url": "https://sports.khan.co.kr/en/article/202612180511007",
+    "address": "서울 관악구 관천로 53",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "S1472",
+      "관악문화재단",
+      "창작실험실"
+    ],
+    "source": "manual"
   }
 ]
