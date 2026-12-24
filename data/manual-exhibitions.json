@@ -7890,7 +7890,7 @@
     "price": 0,
     "description": "영국 작가 라이언 갠더의 개인전으로 13점이 나온다. 서울 곳곳에 동전을 숨겼던 공공 프로젝트의 동전을 크게 키운 작품, 말을 하는 다람쥐·두꺼비·작가 인형, 자폐가 있는 아들의 스티커 놀이로 만든 악보 등이 있다.",
     "url": "https://supple.kr/news/cmwo32vlvrj5ckwp8ungfwdut",
-    "address": "서울 용산구 한남대로 24",
+    "address": "서울 용산구 한남대로46길 24",
     "keywords": [
       "에스터쉬퍼",
       "에스더 쉬퍼",
@@ -9497,30 +9497,6 @@
     "source": "manual"
   },
   {
-    "id": "manual-whitestone-hashizume-2026",
-    "title": "하시즈메 유야 개인전 《Me,eyewater,The cat,and etc...》",
-    "venue": "화이트스톤 갤러리 서울",
-    "city": "서울",
-    "lat": 37.5447,
-    "lon": 126.9876,
-    "genre": "회화",
-    "startDate": "2026-12-06",
-    "endDate": "2027-01-24",
-    "price": null,
-    "description": "이유를 밝히지 않은 채 눈물 한 방울이 떨어지는 얼굴을 그려 온 'eyewater' 연작과, 작가가 기르는 고양이를 위해 만든 의자에 얼굴과 글귀를 그려 넣은 새 작업을 함께 보여 준다. 연작이 열 해째를 맞는 시점에서 따라 그리기와 원본의 관계를 되묻는 전시로, 갤러리의 2026년 마지막 전시다.",
-    "thumbnail": "https://files.ocula.com/ri/14/142be6a6-b61f-428b-b32a-ebb572d646c4/1274/850/yuya-hashizume-meeyewaterthe-catand-etc.jpg",
-    "url": "https://ocula.com/art-galleries/whitestone-gallery/exhibitions/yuya-hashizume-meeyewaterthe-catand-etc/",
-    "address": "서울 용산구 소월로 70",
-    "keywords": [
-      "화이트스톤",
-      "화이트스톤갤러리",
-      "Whitestone Gallery",
-      "Yuya Hashizume",
-      "橋爪悠也"
-    ],
-    "source": "manual"
-  },
-  {
     "id": "manual-pyogallery-selection-2026",
     "title": "《PYO SELECTION 표셀렉션》",
     "venue": "표갤러리",
@@ -10083,6 +10059,206 @@
     "keywords": [
       "캔파운데이션",
       "CAN Foundation"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-jung-jiyun-yeongmul-2026",
+    "title": "정지윤 개인전 《영물의 결》",
+    "venue": "인사아트센터 4층 제2특별관",
+    "city": "서울",
+    "lat": 37.5739,
+    "lon": 126.9846,
+    "genre": "미디어",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-28",
+    "price": null,
+    "description": "미디어 엔지니어이자 중앙대 예술공학 교수인 정지윤 작가가 전통 회화 속 영물(거북·학·흰 사슴·호랑이·청룡·봉황 등)을 AI 시대의 디지털 이미지 17점으로 다시 불러낸다. 자개의 반짝임, 금선 이음, 섬세한 털 질감을 더해 전통 공예의 감각을 새 매체로 옮겼다.",
+    "url": "https://zdnet.co.kr/view/?no=20261221102518",
+    "address": "서울 종로구 인사동길 41-1",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-verticals-artsonje-2026",
+    "title": "《버티컬즈 Verticals》 구나 · 김민훈 · 이다미 · 이립 · 전우진 · 최고은 · 황수연",
+    "venue": "아트선재센터 (더그라운드 · 한옥정원 · 옥상정원)",
+    "city": "서울",
+    "lat": 37.5796,
+    "lon": 126.9816,
+    "genre": "조각·설치",
+    "startDate": "2026-10-27",
+    "endDate": "2026-12-27",
+    "price": 10000,
+    "description": "권위·권력·남성성의 은유로 읽혀 온 '수직성'을 여성과 퀴어의 시선으로 다시 살피는 일곱 작가의 그룹전. 1층 더그라운드에 33.51m 파이프를 나선으로 감은 최고은의 〈탐정〉, 기둥에 기댄 여성으로 아틀라스를 바꾼 이립의 〈뒤집힌 아틀라스〉 등이 한옥정원·옥상정원까지 이어진다. 관람료 1만 원은 아트선재센터 네 전시 통합권.",
+    "url": "https://www.fnnews.com/news/202610270532338216",
+    "address": "서울 종로구 율곡로3길 87",
+    "keywords": [
+      "아트선재",
+      "Art Sonje Center",
+      "버티컬스"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-chagall-pompidou-hanwha-2026",
+    "title": "《샤갈, 너머의 여정 Chagall, Ever Crossing》",
+    "venue": "퐁피두센터 한화 제1전시실 (63빌딩 별관)",
+    "city": "서울",
+    "lat": 37.5197,
+    "lon": 126.9403,
+    "genre": "회화",
+    "startDate": "2026-11-24",
+    "endDate": "2027-03-28",
+    "price": 25000,
+    "description": "퐁피두센터 소장품 가운데 샤갈의 회화·조각·도자 65점을 모아 1900년대부터 1970년대까지의 작업을 훑는다. 다시 만든 스테인드글라스와 미디어 작품도 함께 놓여, 캔버스 밖으로 재료와 방법을 넓혀 간 과정을 보여 준다. 성인 25,000원.",
+    "url": "https://www.insight.co.kr/news/579432",
+    "address": "서울 영등포구 63로 50",
+    "keywords": [
+      "퐁피두센터한화",
+      "퐁피두 서울",
+      "Centre Pompidou Hanwha",
+      "63빌딩",
+      "샤갈"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-dcf-collection-daelim-2026",
+    "title": "《DCF Collection: 대림문화재단 소장품전》",
+    "venue": "대림미술관",
+    "city": "서울",
+    "lat": 37.5784,
+    "lon": 126.9733,
+    "genre": "회화",
+    "startDate": "2026-10-30",
+    "endDate": "2027-05-30",
+    "price": null,
+    "description": "대림문화재단이 모아 온 소장품을 처음으로 펼쳐 보이는 전시. 김창열·이우환·박서보 같은 한국 작가와 로이 리히텐슈타인·피카소·칼더 등 20세기와 동시대 작가의 작품이 한자리에 놓인다.",
+    "url": "https://www.eyesmag.com/posts/165555/seoul-exhibition-list-winter",
+    "address": "서울 종로구 자하문로4길 21",
+    "keywords": [
+      "대림미술관",
+      "Daelim Museum",
+      "DCF 컬렉션",
+      "대림문화재단"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-delacroix-lotte-museum-2026",
+    "title": "《사랑을 담아, 미셸 들라크루아 드림》",
+    "venue": "롯데뮤지엄 (롯데월드타워 7층 · 에비뉴엘 6층)",
+    "city": "서울",
+    "lat": 37.5126,
+    "lon": 127.1026,
+    "genre": "회화",
+    "startDate": "2026-12-04",
+    "endDate": "2027-03-07",
+    "price": null,
+    "description": "파리의 옛 풍경을 그려 온 프랑스 화가 미셸 들라크루아의 대규모 회고전으로, 국내에 처음 공개되는 신작 약 70점을 포함해 250여 점을 여섯 개 장으로 나눠 보여 준다. 한국 관객에게 보내는 편지라는 형식을 빌렸고, 전시장은 노르망디에 있는 작가의 집을 본떠 꾸몄다.",
+    "thumbnail": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/09175139/20261209085138-20261209_085138.jpg",
+    "url": "https://design.co.kr/article/184663/",
+    "address": "서울 송파구 올림픽로 300",
+    "keywords": [
+      "롯데뮤지엄",
+      "Lotte Museum",
+      "Michel Delacroix",
+      "들라크루아"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-leebae-busan-ambiance-2026",
+    "title": "Sungpil Chae · Minjeong Guem 2인전 《Ambiance of the Intangible》",
+    "venue": "이앤배 부산 L1 (Lee & Bae Busan)",
+    "city": "부산",
+    "lat": 35.1745,
+    "lon": 129.1145,
+    "genre": "기타",
+    "startDate": "2026-11-17",
+    "endDate": "2026-12-31",
+    "price": null,
+    "description": "흙으로 그리는 작가와 빛과 영상을 다루는 작가의 2인전으로, 갤러리의 2026년 마지막 전시다. 두 작가는 단단하거나 멈춰 있는 재료를 부드럽고 형체 없는 분위기로 바꿔 놓는다.",
+    "thumbnail": "https://img.artrabbit.com/events/ambiance-of-the-intangible/images/pehhj821iCca/690x460/image-1.jpg",
+    "url": "https://www.artrabbit.com/events/ambiance-of-the-intangible",
+    "address": "부산 수영구 좌수영로 127",
+    "keywords": [
+      "이앤배",
+      "Lee & Bae",
+      "갤러리 이앤배",
+      "Sungpil Chae",
+      "Minjeong Guem"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-gladstone-katz-2027",
+    "title": "알렉스 카츠 개인전 (Alex Katz)",
+    "venue": "글래드스톤 서울",
+    "city": "서울",
+    "lat": 37.5381,
+    "lon": 127.0004,
+    "genre": "회화",
+    "startDate": "2027-01-21",
+    "endDate": "2027-03-06",
+    "price": null,
+    "description": "미국 화가 알렉스 카츠의 회화와 컷아웃, 잉크 드로잉을 모은 개인전입니다. 2017년부터 2026년까지의 작업 가운데 최근 2년의 신작이 중심이며, 작가의 100번째 생일을 맞는 한 해의 첫 전시로 열립니다.",
+    "url": "https://www.galleriesnow.net/shows/alex-katz-7/",
+    "address": "서울 용산구 이태원로55가길 1",
+    "keywords": [
+      "글래드스톤",
+      "글래드스톤 갤러리",
+      "Gladstone",
+      "Gladstone Gallery",
+      "Alex Katz",
+      "알렉스 카츠"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-sungallery-winter-masterpieces-2026",
+    "title": "《Winter Masterpieces》 김가빈 · 김연홍 · 김용원 · 박시월 · 송지연 · 우병윤 · 유지혜 · 이상덕 · 이영지 · 전상원 · 정수진 · 최지원",
+    "venue": "선화랑 (제1전시실)",
+    "city": "서울",
+    "lat": 37.5735,
+    "lon": 126.9855,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "인사동 선화랑이 겨울을 맞아 작가 12명의 작품을 한자리에 모은 단체전입니다. 제1전시실에서 열리며, 여러 세대 작가들의 작업을 한 번에 둘러볼 수 있습니다.",
+    "thumbnail": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2022/usr/images/exhibitions/main_image_override/72/between-snowfalls.jpg",
+    "url": "https://www.sungallery.co.kr/exhibitions/72-winter-masterpieces/overview/",
+    "address": "서울 종로구 인사동5길 8",
+    "keywords": [
+      "선갤러리",
+      "Sun Gallery",
+      "윈터 마스터피스"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-sungallery-where-we-dwell-2026",
+    "title": "이채영 · 김민주 2인전 《Where We Dwell, Where We Wander》",
+    "venue": "선화랑",
+    "city": "서울",
+    "lat": 37.5735,
+    "lon": 126.9855,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "한국화를 공부한 두 작가의 2인전입니다. 이채영은 빈터와 닫힌 셔터, 홀로 선 나무 같은 도시 가장자리의 낯선 풍경을 먹으로 그리고, 김민주는 꽃 핀 숲과 섬, 물 위에 뜬 사람처럼 쉼이 있는 상상 속 낙원을 그립니다. 현실과 상상이 맞닿는 지점을 두 사람의 그림으로 나란히 보여 줍니다.",
+    "url": "https://www.sungallery.co.kr/exhibitions/73-where-we-dwell-where-we-wander/overview/",
+    "address": "서울 종로구 인사동5길 8",
+    "keywords": [
+      "선갤러리",
+      "Sun Gallery",
+      "이채영",
+      "김민주"
     ],
     "source": "manual"
   }

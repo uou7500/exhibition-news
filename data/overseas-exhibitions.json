@@ -9302,5 +9302,505 @@
       "테이트모던"
     ],
     "source": "manual"
+  },
+  {
+    "id": "us-nyss-mercedes-matter-personae-2026",
+    "title": "2026 Mercedes Matter Award and Benefit Exhibition: Personae",
+    "venue": "New York Studio School of Drawing, Painting and Sculpture (NYSS)",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7329,
+    "lon": -73.9973,
+    "genre": "회화",
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-10",
+    "price": 0,
+    "description": "그리니치빌리지의 미술학교 뉴욕 스튜디오 스쿨이 동문·교수진·재학생에게 공개 모집으로 작품을 받아 꾸민 연말 기금 마련전입니다. '페르소나'를 주제로, 만들어지고 연기되고 감춰지는 정체성을 다룬 작품들이 걸립니다. 학교 건물 안 갤러리에서 매일 무료로 볼 수 있습니다.",
+    "url": "https://www.artrabbit.com/events/2026-mercedes-matter-award-and-benefit-exhibition-personae",
+    "address": "8 W 8th St, New York, NY 10011",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "뉴욕 스튜디오 스쿨",
+      "New York Studio School",
+      "NYSS"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-oolong-dan-levenson-2026",
+    "title": "Dan Levenson: SKZ Chance and Color Studies",
+    "venue": "Oolong Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7177,
+    "lon": -74.0025,
+    "genre": "기타",
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-24",
+    "price": null,
+    "description": "로스앤젤레스 작가 댄 레벤슨이 상상 속 학교 '취리히 국립미술학교(SKZ)'의 교육 자료라는 설정으로 회화·가구·교재를 선보입니다. 종이 규격 비율과 우연으로 뽑은 색을 짝짓는 수업 방식을 따라가며, 교실 모형과 색을 정하는 보드게임이 전시의 중심입니다. 트라이베카 골목의 작은 갤러리에서 열립니다.",
+    "url": "https://www.artrabbit.com/events/dan-levenson-skz-chance-and-color-studies",
+    "address": "4 Cortlandt Alley, New York, NY 10013",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "울롱 갤러리",
+      "우롱 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-sargents-daughters-sarah-awad-2026",
+    "title": "Sarah Awad: Road Map to the Future",
+    "venue": "Sargent's Daughters",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7181,
+    "lon": -74.004,
+    "genre": "회화",
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "LA 화가 사라 아와드의 뉴욕 첫 개인전입니다. 수성 물감과 유화를 직관적으로 겹쳐 인물과 배경이 서로 스며드는 화면을 만듭니다. 2025년 이턴 산불로 알타데나 작업실이 피해를 입은 경험이 기억과 자아를 다룬 이번 그림들에 이어집니다.",
+    "url": "https://www.artrabbit.com/events/sarah-awad-road-map-to-the-future",
+    "address": "370 Broadway, New York, NY 10013",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "사전트스 도터스"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-collective-z-small-hours-2026",
+    "title": "Small Hours",
+    "venue": "Collective Z",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7194,
+    "lon": -73.9928,
+    "genre": "기타",
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-23",
+    "price": 0,
+    "description": "공개 모집에 들어온 300여 건 가운데 고른 작가 60명의 작은 작품을 모은 연말 그룹전입니다. 모두 두 손에 들 수 있는 크기라는 조건으로 만든 작품들이며, 마음에 들면 그날 바로 가져갈 수도 있습니다. 로어이스트사이드의 작은 공간에서 무료로 열립니다(성탄·새해 연휴엔 쉼).",
+    "url": "https://www.artrabbit.com/events/small-hours-group-exhibition-opening-reception",
+    "address": "325 Broome Street, 1W, New York, NY 10002",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "콜렉티브 Z",
+      "컬렉티브 지"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-hesse-flatow-kian-mckeown-2026",
+    "title": "Kian McKeown: Letters in My Waistband",
+    "venue": "Hesse Flatow Tribeca",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.718,
+    "lon": -74.0045,
+    "genre": "조각·설치",
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "키언 매키언이 이 갤러리에서 여는 첫 개인전으로, 새 조각과 드로잉을 보여 줍니다. 옷 입기·출퇴근 같은 익숙한 일상 동작에서 출발해, 몸을 만들고 고치는 즉석 장치와 낯선 신체 연장물로 번져 가는 작품들입니다.",
+    "url": "https://www.artrabbit.com/events/kian-mckeown-letters-in-my-waistband",
+    "address": "77 Franklin Street, New York, NY 10013",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "헤세 플래토우",
+      "헤세 플라토"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-chozick-annie-bielski-2026",
+    "title": "Annie Bielski: Paintwork",
+    "venue": "Chozick Family Art Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7181,
+    "lon": -74.004,
+    "genre": "회화",
+    "startDate": "2026-12-16",
+    "endDate": "2027-02-06",
+    "price": null,
+    "description": "애니 빌스키가 플래시·아크릴·유화와 콜라주로 그린 새 대형 회화를 보여 주는 개인전입니다. 할아버지의 마지막 나날, 브롱크스 환경미화원이던 증조할아버지 등 일상의 관찰과 집안의 기억이 그림의 출발점입니다.",
+    "url": "https://www.artrabbit.com/events/annie-bielski-paintwork",
+    "address": "370 Broadway, 2nd Floor, New York, NY 10013",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "초직 패밀리 아트 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-charles-moffett-sam-bornstein-2026",
+    "title": "Sam Bornstein: Night School",
+    "venue": "Charles Moffett",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7188,
+    "lon": -74.0033,
+    "genre": "회화",
+    "startDate": "2026-12-15",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "뉴욕 작가 샘 본스타인의 새 회화 개인전입니다. 실제와 상상이 섞인 도시의 실내·거리에 삶과 소설, 신화에서 온 인물들이 등장하고, 물감을 붓고 긁고 뿌린 뒤 유화 글레이즈로 다듬었습니다. 상선에서 지낸 경험이 밤의 분위기로 배어 있습니다(관람은 예약제).",
+    "url": "https://www.artrabbit.com/events/sam-bornstein-night-school",
+    "address": "394 Broadway, Second Floor, New York, NY 10013",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "찰스 모펫"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-boston-sculptors-dewart-fleury-2026",
+    "title": "Glancing Back: 50 yrs. (M. Dewart) / Human (D. Fleury)",
+    "venue": "Boston Sculptors Gallery",
+    "city": "보스턴",
+    "country": "US",
+    "lat": 42.3424,
+    "lon": -71.0662,
+    "genre": "조각·설치",
+    "startDate": "2026-12-10",
+    "endDate": "2027-01-24",
+    "price": null,
+    "description": "조각가 38명이 함께 꾸려 가는 작가 운영 갤러리 보스턴 스컬프터스에서 두 회원의 전시가 나란히 열립니다. M. 듀어트는 50년 작업을 돌아보고, D. 플뢰리는 '인간'을 주제로 작품을 보여 줍니다. 사우스엔드 SoWa 예술 지구에 있습니다.",
+    "url": "https://www.thebostoncalendar.com/events/glancing-back-50-yrs-m-dewart-human-d-fluery",
+    "address": "486 Harrison Ave, Boston, MA 02118",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "보스턴 스컬프터스 갤러리",
+      "보스턴 조각가 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-elizabeth-leach-country-2026",
+    "title": "COUNTRY: Australian Indigenous Art",
+    "venue": "Elizabeth Leach Gallery",
+    "city": "포틀랜드",
+    "country": "US",
+    "lat": 45.5259,
+    "lon": -122.6801,
+    "genre": "기타",
+    "startDate": "2026-12-10",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "오스트레일리아 원주민 작가 11명의 판화 연작을 모은 전시입니다. 땅('컨트리')과 이어진 이야기와 문양을 종이 위에 옮긴 작품들로, 포틀랜드 펄 디스트릭트의 오래된 화랑에서 열립니다.",
+    "url": "https://www.elizabethleach.com/events",
+    "address": "417 NW 9th Ave, Portland, OR 97209",
+    "keywords": [
+      "엘리자베스 리치 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-takehisa-yumeji-momat-2026",
+    "title": "Takehisa Yumeji: An Artist Who Defined His Era (竹久夢二 時代を創る表現者)",
+    "venue": "The National Museum of Modern Art, Tokyo",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6905,
+    "lon": 139.7546,
+    "genre": "회화",
+    "startDate": "2026-10-23",
+    "endDate": "2027-01-11",
+    "price": null,
+    "priceText": "일반 ¥2,100",
+    "description": "다이쇼 시대를 대표하는 화가이자 시인·디자이너였던 다케히사 유메지의 작품 약 500점을 모은 대규모 전시입니다. 회화와 판화, 스케치, 디자인, 스크랩북까지 아우르며, 대표작 「구로후네야」가 약 40년 만에 도쿄에서 공개됩니다.",
+    "url": "https://www.nact.jp/english/artcommons/user/detail/82824",
+    "address": "3-1 Kitanomaru-koen, Chiyoda-ku, Tokyo 102-8322",
+    "keywords": [
+      "도쿄국립근대미술관",
+      "국립근대미술관",
+      "東京国立近代美術館",
+      "MOMAT",
+      "다케히사 유메지"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-fontanesi-mitsubishi-ichigokan-2026",
+    "title": "Antonio Fontanesi: Transcending Landscape — A European Artist at the Opening of Japan (フォンタネージ ―イタリアの光・心の風景)",
+    "venue": "Mitsubishi Ichigokan Museum, Tokyo",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6784,
+    "lon": 139.7632,
+    "genre": "회화",
+    "startDate": "2026-10-17",
+    "endDate": "2027-01-24",
+    "price": null,
+    "priceText": "일반 ¥2,300",
+    "description": "1876년 일본에 초빙되어 서양화를 가르친 이탈리아 풍경화가 안토니오 폰타네지의 작품 약 200점을 소개합니다. 초기부터 말년까지의 풍경화와 함께 아사이 주 등 일본 제자들에게 남긴 영향도 살펴봅니다.",
+    "url": "https://www.nact.jp/english/artcommons/user/detail/83060",
+    "address": "2-6-2 Marunouchi, Chiyoda-ku, Tokyo 100-0005",
+    "keywords": [
+      "미쓰비시 이치고칸 미술관",
+      "미쓰비시이치고칸미술관",
+      "三菱一号館美術館",
+      "폰타네지"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-duet-asian-contemporary-top-2026",
+    "title": "Duet: Asian Contemporary (デュエット――アジアン・コンテンポラリー)",
+    "venue": "Tokyo Photographic Art Museum",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6419,
+    "lon": 139.7138,
+    "genre": "사진",
+    "startDate": "2026-09-30",
+    "endDate": "2027-01-17",
+    "price": null,
+    "priceText": "일반 ¥900",
+    "description": "중국과 일본의 동시대 사진·영상 작가 여섯 명(무라코시 도시야, 왕퉈, 뤄양, 장펑이 등)의 작업을 한자리에 모은 전시입니다. 음악의 '이중주'처럼 서로 다른 시선과 문화가 한 공간에서 어떻게 어울리는지 보여 줍니다.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-09/15e9c0c8/asian-contemporary-flyer-final_page-0001.jpg?w=1200",
+    "url": "https://www.tokyoartbeat.com/events/-/Duet-Asian-Contemporary/B6131856/2026-09-30",
+    "address": "Yebisu Garden Place, 1-13-3 Mita, Meguro-ku, Tokyo 153-0062",
+    "keywords": [
+      "도쿄도사진미술관",
+      "도쿄 사진미술관",
+      "東京都写真美術館",
+      "TOP Museum"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-cincinnati-ueno-royal-museum-2026",
+    "title": "European Masterpieces from the Cincinnati Art Museum (シンシナティ美術館展 ～アメリカに渡ったヨーロッパの至宝～)",
+    "venue": "The Ueno Royal Museum",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.7124,
+    "lon": 139.7733,
+    "genre": "회화",
+    "startDate": "2026-10-10",
+    "endDate": "2027-01-10",
+    "price": null,
+    "priceText": "일반 ¥2,400",
+    "description": "미국 신시내티 미술관 소장품 가운데 코로, 세잔, 모네 등의 유럽 명작 84점을 소개하며, 그중 81점이 일본에 처음 옵니다. 20세기 중반 여성 수집가들이 기증한 작품이 많다는 점도 눈여겨볼 만합니다.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/transferred/images.ctfassets.net/j05yk38inose/6APrV3DWLJ7Dg7qI3A0Kr0/258c1580f97af2550cf0259e40c623e8/flyer_20251120_page-0001.jpg?w=1200",
+    "url": "https://www.tokyoartbeat.com/events/-/European-Masterpieces-from-the-Cincinnati-Art-Museum/9-D3-C0-ECB/2026-10-10",
+    "address": "1-2 Ueno-koen, Taito-ku, Tokyo 110-0007",
+    "keywords": [
+      "우에노노모리미술관",
+      "우에노 모리 미술관",
+      "上野の森美術館",
+      "신시내티 미술관"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-face-to-face-vs-osaka-2026",
+    "title": "Yoshida Uni + Kim Yeong-Jun: Face to face (吉田ユニ + キム・ヨンジュン「Face to face」)",
+    "venue": "VS.",
+    "city": "오사카",
+    "country": "JP",
+    "lat": 34.7067,
+    "lon": 135.4935,
+    "genre": "사진",
+    "startDate": "2026-12-12",
+    "endDate": "2027-01-11",
+    "price": null,
+    "priceText": "일반 ¥2,200",
+    "description": "일본 아트디렉터 요시다 유니와 한국 사진가 김영준이 처음 함께한 사진전으로, 한일 배우 62명을 꽃을 모티프로 담았습니다. 2026년 봄 도쿄 아자부다이 힐스 갤러리에 이어 오사카에서 열립니다. 1월 1일은 휴관입니다.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-11/dc00df6e/7accc914-3984-4fde-9e09-d5db9a2c3258.webp?w=1200",
+    "url": "https://www.tokyoartbeat.com/events/-/Yuni-Yoshida-Kim-Yeong-Jun-Face-to-face/vs/2026-12-12",
+    "address": "VS., North Park, Umekita Park, Grand Green Osaka, 6-86 Ofukacho, Kita-ku, Osaka 530-0011",
+    "keywords": [
+      "브이에스",
+      "VS 오사카",
+      "ヴイエス",
+      "그랑그린 오사카",
+      "김영준",
+      "요시다 유니"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-jewellery-momak-kyoto-2026",
+    "title": "Creating Japanese Jewellery: Personal Expression and Memory (ジュエリーは、誰を夢みる)",
+    "venue": "The National Museum of Modern Art, Kyoto",
+    "city": "교토",
+    "country": "JP",
+    "lat": 35.0124,
+    "lon": 135.7826,
+    "genre": "공예",
+    "startDate": "2026-10-24",
+    "endDate": "2027-01-17",
+    "price": null,
+    "priceText": "일반 ¥2,000",
+    "description": "유럽·미국 중심으로 이야기되어 온 현대 장신구를 전후 일본의 시선으로 다시 살펴보는 전시입니다. 히시다 야스히코, 히라마쓰 야스키 등 일본 장신구 작가들과 교육자들이 이 분야를 일궈 온 과정을 보여 줍니다.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-09/c380b3b8/e-flyer_260904_page-0001.jpg?w=1200",
+    "url": "https://www.tokyoartbeat.com/events/-/Creating-Japanese-Jewellery-Personal-Expression-and-Memory/CF-834846/2026-10-24",
+    "address": "26-1 Okazaki Enshoji-cho, Sakyo-ku, Kyoto 606-8344",
+    "keywords": [
+      "교토국립근대미술관",
+      "교토 국립근대미술관",
+      "京都国立近代美術館",
+      "MoMAK"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-kerry-james-marshall-mam-paris-2026",
+    "title": "Kerry James Marshall: The Histories",
+    "venue": "Musée d'Art Moderne de Paris",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8643,
+    "lon": 2.2977,
+    "genre": "회화",
+    "startDate": "2026-09-18",
+    "endDate": "2027-01-24",
+    "price": null,
+    "description": "흑인의 삶과 역사를 서구 회화의 중심에 세워 온 미국 화가 케리 제임스 마셜의 프랑스 첫 전시입니다. 1980년대 「보이지 않는 인간」부터 새로 그린 8점까지 40여 년에 걸친 작품 약 70점을 시기와 주제별로 보여 줍니다.",
+    "url": "https://www.mam.paris.fr/en/node/2250",
+    "address": "11 Avenue du Président Wilson, 75116 Paris",
+    "keywords": [
+      "파리시립현대미술관",
+      "파리 시립 근대미술관",
+      "MAM 파리",
+      "케리 제임스 마셜"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-celeste-richard-zimmermann-palais-de-tokyo-2026",
+    "title": "Céleste Richard-Zimmermann: Not All Columns Have a Heart of Stone",
+    "venue": "Palais de Tokyo",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8641,
+    "lon": 2.2966,
+    "genre": "조각·설치",
+    "startDate": "2026-10-21",
+    "endDate": "2027-01-10",
+    "price": null,
+    "description": "프랑스의 젊은 작가 셀레스트 리샤르-지메르만이 기념비를 버려진 채석장처럼 다시 꾸민 개인전입니다. 가운데 놓인 부서진 속 빈 기둥과 부조, 소리 작업으로 권력의 상징이 어떻게 살아남거나 뜻을 잃는지 묻습니다.",
+    "thumbnail": "https://admin.palaisdetokyo.com/wp-content/uploads/2026/06/1.1.-MartyreDecorum-768x768.png",
+    "url": "https://palaisdetokyo.com/en/exposition/not-all-columns-have-a-heart-of-stone/",
+    "address": "13 Avenue du Président Wilson, 75116 Paris",
+    "keywords": [
+      "팔레 드 도쿄",
+      "팔레드도쿄"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-de-kooning-rijksmuseum-2026",
+    "title": "Willem de Kooning at Work",
+    "venue": "Rijksmuseum",
+    "city": "암스테르담",
+    "country": "NL",
+    "lat": 52.36,
+    "lon": 4.8852,
+    "genre": "회화",
+    "startDate": "2026-10-09",
+    "endDate": "2027-01-17",
+    "price": null,
+    "priceText": "일반 €25",
+    "description": "빌럼 데 쿠닝이 65년 넘게 그린 드로잉 120여 점을 회화·조각과 함께 보여 주는 회고전입니다. 드로잉을 탐구의 도구로 삼았던 작가의 작업 과정을 따라가며, 대표작 「여인 I」은 「야경」 근처 명예의 전당에 걸립니다. 2027년부터는 일반 관람료가 €26.50입니다.",
+    "url": "https://www.rijksmuseum.nl/en/whats-on/exhibitions/willem-de-kooning-at-work",
+    "address": "Museumstraat 1, 1071 XX Amsterdam",
+    "keywords": [
+      "레이크스미술관",
+      "라익스뮤지엄",
+      "국립미술관 암스테르담",
+      "빌럼 데 쿠닝"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-erika-giovanna-klien-belvedere-2026",
+    "title": "Erika Giovanna Klien: All Is Movement",
+    "venue": "Lower Belvedere",
+    "city": "빈",
+    "country": "AT",
+    "lat": 48.1986,
+    "lon": 16.3803,
+    "genre": "회화",
+    "startDate": "2026-09-18",
+    "endDate": "2027-01-31",
+    "price": null,
+    "description": "빈 키네티시즘을 이끈 오스트리아계 미국 작가이자 교육자 에리카 조반나 클린(1900–1957)의 개인전입니다. 움직이는 몸과 무대 디자인, 1929년 뉴욕으로 건너간 뒤의 도시·사회 주제까지 '움직임'을 탐구한 작업을 보여 줍니다.",
+    "thumbnail": "https://www.belvedere.at/sites/default/files/styles/header_cropped_1920x480_fp/public/2026-07/Ex_53805_EGK_Bird_Wings_c1939_Todres_frame_3_H5A2127.jpg.webp",
+    "url": "https://www.belvedere.at/en/erika-giovanna-klien",
+    "address": "Rennweg 6, 1030 Vienna",
+    "keywords": [
+      "벨베데레",
+      "하궁 벨베데레",
+      "벨베데레 미술관",
+      "Unteres Belvedere"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-aki-sasamoto-hangarbicocca-2026",
+    "title": "Aki Sasamoto: XYZ",
+    "venue": "Pirelli HangarBicocca",
+    "city": "밀라노",
+    "country": "IT",
+    "lat": 45.5207,
+    "lon": 9.2173,
+    "genre": "조각·설치",
+    "startDate": "2026-09-17",
+    "endDate": "2027-01-17",
+    "price": 0,
+    "description": "뉴욕에서 활동하는 일본 작가 사사모토 아키의 유럽 기관 첫 개인전으로, 20여 년의 조각·설치·퍼포먼스·영상을 모았습니다. 관계와 기억, 감정의 경험을 기계 장치 같은 설치로 풀어냅니다. 미술관 입장은 무료입니다.",
+    "thumbnail": "https://images.e-flux.com/test/3544fe77-1b42-4175-8af0-2a3908d21ba7?width=1200&height=630",
+    "url": "https://www.e-flux.com/announcements/6785491/aki-sasamoto-xyz",
+    "address": "Via Chiese 2, 20126 Milan",
+    "keywords": [
+      "피렐리 항가비코카",
+      "행거비코카",
+      "항가르 비코카",
+      "사사모토 아키"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-salon-2027-ruup-form-2027",
+    "title": "Salon 2027",
+    "venue": "Ruup & Form",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5251,
+    "lon": -0.095,
+    "genre": "공예",
+    "startDate": "2027-01-12",
+    "endDate": "2027-03-12",
+    "price": 0,
+    "description": "런던 올드 스트리트 근처의 작은 공예 갤러리가 새해마다 여는 단체전으로, 한국 도예가 주우진(Woo Jin Joo)을 비롯해 16명의 작가가 참여합니다. 도자·조각·설치 작업을 가까이서 볼 수 있으며 입장은 무료입니다(화–금 11:00–18:30).",
+    "url": "https://www.artrabbit.com/events/salon-2027",
+    "address": "7 Tilney Court, London EC1V 9BQ",
+    "keywords": [
+      "루프앤폼",
+      "루프 앤 폼",
+      "Ruup and Form"
+    ],
+    "source": "manual"
   }
 ]
