@@ -10662,5 +10662,133 @@
       "삼청동"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-miro-youth-residency-2026",
+    "title": "2026 미로 청년 레지던시 결과발표전 (릴레이 개인전) 수우림 · 박우인 · 하승완",
+    "venue": "미로센터 1층 미로1",
+    "city": "광주",
+    "lat": 35.1483,
+    "lon": 126.9168,
+    "genre": "회화",
+    "startDate": "2026-12-28",
+    "endDate": "2027-03-20",
+    "price": null,
+    "description": "8월부터 미로센터 3층 미로스튜디오에 입주한 광주의 35세 이하 청년 작가 세 명이 차례로 여는 릴레이 개인전이에요. 수우림 〈같은 강물에 두 번 발을 담글 수 없다〉(12/28~1/16), 박우인 〈물같이 바람같이〉(1/25~2/20), 하승완 〈뿔〉(3/2~3/20) 순서로 이어져요. 오전 10시~오후 6시, 일요일·공휴일 휴관.",
+    "thumbnail": "http://www.jnnews.co.kr/data/cheditor4/2612/5aaac7ec7fb39ec2dde4a79e89f8612ba9907fe1.jpg",
+    "url": "https://www.jnnews.co.kr/news/view.php?idx=437680",
+    "address": "광주 동구 중앙로196번길 15-12",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "미로센터",
+      "예술의거리",
+      "궁동",
+      "미로 레지던시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-dtc-dyap-2026",
+    "title": "《dYap2026》 김선영 · 임다은 · 임재은",
+    "venue": "DTC아트센터 d1·d2 (대전복합터미널 동관)",
+    "city": "대전",
+    "lat": 36.3505,
+    "lon": 127.437,
+    "genre": "기타",
+    "startDate": "2026-12-21",
+    "endDate": "2027-02-14",
+    "price": 0,
+    "description": "대전복합터미널 DTC아트센터가 이구열장학재단과 2015년부터 이어 온 신진작가 지원 프로젝트(dYap)의 열한 번째 전시예요. 서울대 대학원 미술 전공 김선영·임다은·임재은 세 작가가 지난 1년 동안 이어 온 실험과 작업을 보여 줘요. 평일 오전 11시~오후 5시(공휴일 휴관), 무료.",
+    "thumbnail": "https://cdn.daily.hankooki.com/news/photo/202612/1438638_1615899_408.jpg",
+    "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438638",
+    "address": "대전 동구 동서대로 1689",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "DTC 아트센터",
+      "대전복합터미널",
+      "DTC Young Artist Project"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-nowon-berry-happy-2026",
+    "title": "박지호 개인전 《Berry Happy》",
+    "venue": "불암산아트포레 갤러리 (불암산힐링타운)",
+    "city": "서울",
+    "lat": 37.655,
+    "lon": 127.085,
+    "genre": "공예",
+    "startDate": "2026-12-22",
+    "endDate": "2027-01-24",
+    "price": 0,
+    "description": "노원구 청년 작가 박지호가 여러 모양과 색의 딸기를 빚은 도자 작품 30여 점을 보여 주는 연말 기획전이에요. 도자 딸기를 하나하나 쌓아 만든 크리스마스트리 〈Berry Christmas〉가 함께 놓여요. 오전 10시~오후 6시, 월요일 휴관, 무료.",
+    "url": "https://www.sijung.co.kr/news/articleView.html?idxno=444574",
+    "address": "서울 노원구 한글비석로12길 37",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "불암산 아트포레",
+      "불암산힐링타운",
+      "노원구 공공갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-gcp-unknown-known-2026",
+    "title": "《언노운 노운: 평범하고 낯선 Unknown Known》 김민준 · 송재랑 · 이종수 · 이손 · 정영돈",
+    "venue": "경기사진센터 (경기상상캠퍼스)",
+    "city": "수원",
+    "lat": 37.2633,
+    "lon": 126.9923,
+    "genre": "사진",
+    "startDate": "2026-10-17",
+    "endDate": "2027-02-14",
+    "price": null,
+    "description": "경기도에서 활동하는 청년 사진가 다섯 명이 개인과 가족, 지역 공동체, 도시 개발과 변화처럼 지나치기 쉬운 경기도의 일상을 담은 기획전이에요. 2026년 3월 경기상상캠퍼스에 문을 연 경기사진센터의 청년 사진가 지원 사업으로 열려요.",
+    "thumbnail": "https://www.kifuture.com/data/photos/20261040/art_17908115376685_2d4c0e.jpg",
+    "url": "https://www.kifuture.com/news/article.html?no=176828",
+    "address": "경기 수원시 권선구 서둔로 166",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "경기사진센터",
+      "GCP",
+      "Gyeonggi Center for Photography",
+      "경기상상캠퍼스"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-leebae-othoniel-embassy-2026",
+    "title": "이배 · 장-미셸 오토니엘 2인전 《교차된 시선 Regards Croisés》",
+    "venue": "주한 프랑스대사관 (정원·관저)",
+    "city": "서울",
+    "lat": 37.5634,
+    "lon": 126.968,
+    "genre": "조각·설치",
+    "startDate": "2026-08-31",
+    "endDate": "2027-01-11",
+    "price": 0,
+    "description": "한불 수교 140주년을 맞아 주한 프랑스대사관과 페로탕이 함께 연 이배와 장-미셸 오토니엘의 첫 2인전입니다. 건축가 김중업이 설계한 대사관 건물과 정원에 이배의 숯 조각·회화와 오토니엘의 유리 조각 15점이 놓였습니다. 관람은 무료이며 프랑스대사관 누리집에서 미리 예약해야 합니다.",
+    "thumbnail": "https://www.harpersbazaar.co.kr/resources/online/thumbnail/fw/2026/09/03/5fddc600-6f68-4899-824c-56fd1ad74451.jpg",
+    "url": "https://www.harpersbazaar.co.kr/artwalk/exhibitions/detail/1909038",
+    "address": "서울 서대문구 서소문로 43-12",
+    "keywords": [
+      "프랑스대사관",
+      "주한프랑스대사관",
+      "페로탕",
+      "Perrotin",
+      "Lee Bae",
+      "Jean-Michel Othoniel",
+      "교차된 시선",
+      "Regards Croises"
+    ],
+    "source": "manual"
   }
 ]
