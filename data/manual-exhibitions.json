@@ -10453,5 +10453,214 @@
       "창작실험실"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-lee-jihyeon-uooyoung-2027",
+    "title": "이지현 《우연과 노이즈》",
+    "venue": "유영공간 (space uooyoung)",
+    "city": "서울",
+    "lat": 37.5928,
+    "lon": 126.9985,
+    "genre": "기타",
+    "startDate": "2027-01-06",
+    "endDate": "2027-01-10",
+    "price": null,
+    "description": "성북동 옛 한옥을 쓰는 작가 공간 유영공간에서 닷새 동안 열리는 이지현 작가의 전시입니다. 공간이 공개한 2026-2027 예정 전시 목록에 실린 일정이며, 바뀔 수 있다고 안내되어 있으니 방문 전 공식 채널을 확인하세요. 월·화요일은 문을 닫습니다.",
+    "url": "https://spaceuooyoung.art/",
+    "address": "서울 성북구 성북로16가길 1",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-woljeon-minhwa-2026",
+    "title": "《민화, 가장 동시대적인》",
+    "venue": "이천시립월전미술관 1~4전시실",
+    "city": "이천",
+    "lat": 37.2783,
+    "lon": 127.4548,
+    "genre": "회화",
+    "startDate": "2026-12-24",
+    "endDate": "2027-02-14",
+    "price": 2000,
+    "description": "꽃과 동물, 길상의 사물 같은 민화의 전통 모티프를 오늘의 시각 언어로 다시 읽는 기획전입니다. 곽수연·손동현·서하나 등 작가 10명이 각자의 경험과 화법으로 민화를 새롭게 풀어냅니다. 월요일 휴관.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-12c4a7d553ddcfe89950d42a3f641f27_L5XKj873_9a3dd966a15ca68aea9e3d525bf1b37bbe425dd4_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1501",
+    "address": "경기 이천시 경충대로2709번길 185",
+    "keywords": [
+      "월전미술관",
+      "이천 월전미술관"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-hongcheon-place-of-life-2026",
+    "title": "《삶의 자리》 박정렬 · 조윤국",
+    "venue": "홍천미술관 신관",
+    "city": "홍천",
+    "lat": 37.6905,
+    "lon": 127.8862,
+    "genre": "회화",
+    "startDate": "2026-12-18",
+    "endDate": "2027-03-14",
+    "price": 0,
+    "description": "농촌과 도시, 서로 다른 삶의 터전을 바라보는 두 작가의 기획전입니다. 박정렬은 물감 대신 실제 흙으로 9m가 넘는 대형 풍경을 그리고, 조윤국은 흰 종이를 자르고 접고 쌓아 도시의 기억을 다시 짓습니다. 월요일 휴관, 무료.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-12c4a7d553ddcfe89950d42a3f641f27_dY1zVUAi_8f82aab347178f56d5f4d31ba2b78f3c5d8635ea_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1493",
+    "address": "강원 홍천군 홍천읍 희망로 55",
+    "source": "manual"
+  },
+  {
+    "id": "manual-bongsan-art-donation-2026",
+    "title": "《2026 봉산 아트+도네이션》",
+    "venue": "봉산문화회관 1전시실",
+    "city": "대구",
+    "lat": 35.8636,
+    "lon": 128.5974,
+    "genre": "회화",
+    "startDate": "2026-12-22",
+    "endDate": "2027-01-31",
+    "price": 0,
+    "description": "기업의 예술 후원으로 모인 권기철·김영대·김회원·송해용·정창기·허필석, 화가 6명의 작품을 선보이는 단체전입니다. 후원이 개인 소장으로 끝나지 않고 지역 사람들과 그림을 나누도록 기획했습니다. 월요일·1월 1일 휴관, 무료.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-12c4a7d553ddcfe89950d42a3f641f27_Jtsdv4EH_17fa95795209f7c924542894df98db38b8299c7f_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1487",
+    "address": "대구 중구 봉산문화길 77",
+    "source": "manual"
+  },
+  {
+    "id": "manual-busan-haesigye-2026",
+    "title": "《해시계, 바다와 도시를 잇다》",
+    "venue": "부산근현대역사관 금고미술관",
+    "city": "부산",
+    "lat": 35.1022,
+    "lon": 129.0305,
+    "genre": "회화",
+    "startDate": "2026-12-01",
+    "endDate": "2027-03-28",
+    "price": 0,
+    "description": "옛 은행 금고를 전시장으로 쓰는 금고미술관에서 한국은행 소장 근현대 미술품 약 40점(천경자·허백련 등)과 부산 청년 작가들의 작업을 함께 보여 줍니다. 바다와 도시가 함께 쌓아 온 시간과 기억을 주제로 합니다. 월요일·1월 1일 휴관, 무료.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-12c4a7d553ddcfe89950d42a3f641f27_0b2R3yHu_31ef0f99a5df75e0112b97cfc47d17086bcf5e32_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1484",
+    "address": "부산 중구 대청로 112",
+    "keywords": [
+      "海市繼",
+      "부산근현대역사관",
+      "한국은행 소장품"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-view-in-a-view-2026",
+    "title": "《뷰 인 에이뷰 2026 VIEW in A VIEW 2026》 이은재 · 전인회 · 고은희",
+    "venue": "갤러리더씨 (Gallery The C)",
+    "city": "서울",
+    "lat": 37.5432,
+    "lon": 126.9586,
+    "genre": "기타",
+    "startDate": "2027-01-04",
+    "endDate": "2027-02-04",
+    "price": null,
+    "description": "이은재·전인회·고은희 세 작가가 함께하는 그룹전입니다. 용산 임정로의 작은 화랑 갤러리더씨가 새해 첫 전시로 엽니다.",
+    "url": "https://neolook.com/upload-list",
+    "address": "서울 용산구 임정로 35",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "갤러리 더씨",
+      "Gallery the C",
+      "뷰인어뷰"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-koo-jina-night-is-hard-2026",
+    "title": "구진아 개인전 《밤은 단단해》",
+    "venue": "오!재미동 갤러리",
+    "city": "서울",
+    "lat": 37.5612,
+    "lon": 126.9942,
+    "genre": "기타",
+    "startDate": "2026-12-12",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "구진아 작가의 개인전으로, 충무로역 지하상가에 있는 작은 공공 전시공간 오!재미동 갤러리에서 열립니다. 지하철을 오가며 들르기 좋은 전시입니다.",
+    "url": "https://neolook.com/upload-list",
+    "address": "서울 중구 퇴계로 지하 214",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "오재미동",
+      "충무로역"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-damyang-leaning-things-2026",
+    "title": "《기대어 선 것들》 위주리 · 윤성민 · 허지혜",
+    "venue": "해동문화예술촌 아레아갤러리",
+    "city": "담양",
+    "lat": 35.3176,
+    "lon": 126.9839,
+    "genre": "기타",
+    "startDate": "2026-12-19",
+    "endDate": "2027-02-21",
+    "price": null,
+    "description": "위주리·윤성민·허지혜 세 작가가 참여하는 기획전입니다. 담양군문화재단이 운영하는 해동문화예술촌의 아레아갤러리에서 겨울 내내 열립니다.",
+    "url": "https://neolook.com/upload-list",
+    "address": "전남 담양군 담양읍 지침1길 6",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "해동문화예술촌",
+      "담양군문화재단"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-dambit-layers-2026",
+    "title": "《겹이 결이 될 때까지》 강지수 · 김제원 · 이승애",
+    "venue": "담빛예술창고",
+    "city": "담양",
+    "lat": 35.319,
+    "lon": 126.987,
+    "genre": "기타",
+    "startDate": "2026-12-12",
+    "endDate": "2027-02-14",
+    "price": null,
+    "description": "강지수·김제원·이승애 세 작가가 함께하는 전시입니다. 담양군문화재단이 운영하는 담빛예술창고에서 겨울 동안 열립니다.",
+    "url": "https://neolook.com/upload-list",
+    "address": "전남 담양군 담양읍 객사7길 75",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "담빛 예술창고",
+      "담양군문화재단"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kumho-drawing-elsewhere-2026",
+    "title": "《드로잉의 행방 Drawing Elsewhere》 구기정 · 노송희 · 노은주 · 방소윤 · 오제성 · 조효리 · 황원해",
+    "venue": "금호미술관",
+    "city": "서울",
+    "lat": 37.5781,
+    "lon": 126.9813,
+    "genre": "기타",
+    "startDate": "2026-12-18",
+    "endDate": "2027-01-31",
+    "price": null,
+    "description": "종이 스케치에서 디지털 편집, 3D 시뮬레이션까지 넓어진 오늘날의 '드로잉'을 젊은 작가 7명의 작업으로 살펴보는 전시입니다. 완성작과 함께 사진·모형·출력물·영상 같은 작업 과정의 흔적도 놓입니다. 2027년 7월 문을 닫는 금호미술관의 마지막 기획전으로 알려졌습니다.",
+    "url": "https://supple.kr/news/cmxuzczled2sosz9ue7h3e7h8",
+    "address": "서울 종로구 삼청로 18",
+    "keywords": [
+      "Kumho Museum of Art",
+      "삼청동"
+    ],
+    "source": "manual"
   }
 ]
