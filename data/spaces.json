@@ -1365,5 +1365,45 @@
     "url": "https://www.horang.art/art-polygon/exhibition",
     "instagram": "https://www.instagram.com/horanggasy_official/",
     "note": "광주 양림동의 창작 레지던시 겸 전시공간(아트폴리곤). 국내외 입주 작가 전시를 꾸준히 열고 2026년 12월에도 전시 진행, 주소 광주 남구 제중로47번길 22"
+  },
+  {
+    "id": "yeonggong-suwon",
+    "name": "영공",
+    "search": "영공 수원 세지로421번길",
+    "area": "세지로421번길",
+    "lat": 37.2789,
+    "lon": 127.0237,
+    "url": "https://www.artbava.com/exhibits/홀리데이는-어제-holiday-was-yesterday",
+    "note": "수원 팔달구의 작은 전시공간 (최근: 《홀리데이는 어제》 이하늘·정희수·최지수 2026-12-19~2027-01-10)"
+  },
+  {
+    "id": "omg-yongsan",
+    "name": "OMG",
+    "search": "OMG 대사관로12길",
+    "area": "대사관로12길",
+    "lat": 37.5362,
+    "lon": 127.0005,
+    "url": "https://www.artbava.com/exhibits/morphmorph",
+    "note": "용산 대사관로 골목의 작은 전시공간 (최근: 이수미뇽미년 《가없는 가족》 2026-11, 《morph(morph(》 ~2027-01-09)"
+  },
+  {
+    "id": "bom-seocho",
+    "name": "봄 (Bom)",
+    "search": "봄 사평대로55길",
+    "area": "사평대로55길",
+    "lat": 37.5006,
+    "lon": 127.0128,
+    "url": "https://www.artbava.com/exhibits/이동혁-개인전-금석명석대화편",
+    "note": "서초 반포의 작은 전시공간 (최근: 이동혁 개인전 《금석명석대화편》 2026-12-03~2027-01-02)"
+  },
+  {
+    "id": "oraedoenjip-seongbuk",
+    "name": "오래된집",
+    "search": "오래된집 성북로18길",
+    "area": "성북로18길",
+    "lat": 37.5935,
+    "lon": 126.9945,
+    "url": "https://www.artbava.com/exhibits/%EC%9D%B4%EC%88%98%EC%95%88-%EA%B0%9C%EC%9D%B8%EC%A0%84-drawings",
+    "note": "성북동 골목 옛집을 쓰는 전시공간 (최근: 이수안 개인전 《Drawings》 2026-12-10~12-31)"
   }
 ]
