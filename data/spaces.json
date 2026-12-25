@@ -1405,5 +1405,26 @@
     "lon": 126.9945,
     "url": "https://www.artbava.com/exhibits/%EC%9D%B4%EC%88%98%EC%95%88-%EA%B0%9C%EC%9D%B8%EC%A0%84-drawings",
     "note": "성북동 골목 옛집을 쓰는 전시공간 (최근: 이수안 개인전 《Drawings》 2026-12-10~12-31)"
+  },
+  {
+    "id": "artspace-house-gwangju",
+    "name": "예술공간 집 (Artspace House)",
+    "search": "예술공간집 제봉로158번길",
+    "area": "장동",
+    "lat": 35.1488,
+    "lon": 126.9235,
+    "url": "https://www.artspacehouse.com/about-us",
+    "instagram": "https://instagram.com/artspacehouse",
+    "note": "광주 동구 장동, 50년 된 옛 한옥을 고친 지역 작가 중심 전시공간 (주소 광주 동구 제봉로158번길 11-5; 최근: 이조흠 개인전 《리듬, 유령들》 2026-12 ~12-30, 남도일보 2026-12-20 보도)"
+  },
+  {
+    "id": "maru-alt-changwon",
+    "name": "대안공간 마루",
+    "search": "대안공간 마루 용지로293번길",
+    "area": "용지로293번길",
+    "lat": 35.2343,
+    "lon": 128.677,
+    "url": "https://www.idomin.com/news/articleView.html?idxno=2022768",
+    "note": "창원 의창구의 대안공간, 지하 전시실 (주소 창원시 의창구 용지로293번길 13; 최근: 2026 제4회 우리동네 아트페어–크리스마스 선물전 2026-12-22~12-27, 경남도민일보·경남신문 보도)"
   }
 ]
