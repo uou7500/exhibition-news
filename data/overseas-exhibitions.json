@@ -11735,5 +11735,63 @@
       "Tate Modern"
     ],
     "source": "manual"
+  },
+  {
+    "id": "jp-kac-koki-tanaka-2026",
+    "title": "Koki Tanaka: No Time to Sleep / Time to Sleep",
+    "venue": "Kyoto Art Center",
+    "city": "교토",
+    "country": "JP",
+    "lat": 35.0053,
+    "lon": 135.7585,
+    "genre": "조각·설치",
+    "startDate": "2026-11-06",
+    "endDate": "2027-01-11",
+    "price": 0,
+    "description": "옛 초등학교 건물을 쓰는 비영리 예술센터의 'FOCUS' 시리즈 일곱 번째 전시로, 교토에서 활동하는 다나카 고키의 개인전. 눈 감기, 종이컵 떨어뜨리기, 잠자기 같은 일상의 '연습'으로 시간과 주의력을 묻고, 관람객도 직접 해 볼 수 있다. 12월 26일~1월 4일 휴관.",
+    "url": "https://www.kac.or.jp/events/20261106/",
+    "address": "546-2 Yamabushiyama-cho, Nakagyo-ku, Kyoto 604-8156",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-kcua-keichoen-2026",
+    "title": "景聴園「画の時代、絵の呼吸」",
+    "venue": "Kyoto City University of Arts Art Gallery @KCUA",
+    "city": "교토",
+    "country": "JP",
+    "lat": 34.9866,
+    "lon": 135.7637,
+    "genre": "회화",
+    "startDate": "2026-12-12",
+    "endDate": "2027-02-14",
+    "price": 0,
+    "description": "교토시립예술대학 졸업생 일곱 명이 만든 일본화 그룹 '게이초엔'의 전시. 학생 시절 작품과 신작을 나란히 놓고, 일본화가 이름 붙여지고 가르쳐지고 평가되어 온 방식과 그림 한 장을 그리고 보는 감각을 함께 돌아본다. 월요일·12월 27일~1월 4일 휴관.",
+    "url": "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000360/360196/houdou.pdf",
+    "address": "C Building 1F, Kyoto City University of Arts, 57-1 Shimonocho, Shimogyo-ku, Kyoto 600-8601",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-faam-south-asia-2026",
+    "title": "アジア美術の歩き方 南アジア特別編 対立の先へ～光の水脈をめぐる旅",
+    "venue": "Fukuoka Asian Art Museum",
+    "city": "후쿠오카",
+    "country": "JP",
+    "lat": 33.5952,
+    "lon": 130.4064,
+    "genre": "회화",
+    "startDate": "2026-09-19",
+    "endDate": "2027-01-11",
+    "price": null,
+    "priceText": "일반 ¥1,000, 고등·대학생 ¥800, 중학생 이하 무료 (연간 패스포트)",
+    "description": "인도·파키스탄·방글라데시 등 남아시아 일곱 나라의 미술을 소개하는 후쿠오카아시아미술관 기획전. 1부는 현대 작가 8명의 신작과 소장품, 2부는 소장품 약 200점으로 정치·종교의 갈등 밑에 흐르는 연결을 따라간다. 수요일·12월 26일~1월 1일 휴관.",
+    "url": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2026/documents/0807_asianartwalk_southasia_faam.pdf",
+    "address": "Hakata Riverain Center Bldg. 7F-8F, 3-1 Shimokawabata-machi, Hakata-ku, Fukuoka 812-0027",
+    "source": "manual"
   }
 ]
