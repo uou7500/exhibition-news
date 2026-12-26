@@ -11318,5 +11318,422 @@
       "뮤지엄스콰르티어"
     ],
     "source": "manual"
+  },
+  {
+    "id": "us-perrotin-enchanted-garden-2027",
+    "title": "Enchanted Garden",
+    "venue": "Perrotin New York",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7198,
+    "lon": -73.9895,
+    "genre": "회화",
+    "startDate": "2027-01-15",
+    "endDate": "2027-02-20",
+    "price": null,
+    "description": "'마법에 걸린 정원'을 주제로 페로탱 뉴욕이 마련한 그룹전입니다. 한국 작가 박가희를 비롯해 파올라 피비, 요한 크레텐, 오타니 워크숍, 니키 말루프 등 15명의 회화·조각이 모입니다.",
+    "url": "https://ocula.com/art-galleries/perrotin/exhibitions/enchanted-garden-group-show/",
+    "address": "130 Orchard Street, New York, NY 10002",
+    "keywords": [
+      "페로탱",
+      "페로탕",
+      "페로틴",
+      "Perrotin",
+      "박가희",
+      "Gahee Park"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-amos-eno-systems-of-being-2027",
+    "title": "Systems of Being: Artists of Amos Eno, Volume II",
+    "venue": "Amos Eno Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7132,
+    "lon": -73.9876,
+    "genre": "기타",
+    "startDate": "2027-01-14",
+    "endDate": "2027-01-31",
+    "price": 0,
+    "description": "작가들이 함께 꾸려 가는 로어이스트사이드의 비영리 공간 아모스 에노 갤러리의 회원 작가 10명 그룹전입니다. 사회·문화·기술·심리의 구조가 정체성과 관계를 어떻게 빚는지를 회화·사진·콜라주·조각으로 살핍니다. 1월 15일 저녁 6–8시에 개막 행사가 열립니다.",
+    "url": "https://www.artrabbit.com/events/systems-of-being-artists-of-amos-eno-volume-ii",
+    "address": "191 Henry Street, New York, NY 10002",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "아모스 에노",
+      "Amos Eno"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-textile-art-gallery-material-relations-2027",
+    "title": "Material Relations",
+    "venue": "Textile Art Gallery NYC",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7464,
+    "lon": -74.0064,
+    "genre": "공예",
+    "startDate": "2027-01-05",
+    "endDate": "2027-01-30",
+    "price": 0,
+    "description": "섬유 작가들이 함께 세운 첼시의 작은 갤러리가 여는 두 번째 회원전입니다. 신진과 중견 작가의 벽 작품부터 입체 작품까지, 색과 형태·질감·재료를 탐구하는 섬유 예술을 모았습니다. 1월 9일 오후 3–5시에 개막 행사가 있습니다.",
+    "url": "https://www.artrabbit.com/events/textile-art-gallery-nyc-presents-material-relations",
+    "address": "529 West 20th Street, 6th Floor, New York, NY 10011",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "텍스타일 아트 갤러리",
+      "섬유 미술"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-hesse-flatow-malin-gabriella-nordin-2026",
+    "title": "Malin Gabriella Nordin: Passing through",
+    "venue": "HESSE FLATOW Tribeca",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.718,
+    "lon": -74.0045,
+    "genre": "회화",
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "스웨덴 작가 말린 가브리엘라 노르딘의 개인전으로, 트라이베카의 작은 갤러리 헤세 플래토우에서 열립니다. 유기적인 형태와 맑은 색면이 어우러진 추상 회화를 선보입니다.",
+    "url": "https://hesseflatow.com/upcoming",
+    "address": "77 Franklin Street, New York, NY 10013",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "헤세 플래토우",
+      "Hesse Flatow"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-parker-gallery-nancy-shaver-2026",
+    "title": "Nancy Shaver: 6 Boxes and 6 Sculptures",
+    "venue": "Parker Gallery",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0836,
+    "lon": -118.339,
+    "genre": "조각·설치",
+    "startDate": "2026-11-13",
+    "endDate": "2027-01-16",
+    "price": null,
+    "description": "상자와 입체를 결합한 조각으로 알려진 낸시 셰이버의 파커 갤러리 세 번째 개인전입니다. 나무 상자와 칠한 판지로 만든 '박스' 연작과 함께, 30여 년 운영하다 2026년 여름 문을 닫은 작가의 허드슨밸리 가게 '헨리'의 물건들을 팝업 가게로 함께 보여 줍니다.",
+    "url": "https://parkergallery.com/artists/nancy-shaver",
+    "address": "6700 Melrose Avenue, Los Angeles, CA 90038",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "파커 갤러리",
+      "Parker Gallery"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-make-room-miguel-angel-payano-2026",
+    "title": "Miguel Ángel Payano Jr.: Persica Vulgaris",
+    "venue": "Make Room",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0855,
+    "lon": -118.3282,
+    "genre": "회화",
+    "startDate": "2026-12-12",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "베이징에서 오래 살아온 미겔 앙헬 파야노 주니어가 복숭아나무만을 주제로 연 첫 전시입니다. 사람의 입을 가진 복숭아가 개인과 공동체의 관계를 대신 말하고, 동아시아 신화에서 장수를 뜻하는 복숭아의 의미를 불로 그을린 잎과 함께 그림에 담았습니다.",
+    "url": "https://www.artrabbit.com/events/persica-vulgaris-miguel-ángel-payano-jr",
+    "address": "6361 Waring Avenue, Los Angeles, CA 90038",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "메이크 룸",
+      "Make Room"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-bowers-xiaoze-xie-dunhuang-2026",
+    "title": "Xiaoze Xie: Reimagining the Library Cave at Dunhuang",
+    "venue": "Bowers Museum",
+    "city": "산타애나",
+    "country": "US",
+    "lat": 33.7634,
+    "lon": -117.8677,
+    "genre": "미디어",
+    "startDate": "2026-12-12",
+    "endDate": "2027-04-25",
+    "price": null,
+    "priceText": "일반 $18, 62세 이상·학생 $15, 12세 미만 무료 (일반 입장료)",
+    "description": "1900년 발견된 뒤 유물이 세계 곳곳으로 흩어진 둔황 막고굴 '장경동'을 작가 샤오쩌 셰가 다시 상상한 전시입니다. 15폭 두루마리 수묵화를 중심으로 조각·영상·프로젝션 매핑·가상현실을 아우르는 8년 프로젝트 '역사의 호박'을 미국 미술관에서 처음 소개합니다.",
+    "url": "https://bowers.org/index.php/exhibitions/upcoming-exhibitions/xiaoze-xie-reimagining-the-library-cave-at-dunhuang",
+    "address": "2002 North Main Street, Santa Ana, CA 92706",
+    "keywords": [
+      "바워스 박물관",
+      "Bowers Museum",
+      "둔황"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-mot-collection-past-light-2026",
+    "title": "MOT Collection: Past Light, Present Sight (MOTコレクション いつかの光を今みている)",
+    "venue": "Museum of Contemporary Art Tokyo (MOT)",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6795,
+    "lon": 139.8079,
+    "genre": "기타",
+    "startDate": "2026-09-19",
+    "endDate": "2027-01-06",
+    "price": null,
+    "priceText": "일반 ¥500",
+    "description": "도쿄도현대미술관이 소장한 약 6,100점의 전후 미술 가운데 '빛과 시간'을 주제로 고른 소장품전입니다. 고세무라 마미, 쓰치야 기미오, 구마가이 아리사 등의 작품과 새로 들어온 소장품을 함께 보여 줍니다.",
+    "url": "https://www.mot-art-museum.jp/en/exhibitions/mot-collection-260919/",
+    "address": "4-1-1 Miyoshi, Koto-ku, Tokyo 135-0022",
+    "keywords": [
+      "도쿄도현대미술관",
+      "東京都現代美術館",
+      "MOT",
+      "기요스미시라카와"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-amis-de-paris-momat-2026",
+    "title": "Amis de Paris: Japanese Artists in Paris (あみ・ど・ぱり 巴里の日本人芸術家たち)",
+    "venue": "The National Museum of Modern Art, Tokyo (MOMAT), Gallery 4",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6905,
+    "lon": 139.7547,
+    "genre": "회화",
+    "startDate": "2026-09-29",
+    "endDate": "2027-01-11",
+    "price": null,
+    "priceText": "일반 ¥500",
+    "description": "전쟁 전부터 전후까지 파리에서 활동한 일본 미술가들을 소장품 중심으로 모은 전시입니다. 후지타 쓰구하루, 사에키 유조, 오카모토 다로 등과 함께 하세가와 하루코, 모리 마미 같은 여성 작가들도 비춥니다. 소장품전 관람권으로 함께 볼 수 있습니다.",
+    "url": "https://www.momat.go.jp/en?p=180949",
+    "address": "3-1 Kitanomaru-koen, Chiyoda-ku, Tokyo 102-8322",
+    "keywords": [
+      "도쿄국립근대미술관",
+      "東京国立近代美術館",
+      "MOMAT"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-maruyama-okyo-edo-tokyo-2026",
+    "title": "Maruyama Okyo: Beyond Realism, A Spatial Revolution (円山応挙 リアルの先へ 空間革命)",
+    "venue": "Edo-Tokyo Museum",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6966,
+    "lon": 139.7956,
+    "genre": "회화",
+    "startDate": "2026-11-28",
+    "endDate": "2027-01-24",
+    "price": null,
+    "priceText": "일반 ¥2,100",
+    "description": "새로 문을 연 에도도쿄박물관의 특별전으로, 에도 시대 화가 마루야마 오쿄(1733–1795)의 초기부터 말년까지 120점이 넘는 작품을 다섯 장으로 나눠 보여 줍니다. 사실 묘사를 넘어 공기와 시간, 공간 전체를 그리려 한 화가로서의 오쿄를 조명합니다.",
+    "url": "https://bijutsutecho.com/magazine/news/exhibition/33131",
+    "address": "1-4-1 Yokoami, Sumida-ku, Tokyo 130-0015",
+    "keywords": [
+      "에도도쿄박물관",
+      "江戸東京博物館",
+      "료고쿠"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-hokusai-crossover-sumida-2026",
+    "title": "10th Anniversary of Opening: Hokusai Cross Over (開館10周年記念 北斎クロスオーバー 時代を超えて“すみだ”に集う)",
+    "venue": "Sumida Hokusai Museum",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6964,
+    "lon": 139.8005,
+    "genre": "회화",
+    "startDate": "2026-12-16",
+    "endDate": "2027-02-28",
+    "price": null,
+    "priceText": "일반 ¥1,000",
+    "description": "개관 10주년을 맞은 스미다 호쿠사이 미술관이 호쿠사이와 제자들이 그린 스미다강 일대의 그림을 중심으로 꾸민 전시입니다. 오타 난포 같은 문인과의 교류에서 나온 작품, 마사오카 시키 등 근대 문인에게 영향을 준 호쿠사이 작품도 함께 놓입니다. 1월 24일까지 전기, 1월 26일부터 후기로 일부 작품이 바뀝니다.",
+    "url": "https://kyodonewsprwire.jp/release/202610127685",
+    "address": "2-7-2 Kamezawa, Sumida-ku, Tokyo 130-0014",
+    "keywords": [
+      "스미다호쿠사이미술관",
+      "すみだ北斎美術館",
+      "호쿠사이"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-shueisha-fashion-hikarie-2026",
+    "title": "The Evolving Role of Shueisha Fashion Magazines (集英社創業100周年記念 おしゃれするのは誰のため？展 ファッション雑誌が映し出す時代とジェンダー)",
+    "venue": "Shibuya Hikarie Hall (9F)",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.659,
+    "lon": 139.7036,
+    "genre": "디자인",
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-11",
+    "price": 0,
+    "description": "출판사 슈에이샤 창업 100주년을 맞아, 패션 잡지가 시대와 젠더에 대한 생각을 어떻게 비춰 왔는지 되짚는 전시입니다. 잡지 지면과 표지로 '멋은 누구를 위한 것인가'를 묻습니다. 관람은 무료이고 1월 1일은 쉽니다.",
+    "url": "https://www.tokyoartbeat.com/events/-/The-Evolving-Role-of-Shueisha-Fashion-Magazines/989-B2796/2026-12-11",
+    "address": "Shibuya Hikarie 9F, 2-21-1 Shibuya, Shibuya-ku, Tokyo 150-0002",
+    "keywords": [
+      "시부야히카리에",
+      "渋谷ヒカリエ",
+      "슈에이샤"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-simone-fattal-mam-paris-2026",
+    "title": "Simone Fattal: Cities at the Bottom of a Lake (Des villes au fond d'un lac)",
+    "venue": "Musée d'Art Moderne de Paris",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8644,
+    "lon": 2.2976,
+    "genre": "조각·설치",
+    "startDate": "2026-09-18",
+    "endDate": "2027-01-24",
+    "price": null,
+    "description": "다마스쿠스에서 태어난 레바논계 미국 작가 시몬 파탈의 파리 첫 미술관 개인전입니다. 50년 넘는 작업에서 고른 약 100점의 풍경화, 도자 조각, 콜라주를 시간 순서가 아닌 주제별로 엮었습니다.",
+    "url": "https://www.mam.paris.fr/en/node/2262",
+    "address": "11 Avenue du Président Wilson, 75116 Paris",
+    "keywords": [
+      "파리시립근대미술관",
+      "MAM Paris",
+      "Musée d'Art Moderne"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-monet-painting-time-orangerie-2026",
+    "title": "Monet: Painting Time (Monet, peindre le temps)",
+    "venue": "Musée de l'Orangerie",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8638,
+    "lon": 2.3227,
+    "genre": "회화",
+    "startDate": "2026-09-30",
+    "endDate": "2027-01-25",
+    "price": null,
+    "priceText": "일반 €12.50",
+    "description": "모네 서거 100주년을 맞아 그가 시간과 맺은 관계를 살피는 전시입니다. 〈건초더미〉, 〈포플러〉, 〈루앙 대성당〉 연작 등 40점 가까운 그림과 〈수련〉 연작을 함께 보고, 끝에는 가상현실 체험이 있습니다. 화요일은 쉽니다.",
+    "url": "https://parisjetaime.com/eng/event/exhibition-monet-painting-time-e2339",
+    "address": "Jardin des Tuileries (côté Seine), Place de la Concorde, 75001 Paris",
+    "keywords": [
+      "오랑주리미술관",
+      "Orangerie",
+      "모네"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-cezanne-and-us-grand-palais-2026",
+    "title": "Cézanne and Us (Cézanne et nous)",
+    "venue": "Grand Palais",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8661,
+    "lon": 2.3125,
+    "genre": "회화",
+    "startDate": "2026-09-23",
+    "endDate": "2027-01-17",
+    "price": null,
+    "description": "세잔이 1880년대부터 오늘날까지 화가들에게 남긴 영향을 따라가는 대규모 전시로, 세잔 작품 70점을 포함해 약 180점이 나옵니다. 화상 볼라르의 역할, 유럽 아방가르드와 추상·포스트모던 작가들이 세잔을 다시 읽은 방식을 함께 다룹니다. 퐁피두센터·오르세가 함께 기획했습니다.",
+    "url": "https://www.centrepompidou.fr/en/offer-to-professionals/press-area/cezanne-et-nous",
+    "address": "17 Avenue du Général Eisenhower, 75008 Paris",
+    "keywords": [
+      "그랑팔레",
+      "Grand Palais",
+      "세잔"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-salman-toor-courtauld-2026",
+    "title": "Salman Toor: Someone Like You",
+    "venue": "The Courtauld Gallery",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5111,
+    "lon": -0.1171,
+    "genre": "회화",
+    "startDate": "2026-10-02",
+    "endDate": "2027-01-10",
+    "price": null,
+    "description": "뉴욕에서 활동하는 화가 살만 투르의 유럽 첫 개인전으로, 영국에서 처음 공개되는 그림이 많은 19점을 모았습니다. 우정과 사랑, 외로움과 낯섦을 퀴어 이민자의 경험으로 그리며, 마네의 〈폴리베르제르의 술집〉에 답한 〈The Bar on East 13th〉도 나옵니다.",
+    "url": "https://courtauld.ac.uk/whats-on/exh-salman-toor-someone-like-you/",
+    "address": "Somerset House, Strand, London WC2R 0RN",
+    "keywords": [
+      "코톨드갤러리",
+      "Courtauld",
+      "서머싯하우스"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-es-devlin-design-museum-2026",
+    "title": "Es Devlin: Other Worlds",
+    "venue": "Design Museum",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.4999,
+    "lon": -0.2003,
+    "genre": "디자인",
+    "startDate": "2026-10-02",
+    "endDate": "2027-04-04",
+    "price": null,
+    "priceText": "일반 £17.09부터",
+    "description": "무대 디자인과 조각, 음악, 빛을 넘나든 영국 작가 에스 데블린의 30년 작업을 처음으로 모은 유럽 회고전입니다. 런던 작업실을 옮겨 놓은 공간, 초기 스케치 벽, '무한 도서관' 설치 등이 나옵니다. 예약이 필요합니다.",
+    "url": "https://designmuseum.org/exhibitions/es-devlin-other-worlds",
+    "address": "224–238 Kensington High Street, London W8 6AG",
+    "keywords": [
+      "디자인뮤지엄",
+      "Design Museum",
+      "켄싱턴"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-light-and-magic-tate-modern-2026",
+    "title": "Light and Magic: The Birth of Art Photography",
+    "venue": "Tate Modern",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5076,
+    "lon": -0.0994,
+    "genre": "사진",
+    "startDate": "2026-10-14",
+    "endDate": "2027-02-21",
+    "price": null,
+    "priceText": "일반 £20",
+    "description": "사진을 그림처럼 다루던 '픽토리얼리즘'을 세계적 흐름으로 살피는 첫 대규모 전시입니다. 80명이 넘는 작가의 희귀 인화 200여 점과 테이트 소장품이 함께 나옵니다.",
+    "url": "https://www.tate.org.uk/whats-on/tate-modern/light-and-magic",
+    "address": "Bankside, London SE1 9TG",
+    "keywords": [
+      "테이트모던",
+      "Tate Modern"
+    ],
+    "source": "manual"
   }
 ]

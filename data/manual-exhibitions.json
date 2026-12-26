@@ -10790,5 +10790,164 @@
       "Regards Croises"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-sol-lewitt-open-structure-2026",
+    "title": "솔 르윗 개인전 《Sol LeWitt: Open Structure》",
+    "venue": "아모레퍼시픽미술관",
+    "city": "서울",
+    "lat": 37.5288,
+    "lon": 126.9684,
+    "genre": "조각·설치",
+    "startDate": "2026-09-01",
+    "endDate": "2027-02-28",
+    "price": 18000,
+    "description": "개념미술가 솔 르윗(1928–2007)의 국내 첫 대규모 개인전입니다. 벽 드로잉 13점과 구조물·회화·판화·사진·아카이브 등 45점을 보여 주며, 벽 드로잉은 작가의 지시문에 따라 미술 전공생들이 직접 그렸습니다. 월요일·1월 1일 휴관.",
+    "url": "https://www.apgroup.com/int/ko/news/2026-08-21-2.html",
+    "address": "서울 용산구 한강대로 100",
+    "keywords": [
+      "아모레퍼시픽 미술관",
+      "APMA",
+      "Amorepacific Museum of Art",
+      "Sol LeWitt",
+      "솔르윗"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-giorgio-morandi-thehyundai-2026",
+    "title": "〈조르조 모란디 GIORGIO MORANDI〉",
+    "venue": "더현대 서울 6층 ALT.1",
+    "city": "서울",
+    "lat": 37.5259,
+    "lon": 126.9284,
+    "genre": "회화",
+    "startDate": "2026-11-21",
+    "endDate": "2027-03-01",
+    "price": 24000,
+    "description": "병과 화병 같은 정물을 되풀이해 그린 이탈리아 화가 조르조 모란디의 회고전으로, 볼로냐 모란디 미술관과 함께 유화·에칭·드로잉·수채화 약 80점을 선보입니다. 우피치 미술관 소장 자화상(1924)이 국내에 처음 공개되고, 작업실의 사물과 에칭 동판 등도 함께 볼 수 있습니다.",
+    "thumbnail": "https://ticketimage.interpark.com/Play/image/large/26/26016815_p.gif",
+    "url": "https://design.co.kr/article/183753/",
+    "address": "서울 영등포구 여의대로 108",
+    "keywords": [
+      "더현대서울",
+      "알트원",
+      "ALT1",
+      "The Hyundai Seoul",
+      "모란디"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-uffizi-botticelli-hangaram-2027",
+    "title": "우피치미술관 특별전: 보티첼리, 르네상스의 서막을 열다",
+    "venue": "예술의전당 한가람미술관 제1·2전시실",
+    "city": "서울",
+    "lat": 37.4786,
+    "lon": 127.0115,
+    "genre": "회화",
+    "startDate": "2027-01-22",
+    "endDate": "2027-05-30",
+    "price": 25000,
+    "description": "피렌체 우피치 미술관과 함께 보티첼리와 르네상스 회화를 소개하는 특별전으로, 한가람미술관 재개관을 여는 전시입니다. 월요일 휴관, 오후 6시 입장 마감.",
+    "thumbnail": "https://www.sac.or.kr/site/main/file/thumbnail/uu/c02990ce58cc46579c71f6f9ca687980",
+    "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82980",
+    "address": "서울 서초구 남부순환로 2406",
+    "keywords": [
+      "예술의전당",
+      "한가람미술관",
+      "Uffizi",
+      "Botticelli",
+      "보티첼리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-chiharu-shiota-heredium-2026",
+    "title": "시오타 치하루 개인전 《기억의 빛 속으로 In the Light of Memory》",
+    "venue": "헤레디움 (아트사이트 소제와 함께)",
+    "city": "대전",
+    "lat": 36.3299,
+    "lon": 127.433,
+    "genre": "조각·설치",
+    "startDate": "2026-08-30",
+    "endDate": "2027-02-21",
+    "price": 15000,
+    "description": "베를린에서 활동하는 설치미술가 시오타 치하루가 붉은 실·검은 실로 기억과 존재, 삶과 상실을 엮어 낸 대형 설치와 영상·조각·드로잉을 보여 줍니다. 대전 원도심(소제동·인동)에서 영감을 받은 신작이 처음 공개되며, 헤레디움과 아트사이트 소제 두 곳을 오가며 봅니다. 월·화요일 휴관.",
+    "url": "https://sports.khan.co.kr/en/article/202608280240017",
+    "address": "대전 동구 대전로 735",
+    "keywords": [
+      "HEREDIUM",
+      "헤레디움",
+      "Chiharu Shiota",
+      "시오타치하루",
+      "아트사이트 소제"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-total-museum-korean-art-year-zero-2026",
+    "title": "《한국미술 0년: 42개의 이야기》",
+    "venue": "토탈미술관",
+    "city": "서울",
+    "lat": 37.6114,
+    "lon": 126.9746,
+    "genre": "기타",
+    "startDate": "2026-10-16",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "description": "국내 첫 사립미술관인 토탈미술관 50주년 기념전으로, 67명(팀)의 작품을 미술사 순서에 매이지 않고 펼쳐 놓습니다. 박서보·백남준·김구림·이건용·이승택·김윤신·차학경 같은 원로 작가와 새로운 작가가 한자리에 놓입니다.",
+    "thumbnail": "https://www.harpersbazaar.co.kr/resources/online/thumbnail/fw/2026/11/01/617dc0ce-8b5f-4df9-9fd1-2f8e0caf5859.jpg",
+    "url": "https://www.harpersbazaar.co.kr/artwalk/exhibitions/detail/1912370",
+    "address": "서울 종로구 평창32길 8",
+    "keywords": [
+      "토탈 미술관",
+      "Total Museum of Contemporary Art",
+      "한국미술0년"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-thibaud-herem-groundseesaw-hannam-2026",
+    "title": "〈티보 에렘: 어느 마법 같은 하루〉",
+    "venue": "그라운드시소 한남",
+    "city": "서울",
+    "lat": 37.5367,
+    "lon": 127.0076,
+    "genre": "회화",
+    "startDate": "2026-12-11",
+    "endDate": "2027-05-16",
+    "price": null,
+    "description": "건축물과 풍경을 섬세한 선으로 그리는 프랑스 일러스트레이터 티보 에렘의 전시입니다. 하루의 흐름을 따라 그의 드로잉 세계를 보여 줍니다.",
+    "url": "https://design.co.kr/article/185948/",
+    "address": "서울 용산구 한남대로 91",
+    "keywords": [
+      "Thibaud Herem",
+      "Groundseesaw Hannam",
+      "그라운드 시소"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-hanji-power-shinsegae-heritage-2026",
+    "title": "〈한지의 능력〉",
+    "venue": "신세계 본점 더 헤리티지 (신세계갤러리)",
+    "city": "서울",
+    "lat": 37.5609,
+    "lon": 126.981,
+    "genre": "공예",
+    "startDate": "2026-11-25",
+    "endDate": "2027-01-24",
+    "price": null,
+    "description": "한지를 전통 재료에 머물지 않는 소재로 보고 힘·보존성·숨·일상이라는 네 가지 주제로 엮은 디자인·공예 전시입니다. 강성찬, 윤이서, 장영철, 장유진, 아란백, 유주얼, 정진주 일곱 작가·디자이너가 배접·능화·지호공예 기법을 거울, 병풍, 가구, 옷과 조형물로 풀어냈습니다.",
+    "url": "https://design.co.kr/article/185948/",
+    "address": "서울 중구 남대문로 42",
+    "keywords": [
+      "신세계갤러리",
+      "더헤리티지",
+      "신세계백화점 본점",
+      "한지"
+    ],
+    "source": "manual"
   }
 ]
