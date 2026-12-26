@@ -10949,5 +10949,253 @@
       "한지"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-kim-myungsik-sejong-museum-2026",
+    "title": "김명식 기획초대전",
+    "venue": "세종뮤지엄갤러리 (세종대학교 대양AI센터)",
+    "city": "서울",
+    "lat": 37.5509,
+    "lon": 127.0748,
+    "genre": "회화",
+    "startDate": "2026-12-16",
+    "endDate": "2027-01-03",
+    "price": 0,
+    "description": "서양화가 김명식의 유화·판화·드로잉·조각 100여 점을 모은 기획초대전입니다. 뉴욕에 살 때 지하철 창밖으로 본 색색의 작은 집들에서 출발한 〈East Side Story〉 연작과 최근의 〈Countryside〉 연작을 통해 서로 다른 사람들이 함께 사는 모습을 그립니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-ed1a1669bcb436a0ac15bad70fe2dcf9_47f0298de6b66dd111bb94702822d38538071c3e_600x0.webp",
+    "url": "https://artnet.kr/p/solo-exhibitions/1691",
+    "address": "서울 광진구 능동로 209",
+    "keywords": [
+      "세종대학교",
+      "세종대 갤러리",
+      "세종뮤지엄"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-hedwig-open-selection-2027",
+    "title": "HEDWIG OPEN SELECTION 2027",
+    "venue": "헤드비갤러리",
+    "city": "성남",
+    "lat": 37.3925,
+    "lon": 127.0805,
+    "genre": "회화",
+    "startDate": "2027-01-06",
+    "endDate": "2027-02-20",
+    "price": 0,
+    "description": "공모로 고른 작가 8명(고윤정·서채하·안완기·오흥배·이주이·정미정·Quynh Anh Le·Rebecca Oh)의 회화와 조각을 보여 주는 단체전입니다. 구상과 추상을 오가는 서로 다른 작업 세계를 한자리에서 만날 수 있습니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-a3762e9e342d0a1763b8e5f821510bc8_6e7347c98ec03f832044538a6a3d320d46794a10_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1511",
+    "address": "경기 성남시 분당구 운중로146번길 13",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "헤드비",
+      "Hedwig Gallery"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-red-silk-road-conte-rosso-jeju-2026",
+    "title": "레드실크로드展",
+    "venue": "Conte Rosso Korea 제주",
+    "city": "제주",
+    "lat": 33.2556,
+    "lon": 126.4018,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-14",
+    "price": 0,
+    "description": "작가 11명의 민화와 불화를 세 주에 걸쳐 차례로 보여 주는 단체전입니다. 1·2부는 민화, 3부는 불화로 꾸며지며, 2027년 2월 이탈리아 밀라노 전시로 이어질 작품들을 먼저 선보입니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-12c4a7d553ddcfe89950d42a3f641f27_8UfIbvqy_3f18078fb92dec87def29b1e27c86798d33da526_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1507",
+    "address": "제주 서귀포시 예래해안로 550",
+    "keywords": [
+      "콘테로쏘",
+      "콘테로소",
+      "민화",
+      "불화"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-armleder-ooyang-2026",
+    "title": "존 M 암레더 《IT Doesn't Matter》",
+    "venue": "우양미술관 제2전시실",
+    "city": "경주",
+    "lat": 35.8399,
+    "lon": 129.2859,
+    "genre": "조각·설치",
+    "startDate": "2026-12-18",
+    "endDate": "2027-05-30",
+    "price": 15000,
+    "description": "스위스 작가 존 M 암레더의 50여 년 작업을 돌아보는 국내 첫 대규모 회고전으로, 37점이 나옵니다. 가구 조각, 기하 추상, 벽화와 공간 설치를 다섯 갈래로 나눠 회화와 조각, 순수미술과 장식의 경계를 가볍게 흔드는 작업을 보여 줍니다. 관람료는 소장품전 통합권 기준입니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_zjVeywun_98be59c056df8f7aa8ed5097cd6a6552e7b8c21f_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1679",
+    "address": "경북 경주시 보문로 484-7",
+    "keywords": [
+      "John M Armleder",
+      "암레더",
+      "우양"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-sexy-flowers-cheongyu-2026",
+    "title": "김창훈 개인전 《Sexy Flowers (꽃과 음악)》",
+    "venue": "청유갤러리",
+    "city": "제주",
+    "lat": 33.3695,
+    "lon": 126.3307,
+    "genre": "회화",
+    "startDate": "2026-12-15",
+    "endDate": "2027-01-10",
+    "price": 0,
+    "description": "록밴드 산울림의 베이시스트 김창훈의 첫 회화 개인전입니다. 캔버스를 악보처럼 다루며, 강한 원색과 굵은 검은 붓질, 되풀이되는 원으로 꽃과 음악의 리듬을 그렸습니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_X4CWbJhE_c0b49be74c17b9a8c053a2c68039ce493848b897_600x0.webp",
+    "url": "https://artnet.kr/p/solo-exhibitions/1673",
+    "address": "제주 제주시 한림읍 금악목장길 2",
+    "keywords": [
+      "산울림",
+      "김창훈"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-bang-uigeol-cheongmok-2026",
+    "title": "목정 방의걸",
+    "venue": "청목미술관",
+    "city": "전주",
+    "lat": 35.8229,
+    "lon": 127.1456,
+    "genre": "회화",
+    "startDate": "2026-12-15",
+    "endDate": "2027-01-10",
+    "price": 0,
+    "description": "원로 수묵화가 목정 방의걸이 마음에 담아 온 풍경을 먹의 번짐과 여백으로 풀어낸 개인전입니다. 신작과 소품 30여 점이 나오며, 바깥 풍경을 옮기던 데서 안쪽의 심상을 그리는 쪽으로 옮겨 간 작업을 볼 수 있습니다. 제3회 청목 수묵화 미술상 수상을 기념하는 전시이기도 합니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_CFmuJT5d_bdc8d206145d8feccdd770137c892a8b09cf0d34_600x0.webp",
+    "url": "https://artnet.kr/p/solo-exhibitions/1672",
+    "address": "전북 전주시 완산구 팔달로 232",
+    "keywords": [
+      "방의걸",
+      "수묵화"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-im-geunwoo-art-zoo-chuncheon-2026",
+    "title": "임근우의 ART ZOO",
+    "venue": "춘천문화예술회관 전시장",
+    "city": "춘천",
+    "lat": 37.8726,
+    "lon": 127.7294,
+    "genre": "회화",
+    "startDate": "2026-12-17",
+    "endDate": "2027-02-02",
+    "price": 0,
+    "description": "전시장을 작가의 작업실로 바꾼 임근우 개인전으로, 회화·드로잉·대형 설치 150여 점이 나옵니다. 작가가 수요일부터 일요일까지 현장에서 춘천·강원의 선사 유적을 담은 가로 12m 대작을 그려 가는 과정을 직접 볼 수 있습니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_ExniSw7G_d361aeda4ba0640347f943cbd34340da8a8ef59f_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1669",
+    "address": "강원 춘천시 효자상길5번길 13",
+    "keywords": [
+      "춘천문화재단",
+      "임근우"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-yoon-sangyoon-joeun-2027",
+    "title": "윤상윤 개인전",
+    "venue": "갤러리조은",
+    "city": "서울",
+    "lat": 37.538,
+    "lon": 127.0007,
+    "genre": "회화",
+    "startDate": "2027-01-21",
+    "endDate": "2027-02-20",
+    "price": 0,
+    "description": "양손으로 그리는 화가 윤상윤의 개인전입니다. 오른손으로는 르네상스식 덧칠로 꼼꼼히 짠 구상화를, 왼손으로는 자유로운 드로잉을 그리며 의식과 무의식 사이의 긴장을 보여 줍니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_yCk23FYq_fa847fae3185f4605c8828dc33ced998d02e05a6_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1657",
+    "address": "서울 용산구 이태원로55가길 3",
+    "keywords": [
+      "갤러리 조은",
+      "Gallery Joeun"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-weejeongseon-hartlab-2027",
+    "title": "위정선 개인전 《Somewhere Between》",
+    "venue": "현대백화점 무역센터점 H. art LAB (8층)",
+    "city": "서울",
+    "lat": 37.5085,
+    "lon": 127.0597,
+    "genre": "회화",
+    "startDate": "2027-01-03",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "description": "현실과 환상이 만나는 해 질 녘의 숲을 그린 위정선 작가의 유화 개인전입니다. 토끼 같은 생명체가 함께 사는 숲에서 '사이'를 빈틈이 아니라 서로 다른 것들이 머무는 자리로 그립니다. 헤드비갤러리가 기획했고 관람 시간은 백화점 영업시간을 따릅니다.",
+    "url": "https://artnet.kr/p/solo-exhibitions/1714",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-0cef1a82e7fad90443d0b02fc05e1059_b492b37e352bf9092d3fe66a8b3e7a68e1bcde94_600x0_jpg.jpg",
+    "address": "서울 강남구 테헤란로 517",
+    "keywords": [
+      "현대백화점",
+      "무역센터",
+      "에이치아트랩",
+      "H.art LAB",
+      "헤드비갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kimyunyoung-djmbc-gallerym-2026",
+    "title": "김윤영 첫 번째 개인전 《여백에 마음을 담다》",
+    "venue": "대전MBC 갤러리M",
+    "city": "대전",
+    "lat": 36.3747,
+    "lon": 127.3873,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-31",
+    "price": null,
+    "description": "중학교 국어 교사로 일하다 은퇴한 김윤영 작가의 첫 개인전으로, 한국화와 유화 60여 점을 선보입니다. 자연과 삶의 가치, 자기 성찰을 다루며 빈자리(여백)가 더 깊은 마음을 전한다는 생각을 담았습니다.",
+    "url": "https://tjmbc.co.kr/ExhibitionSchedule",
+    "thumbnail": "https://gongjeon.kr/web/product/big/202612/90c8301c7ffbab37b0793963e476edbc.jpg",
+    "address": "대전 유성구 엑스포로 161",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "갤러리M",
+      "대전MBC",
+      "대전엠비씨"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-ryoji-ikeda-house-of-refuge-2026",
+    "title": "료지 이케다 개인전 (Ryoji Ikeda)",
+    "venue": "하우스오브레퓨즈 (House of Refuge)",
+    "city": "제주",
+    "lat": 33.444,
+    "lon": 126.364,
+    "genre": "미디어",
+    "startDate": "2026-09-24",
+    "endDate": "2027-01-18",
+    "price": 23000,
+    "description": "데이터를 소리와 빛으로 바꾸는 일본 미디어 아티스트 료지 이케다의 작업을 버려졌던 건물을 고친 약 1,000㎡ 공간에 펼친 전시입니다. 인간 게놈 데이터가 천장에 흐르는 25m 복도 〈the critical paths〉, 중정의 자연광을 끌어들인 〈slit〉 연작 등을 볼 수 있습니다.",
+    "url": "https://www.eyesmag.com/posts/165208/ryoji-ikeda-exhibition-jeju",
+    "thumbnail": "https://cdn.eyesmag.com/content/uploads/posts/2026/09/05/cropped-61932df8.jpg",
+    "address": "제주 제주시 애월읍 하소로 735",
+    "keywords": [
+      "료지이케다",
+      "Ryoji Ikeda",
+      "하우스 오브 레퓨즈",
+      "House of Refuge",
+      "애월"
+    ],
+    "source": "manual"
   }
 ]

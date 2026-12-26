@@ -1426,5 +1426,16 @@
     "lon": 128.677,
     "url": "https://www.idomin.com/news/articleView.html?idxno=2022768",
     "note": "창원 의창구의 대안공간, 지하 전시실 (주소 창원시 의창구 용지로293번길 13; 최근: 2026 제4회 우리동네 아트페어–크리스마스 선물전 2026-12-22~12-27, 경남도민일보·경남신문 보도)"
+  },
+  {
+    "id": "gallery-tya",
+    "name": "갤러리 TYA (THEREYOUARE)",
+    "search": "갤러리 TYA 자하문로5길",
+    "area": "자하문로5길",
+    "lat": 37.5793,
+    "lon": 126.9707,
+    "url": "https://tya.kr/",
+    "instagram": "https://www.instagram.com/thereyouare_tya/",
+    "note": "서촌의 작은 현대미술 갤러리로, 달마다 전시 공모를 열어 젊은 작가 팀을 소개한다."
   }
 ]
