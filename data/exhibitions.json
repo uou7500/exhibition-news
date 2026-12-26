@@ -223,23 +223,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-412770",
-    "title": "김주원, 심다은, 이연미 <사실의 말투 According to>",
-    "venue": "16아카이브",
-    "city": "서울",
-    "lat": 37.5633707166453,
-    "lon": 126.998842453489,
-    "genre": "기타",
-    "startDate": "2026-12-09",
-    "endDate": "2026-12-27",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/3c0d37fbb1324e2f9bb37039f82580b6.png",
-    "url": "https://16akaiv.com/exhibitions/according-to",
-    "address": "서울특별시 중구 퇴계로45길 31-15 2층 16아카이브",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-413348",
     "title": "[아트플러그 연수] 홍해은 개인전《액자식 구성 2》",
     "venue": "연수문화재단",
@@ -254,6 +237,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121121282543641.jpg",
     "url": "https://www.ysfac.or.kr/user/cultural/events_view.php?sq=425&amp;search=YToxOntzOjEwOiJldmVudF9jb2RlIjtzOjk6IjAwMjAwMjAwMyI7fQ==",
     "address": "인천광역시 연수구 원인재로 115 연수구청 별관 3층",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-412770",
+    "title": "김주원, 심다은, 이연미 <사실의 말투 According to>",
+    "venue": "16아카이브",
+    "city": "서울",
+    "lat": 37.5633707166453,
+    "lon": 126.998842453489,
+    "genre": "기타",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-27",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/3c0d37fbb1324e2f9bb37039f82580b6.png",
+    "url": "https://16akaiv.com/exhibitions/according-to",
+    "address": "서울특별시 중구 퇴계로45길 31-15 2층 16아카이브",
     "source": "culture.go.kr"
   },
   {
@@ -305,40 +305,6 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121721271720818.jpg",
     "url": "https://www.gica.or.kr/Ani/M20000/M20300/boardView?board_key=12720&amp;page=1",
     "address": "강원특별자치도 춘천시 서면 박사로 854 애니메이션박물관",
-    "source": "culture.go.kr"
-  },
-  {
-    "id": "culture-414684",
-    "title": "정오경, 복을 쌓다",
-    "venue": "겸재정선미술관",
-    "city": "서울",
-    "lat": 37.57221395864607,
-    "lon": 126.83847679394061,
-    "genre": "기타",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-27",
-    "price": 1000,
-    "priceText": "성인 1,000원 / 청소년 및 군경 500원",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/1fc9547fba164fc6b5a22908b847bbeb.jpg",
-    "url": "https://culture.gangseo.seoul.kr/gsfc/culture/kgallery/display/view.do?menuNo=800067&amp;cultureSn=274",
-    "address": "서울특별시 강서구 양천로47길 36 겸재정선미술관",
-    "source": "culture.go.kr"
-  },
-  {
-    "id": "culture-414685",
-    "title": "진희란, 山路(산로)",
-    "venue": "겸재정선미술관",
-    "city": "서울",
-    "lat": 37.57221395864607,
-    "lon": 126.83847679394061,
-    "genre": "기타",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-27",
-    "price": 1000,
-    "priceText": "성인 1,000원 / 청소년 및 군경 500원",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/4b896fc2485c4e88827e2dfe3432cfdf.jpg",
-    "url": "https://www.gangseo.seoul.kr/munhwa/mh010101/view?showSn=417&amp;curPage=&amp;srchKey=&amp;srchText=&amp;srchBeginDt=&amp;srchEndDt=",
-    "address": "서울특별시 강서구 양천로47길 36 겸재정선미술관",
     "source": "culture.go.kr"
   },
   {
@@ -444,23 +410,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-413918",
-    "title": "[룩인사이드갤러리] 우리를 살게 하는 것",
-    "venue": "강남문화재단",
-    "city": "서울",
-    "lat": 37.51632112050374,
-    "lon": 127.04231377611299,
-    "genre": "기타",
-    "startDate": "2026-12-16",
-    "endDate": "2026-12-28",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121621261790907.jpg",
-    "url": "https://www.gangnam.go.kr/office/gfac/board/gfac_artcube_02/522/view.do?mid=gfac_artcube_02",
-    "address": "서울특별시 강남구 선릉로 668 강남문화재단",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-414140",
     "title": "조성호 개인전 &ldquo;반풍경 - 들판을 위에 두다&rdquo;",
     "venue": "인사아트센터",
@@ -475,6 +424,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121721271737656.jpg",
     "url": "https://gjartmuse.jeonnam-gwangju.go.kr/pj/pjExhibit.php?pageID=artmuse0209000000&amp;action=view&amp;exhiCd=004&amp;exhiTp=N&amp;lang=KOR&amp;eSeq=965",
     "address": "서울특별시 종로구 인사동길 41-1 인사아트센터",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-413918",
+    "title": "[룩인사이드갤러리] 우리를 살게 하는 것",
+    "venue": "강남문화재단",
+    "city": "서울",
+    "lat": 37.51632112050374,
+    "lon": 127.04231377611299,
+    "genre": "기타",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-28",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121621261790907.jpg",
+    "url": "https://www.gangnam.go.kr/office/gfac/board/gfac_artcube_02/522/view.do?mid=gfac_artcube_02",
+    "address": "서울특별시 강남구 선릉로 668 강남문화재단",
     "source": "culture.go.kr"
   },
   {
@@ -530,23 +496,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-413718",
-    "title": "Grass Kaleidoscope",
-    "venue": "두루아트스페이스",
-    "city": "서울",
-    "lat": 37.5989391143112,
-    "lon": 126.959396386305,
-    "genre": "기타",
-    "startDate": "2026-12-15",
-    "endDate": "2026-12-29",
-    "price": 0,
-    "priceText": "무료",
-    "description": "강보원 개인전 ⟪Grass Kaleidosope(풀의 만화경)⟫\n\n우리가 무심코 드러내는 작은 습관들, 일상 속에서 반복하는 관습들. 우리 삶을 둘러싼 크고 작은 행위들은 저마다의 방식으로 우리에게 영향을 미쳐왔다.\n\n살아오며 쌓아온 경험의 총체는 푸르고 생명력 넘치는 풀밭과도 같다. 사소한 만남에서부터 세계를 바라보는 관점을 뒤바꾼 사건에 이르기까지, 모든 경험은 한 줄기의 가느다란 풀잎으로 존재한다. 언뜻 보기에 풀잎 하나는 하찮고, 보잘것없으며, 때로는 무미건조해 보인다. 우리는 대부분의 시간 동안 그 하나하나를 기억하지 못하며, 어떤 것은 불편함이나 짐으로 남기도 한다. 때로는 너무 오래 들여다보는 것만으로도 아픔을 느낀다.\n\n그러나 모든 풀잎은 저마다 풀밭을 이루는 데 기여한다. 우리가 저지른 실수와 우리 곁을 스쳐 지나갔거나 여전히 머물러 있는 사람들이 남긴 상처를 온전히 지나쳐 보기란 쉽지 않다. 하지만 한 걸음 물러서서 우리가 그토록 애써 지켜온 풍경을 바라보지 않는다면, 그 풀밭이 품고 있는 풍요로움을 온전히 누릴 수 없을 것이다. 어떤 풀잎은 생기를 잃었고, 어떤 것은 꺾였으며, 또 어떤 것은 시들었다. 그러나 여전히 수많은 풀잎은 푸르며 살아가기를 원한다. 이들은 더욱 깊이 뿌리를 내리고, 앞으로 마주할 시련과 역경을 견뎌낼 자양분이 되어줄 것이다. 시간이 흐르면서 풀밭은 우리가 새롭게 마주하는 수많은 경험과 함께 자라난다.\n\n《Grass Kaleidoscope》는 하나의 디딤돌이다. 또다시 실수하지 않기 위해 사소한 것들에 몰두하는 데서 벗어나, 새로운 경험을 향해 나아가기를 권한다. 이곳에 펼쳐진 이미지들은 크든 작든 나의 풀밭에서 비롯된 것들이다.\n\n그 모든 것은 결국 같은 언덕에서 자라났다.\n\nLittle habits that we show, or the certain traditions we participate in. The actions you surround yourself with have affected you in some way.\n\nThe scope of lived experience is similar to a lush and vibrant field of grass. Every small encounter, and great perspective changing event, is to be represented by an individual fine blade of grass. Perhaps at first glance, the single piece of grass is insignificant, underwhelming, and perhaps dull. You may not remember each one most of the time, and maybe it serves more as an inconvenience or burden. And sometimes, it even hurts when you focus on it for too long.\n\nHowever, every strand partakes in building the field. It’s difficult to completely look past our errors, or even the ones left behind by the people who came and went, or even stayed. But we can not truly reap the bounty of the field without taking a step back and seeing what we have worked so hard on keeping alive. Some blades are dull, some broken, and others wilted. But many are green and want to live. They will grow deeper roots, and supply water to the other trials and tribulations that may come your way. As time continues, the field grows alongside the many new experiences you gain.\n\nGrass Kaleidoscope is a stepping stone. To take a step back from focusing on the nuances that prevent making new mistakes, but to encourage seeking new experiences. Images which stem from my field of grass, both grand or small. Regardless, they all come from the same hill.\n\n2026.12.15. - 12.29.",
-    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026121521181981862.jpg",
-    "url": "http://www.duruartspace.co.kr",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-409624",
     "title": "INFINITE COORDINATE - 무한 좌표",
     "venue": "소요 갤러리",
@@ -561,6 +510,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/ff9fdaeb058b49f9bfdcdff9f255c3b9.jpg",
     "url": "https://soyogallery.kr/",
     "address": "대구광역시 동구 아양로 43 3층 소요갤러리",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-413718",
+    "title": "Grass Kaleidoscope",
+    "venue": "두루아트스페이스",
+    "city": "서울",
+    "lat": 37.5989391143112,
+    "lon": 126.959396386305,
+    "genre": "기타",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-29",
+    "price": 0,
+    "priceText": "무료",
+    "description": "강보원 개인전 ⟪Grass Kaleidosope(풀의 만화경)⟫\n\n우리가 무심코 드러내는 작은 습관들, 일상 속에서 반복하는 관습들. 우리 삶을 둘러싼 크고 작은 행위들은 저마다의 방식으로 우리에게 영향을 미쳐왔다.\n\n살아오며 쌓아온 경험의 총체는 푸르고 생명력 넘치는 풀밭과도 같다. 사소한 만남에서부터 세계를 바라보는 관점을 뒤바꾼 사건에 이르기까지, 모든 경험은 한 줄기의 가느다란 풀잎으로 존재한다. 언뜻 보기에 풀잎 하나는 하찮고, 보잘것없으며, 때로는 무미건조해 보인다. 우리는 대부분의 시간 동안 그 하나하나를 기억하지 못하며, 어떤 것은 불편함이나 짐으로 남기도 한다. 때로는 너무 오래 들여다보는 것만으로도 아픔을 느낀다.\n\n그러나 모든 풀잎은 저마다 풀밭을 이루는 데 기여한다. 우리가 저지른 실수와 우리 곁을 스쳐 지나갔거나 여전히 머물러 있는 사람들이 남긴 상처를 온전히 지나쳐 보기란 쉽지 않다. 하지만 한 걸음 물러서서 우리가 그토록 애써 지켜온 풍경을 바라보지 않는다면, 그 풀밭이 품고 있는 풍요로움을 온전히 누릴 수 없을 것이다. 어떤 풀잎은 생기를 잃었고, 어떤 것은 꺾였으며, 또 어떤 것은 시들었다. 그러나 여전히 수많은 풀잎은 푸르며 살아가기를 원한다. 이들은 더욱 깊이 뿌리를 내리고, 앞으로 마주할 시련과 역경을 견뎌낼 자양분이 되어줄 것이다. 시간이 흐르면서 풀밭은 우리가 새롭게 마주하는 수많은 경험과 함께 자라난다.\n\n《Grass Kaleidoscope》는 하나의 디딤돌이다. 또다시 실수하지 않기 위해 사소한 것들에 몰두하는 데서 벗어나, 새로운 경험을 향해 나아가기를 권한다. 이곳에 펼쳐진 이미지들은 크든 작든 나의 풀밭에서 비롯된 것들이다.\n\n그 모든 것은 결국 같은 언덕에서 자라났다.\n\nLittle habits that we show, or the certain traditions we participate in. The actions you surround yourself with have affected you in some way.\n\nThe scope of lived experience is similar to a lush and vibrant field of grass. Every small encounter, and great perspective changing event, is to be represented by an individual fine blade of grass. Perhaps at first glance, the single piece of grass is insignificant, underwhelming, and perhaps dull. You may not remember each one most of the time, and maybe it serves more as an inconvenience or burden. And sometimes, it even hurts when you focus on it for too long.\n\nHowever, every strand partakes in building the field. It’s difficult to completely look past our errors, or even the ones left behind by the people who came and went, or even stayed. But we can not truly reap the bounty of the field without taking a step back and seeing what we have worked so hard on keeping alive. Some blades are dull, some broken, and others wilted. But many are green and want to live. They will grow deeper roots, and supply water to the other trials and tribulations that may come your way. As time continues, the field grows alongside the many new experiences you gain.\n\nGrass Kaleidoscope is a stepping stone. To take a step back from focusing on the nuances that prevent making new mistakes, but to encourage seeking new experiences. Images which stem from my field of grass, both grand or small. Regardless, they all come from the same hill.\n\n2026.12.15. - 12.29.",
+    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026121521181981862.jpg",
+    "url": "http://www.duruartspace.co.kr",
     "source": "culture.go.kr"
   },
   {
@@ -649,23 +615,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-413202",
-    "title": "2026 디지털아트 컬처랩 쇼케이스 《오픈 랩(OPEN LAB)》",
-    "venue": "광주미디어아트 플랫폼",
-    "city": "광주",
-    "lat": 35.14839069232047,
-    "lon": 126.90809133496894,
-    "genre": "미디어",
-    "startDate": "2026-12-10",
-    "endDate": "2026-12-30",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/558d15fac53a477e9e733cdc817f71a5.png",
-    "url": "https://gmap.gwangju.go.kr/",
-    "address": "전남광주통합특별시 남구 천변좌로338번길 7 광주미디어아트 플랫폼",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-412985",
     "title": "부평구문화재단 출범 20주년 기념 아카이브전",
     "venue": "부평아트센터",
@@ -680,6 +629,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/f4fbf4cd49964933b843b1bbc8c6ddbc.png",
     "url": "https://www.bpcf.or.kr/bpcf/pgm/perform/display/view.do?menuNo=200032&amp;pageIndex=1&amp;year=2026&amp;month=12&amp;direction=&amp;prfrmIdx=5536&amp;ptyCd=&amp;kindCd=&amp;searchKeyword=",
     "address": "인천광역시 부평구 아트센터로 166 부평아트센터",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-413202",
+    "title": "2026 디지털아트 컬처랩 쇼케이스 《오픈 랩(OPEN LAB)》",
+    "venue": "광주미디어아트 플랫폼",
+    "city": "광주",
+    "lat": 35.14839069232047,
+    "lon": 126.90809133496894,
+    "genre": "미디어",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-30",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/558d15fac53a477e9e733cdc817f71a5.png",
+    "url": "https://gmap.gwangju.go.kr/",
+    "address": "전남광주통합특별시 남구 천변좌로338번길 7 광주미디어아트 플랫폼",
     "source": "culture.go.kr"
   },
   {
@@ -698,40 +664,6 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026121421262815959.jpg",
     "url": "http://www.zeinxeno.co.kr",
     "address": "서울특별시 종로구 자하문로10길 9-4 서울 종로구 자하문로10길 9-4",
-    "source": "culture.go.kr"
-  },
-  {
-    "id": "culture-414009",
-    "title": "《가만하고도 요란한》",
-    "venue": "청주시립도서관 청주미술창작스튜디오",
-    "city": "청주",
-    "lat": 36.6123654231032,
-    "lon": 127.50588341383468,
-    "genre": "기타",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-30",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/f092ee4dffc74b67b925dc3e52a74250.png",
-    "url": "https://cmoa.cheongju.go.kr/cjas/speclExbiView.do?key=105&amp;exbiNo=875&amp;pageUnit=10&amp;searchCnd=all&amp;searchKrwd=&amp;pageIndex=1&amp;kindExhi=",
-    "address": "충청북도 청주시 상당구 용암로 55 청주시립도서관",
-    "source": "culture.go.kr"
-  },
-  {
-    "id": "culture-414010",
-    "title": "《보내지 못한 페이지​​》",
-    "venue": "청주시립도서관 청주미술창작스튜디오",
-    "city": "청주",
-    "lat": 36.6123654231032,
-    "lon": 127.50588341383468,
-    "genre": "기타",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-30",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/268313537a434e5f8b260f6c5847b5c2.png",
-    "url": "https://cmoa.cheongju.go.kr/cjas/speclExbiView.do?key=105&amp;exbiNo=874&amp;pageUnit=10&amp;searchCnd=all&amp;searchKrwd=&amp;pageIndex=1&amp;kindExhi=",
-    "address": "충청북도 청주시 상당구 용암로 55 청주시립도서관",
     "source": "culture.go.kr"
   },
   {
@@ -1211,6 +1143,23 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-410369",
+    "title": "순천 창작예술촌 3호 「2026 조강훈 컬렉션 Ⅲ」 展",
+    "venue": "순천창작예술촌 장안창작마당",
+    "city": "광주",
+    "lat": 34.95473868667956,
+    "lon": 127.4804476289397,
+    "genre": "기타",
+    "startDate": "2026-11-11",
+    "endDate": "2026-12-31",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026120121185227429.jpg",
+    "url": "https://www.cfsc.or.kr/contents/news/news0103.asp#id=646",
+    "address": "전남광주통합특별시 순천시 금곡길 43 장안식당",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-409270",
     "title": "한국 근현대 미술거장 특별전 《100년의 울림》",
     "venue": "더 갤러리 호수",
@@ -1225,23 +1174,6 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/a7b561e208a94050b8a3419c39d9b60c.jpg",
     "url": "https://archivist.kr/exi?m=gov&amp;i=1795472053",
     "address": "서울특별시 송파구 송파나루길 166 신천동 32",
-    "source": "culture.go.kr"
-  },
-  {
-    "id": "culture-410137",
-    "title": "2026 K-뮤지엄 지역 순회 전시 및 투어 지원사업 <우주, 보이지 않는 것을 구성하는 방식 II>",
-    "venue": "국립중앙과학관",
-    "city": "대전",
-    "lat": 36.37620779663227,
-    "lon": 127.37523808598442,
-    "genre": "기타",
-    "startDate": "2026-11-25",
-    "endDate": "2026-12-31",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/b67ed833d69946ff8d26c19c6bfb1740.jpg",
-    "url": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&amp;mod=view&amp;no=2523882",
-    "address": "대전광역시 유성구 대덕대로 481 국립중앙과학관",
     "source": "culture.go.kr"
   },
   {
@@ -1260,6 +1192,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/11/show_2026112621172197322.jpg",
     "url": "http://www.gallerypalzo.com",
     "address": "대구광역시 수성구 용학로 145-3 대구 수성구 용학로 145-3",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-410137",
+    "title": "2026 K-뮤지엄 지역 순회 전시 및 투어 지원사업 <우주, 보이지 않는 것을 구성하는 방식 II>",
+    "venue": "국립중앙과학관",
+    "city": "대전",
+    "lat": 36.37620779663227,
+    "lon": 127.37523808598442,
+    "genre": "기타",
+    "startDate": "2026-11-25",
+    "endDate": "2026-12-31",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/b67ed833d69946ff8d26c19c6bfb1740.jpg",
+    "url": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&amp;mod=view&amp;no=2523882",
+    "address": "대전광역시 유성구 대덕대로 481 국립중앙과학관",
     "source": "culture.go.kr"
   },
   {
@@ -1571,23 +1520,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-414461",
-    "title": "NEO아트페어 + 네오아트센터 소장전",
-    "venue": "충북문화재단",
-    "city": "청주",
-    "lat": 36.6537824831177,
-    "lon": 127.483123867725,
-    "genre": "기타",
-    "startDate": "2026-12-09",
-    "endDate": "2027-01-09",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/c624c56047cf47a7b36285ab5b3501ce.jpg",
-    "url": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&amp;mod=view&amp;no=2538842",
-    "address": "충청북도 청주시 청원구 향군로94번길 7 충북문화재단",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-414462",
     "title": "[네오아트센터 기획전] 어느 한 컬렉터의 소장전",
     "venue": "충북문화재단",
@@ -1601,6 +1533,23 @@
     "priceText": "무료",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/80dc5906475d423b915a246dea4bac12.jpg",
     "url": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&amp;mod=view&amp;no=2538998",
+    "address": "충청북도 청주시 청원구 향군로94번길 7 충북문화재단",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-414461",
+    "title": "NEO아트페어 + 네오아트센터 소장전",
+    "venue": "충북문화재단",
+    "city": "청주",
+    "lat": 36.6537824831177,
+    "lon": 127.483123867725,
+    "genre": "기타",
+    "startDate": "2026-12-09",
+    "endDate": "2027-01-09",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/c624c56047cf47a7b36285ab5b3501ce.jpg",
+    "url": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&amp;mod=view&amp;no=2538842",
     "address": "충청북도 청주시 청원구 향군로94번길 7 충북문화재단",
     "source": "culture.go.kr"
   },
@@ -1622,6 +1571,24 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-412870",
+    "title": "From Here to There",
+    "venue": "갤러리조은",
+    "city": "서울",
+    "lat": 37.53803023093744,
+    "lon": 127.00073545569826,
+    "genre": "공예",
+    "startDate": "2026-12-17",
+    "endDate": "2027-01-09",
+    "price": 0,
+    "priceText": "무료",
+    "description": "갤러리조은은 2026년 12월 17일부터 2027년 1월 9일까지 최명애의 개인전 《From Here to There》를 개최한다. 이번 전시에서는 일상에서 마주하는 자연과의 교감, 그리고 그 순간 마음에 일어나는 감정을 색과 선으로 옮긴 회화 11점과 드로잉 15점 등 총 26점을 선보인다.\n\n최명애의 화면을 채우는 것은 거창한 풍경이 아니라 삶 가까이에 있는 자연이다. 달이 뜬 밤하늘과 눈 내리는 밤의 정적, 봄의 새순과 장마 뒤의 뭉게구름, 마당 감나무의 붉은 감, 잎이 진 뒤 드러나는 산의 골격까지. 특히 오랜 세월 제자리를 지켜온 노거수(老巨樹)는 작가가 \"시간이 빚어낸 예술품\"이라 부르는 대상으로, 굽고 갈라진 가지와 상처마다 새겨진 시간이 화면 위에 응축된다.\n\n그동안 사회에 대한 관심과 함께 출산과 생명, 모성, 집과 가정을 주제로 사회 속 가족의 의미를 탐구해 온 최명애는 자녀들이 분가한 뒤 자연을 관찰하고 향유하는 시간이 길어졌다. 최근 작업에서 그는 자연 앞에서 마주하는 생명의 신성함과 그때 느끼는 내면의 감정을 한층 깊이 들여다본다. 작가는 이러한 작업이 지금의 자신에게 더 솔직하다고 말한다.\n\n최명애가 화면에 담고자 하는 것은 대상의 생김새가 아니라 그 안에서 살아 움직이는 기운, 곧 기운생동(氣韻生動)이다. 그래서 그는 사실적인 재현이나 기하학적 구성보다 추상적이고 표현적인 조형 언어를 택한다. 조안 미첼, 세실리 브라운 등 추상표현주의 작가들과 최욱경의 작업에 관심을 두는 한편, 겸재 정선의 〈인왕제색도〉가 지닌 산의 견고함과 힘 있는 필력, 제백석 작품의 유려한 선과 추상적 질서에서도 영감을 얻는다. 하나의 양식에 머무르기보다 구름과 별, 꽃과 산을 넘나들며 그리는 그의 화면에는 글씨의 필치처럼 고유한 선과 색감이 배어 있다. 두 해째 겨울마다 다시 붓을 대고 있는 '눈 내리는 밤' 캔버스처럼, 오래 바라보고 머무는 시간 또한 작업의 일부다.\n\n전시 제목 《From Here to There》는 작가가 지나온 길이자 아직 정해지지 않은 앞으로의 방향을 뜻한다. 그때그때 자신에게 솔직한 목소리가 무엇인지 묻고 그에 맞는 조형 언어를 찾아가겠다는 최명애의 태도는, 작가 자신의 표현처럼 \"길을 찾는 구도자\"의 걸음을 닮았다. 연말연시에 열리는 이번 전시는 관객에게 일상의 자연 앞에 잠시 멈추어 서는 시간을 건넬 것이다.\n\n최명애(b. 1951)는 경상북도에서 태어나 서울대학교 미술대학 서양화과를 졸업했다. 이후 같은 대학 인문대학원과 미국 하와이대학교 미술대학원에서 회화를 전공해 석사 학위를 받았으며, 세종대학교, 경희대학교, 부산여자대학교, 강남대학교 등에서 후학을 가르쳤다. 2022년과 2023년 갤러리조은, 2024년 금호미술관에서 개인전을 열었으며, 키아프(Kiaf)와 아트부산 등 국내 주요 아트페어에도 꾸준히 소개되며 미술 시장에서 입지를 넓혀 가고 있다.",
+    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120921212137240.jpg",
+    "url": "http://www.galleryjoeun.com",
+    "address": "서울특별시 용산구 이태원로55가길 3 갤러리조은",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-413944",
     "title": "박준우, 카피탄 콜라치코프 2인전  《morph(morph(》",
     "venue": "OMG SEOUL",
@@ -1636,23 +1603,6 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/640da6a96095416181260adb25e7df65.gif",
     "url": "https://omg-kr.com/morphmorph",
     "address": "서울특별시 용산구 대사관로12길 8 지하층 101호",
-    "source": "culture.go.kr"
-  },
-  {
-    "id": "culture-407873",
-    "title": "서도호의 현장들",
-    "venue": "국립현대미술관 서울관",
-    "city": "서울",
-    "lat": 37.5786274905286,
-    "lon": 126.98010361777375,
-    "genre": "기타",
-    "startDate": "2026-11-11",
-    "endDate": "2027-01-10",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/01a40f8daade46d5b64827fef273a63d.png",
-    "url": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=1&amp;exhId=202610270002108",
-    "address": "서울특별시 종로구 삼청로 30 국립현대미술관 서울관",
     "source": "culture.go.kr"
   },
   {
@@ -1911,6 +1861,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/f38848f294cf4ed2b119c5d8e2995618.png",
     "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77679",
     "address": "서울특별시 서초구 남부순환로 2406 예술의전당(한가람디자인미술관)",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-412977",
+    "title": "독한 독백 The Obsessive Murmur",
+    "venue": "스페이스 소포라",
+    "city": "서울",
+    "lat": 37.567854858877,
+    "lon": 126.974177706329,
+    "genre": "기타",
+    "startDate": "2026-12-17",
+    "endDate": "2027-01-22",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/91b402072ce148b79faa42a6f5b8dc30.jpg",
+    "url": "https://www.spacesophora.com/",
+    "address": "서울특별시 중구 덕수궁길 114 스페이스 소포라",
     "source": "culture.go.kr"
   },
   {
@@ -2255,23 +2222,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-408664",
-    "title": "세상의 모든 것 - 시들고 피어나고 그렇게 살아가고",
-    "venue": "청주시립미술관",
-    "city": "청주",
-    "lat": 36.63471250225671,
-    "lon": 127.47829194581672,
-    "genre": "기타",
-    "startDate": "2026-11-17",
-    "endDate": "2027-02-09",
-    "price": 1000,
-    "priceText": "성인 1,000원 / 18세 이하 청소년, 65세 이상 어르신 무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/5821cbfdee0148ab9d842b2c766a0ca2.png",
-    "url": "https://cmoa.cheongju.go.kr/www/speclExbiView.do?key=63&amp;exbiNo=868&amp;pageUnit=10&amp;searchCnd=all&amp;searchKrwd=&amp;pageIndex=1&amp;kindExhi=",
-    "address": "충청북도 청주시 서원구 충렬로18번길 50 청주시립미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-414376",
     "title": "2026 청주시립미술관 미디어 프로젝트 《한우리: 포털》",
     "venue": "청주시립미술관",
@@ -2285,6 +2235,23 @@
     "priceText": "성인 1,000원 / 18세 이하 청소년, 65세 이상 어르신 무료",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/ea48723ff240452ba678cf8546a580e0.jpg",
     "url": "https://cmoa.cheongju.go.kr/www/speclExbiView.do?key=61&amp;exbiNo=869&amp;pageUnit=10&amp;searchCnd=all&amp;searchKrwd=&amp;pageIndex=1&amp;kindExhi=",
+    "address": "충청북도 청주시 서원구 충렬로18번길 50 청주시립미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-408664",
+    "title": "세상의 모든 것 - 시들고 피어나고 그렇게 살아가고",
+    "venue": "청주시립미술관",
+    "city": "청주",
+    "lat": 36.63471250225671,
+    "lon": 127.47829194581672,
+    "genre": "기타",
+    "startDate": "2026-11-17",
+    "endDate": "2027-02-09",
+    "price": 1000,
+    "priceText": "성인 1,000원 / 18세 이하 청소년, 65세 이상 어르신 무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/5821cbfdee0148ab9d842b2c766a0ca2.png",
+    "url": "https://cmoa.cheongju.go.kr/www/speclExbiView.do?key=63&amp;exbiNo=868&amp;pageUnit=10&amp;searchCnd=all&amp;searchKrwd=&amp;pageIndex=1&amp;kindExhi=",
     "address": "충청북도 청주시 서원구 충렬로18번길 50 청주시립미술관",
     "source": "culture.go.kr"
   },
@@ -2320,6 +2287,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/08/rdf_2026082821201160943.jpg",
     "url": "https://www.dokdomuseum.go.kr/ko/page.do?srchVote=-1&amp;srchBgpuid=-1&amp;srchEnable=1&amp;srchSDate=&amp;srchKwd=&amp;srchColumn=&amp;srchEDate=&amp;mnu_uid=371&amp;bod_uid=815&amp;pageNo=1&amp;cmd=2",
     "address": "경상북도 울릉군 울릉읍 약수터길 90-17 독도박물관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-413591",
+    "title": "야외조각전 《저 지평선을 어지럽혀라》",
+    "venue": "뮤지엄헤드",
+    "city": "서울",
+    "lat": 37.5812983502505,
+    "lon": 126.986852182069,
+    "genre": "조각·설치",
+    "startDate": "2026-12-17",
+    "endDate": "2027-02-13",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/22a18fd8b3b548f6bd3c6c67d53434f3.jpg",
+    "url": "https://archivist.kr/exi?m=gov&amp;i=1797247510",
+    "address": "서울특별시 종로구 계동길 84-3 계동 133-6",
     "source": "culture.go.kr"
   },
   {
@@ -2697,23 +2681,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-414753",
-    "title": "2026 청주시립대청호미술관 전시지원 공모 선정전 《공동:선》",
-    "venue": "청주시립대청호미술관",
-    "city": "청주",
-    "lat": 36.50710022935882,
-    "lon": 127.49373070751103,
-    "genre": "기타",
-    "startDate": "2026-11-26",
-    "endDate": "2027-02-14",
-    "price": 1000,
-    "priceText": "성인 1,000원 / 청소년 및 군인 800원 / 어린이 500원",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/8a0b4a629d02463eb292516d9adc840b.jpg",
-    "url": "https://cmoa.cheongju.go.kr/daecheongho/speclExbiView.do?key=133&amp;exbiNo=870&amp;pageUnit=10&amp;searchCnd=all&amp;searchKrwd=&amp;pageIndex=1&amp;kindExhi=",
-    "address": "충청북도 청주시 상당구 문의면 대청호반로 721 청주시립대청호미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-409785",
     "title": "월출미술인회 기획전 <영암-생태적 공존>",
     "venue": "영암군립 하정웅미술관",
@@ -2728,6 +2695,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/11/rdf_2026112721174749698.jpg",
     "url": "https://www.yeongam.go.kr/home/haart/display_info/show/2298",
     "address": "전남광주통합특별시 영암군 군서면 구림로 96 영암군립 하정웅미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-414753",
+    "title": "2026 청주시립대청호미술관 전시지원 공모 선정전 《공동:선》",
+    "venue": "청주시립대청호미술관",
+    "city": "청주",
+    "lat": 36.50710022935882,
+    "lon": 127.49373070751103,
+    "genre": "기타",
+    "startDate": "2026-11-26",
+    "endDate": "2027-02-14",
+    "price": 1000,
+    "priceText": "성인 1,000원 / 청소년 및 군인 800원 / 어린이 500원",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/8a0b4a629d02463eb292516d9adc840b.jpg",
+    "url": "https://cmoa.cheongju.go.kr/daecheongho/speclExbiView.do?key=133&amp;exbiNo=870&amp;pageUnit=10&amp;searchCnd=all&amp;searchKrwd=&amp;pageIndex=1&amp;kindExhi=",
+    "address": "충청북도 청주시 상당구 문의면 대청호반로 721 청주시립대청호미술관",
     "source": "culture.go.kr"
   },
   {
@@ -3380,23 +3364,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-409456",
-    "title": "《이영일》",
-    "venue": "수원시립미술관",
-    "city": "수원",
-    "lat": 37.28265312084571,
-    "lon": 127.01586583721596,
-    "genre": "기타",
-    "startDate": "2026-11-26",
-    "endDate": "2027-03-07",
-    "price": 4000,
-    "priceText": "성인 4,000원 / 청소년, 군인 2,000원 / 어린이 1,000원",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/ab87b50f02a04f189a8a9e1f792ba902.jpg",
-    "url": "https://suma.suwon.go.kr/exhi/current_view.do?lang=ko&amp;ge_idx=1273",
-    "address": "경기도 수원시 팔달구 정조로 833 수원시립미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-409455",
     "title": "2026 얍-프로젝트 《돌봄 연습》",
     "venue": "수원시립미술관",
@@ -3410,6 +3377,23 @@
     "priceText": "성인 4,000원 / 청소년, 군인 2,000원 / 어린이 1,000원",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/153766cadb7140dda1d6b1c62e691c43.png",
     "url": "https://suma.suwon.go.kr/exhi/current_view.do?lang=ko&amp;ge_idx=1271",
+    "address": "경기도 수원시 팔달구 정조로 833 수원시립미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-409456",
+    "title": "《이영일》",
+    "venue": "수원시립미술관",
+    "city": "수원",
+    "lat": 37.28265312084571,
+    "lon": 127.01586583721596,
+    "genre": "기타",
+    "startDate": "2026-11-26",
+    "endDate": "2027-03-07",
+    "price": 4000,
+    "priceText": "성인 4,000원 / 청소년, 군인 2,000원 / 어린이 1,000원",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/ab87b50f02a04f189a8a9e1f792ba902.jpg",
+    "url": "https://suma.suwon.go.kr/exhi/current_view.do?lang=ko&amp;ge_idx=1273",
     "address": "경기도 수원시 팔달구 정조로 833 수원시립미술관",
     "source": "culture.go.kr"
   },
@@ -3547,6 +3531,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121021205537097.jpg",
     "url": "https://www.jeju.go.kr/jmoa/show/current.htm?stat=ING&amp;act=view&amp;seq=19446",
     "address": "제주특별자치도 제주시 1100로 2894-78 제주도립미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-412178",
+    "title": "2026 산지천갤러리 하반기 기획전 《피벗 제주: 사진으로 살아가기》",
+    "venue": "산지천갤러리",
+    "city": "제주",
+    "lat": 33.5151481375549,
+    "lon": 126.528332965211,
+    "genre": "사진",
+    "startDate": "2026-12-17",
+    "endDate": "2027-03-14",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/a38d5dfeb6f74f19b43a24e82f7762ca.jpg",
+    "url": "https://www.jfac.kr/notification/notice/20630?keyword=%ED%94%BC%EB%B2%97&amp;searchType=titlecontent",
+    "address": "제주특별자치도 제주시 중앙로3길 36 산지천갤러리",
     "source": "culture.go.kr"
   },
   {
