@@ -12220,5 +12220,436 @@
       "쿨투어포룸"
     ],
     "source": "manual"
+  },
+  {
+    "id": "us-night-gallery-tidawhitney-lek-2026",
+    "title": "Tidawhitney Lek: Something Familiar",
+    "venue": "Night Gallery (Sidecar Gallery)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0203,
+    "lon": -118.2314,
+    "genre": "회화",
+    "startDate": "2026-11-21",
+    "endDate": "2027-01-30",
+    "price": 0,
+    "description": "로스앤젤레스에서 활동하는 캄보디아계 미국인 화가 티다휘트니 렉의 신작 회화전입니다. 롱비치·애너하임의 거리와 집, 가족이 함께 찾은 불교 사원 같은 일상 장면에 캄보디아 학살을 견뎌 낸 부모의 역사를 겹쳐 그렸고, 작가 자신의 몸을 대역처럼 화면에 자주 등장시킵니다.",
+    "url": "https://www.artrabbit.com/events/tidawhitney-lek-something-familiar",
+    "address": "2034 Imperial Street, Los Angeles, CA 90021",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "나이트 갤러리",
+      "Night Gallery",
+      "Sidecar"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-oma-changing-terrain-2026",
+    "title": "Changing Terrain: Regional Artists Interpret Our Landscape",
+    "venue": "Oceanside Museum of Art",
+    "city": "오션사이드",
+    "country": "US",
+    "lat": 33.1966,
+    "lon": -117.38,
+    "genre": "기타",
+    "startDate": "2026-08-22",
+    "endDate": "2027-01-17",
+    "price": null,
+    "description": "남캘리포니아와 바하칼리포르니아 작가 11명이 변해 가는 이 지역의 풍경을 각자의 방식으로 해석한 단체전입니다. 2013년 전시의 후속편으로 일부 작가가 다시 참여했고, 지역 공모로 뽑힌 작품도 함께 걸립니다.",
+    "url": "https://oma-online.org/changing-terrain/",
+    "address": "704 Pier View Way, Oceanside, CA 92054",
+    "keywords": [
+      "오션사이드 미술관",
+      "샌디에이고"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-oma-rupinder-kaloti-2026",
+    "title": "Rupinder Kaloti: The Gathering",
+    "venue": "Oceanside Museum of Art",
+    "city": "오션사이드",
+    "country": "US",
+    "lat": 33.1966,
+    "lon": -117.38,
+    "genre": "회화",
+    "startDate": "2026-09-26",
+    "endDate": "2027-02-28",
+    "price": null,
+    "description": "펀자브계 미국인 화가 루핀더 칼로티의 첫 미술관 개인전입니다. 할머니를 본뜬 호랑이, 이스트 산호세와 인도 펀자브의 풍경 같은 개인적 상징을 담은 크고 화사한 그림으로, 이민 가정을 고난보다 스스로 일군 소중한 터전으로 그려 냅니다.",
+    "thumbnail": "https://img.artrabbit.com/events/rupinder-kaloti-the-gathering/images/KzKW3EALoFE3/1500x988/Rupinder-Kaloti-After-the-Storm-2026.jpg",
+    "url": "https://oma-online.org/rupinder-kaloti/",
+    "address": "704 Pier View Way, Oceanside, CA 92054",
+    "keywords": [
+      "오션사이드 미술관",
+      "샌디에이고"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-ocma-hello-again-2026",
+    "title": "Hello Again",
+    "venue": "UC Irvine Langson Orange County Museum of Art (OCMA)",
+    "city": "코스타메사",
+    "country": "US",
+    "lat": 33.6916,
+    "lon": -117.8815,
+    "genre": "기타",
+    "startDate": "2026-11-13",
+    "endDate": "2027-04-11",
+    "price": null,
+    "description": "UC 어바인과 합쳐진 오렌지카운티 미술관이 새로 통합한 소장품을 처음 선보이는 전시입니다. 1960~70년대를 중심으로 한 세기 넘는 캘리포니아 미술을 풍경·집·도시 문화 같은 주제로 묶었고, 루스 아사와·주디 시카고·리처드 디벤콘·존 발데사리 등의 작품이 나옵니다.",
+    "thumbnail": "https://img.artrabbit.com/events/hello-again-2026/images/qHYaNG6j6TnC/892x1200/image-1.jpg",
+    "url": "https://langson.uci.edu/exhibition/hello-again/",
+    "address": "3333 Avenue of the Arts, Costa Mesa, CA 92626",
+    "keywords": [
+      "오렌지카운티 미술관",
+      "OCMA",
+      "UCI Langson",
+      "로스앤젤레스"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-berggruen-jacob-hashimoto-2026",
+    "title": "Jacob Hashimoto: Death by Water",
+    "venue": "Berggruen Gallery",
+    "city": "샌프란시스코",
+    "country": "US",
+    "lat": 37.7852,
+    "lon": -122.3994,
+    "genre": "조각·설치",
+    "startDate": "2026-11-05",
+    "endDate": "2027-01-07",
+    "price": null,
+    "description": "뉴욕에서 활동하는 제이컵 하시모토가 이 화랑에서 처음 여는 개인전입니다. 대나무와 와시 종이로 만든 수많은 연을 겹겹이 엮어 벽면 조각과 그림을 만들고, 일본 전통 공예와 3D 모델링을 오가며 세포·우주·자연을 떠올리게 하는 화면을 펼칩니다.",
+    "url": "https://www.berggruen.com/exhibitions",
+    "address": "10 Hawthorne Street, San Francisco, CA 94105",
+    "keywords": [
+      "버그루엔 갤러리",
+      "Berggruen"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-elizabeth-leach-michelle-ross-2026",
+    "title": "Michelle Ross: Field | Source | Deflector",
+    "venue": "Elizabeth Leach Gallery",
+    "city": "포틀랜드",
+    "country": "US",
+    "lat": 45.5259,
+    "lon": -122.6801,
+    "genre": "회화",
+    "startDate": "2026-12-10",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "포틀랜드 화가 미셸 로스의 신작 회화를 모은 개인전으로, 화랑 개관 45주년을 마무리하는 세 전시 가운데 하나입니다. 2027년 1월 9일 오전 11시에는 작가와의 무료 대화가 열립니다.",
+    "url": "https://www.elizabethleach.com/events/29/",
+    "address": "417 NW 9th Ave, Portland, OR 97209",
+    "keywords": [
+      "엘리자베스 리치 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-zwirner-rene-daniels-2027",
+    "title": "René Daniëls",
+    "venue": "David Zwirner New York, 19th Street",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7459,
+    "lon": -74.007,
+    "genre": "회화",
+    "startDate": "2027-01-14",
+    "endDate": "2027-02-20",
+    "price": null,
+    "description": "1980년대부터 활동한 네덜란드 화가 르네 다니엘스의 개인전입니다. 말과 그림, 전시장의 모습을 수수께끼처럼 엮은 그의 회화를 데이비드 즈위너 뉴욕 19번가 공간에서 소개합니다.",
+    "url": "https://www.davidzwirner.com/galleries/new-york/19th-street",
+    "address": "519, 525 & 533 West 19th Street, New York, NY 10011",
+    "keywords": [
+      "데이비드 즈위너",
+      "Zwirner"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-vox-populi-decay-chain-2027",
+    "title": "Decay Chain",
+    "venue": "Vox Populi",
+    "city": "필라델피아",
+    "country": "US",
+    "lat": 39.9583,
+    "lon": -75.1572,
+    "genre": "기타",
+    "startDate": "2027-01-08",
+    "endDate": "2027-02-14",
+    "price": null,
+    "description": "1988년부터 작가들이 함께 꾸려 온 필라델피아의 작가 운영 공간 복스 포풀리에 새로 들어온 회원 작가 12명의 첫 전시입니다. 방사성 원소가 단계적으로 붕괴해 안정된 상태에 이르는 과정을 뜻하는 제목처럼, 스스로 허물어지고 모습을 감추며 '아직 진행 중'인 작품들을 보여 줍니다. 1월 8일 저녁 6~10시에 여는 행사가 있습니다.",
+    "thumbnail": "https://images.squarespace-cdn.com/content/v1/643ff7346d0a872ee9f81b9c/55542c41-4396-4b11-8e97-302e124c09f8/BannerVox_NewMemberShow2027.png",
+    "url": "https://www.voxpopuligallery.org/exhibitions/decaychain",
+    "address": "319 North 11th Street, 3rd Floor, Philadelphia, PA 19107",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "복스 포풀리",
+      "작가 운영 공간"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-wallach-didier-william-2027",
+    "title": "Didier William: Time Portal",
+    "venue": "Miriam and Ira D. Wallach Art Gallery, Columbia University",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.8173,
+    "lon": -73.9575,
+    "genre": "회화",
+    "startDate": "2027-01-15",
+    "endDate": "2027-03-14",
+    "price": null,
+    "description": "아이티 출신 화가 디디에 윌리엄의 작업을 처음으로 폭넓게 돌아보는 뉴욕 전시로, 대형 회화 5점과 종이 작업 30점, 조각 1점이 나옵니다. 1990년대 아이티와 마이애미를 오간 가족의 카세트테이프 기록에서 출발해, 장소 사이를 흔들리는 시간을 초상과 풍경으로 그렸습니다. 컬럼비아 대학교 갤러리에서 열립니다.",
+    "thumbnail": "https://img.artrabbit.com/events/didier-william-time-portal/images/ipnUJVepfaZD/1073x460/Didier-William-hero.jpg",
+    "url": "https://wallach.columbia.edu/content/didier-william-time-portal",
+    "address": "615 West 129th Street, 6th Floor, New York, NY 10027",
+    "keywords": [
+      "컬럼비아 대학교",
+      "월락 아트 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-elsewhere-here-kana-kawanishi-2027",
+    "title": "Elsewhere, Here (Elsewhere, Here—ここにある、どこか)",
+    "venue": "KANA KAWANISHI GALLERY",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6812,
+    "lon": 139.803,
+    "genre": "사진",
+    "startDate": "2027-01-16",
+    "endDate": "2027-02-13",
+    "price": 0,
+    "description": "기치라쿠 요헤이, 헤르타 키이스키, 다이토 신야, 시기하라 가오루 네 작가의 그룹전. 마블링한 신문, 열로 모양이 바뀐 유리병, 다중 노출 사진처럼 일상의 물건 속에 남은 과거와 먼 곳의 흔적, 다가올 미래를 들여다본다. 1월 21~30일은 사전 예약제.",
+    "url": "https://www.tokyoartbeat.com/events/-/Elsewhere-Here/B95-BD06-E/2027-01-16",
+    "address": "Shirakawa Waraku Bldg. 1F, 4-7-6 Shirakawa, Koto-ku, Tokyo 135-0021",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "카나 카와니시 갤러리",
+      "기요스미시라카와"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-ceramic-season-nooog-2027",
+    "title": "CERAMIC SEASON 2027: Four Ceramic Artists, Consecutive Solo Shows (冬、陶と出会う。｜CERAMIC SEASON 2027 — 陶芸4作家連続個展)",
+    "venue": "Gallery NOOOG",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.703,
+    "lon": 139.7895,
+    "genre": "공예",
+    "startDate": "2027-01-09",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "description": "도쿄 구라마에 근처 오카즈요코초의 작은 갤러리에서 도예가 네 명이 차례로 여는 연속 개인전. 야마네 마나(1/9~17), 이다 마이(1/22~31), 마키노 마사노리(2/5~14), 오타 겐타로(2/19~28)가 흙으로 빚은 서로 다른 형태와 질감을 보여 준다. 작가별 기간 사이에는 전시가 없다.",
+    "url": "https://artscape.jp/exhibitions/85680/",
+    "address": "1-12-1 Torigoe, Taito-ku, Tokyo 111-0054 (Okazu Yokocho)",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "갤러리 누그",
+      "도리고에",
+      "오카즈요코초"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-from-when-is-now-shiseido-2026",
+    "title": "From When Is Now: Settai Komura and Takuro Tamayama (今はいつのことか―小村雪岱と玉山拓郎)",
+    "venue": "Shiseido Gallery",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.668,
+    "lon": 139.7604,
+    "genre": "조각·설치",
+    "startDate": "2026-11-03",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "description": "다이쇼·쇼와 초기에 시세이도 디자인부에서 일했던 고무라 셋타이와 빛·영상·소리를 엮는 설치 작가 다마야마 다쿠로(1990년생)를 100년 가까운 시간을 건너 만나게 하는 전시. 다마야마의 신작 설치와 시세이도 소장 셋타이 자료를 함께 보여 준다. 12월 21일~1월 11일은 휴관.",
+    "url": "https://www.nact.jp/english/artcommons/user/detail/83114",
+    "address": "Tokyo Ginza Shiseido Bldg. B1F, 8-8-3 Ginza, Chuo-ku, Tokyo 104-0061",
+    "keywords": [
+      "시세이도 갤러리",
+      "긴자"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-keichoen-kcua-2026",
+    "title": "Keichoen: The Age of Ga, the Breath of E (景聴園「画の時代、絵の呼吸」)",
+    "venue": "Kyoto City University of Arts Gallery @KCUA",
+    "city": "교토",
+    "country": "JP",
+    "lat": 34.9876,
+    "lon": 135.7652,
+    "genre": "회화",
+    "startDate": "2026-12-12",
+    "endDate": "2027-02-14",
+    "price": 0,
+    "description": "교토시립예술대학 출신 일곱 명이 학생 시절 만든 일본화 작가 모임 '게이초엔'의 전시. 작품을 이름 붙이고 가르치고 평가하는 제도로서의 '화(画)'와 한 장의 그림을 그리고 보는 감각으로서의 '회(絵)'를 나누어, 멤버들의 신작과 대학 아카이브의 교재·졸업작품을 나란히 놓는다. 12/27~1/4, 1/12, 1/22~24는 휴관.",
+    "url": "https://bijutsutecho.com/exhibitions/19221",
+    "address": "Building C 1F, Kyoto City University of Arts, 57-1 Shimonomachi, Shimogyo-ku, Kyoto 600-8601",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "교토시립예술대학 갤러리",
+      "아쿠아",
+      "게이초엔"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-cosmos-of-rosanjin-eki-kyoto-2027",
+    "title": "Cosmos of Rosanjin: In Search of Beauty that Pierces the Soul (魯山人の宇宙 魂を刳る美がほしい)",
+    "venue": "Museum \"EKi\" KYOTO",
+    "city": "교토",
+    "country": "JP",
+    "lat": 34.9852,
+    "lon": 135.7581,
+    "genre": "공예",
+    "startDate": "2027-01-02",
+    "endDate": "2027-01-25",
+    "price": null,
+    "priceText": "일반 ¥1,200",
+    "description": "교토 출신으로 그릇과 음식을 하나로 생각한 기타오지 로산진(1883~1959)의 도자기·서예·회화를 모은 전시. 가사마 닛도 미술관 소장품과 미국 샌디에이고에서 돌아온 '가와시마 컬렉션'을 중심으로 꾸몄다. 교토역 JR교토이세탄 7층.",
+    "url": "https://www.mistore.jp/store/kyoto/museum/event_list/event21.html",
+    "address": "JR Kyoto Isetan 7F, Higashishiokoji-cho, Karasuma-dori Shiokoji-sagaru, Shimogyo-ku, Kyoto 600-8555",
+    "keywords": [
+      "미술관 에키 교토",
+      "교토역",
+      "로산진"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-creative-woman-nakanoshima-2027",
+    "title": "Creative Woman in Japan: Paving the Way for 100 Years (つくる女性の100年)",
+    "venue": "Nakanoshima Museum of Art, Osaka",
+    "city": "오사카",
+    "country": "JP",
+    "lat": 34.6918,
+    "lon": 135.4918,
+    "genre": "기타",
+    "startDate": "2027-01-09",
+    "endDate": "2027-03-22",
+    "price": null,
+    "priceText": "일반 ¥1,900",
+    "description": "20세기 초부터 오늘까지 약 100년 동안 일본 여성 작가들이 걸어온 길을 50명 넘는 작가의 작품으로 되짚는 전시. 작품과 함께 그들이 처한 사회적 조건과 삶의 이야기를 나란히 보여 준다.",
+    "url": "https://nakka-art.jp/exhibition-post/paving-the-way100/",
+    "address": "4-3-1 Nakanoshima, Kita-ku, Osaka 530-0005",
+    "keywords": [
+      "오사카 나카노시마 미술관"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-carla-accardi-estorick-2027",
+    "title": "Carla Accardi: Abstraction and Activism",
+    "venue": "Estorick Collection of Modern Italian Art",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.543,
+    "lon": -0.1027,
+    "genre": "회화",
+    "startDate": "2027-01-20",
+    "endDate": "2027-06-13",
+    "price": null,
+    "description": "이탈리아 추상화가이자 페미니스트 카를라 아카르디(1924~2014)를 영국 기관에서 처음으로 집중 조명하는 전시. 흑백 회화부터 형광색, 투명 플라스틱 작업과 설치까지 이어지는 그의 실험을 보여 주며, 런던 전시에는 색을 칠한 플라스틱 스탠드 조명도 나온다.",
+    "url": "https://www.estorickcollection.com/exhibitions/carla-accardi",
+    "address": "39a Canonbury Square, London N1 2AN",
+    "keywords": [
+      "에스토릭 컬렉션",
+      "이즐링턴"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-ainu-quai-branly-2027",
+    "title": "AINU: A Voice from Japan (Aïnous, une voix au Japon)",
+    "venue": "Musée du quai Branly – Jacques Chirac (Galerie Germain Viatte)",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8609,
+    "lon": 2.2977,
+    "genre": "기타",
+    "startDate": "2027-01-26",
+    "endDate": "2027-06-27",
+    "price": null,
+    "description": "홋카이도를 중심으로 살아온 원주민 아이누의 문화와, 19세기 말부터 이어진 강제 동화의 역사를 다루는 전시. 시라오이 국립 아이누 민족박물관과 오사카 국립민족학박물관에서 빌려 온 옷·도구·의례용품을 오늘의 아이누 작가 작품과 함께 놓는다.",
+    "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/360658-ainu-a-voice-from-japan-indigenous-culture-celebrated-at-the-musee-du-quai-branly",
+    "address": "37 Quai Jacques Chirac, 75007 Paris",
+    "keywords": [
+      "케 브랑리 박물관",
+      "케브랑리",
+      "아이누"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-udk-berlin-art-award-2026",
+    "title": "UdK Berlin Art Award 2026",
+    "venue": "Kommunale Galerie Berlin",
+    "city": "베를린",
+    "country": "DE",
+    "lat": 52.4906,
+    "lon": 13.3112,
+    "genre": "조각·설치",
+    "startDate": "2026-11-27",
+    "endDate": "2027-02-14",
+    "price": 0,
+    "description": "베를린 예술대학(UdK) 석사과정 학생 네 명—아이샤 알텐호펜, 타라 하비브자데, 미누 박(Minu Park), 미리암 우민—의 작품을 모은 전시. 사진 설치와 조각, 움직이는 구조물, 개념 작업으로 이미지 생산, 사회적 경계, 정체성, 문화 생산의 경제·정치적 조건을 다룬다. 12월 21일~1월 1일은 휴관(12/29·30만 엶).",
+    "url": "https://www.udk-berlin.de/en/universitaet/stabsstelle-ueberfakultaere-veranstaltungen/udk-berlin-art-award/2026/translate-to-english-preistraegerinnen-2026/",
+    "address": "Hohenzollerndamm 176, 10713 Berlin",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "코무날레 갤러리",
+      "베를린 예술대학",
+      "UdK"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-pierre-huyghe-liminals-thomaskerk-2027",
+    "title": "Pierre Huyghe: Liminals",
+    "venue": "De Thomaskerk (Hartwig Art Foundation)",
+    "city": "암스테르담",
+    "country": "NL",
+    "lat": 52.3406,
+    "lon": 4.8785,
+    "genre": "미디어",
+    "startDate": "2027-01-08",
+    "endDate": "2027-02-12",
+    "price": null,
+    "priceText": "일반 €10",
+    "description": "피에르 위그의 50분짜리 영상 작품 'Liminals'(2025)를 암스테르담 남쪽의 브루탈리즘 교회에서 해가 진 뒤에만 보여 준다. 얼굴 자리가 비어 있는 형상이 사람이 살 수 없는 광물 풍경을 떠도는 영상으로, 모션 캡처와 기계가 만든 움직임, 양자컴퓨터로 만든 소리를 썼다. 월~토 18~22시, 일요일·1/19·1/30 휴관.",
+    "url": "https://hartwigartfoundation.nl/en/programmes/pierre-huyghe/",
+    "address": "Prinses Irenestraat 36, 1077 WX Amsterdam",
+    "keywords": [
+      "토마스교회",
+      "하르트비그 아트 파운데이션",
+      "피에르 위그"
+    ],
+    "source": "manual"
   }
 ]

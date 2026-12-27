@@ -11197,5 +11197,69 @@
       "애월"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-gogung-world-expo-2026",
+    "title": "《만국박람회, 세계 앞에 선 조선과 대한제국》",
+    "venue": "국립고궁박물관 기획전시실1 (2층)",
+    "city": "서울",
+    "lat": 37.5765,
+    "lon": 126.9752,
+    "genre": "기타",
+    "startDate": "2026-12-05",
+    "endDate": "2027-02-21",
+    "price": 0,
+    "description": "1893년 시카고와 1900년 파리 만국박람회에 조선과 대한제국이 무엇을 들고 나갔는지 유물과 기록 180여 점으로 보여 주는 특별전입니다. AI로 되살린 박람회 영상도 볼 수 있고, 매일 오전 11시·오후 3시에 해설이 있습니다.",
+    "url": "https://newsseoul.co.kr/news/view/1065576023116397",
+    "address": "서울 종로구 효자로 12",
+    "keywords": [
+      "국립고궁박물관",
+      "고궁박물관",
+      "만국박람회"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-gallery508-park-saengkwang-2026",
+    "title": "박생광 《색채의 기억 Memory of Color》",
+    "venue": "갤러리508",
+    "city": "서울",
+    "lat": 37.5235,
+    "lon": 127.0445,
+    "genre": "회화",
+    "startDate": "2026-12-01",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "불화·민화·단청의 강렬한 색을 현대 채색화로 끌어온 박생광(1904–1985)의 작품을 다시 모아 보는 전시입니다. 그의 색채가 한국적 정체성과 어떻게 이어지는지 살펴봅니다.",
+    "url": "https://www.gangnam.go.kr/office/gfac/board/gfac_artcube_02/515/view.do?mid=gfac_artcube_02",
+    "address": "서울 강남구 청담동 95-3",
+    "keywords": [
+      "Gallery508",
+      "갤러리 508",
+      "박생광"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-podo-tender-gaze-2026",
+    "title": "《다정한 응시 Tender Gaze》",
+    "venue": "포도뮤지엄",
+    "city": "제주",
+    "lat": 33.3096,
+    "lon": 126.3887,
+    "genre": "회화",
+    "startDate": "2026-12-25",
+    "endDate": "2027-03-29",
+    "price": 10000,
+    "description": "여러 작가가 저마다의 이유로 자기 얼굴을 바라본 자화상을 모은 전시입니다. 그리는 사람이자 그려지는 사람이 되는 자화상을 통해, 낯선 모습까지 오래 바라보는 일이 스스로에게 건네는 다정함일 수 있다고 이야기합니다. 화요일 휴관, 일반 10,000원·어린이·청소년 6,000원.",
+    "url": "https://www.artbava.com/exhibits/%EB%8B%A4%EC%A0%95%ED%95%9C-%EC%9D%91%EC%8B%9C-tender-gaze",
+    "address": "제주특별자치도 서귀포시 안덕면 산록남로 788",
+    "keywords": [
+      "PODO Museum",
+      "포도 뮤지엄",
+      "Tender Gaze",
+      "자화상"
+    ],
+    "source": "manual"
   }
 ]
