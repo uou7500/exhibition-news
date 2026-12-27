@@ -12651,5 +12651,537 @@
       "피에르 위그"
     ],
     "source": "manual"
+  },
+  {
+    "id": "us-nasser-projects-andrew-holmquist-2027",
+    "title": "Andrew Holmquist: Cuttings",
+    "venue": "Nasser Projects",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.727,
+    "lon": -73.9925,
+    "genre": "회화",
+    "startDate": "2027-01-06",
+    "endDate": "2027-02-12",
+    "price": 0,
+    "description": "로스앤젤레스 화가 앤드루 홈퀴스트가 LA 언덕과 공원에서 야외 작업으로 그린 유화 'Palms, Elysian Park'를 길가 쇼윈도에 거는 전시예요. 노호 그레이트 존스 거리의 작은 공간이라 밤낮없이 거리에서 바로 볼 수 있어요.",
+    "url": "https://www.artrabbit.com/events/andrew-holmquist-cuttings",
+    "address": "47 Great Jones Street, New York, NY 10012",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "나세르 프로젝츠",
+      "The Empty Circle"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-kathryn-markel-andrew-hildenbrand-2027",
+    "title": "Andrew Hildenbrand: Catawampus",
+    "venue": "Kathryn Markel Fine Arts",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7465,
+    "lon": -74.0053,
+    "genre": "회화",
+    "startDate": "2027-01-07",
+    "endDate": "2027-02-13",
+    "price": 0,
+    "description": "앤드루 힐든브랜드가 이 갤러리에서 여는 첫 개인전으로, 새 추상화를 보여 줘요. 유화와 아크릴 물감에 모래·대리석 가루·밀랍을 겹쳐 풍경과 건축, 자연의 형태를 떠올리게 해요.",
+    "url": "https://www.artrabbit.com/events/andrew-hildenbrand-catawampus",
+    "address": "179 10th Avenue, New York, NY 10011",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "캐스린 마클",
+      "Markel Fine Arts"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-kathryn-markel-greg-chann-2027",
+    "title": "Greg Chann: Form, Color, Light",
+    "venue": "Kathryn Markel Fine Arts",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7465,
+    "lon": -74.0053,
+    "genre": "조각·설치",
+    "startDate": "2027-01-07",
+    "endDate": "2027-02-13",
+    "price": 0,
+    "description": "그렉 챈이 에어브러시로 칠한 아크릴판을 이어 붙여 만든 기하학적 추상 조각을 보여 주는 두 번째 개인전이에요. 겹친 판 사이로 빛이 지나가면서 보는 자리와 빛에 따라 색이 달라 보여요.",
+    "url": "https://www.artrabbit.com/events/greg-chann-form-color-light",
+    "address": "179 10th Avenue, New York, NY 10011",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "캐스린 마클",
+      "Markel Fine Arts"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-villageoneart-tender-buttons-2027",
+    "title": "Tender Buttons",
+    "venue": "VillageOneArt",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7446,
+    "lon": -73.9934,
+    "genre": "조각·설치",
+    "startDate": "2027-01-07",
+    "endDate": "2027-02-27",
+    "price": null,
+    "description": "최민지(Minji Choi)를 비롯한 작가 다섯 명이 빛·종이 펄프·나무·흙·물감으로 일상의 사물과 기억, 장소에 깃든 노동을 들여다보는 단체전이에요. 첼시 건물 4층의 작은 갤러리에서 열려요.",
+    "url": "https://www.artrabbit.com/events/tender-buttons-villageoneart",
+    "address": "150 W 25th Street, #403, New York, NY 10001",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "빌리지원아트"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-uprise-art-arlina-cai-2027",
+    "title": "Arlina Cai: Good Morning, Moon",
+    "venue": "Uprise Art",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7188,
+    "lon": -74.0008,
+    "genre": "회화",
+    "startDate": "2027-01-11",
+    "endDate": "2027-03-12",
+    "price": 0,
+    "description": "알리나 차이가 업라이즈 아트에서 여는 첫 개인전이에요. 낮에서 밤으로 넘어가듯 기억하고 잊는 일이 되풀이되는 모습을 회화로 풀어내요. 평일(월~금)에만 문을 열어요.",
+    "url": "https://www.artrabbit.com/events/good-morning-moon",
+    "address": "264 Canal Street #4W, New York, NY 10013",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "업라이즈 아트"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-gr-gallery-koichi-yairi-2027",
+    "title": "Koichi Yairi: The Westerner Costume",
+    "venue": "GR Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7152,
+    "lon": -74.0088,
+    "genre": "회화",
+    "startDate": "2027-01-22",
+    "endDate": "2027-02-27",
+    "price": 0,
+    "description": "유령 캐릭터 '무니'가 등장하는 고이치 야이리의 만화풍 회화 개인전이에요. 유쾌하고 아련한 그림으로 보이는 것과 숨는 것, 진짜와 변장 사이의 정체성을 묻어요.",
+    "url": "https://www.artrabbit.com/events/the-westerner-costume-gr-gallery-new-york",
+    "address": "116 Chambers Street, 2nd Floor, New York, NY 10007",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "GR 갤러리",
+      "지알 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-hirshhorn-yoshitomo-nara-2026",
+    "title": "Yoshitomo Nara: Sentinels of Stillness",
+    "venue": "Hirshhorn Museum and Sculpture Garden (West Lawn)",
+    "city": "워싱턴 D.C.",
+    "country": "US",
+    "lat": 38.8883,
+    "lon": -77.0238,
+    "genre": "조각·설치",
+    "startDate": "2026-10-31",
+    "endDate": "2027-11-07",
+    "price": null,
+    "description": "요시토모 나라의 조각을 허시혼 미술관 서쪽 잔디밭에 놓은 야외 전시예요. 내셔널 몰 한가운데라 지나가다 들러 보기 좋고, 1년 가까이 이어져요.",
+    "url": "https://www.davidzwirner.com/news/2026/yoshitomo-nara-sentinels-of-stillness",
+    "address": "Independence Ave SW & 7th St SW, Washington, DC 20560",
+    "keywords": [
+      "허시혼",
+      "허쉬혼 미술관",
+      "나라 요시토모"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-1301pe-superflex-2026",
+    "title": "SUPERFLEX: Sponges Spoons",
+    "venue": "1301 PE",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0629,
+    "lon": -118.3631,
+    "genre": "조각·설치",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-15",
+    "price": null,
+    "description": "덴마크 작가 그룹 수퍼플렉스가 해면(스펀지) 모양을 본뜬 조각과 1993년 코펜하겐 전시에서 처음 선보인 라이트박스 사진 작품을 함께 보여 줘요. 공기와 물이 드나드는 해면 형태로 떠다니는 본사, 고층 건물 같은 새로운 건축을 상상해요.",
+    "url": "https://www.galleryplatform.la/galleries/1301-pe/exhibitions/superflex",
+    "address": "6150 Wilshire Blvd, Los Angeles, CA 90048",
+    "keywords": [
+      "1301PE",
+      "슈퍼플렉스",
+      "수퍼플렉스"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-anat-ebgi-jenny-morgan-2026",
+    "title": "Jenny Morgan: Hours At The Edge",
+    "venue": "Anat Ebgi (Wilshire)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0629,
+    "lon": -118.3631,
+    "genre": "회화",
+    "startDate": "2026-11-14",
+    "endDate": "2027-01-16",
+    "price": null,
+    "description": "제니 모건의 회화 개인전으로, 사실적으로 그린 인물이 또렷해졌다 흐려지며 풍경이나 부드러운 물감 결 속으로 스며들어요. 베네치아의 누운 누드화와 로코코 회화를 떠올리게 하는 섬세한 붓질이 돋보여요.",
+    "url": "https://www.galleryplatform.la/galleries/anat-ebgi/exhibitions/jenny-morgan-hours-at-the-edge",
+    "address": "6150 Wilshire Blvd #5, Los Angeles, CA 90048",
+    "keywords": [
+      "아나트 엡기",
+      "아낫 엡기"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-marciano-pierre-leguillon-2026",
+    "title": "Pierre Leguillon: Ads & Brands",
+    "venue": "Marciano Art Foundation",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0617,
+    "lon": -118.3271,
+    "genre": "기타",
+    "startDate": "2026-09-18",
+    "endDate": "2027-02-27",
+    "price": null,
+    "description": "프랑스 작가 피에르 레기용이 모은, 예술가가 모델이나 광고 얼굴로 나온 광고들을 창가 전시실에서 보여 주고(Ads), 도서관에는 그가 모은 '실수의 박물관'과 아티스트 북을 새로 꾸몄어요(Brands). 광고와 예술의 관계를 가볍게 돌아보게 하는 전시예요.",
+    "url": "https://www.galleryplatform.la/galleries/marciano-art-foundation/exhibitions/pierre-leguillon-ads-brands",
+    "address": "4357 Wilshire Boulevard, Los Angeles, CA 90010",
+    "keywords": [
+      "마르시아노 아트 파운데이션",
+      "마르시아노"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-currency-exchange-so-fiercely-loved-2026",
+    "title": "So Fiercely Loved: Ornamentation & Decoration",
+    "venue": "Currency Exchange",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0398,
+    "lon": -118.3406,
+    "genre": "기타",
+    "startDate": "2026-11-21",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "작가 여섯 명이 장식과 무늬를 마음의 상태와 문화적 기억, 개인의 변화를 드러내는 언어로 다루는 단체전이에요. 1970년대 '패턴과 장식' 운동을 이어받아 회화·도자·조각·혼합 매체를 아울러요.",
+    "url": "https://www.galleryplatform.la/galleries/currency-exchange/exhibitions/so-fiercely-loved-ornamentation-decoration",
+    "address": "4614 W Washington Blvd, Los Angeles, CA 90016",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "커런시 익스체인지"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-induction-gallery-hot-child-2026",
+    "title": "hot child in the city",
+    "venue": "induction gallery",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0605,
+    "lon": -118.2838,
+    "genre": "기타",
+    "startDate": "2026-11-14",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "갤러리와 함께해 온 작가 스무 명 남짓이 회화·조각·네온·사진·도자·섬유·설치 등 새 작업과 최근 작업을 모은 단체전이에요. 작은 갤러리의 작가 공동체를 축하하는 자리예요.",
+    "url": "https://www.galleryplatform.la/galleries/induction-gallery/exhibitions/hot-child-in-the-city",
+    "address": "672 S La Fayette Park Place, Suite 42, Los Angeles, CA 90057",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "인덕션 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-gustavsberg-shiodome-2027",
+    "title": "At Home with Gustavsberg: Swedish Tableware (スウェーデンのうつわ グスタフスベリのある暮らし)",
+    "venue": "Panasonic Shiodome Museum of Art",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6627,
+    "lon": 139.7612,
+    "genre": "공예",
+    "startDate": "2027-01-16",
+    "endDate": "2027-03-22",
+    "price": null,
+    "priceText": "일반 ¥1,200",
+    "description": "스웨덴 도자기 브랜드 구스타브스베리의 그릇을 통해 북유럽 생활 디자인을 보여 주는 전시입니다. 스티그 린드베리 등 디자이너들이 만든 일상의 식기와 장식품을 만날 수 있습니다.",
+    "url": "https://www.tokyoartbeat.com/events/-/At-Home-with-Gustavsberg/EB699885/2027-01-16",
+    "address": "Panasonic Tokyo Shiodome Building 4F, 1-5-1 Higashi-Shimbashi, Minato-ku, Tokyo 105-8301",
+    "keywords": [
+      "파나소닉시오도메미술관",
+      "パナソニック汐留美術館",
+      "구스타브스베리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-the-masks-seikado-2026",
+    "title": "The Fascination of Masks: Collecting, Recreating and Performing (THE MASKS 仮面に魅せられた人々)",
+    "venue": "Seikado Bunko Art Museum (Seikado@Marunouchi)",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6795,
+    "lon": 139.7614,
+    "genre": "공예",
+    "startDate": "2026-11-21",
+    "endDate": "2027-01-17",
+    "price": null,
+    "priceText": "일반 ¥1,500",
+    "description": "세이카도문고미술관이 소장한 노가쿠 가면(노멘) 67점을 모두 공개하고, 가면을 모으고 다시 만들고 무대에서 쓴 사람들의 이야기를 함께 소개합니다. 마루노우치의 메이지생명관 1층에서 열립니다.",
+    "url": "https://nact.jp/english/artcommons/user/detail/83202",
+    "address": "Meiji Seimeikan 1F, 2-1-1 Marunouchi, Chiyoda-ku, Tokyo 100-0005",
+    "keywords": [
+      "세이카도문고미술관",
+      "静嘉堂文庫美術館",
+      "静嘉堂@丸の内",
+      "노멘"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-pleasure-quarters-ota-2027",
+    "title": "The Art History of the Pleasure Quarters (遊廓の美術史)",
+    "venue": "Ota Memorial Museum of Art",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6696,
+    "lon": 139.7051,
+    "genre": "회화",
+    "startDate": "2027-01-26",
+    "endDate": "2027-03-28",
+    "price": null,
+    "priceText": "일반 ¥1,200",
+    "description": "우키요에에 그려진 에도 시대 유곽의 모습을 살펴보며, 그림 속 화려함과 그 뒤에 감춰진 허구를 함께 들여다보는 전시입니다. 하라주쿠 뒷골목의 우키요에 전문 미술관에서 열립니다.",
+    "url": "https://www.tokyoartbeat.com/en/events/-/The-Art-History-of-the-Pleasure-Quarters/AC6-FE88-B/2027-01-26",
+    "address": "1-10-10 Jingumae, Shibuya-ku, Tokyo 150-0001",
+    "keywords": [
+      "오타기념미술관",
+      "太田記念美術館",
+      "우키요에"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-mitobe-butaiura-2026",
+    "title": "Nanae Mitobe: I want to eat with a friend. (水戸部七絵「I want to eat with a friend.」)",
+    "venue": "Gallery 舞台裏 (Butaiura), Azabudai Hills",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6606,
+    "lon": 139.7405,
+    "genre": "회화",
+    "startDate": "2026-12-11",
+    "endDate": "2027-01-24",
+    "price": 0,
+    "description": "도쿄예술대학을 나온 화가 미토베 나나에의 개인전으로, 식탁 위 일상 장면을 두꺼운 물감으로 그린 회화를 선보입니다. 누군가와 함께 먹는 기쁨과 조용한 외로움을 함께 담았습니다. 12월 28일~1월 4일은 쉽니다.",
+    "url": "https://www.tokyoartbeat.com/events/-/Nanae-Mitobe-I-Want-to-Eat-with-a-Friend/gallery-butaiura/2026-12-11",
+    "address": "Azabudai Hills Garden Plaza A B1F, 5-8-1 Toranomon, Minato-ku, Tokyo 105-0001",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "갤러리부타이우라",
+      "Gallery 舞台裏",
+      "아자부다이힐스"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-komae-sison-2027",
+    "title": "Yoko Komae: Apartment (小前洋子「Apartment」)",
+    "venue": "SISON GALLERy",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6508,
+    "lon": 139.7018,
+    "genre": "조각·설치",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-24",
+    "price": 0,
+    "description": "하얀 네모 판을 쌓아 도시의 한 모퉁이를 떠올리게 하는 고마에 요코의 소박한 조각을 보여 주는 작은 갤러리 개인전입니다. 다이칸야마 근처 시손 갤러리의 2027년 첫 전시입니다.",
+    "url": "https://www.tokyoartbeat.com/events/-/Yoko-Komae-Apartment/Sison-Gallery/2027-01-16",
+    "address": "3-18 Sarugakucho, Shibuya-ku, Tokyo 150-0033",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "시손갤러리",
+      "シソンギャラリー"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-jimmy-onishi-kyoto-2026",
+    "title": "Jimmy Onishi: Hometown, Kyoto (ジミー大西「ホームタウン」京都展)",
+    "venue": "The Museum of Kyoto",
+    "city": "교토",
+    "country": "JP",
+    "lat": 35.0089,
+    "lon": 135.7618,
+    "genre": "회화",
+    "startDate": "2026-12-05",
+    "endDate": "2027-02-07",
+    "price": null,
+    "priceText": "일반 ¥1,500",
+    "description": "개그맨으로 출발해 화가로 활동해 온 지미 오니시가 '고향'을 주제로 그린 화사한 색채의 그림을 모은 전시입니다. 교토 산조 거리의 교토문화박물관에서 열립니다.",
+    "url": "https://nact.jp/english/artcommons/user/detail/83229",
+    "address": "Sanjo-Takakura, Nakagyo-ku, Kyoto 604-8183",
+    "keywords": [
+      "교토문화박물관",
+      "京都文化博物館",
+      "지미오니시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-bowling-de-caires-garden-museum-2027",
+    "title": "Frank Bowling & Dennis de Caires: Friendship & Flowers",
+    "venue": "Garden Museum",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.4947,
+    "lon": -0.1197,
+    "genre": "회화",
+    "startDate": "2027-01-13",
+    "endDate": "2027-02-28",
+    "price": null,
+    "priceText": "일반 £16",
+    "description": "가이아나에서 태어난 오랜 친구 프랭크 볼링과 데니스 드 케어스의 세 번째 2인전으로, 꽃과 자연을 주제로 합니다. 볼링은 옛 교회 건물인 미술관 본당을 위해 새 작품 여섯 점을 만들었습니다. 관람료는 박물관 입장료 포함입니다.",
+    "url": "https://www.ianvisits.co.uk/calendar/frank-bowling-dennis-de-caires-437331/",
+    "address": "5 Lambeth Palace Road, London SE1 7LB",
+    "keywords": [
+      "가든뮤지엄",
+      "정원박물관",
+      "프랭크볼링"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-georges-rousse-bon-marche-2027",
+    "title": "Georges Rousse: Lacis",
+    "venue": "Le Bon Marché Rive Gauche",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8509,
+    "lon": 2.3245,
+    "genre": "조각·설치",
+    "startDate": "2027-01-09",
+    "endDate": "2027-02-21",
+    "price": 0,
+    "description": "사진가이자 설치 작가 조르주 루스가 백화점 봉 마르셰 곳곳에 대형 설치와 아나모르포즈(한 자리에서만 모양이 맞춰지는 그림)를 펼칩니다. 걸음을 옮길 때마다 형태가 달라지는 경험을 무료로 즐길 수 있습니다.",
+    "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/356467-lacis-georges-rousse-shakes-up-perspectives-at-le-bon-marche-with-a-free-immersive-exhibition",
+    "address": "24 Rue de Sèvres, 75007 Paris",
+    "keywords": [
+      "봉마르셰",
+      "르봉마르셰",
+      "Bon Marché"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-stine-bidstrup-maison-danemark-2027",
+    "title": "Stine Bidstrup: Seeing the Unpredictable (Voir l'imprévisible)",
+    "venue": "Maison du Danemark",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8726,
+    "lon": 2.2996,
+    "genre": "공예",
+    "startDate": "2027-01-17",
+    "endDate": "2027-03-21",
+    "price": 0,
+    "description": "덴마크 유리 작가 스티네 비드스트루프의 첫 회고전으로, 2005년부터 만든 유리 작품을 보여 줍니다. 유리와 눈 속 유리체를 나란히 놓고 '본다는 것'을 탐구합니다. 샹젤리제 거리의 덴마크 문화원에서 무료로 열립니다.",
+    "url": "https://75.agendaculturel.fr/exposition/voir-l-imprevisible.html",
+    "address": "142 Avenue des Champs-Élysées, 75008 Paris",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "덴마크문화원",
+      "메종뒤다느마르크",
+      "Le Bicolore"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-kengo-kuma-copenhagen-contemporary-2026",
+    "title": "CCreate x Kengo Kuma/KKAA: Earth | Tree",
+    "venue": "Copenhagen Contemporary",
+    "city": "코펜하겐",
+    "country": "DK",
+    "lat": 55.6938,
+    "lon": 12.6108,
+    "genre": "조각·설치",
+    "startDate": "2026-03-28",
+    "endDate": "2027-02-21",
+    "price": null,
+    "description": "건축가 구마 겐고와 그의 사무소가 나무와 벽돌로 나뭇잎 사이로 햇살이 스며드는 듯한 공간을 지었습니다. 모래와 나무 블록으로 직접 쌓아 볼 수 있는 공간도 있어, '창의성은 모두의 것'이라는 생각을 담았습니다.",
+    "url": "https://copenhagencontemporary.org/en/ccreate-x-kengo-kuma-kkaa",
+    "address": "Refshalevej 173A, 1432 København K",
+    "keywords": [
+      "코펜하겐컨템포러리",
+      "CC",
+      "구마겐고"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-steve-reinke-bortolozzi-2026",
+    "title": "Steve Reinke: Orphan Parade",
+    "venue": "Galerie Isabella Bortolozzi",
+    "city": "베를린",
+    "country": "DE",
+    "lat": 52.5034,
+    "lon": 13.3696,
+    "genre": "미디어",
+    "startDate": "2026-11-14",
+    "endDate": "2027-01-16",
+    "price": null,
+    "description": "캐나다 출신 영상 작가 스티브 라인케의 개인전입니다. 짧은 에세이 영상으로 잘 알려진 작가로, 운하 옆 오래된 건물 안의 갤러리에서 열립니다. 화~토요일 12~18시에 엽니다.",
+    "url": "https://www.artrabbit.com/events/steve-reinke-orphan-parade",
+    "address": "Schöneberger Ufer 61, 10785 Berlin",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "이자벨라보르톨로치",
+      "보르톨로치갤러리"
+    ],
+    "source": "manual"
   }
 ]

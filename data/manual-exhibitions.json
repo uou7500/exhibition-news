@@ -11261,5 +11261,123 @@
       "자화상"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-kimjuna-bulmoji-2026",
+    "title": "김준아 개인전 《Where We Once Stayed》",
+    "venue": "공간불모지",
+    "city": "인천",
+    "lat": 37.4185,
+    "lon": 126.679,
+    "genre": "기타",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-30",
+    "price": null,
+    "description": "한때 머물렀던 장소가 지금의 감정과 상상에 따라 기억 속에서 계속 바뀌는 모습을 살피는 개인전입니다. 작가가 영국에서 겪은 장소와 그곳에 남은 감정의 흔적에서 출발해, 서로 다른 이미지들이 새로운 관계를 맺는 과정을 보여 줍니다. 독립 큐레이터 정태현이 글을 썼습니다.",
+    "thumbnail": "https://image.padograph.com/images/2026/12/e30a494f-9146-42ae-9f31-5258236a94f3.webp",
+    "url": "https://padograph.com/ko/events/6411",
+    "address": "인천 연수구 샘말로8번길 11",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "Space Bulmoji",
+      "불모지"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-mrw-hucht-2026",
+    "title": "안나 레아 후흐트 개인전 《A Body of Works》",
+    "venue": "마이어리거울프 서울 (Meyer Riegger Wolff)",
+    "city": "서울",
+    "lat": 37.5376,
+    "lon": 127.0118,
+    "genre": "회화",
+    "startDate": "2026-11-18",
+    "endDate": "2027-01-07",
+    "price": 0,
+    "description": "독일 작가 안나 레아 후흐트(Anna Lea Hucht)의 아시아 첫 개인전으로, 수채화 7점과 도자 조각 6점을 선보인다. 피부·털·식물의 질감을 떠올리게 하는 도자와 초현실적인 장면으로 사물과 몸의 경계를 흐린다.",
+    "url": "https://biz.heraldcorp.com/article/10945665",
+    "address": "서울 용산구 독서당로29길 6",
+    "keywords": [
+      "Meyer Riegger Wolff",
+      "마이어 리거 울프",
+      "마이어리거 울프",
+      "Anna Lea Hucht"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-rgbcube-pajama-2026",
+    "title": "홍윤서 개인전 《Pajama Party》",
+    "venue": "갤러리 알지비큐브 (Gallery RGB Cube)",
+    "city": "서울",
+    "lat": 37.554,
+    "lon": 126.9238,
+    "genre": "회화",
+    "startDate": "2026-12-27",
+    "endDate": "2027-01-01",
+    "price": 0,
+    "description": "일러스트레이터 홍윤서(Otto)의 개인전으로, 어제와 내일 사이의 밤을 함께 건너는 시간을 주제로 한다. 잠옷 차림의 모임처럼 어둡고 외로운 밤에 서로의 온기를 나누자는 그림들을 선보인다.",
+    "url": "https://www.urbanpluto.com/exhibition/6690-pajama-party-hong-yunseo",
+    "address": "서울 마포구 와우산로29라길 26",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "알지비큐브",
+      "RGB큐브",
+      "Otto"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-urbanpluto-ahnseryeong-2026",
+    "title": "안세령 개인전 《Another House of Mine》",
+    "venue": "어반플루토 (선유도)",
+    "city": "서울",
+    "lat": 37.5372,
+    "lon": 126.8948,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-29",
+    "price": 0,
+    "description": "선유도역 근처 작은 전시공간 어반플루토에서 열리는 안세령 작가의 개인전이다. '또 하나의 나의 집'이라는 제목으로 작가가 머무는 마음의 자리를 그림으로 풀어낸다.",
+    "url": "https://www.urbanpluto.com/home",
+    "address": "서울 영등포구 양평로22나길 3-2",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "어반플루토",
+      "urbanpluto"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-apo-rearchive-2027",
+    "title": "《RE:ARCHIVE — LOCAL MEMORY, A FUTURE REGENERATED》 아카이빙 결과 공유 전시",
+    "venue": "APOproject 부산 레지던시",
+    "city": "부산",
+    "lat": 35.144,
+    "lon": 129.1115,
+    "genre": "미디어",
+    "startDate": "2027-01-21",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "부산 시민들이 건넨 사진·기억·동네 소리를 작가와 전문가들이 AI와 예술적 해석으로 다시 엮은 시청각 작업을 보여 준다. APOproject와 동아대 앵커 프로젝트가 함께한 참여형 아카이빙의 결과 공유 전시로, 사전 신청(구글 폼)으로 관람한다.",
+    "thumbnail": "https://oqrvbstopuppznxqoonp.supabase.co/storage/v1/object/public/exhibition-images/cms/7d2d9494-2a06-499f-92ef-12a76de9f55f/original.jpg",
+    "url": "https://gallrmap.com/exhibitions/re-archive-local-memory-a-future-regenerated-9c68/",
+    "address": "부산 수영구 광안해변로 100",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "APO프로젝트",
+      "삼익비치",
+      "리아카이브"
+    ],
+    "source": "manual"
   }
 ]
