@@ -18,23 +18,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-413918",
-    "title": "[룩인사이드갤러리] 우리를 살게 하는 것",
-    "venue": "강남문화재단",
-    "city": "서울",
-    "lat": 37.51632112050374,
-    "lon": 127.04231377611299,
-    "genre": "기타",
-    "startDate": "2026-12-16",
-    "endDate": "2026-12-28",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121621261790907.jpg",
-    "url": "https://www.gangnam.go.kr/office/gfac/board/gfac_artcube_02/522/view.do?mid=gfac_artcube_02",
-    "address": "서울특별시 강남구 선릉로 668 강남문화재단",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-414140",
     "title": "조성호 개인전 &ldquo;반풍경 - 들판을 위에 두다&rdquo;",
     "venue": "인사아트센터",
@@ -49,6 +32,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121721271737656.jpg",
     "url": "https://gjartmuse.jeonnam-gwangju.go.kr/pj/pjExhibit.php?pageID=artmuse0209000000&amp;action=view&amp;exhiCd=004&amp;exhiTp=N&amp;lang=KOR&amp;eSeq=965",
     "address": "서울특별시 종로구 인사동길 41-1 인사아트센터",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-413918",
+    "title": "[룩인사이드갤러리] 우리를 살게 하는 것",
+    "venue": "강남문화재단",
+    "city": "서울",
+    "lat": 37.51632112050374,
+    "lon": 127.04231377611299,
+    "genre": "기타",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-28",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121621261790907.jpg",
+    "url": "https://www.gangnam.go.kr/office/gfac/board/gfac_artcube_02/522/view.do?mid=gfac_artcube_02",
+    "address": "서울특별시 강남구 선릉로 668 강남문화재단",
     "source": "culture.go.kr"
   },
   {
@@ -258,23 +258,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-414009",
-    "title": "《가만하고도 요란한》",
-    "venue": "청주시립도서관 청주미술창작스튜디오",
-    "city": "청주",
-    "lat": 36.6123654231032,
-    "lon": 127.50588341383468,
-    "genre": "기타",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-30",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/f092ee4dffc74b67b925dc3e52a74250.png",
-    "url": "https://cmoa.cheongju.go.kr/cjas/speclExbiView.do?key=105&amp;exbiNo=875&amp;pageUnit=10&amp;searchCnd=all&amp;searchKrwd=&amp;pageIndex=1&amp;kindExhi=",
-    "address": "충청북도 청주시 상당구 용암로 55 청주시립도서관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-414010",
     "title": "《보내지 못한 페이지​​》",
     "venue": "청주시립도서관 청주미술창작스튜디오",
@@ -288,6 +271,23 @@
     "priceText": "무료",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/268313537a434e5f8b260f6c5847b5c2.png",
     "url": "https://cmoa.cheongju.go.kr/cjas/speclExbiView.do?key=105&amp;exbiNo=874&amp;pageUnit=10&amp;searchCnd=all&amp;searchKrwd=&amp;pageIndex=1&amp;kindExhi=",
+    "address": "충청북도 청주시 상당구 용암로 55 청주시립도서관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-414009",
+    "title": "《가만하고도 요란한》",
+    "venue": "청주시립도서관 청주미술창작스튜디오",
+    "city": "청주",
+    "lat": 36.6123654231032,
+    "lon": 127.50588341383468,
+    "genre": "기타",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-30",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/f092ee4dffc74b67b925dc3e52a74250.png",
+    "url": "https://cmoa.cheongju.go.kr/cjas/speclExbiView.do?key=105&amp;exbiNo=875&amp;pageUnit=10&amp;searchCnd=all&amp;searchKrwd=&amp;pageIndex=1&amp;kindExhi=",
     "address": "충청북도 청주시 상당구 용암로 55 청주시립도서관",
     "source": "culture.go.kr"
   },
@@ -785,6 +785,23 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-410137",
+    "title": "2026 K-뮤지엄 지역 순회 전시 및 투어 지원사업 <우주, 보이지 않는 것을 구성하는 방식 II>",
+    "venue": "국립중앙과학관",
+    "city": "대전",
+    "lat": 36.37620779663227,
+    "lon": 127.37523808598442,
+    "genre": "기타",
+    "startDate": "2026-11-25",
+    "endDate": "2026-12-31",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/b67ed833d69946ff8d26c19c6bfb1740.jpg",
+    "url": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&amp;mod=view&amp;no=2523882",
+    "address": "대전광역시 유성구 대덕대로 481 국립중앙과학관",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-409649",
     "title": "Mountains as Mountains, Waters as Waters",
     "venue": "갤러리 팔조",
@@ -800,23 +817,6 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/11/show_2026112621172197322.jpg",
     "url": "http://www.gallerypalzo.com",
     "address": "대구광역시 수성구 용학로 145-3 대구 수성구 용학로 145-3",
-    "source": "culture.go.kr"
-  },
-  {
-    "id": "culture-410137",
-    "title": "2026 K-뮤지엄 지역 순회 전시 및 투어 지원사업 <우주, 보이지 않는 것을 구성하는 방식 II>",
-    "venue": "국립중앙과학관",
-    "city": "대전",
-    "lat": 36.37620779663227,
-    "lon": 127.37523808598442,
-    "genre": "기타",
-    "startDate": "2026-11-25",
-    "endDate": "2026-12-31",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/b67ed833d69946ff8d26c19c6bfb1740.jpg",
-    "url": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&amp;mod=view&amp;no=2523882",
-    "address": "대전광역시 유성구 대덕대로 481 국립중앙과학관",
     "source": "culture.go.kr"
   },
   {
@@ -905,23 +905,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-413512",
-    "title": "이한나 개인전 《Layer: 두 개의 층위》",
-    "venue": "KT&G 상상마당 [춘천]",
-    "city": "춘천",
-    "lat": 37.87361303813677,
-    "lon": 127.7020859064706,
-    "genre": "기타",
-    "startDate": "2026-12-17",
-    "endDate": "2027-01-02",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/570dd5a9110b477bb8923b729a79e48e.png",
-    "url": "https://archivist.kr/exi?m=gov&amp;i=1797246752",
-    "address": "강원특별자치도 춘천시 스포츠타운길399번길 25 KT＆G 상상마당 춘천",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-413513",
     "title": "라킷키 개인전 《점을 놓는 방법》",
     "venue": "KT&G 상상마당 [춘천]",
@@ -935,6 +918,23 @@
     "priceText": "무료",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/b466a923d25e417dbf75e9d4a7b8ddbb.jpg",
     "url": "https://archivist.kr/exi?m=gov&amp;i=1797246881",
+    "address": "강원특별자치도 춘천시 스포츠타운길399번길 25 KT＆G 상상마당 춘천",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-413512",
+    "title": "이한나 개인전 《Layer: 두 개의 층위》",
+    "venue": "KT&G 상상마당 [춘천]",
+    "city": "춘천",
+    "lat": 37.87361303813677,
+    "lon": 127.7020859064706,
+    "genre": "기타",
+    "startDate": "2026-12-17",
+    "endDate": "2027-01-02",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/570dd5a9110b477bb8923b729a79e48e.png",
+    "url": "https://archivist.kr/exi?m=gov&amp;i=1797246752",
     "address": "강원특별자치도 춘천시 스포츠타운길399번길 25 KT＆G 상상마당 춘천",
     "source": "culture.go.kr"
   },
@@ -1073,6 +1073,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/cb18826f9b0d43478768b076e0e2d853.jpg",
     "url": "https://archivist.kr/exi?m=gov&amp;i=1797799574",
     "address": "서울특별시 종로구 북촌로5길 56-7 (소격동 117-1, 정독도서관 앞)",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-415098",
+    "title": "《본 커터》 𝘉𝘰𝘯𝘦 𝘊𝘶𝘵𝘵𝘦𝘳",
+    "venue": "K-Arts Space",
+    "city": "서울",
+    "lat": 37.60735514765923,
+    "lon": 127.0607993117676,
+    "genre": "기타",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-05",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/e391ef75e66b4729a948ef91b133811e.png",
+    "url": "https://www.instagram.com/p/DhO0nm3Bl-i/",
+    "address": "서울특별시 성북구 돌곶이로 34 현승빌딩 2-3층",
     "source": "culture.go.kr"
   },
   {
@@ -1574,23 +1591,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-414234",
-    "title": "이내강 展 《물(物)&middot;동(動)》(Textures of Things)",
-    "venue": "슬도아트",
-    "city": "울산",
-    "lat": 35.4809043004597,
-    "lon": 129.432766326538,
-    "genre": "기타",
-    "startDate": "2026-12-19",
-    "endDate": "2027-01-24",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/9452f8063e1d4ce18820cfaba2a5fad7.png",
-    "url": "https://blog.naver.com/seuldoart/224514408775",
-    "address": "울산광역시 동구 성끝길 103 슬도아트",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-414232",
     "title": "이경희 展 《사람, 하는, 사람》",
     "venue": "슬도아트",
@@ -1604,6 +1604,23 @@
     "priceText": "무료",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/eba1866e1c4b4b5f823c242c25cc8a95.png",
     "url": "https://blog.naver.com/seuldoart/224514409720",
+    "address": "울산광역시 동구 성끝길 103 슬도아트",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-414234",
+    "title": "이내강 展 《물(物)&middot;동(動)》(Textures of Things)",
+    "venue": "슬도아트",
+    "city": "울산",
+    "lat": 35.4809043004597,
+    "lon": 129.432766326538,
+    "genre": "기타",
+    "startDate": "2026-12-19",
+    "endDate": "2027-01-24",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/9452f8063e1d4ce18820cfaba2a5fad7.png",
+    "url": "https://blog.naver.com/seuldoart/224514408775",
     "address": "울산광역시 동구 성끝길 103 슬도아트",
     "source": "culture.go.kr"
   },
@@ -1622,6 +1639,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/11/rdf_2026112621172389962.jpg",
     "url": "https://www.daejeon.go.kr/his/musDisplayList.do?displaySeq=160&amp;menuSeq=646&amp;pageIndex=1&amp;searchCondition=&amp;searchKeyword=&amp;searchCondition2=child&amp;searchCondition3=now",
     "address": "대전광역시 유성구 도안대로 398 대전시립박물관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-415083",
+    "title": "《내가 바라보는 대로》 展",
+    "venue": "슈페리어갤러리",
+    "city": "서울",
+    "lat": 37.5080952698916,
+    "lon": 127.062000046367,
+    "genre": "기타",
+    "startDate": "2027-01-05",
+    "endDate": "2027-01-26",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/98e2976dc8f54cee884b1bb7c5a68ca2.jpg",
+    "url": "https://blog.naver.com/gallery3366",
+    "address": "서울특별시 강남구 테헤란로 528 슈페리어갤러리",
     "source": "culture.go.kr"
   },
   {
@@ -2596,6 +2630,23 @@
     "source": "culture.go.kr"
   },
   {
+    "id": "culture-415097",
+    "title": "2026년 국립고궁박물관 특별전 '만국박람회, 세계 앞에 선 조선과 대한제국'",
+    "venue": "국립고궁박물관",
+    "city": "서울",
+    "lat": 37.57662627764461,
+    "lon": 126.97483443877712,
+    "genre": "기타",
+    "startDate": "2026-12-05",
+    "endDate": "2027-02-21",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/84743dacefb84ed990440b9b25f2dc7c.png",
+    "url": "https://www.gogung.go.kr/gogung/bbs/BMSR00002/view.do?boardId=7041&amp;nextBoardId=&amp;preBoardId=&amp;menuNo=800040&amp;gubunCd=&amp;pageIndex=1",
+    "address": "서울특별시 종로구 효자로 12 국립고궁박물관",
+    "source": "culture.go.kr"
+  },
+  {
     "id": "culture-413102",
     "title": "두 충무공 이야기",
     "venue": "국립진주박물관",
@@ -2903,23 +2954,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-412976",
-    "title": "[이강하미술관] 국립현대미술관 보존처리 결과전시 《자아로부터》",
-    "venue": "이강하 미술관",
-    "city": "광주",
-    "lat": 35.13688577785184,
-    "lon": 126.91562051289922,
-    "genre": "기타",
-    "startDate": "2026-12-08",
-    "endDate": "2027-02-28",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/ebd6fce31b154482a07c10927fba54c6.png",
-    "url": "https://booking.naver.com/booking/6/bizes/1795250",
-    "address": "전남광주통합특별시 남구 3·1만세운동길 6 이강하 미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-412879",
     "title": "2026 울산시립미술관 미디어 스크린 시민공모 《PLAY ▶ ULSAN》 선정작 상영",
     "venue": "울산시립미술관",
@@ -2934,6 +2968,23 @@
     "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026120921212935322.jpg",
     "url": "https://www.ulsan.go.kr/s/uam/bbs/view.ulsan?bbsId=BBS_0000000000000174&amp;mId=001003001000000000&amp;dataId=61520&amp;page=1&amp;categoryCode1=1&amp;searchType=DATA_TITLE&amp;searchTxt=",
     "address": "울산광역시 중구 미술관길 72 울산시립미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-412976",
+    "title": "[이강하미술관] 국립현대미술관 보존처리 결과전시 《자아로부터》",
+    "venue": "이강하 미술관",
+    "city": "광주",
+    "lat": 35.13688577785184,
+    "lon": 126.91562051289922,
+    "genre": "기타",
+    "startDate": "2026-12-08",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "priceText": "무료",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/ebd6fce31b154482a07c10927fba54c6.png",
+    "url": "https://booking.naver.com/booking/6/bizes/1795250",
+    "address": "전남광주통합특별시 남구 3·1만세운동길 6 이강하 미술관",
     "source": "culture.go.kr"
   },
   {
@@ -3124,23 +3175,6 @@
     "source": "culture.go.kr"
   },
   {
-    "id": "culture-409456",
-    "title": "《이영일》",
-    "venue": "수원시립미술관",
-    "city": "수원",
-    "lat": 37.28265312084571,
-    "lon": 127.01586583721596,
-    "genre": "기타",
-    "startDate": "2026-11-26",
-    "endDate": "2027-03-07",
-    "price": 4000,
-    "priceText": "성인 4,000원 / 청소년, 군인 2,000원 / 어린이 1,000원",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/ab87b50f02a04f189a8a9e1f792ba902.jpg",
-    "url": "https://suma.suwon.go.kr/exhi/current_view.do?lang=ko&amp;ge_idx=1273",
-    "address": "경기도 수원시 팔달구 정조로 833 수원시립미술관",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-409455",
     "title": "2026 얍-프로젝트 《돌봄 연습》",
     "venue": "수원시립미술관",
@@ -3154,6 +3188,23 @@
     "priceText": "성인 4,000원 / 청소년, 군인 2,000원 / 어린이 1,000원",
     "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/153766cadb7140dda1d6b1c62e691c43.png",
     "url": "https://suma.suwon.go.kr/exhi/current_view.do?lang=ko&amp;ge_idx=1271",
+    "address": "경기도 수원시 팔달구 정조로 833 수원시립미술관",
+    "source": "culture.go.kr"
+  },
+  {
+    "id": "culture-409456",
+    "title": "《이영일》",
+    "venue": "수원시립미술관",
+    "city": "수원",
+    "lat": 37.28265312084571,
+    "lon": 127.01586583721596,
+    "genre": "기타",
+    "startDate": "2026-11-26",
+    "endDate": "2027-03-07",
+    "price": 4000,
+    "priceText": "성인 4,000원 / 청소년, 군인 2,000원 / 어린이 1,000원",
+    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/ab87b50f02a04f189a8a9e1f792ba902.jpg",
+    "url": "https://suma.suwon.go.kr/exhi/current_view.do?lang=ko&amp;ge_idx=1273",
     "address": "경기도 수원시 팔달구 정조로 833 수원시립미술관",
     "source": "culture.go.kr"
   },
