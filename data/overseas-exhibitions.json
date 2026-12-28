@@ -13772,5 +13772,484 @@
       "작가전"
     ],
     "source": "manual"
+  },
+  {
+    "id": "us-kordansky-huma-bhabha-2027",
+    "title": "Huma Bhabha: Another Table",
+    "venue": "David Kordansky Gallery Los Angeles",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0548,
+    "lon": -118.3437,
+    "genre": "조각·설치",
+    "startDate": "2027-01-15",
+    "endDate": "2027-02-28",
+    "price": null,
+    "description": "파키스탄 출신으로 뉴욕에서 활동하는 조각가 후마 바바의 개인전으로, 새 조각 6점과 드로잉을 선보입니다. 코르크·점토·스티로폼·철사 같은 값싸고 거친 재료를 엮어 인간과 유물 사이 어딘가에 있는 형상을 만듭니다. 자코메티와 카프카를 떠올리게 하는 긴장감이 특징입니다.",
+    "url": "https://www.davidkordanskygallery.com/exhibitions/huma-bhabha",
+    "address": "5130 W. Edgewood Place, Los Angeles, CA 90019",
+    "keywords": [
+      "데이비드 코던스키",
+      "코단스키",
+      "Kordansky"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-kordansky-sam-gilliam-sewn-2027",
+    "title": "Sam Gilliam: Sewn",
+    "venue": "David Kordansky Gallery Los Angeles",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0548,
+    "lon": -118.3437,
+    "genre": "회화",
+    "startDate": "2027-01-15",
+    "endDate": "2027-02-28",
+    "price": null,
+    "description": "틀 없이 캔버스를 늘어뜨린 '드레이프' 회화로 유명한 샘 길리엄(1933–2022)이 1990년대에 천을 꿰매고 이어 붙여 만든 회화를 모은 전시입니다. 아일랜드 레지던시 때 물감을 비행기에 실을 수 없게 되자 바느질로 방법을 바꾼 시기의 작품들이며, 1978년 대형 설치작 'Campus Center View'도 함께 나옵니다.",
+    "url": "https://www.davidkordanskygallery.com/exhibitions/sam-gilliam4",
+    "address": "5130 W. Edgewood Place, Los Angeles, CA 90019",
+    "keywords": [
+      "데이비드 코던스키",
+      "코단스키",
+      "Kordansky"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-kordansky-lauren-halsey-2027",
+    "title": "Lauren Halsey",
+    "venue": "David Kordansky Gallery Los Angeles",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0548,
+    "lon": -118.3437,
+    "genre": "조각·설치",
+    "startDate": "2027-01-15",
+    "endDate": "2027-02-28",
+    "price": null,
+    "description": "LA 사우스 센트럴의 동네 풍경과 공동체를 작품으로 옮겨 온 로런 핼시의 개인전입니다. 친구와 가족에게서 모은 자료를 바탕으로 새긴 새 벽면 부조 작품들이 흑백에서 줄무늬·타이다이·켄테 무늬 같은 밝은 색으로 옮겨 가며 기억을 탐구합니다.",
+    "url": "https://www.davidkordanskygallery.com/exhibitions/lauren-halsey3",
+    "address": "5130 W. Edgewood Place, Los Angeles, CA 90019",
+    "keywords": [
+      "데이비드 코던스키",
+      "코단스키",
+      "Kordansky"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-kordansky-tristan-unrau-2027",
+    "title": "Tristan Unrau: Pure Consciousness",
+    "venue": "David Kordansky Gallery New York",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7462,
+    "lon": -74.0063,
+    "genre": "회화",
+    "startDate": "2027-01-07",
+    "endDate": "2027-02-20",
+    "price": null,
+    "description": "LA의 화가 트리스탄 언라우의 새 회화전입니다. AI(확산 모델)가 만든 이미지를 출발점으로 삼아, 물감을 묻힌 털 달린 막대로 유화를 그립니다. 그림이 어떻게 '회화'가 되는지, 보는 사람이 자기 시선을 의식하게 되는 순간을 다룹니다.",
+    "url": "https://www.davidkordanskygallery.com/exhibitions/tristan-unrau",
+    "address": "520 West 20th Street, New York, NY 10011",
+    "keywords": [
+      "데이비드 코던스키",
+      "코단스키",
+      "Kordansky"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-met-flip-sides-korean-art-2026",
+    "title": "Flip Sides: Seeing Korean Art Anew",
+    "venue": "The Metropolitan Museum of Art (Gallery 233, 2층 한국실)",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7794,
+    "lon": -73.9632,
+    "genre": "공예",
+    "startDate": "2026-03-16",
+    "endDate": "2027-05-31",
+    "price": null,
+    "description": "메트로폴리탄 미술관 한국실 소장품 약 50점으로 작품의 안쪽·뒷면·잘 보이지 않는 부분을 살펴보는 전시로, 절반 넘게 처음 공개됩니다. 공양물을 품었던 불상, 안에 방이 따로 있는 백자 항아리처럼 금속·나무·도자·직물·옻칠 작품의 숨은 면을 보여 줍니다. 2026년 10월 31일부터 2차 교체 전시가 열리고 있습니다.",
+    "thumbnail": "https://cdn.sanity.io/images/cctd4ker/production/a6c98e231bcad25756ab33329901f4f2f8c8e9de-5120x5120.jpg?w=1200&q=75&fit=clip&auto=format",
+    "url": "https://www.metmuseum.org/exhibitions/flip-sides-seeing-korean-art-anew",
+    "address": "1000 Fifth Avenue, New York, NY 10028",
+    "keywords": [
+      "메트로폴리탄 미술관",
+      "메트",
+      "The Met",
+      "한국 미술"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-nara-roesler-the-other-2026",
+    "title": "the other",
+    "venue": "Galeria Nara Roesler New York",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7471,
+    "lon": -74.0059,
+    "genre": "기타",
+    "startDate": "2026-11-05",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "브라질 갤러리 나라 호슬레르의 50주년을 마무리하는 단체전으로, 작가 빅 무니즈가 기획하고 참여했습니다. 다니엘 뷔랭, 리처드 롱, 실라 힉스, 토미 오타케, 훌리오 레 파크, JR 등 20여 명이 '우리는 남의 눈을 통해서만 자신을 본다'는 생각을 함께 다룹니다.",
+    "thumbnail": "https://files.ocula.com/ri/6d/6d15a52f-04a1-4511-832b-4802386022f2/1200/675/untitled.jpeg",
+    "url": "https://ocula.com/art-galleries/galeria-nara-roesler/exhibitions/the-other/",
+    "address": "511 West 21st Street, New York, NY 10011",
+    "keywords": [
+      "나라 호슬레르",
+      "나라 로슬러",
+      "Nara Roesler"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-irl-gallery-backstage-2027",
+    "title": "BACKSTAGE",
+    "venue": "IRL Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7182,
+    "lon": -74.0017,
+    "genre": "회화",
+    "startDate": "2027-01-15",
+    "endDate": "2027-02-13",
+    "price": null,
+    "description": "트라이베카의 작은 갤러리 IRL에서 열리는 단체전입니다. 런던에서 활동하는 중국 출신 화가 싱신 후(Xingxin Hu)가 여성의 몸과 그 주변 공간, 개인의 경험 사이 관계를 다룬 작은 유화 신작을 선보입니다. 목·금·토요일 오후에만 문을 엽니다.",
+    "url": "https://www.artrabbit.com/organisations/irl-gallery",
+    "address": "86 Walker Street #2, New York, NY 10013",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "IRL 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-berry-campbell-raymond-hendler-2027",
+    "title": "Raymond Hendler: Constant Inquiry",
+    "venue": "Berry Campbell",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7504,
+    "lon": -74.004,
+    "genre": "회화",
+    "startDate": "2027-01-07",
+    "endDate": "2027-02-06",
+    "price": null,
+    "description": "1950년대 뉴욕 추상표현주의 흐름 속에서 활동한 화가 레이먼드 헨들러(1923–1998)의 회화전입니다. 같은 기간 옆 전시실에서 열리는 버지니아 와일리 전과 함께 2차 대전 뒤 미국 추상화를 다시 돌아볼 수 있습니다.",
+    "url": "https://www.galleriesnow.net/exhibitions/new-york/",
+    "address": "524 West 26th Street, New York, NY 10001",
+    "keywords": [
+      "베리 캠벨",
+      "Berry Campbell"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-shapolsky-abstract-legacy-2026",
+    "title": "Abstract Legacy II: Against All Odds",
+    "venue": "Anita Shapolsky Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7656,
+    "lon": -73.9632,
+    "genre": "회화",
+    "startDate": "2026-09-30",
+    "endDate": "2027-02-20",
+    "price": null,
+    "description": "어퍼이스트사이드의 타운하우스 갤러리에서 열리는 추상화 단체전입니다. 1950–60년대 추상표현주의 세대 가운데 덜 알려진 작가들을 오래 소개해 온 갤러리가 그 유산을 다시 묶어 보여 줍니다.",
+    "url": "https://www.galleriesnow.net/exhibitions/new-york/",
+    "address": "152 East 65th Street, New York, NY 10065",
+    "keywords": [
+      "아니타 샤폴스키",
+      "Anita Shapolsky"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-xu-ning-tomio-koyama-2026",
+    "title": "Xu Ning: To the People of a Thousand Years from Now",
+    "venue": "Tomio Koyama Gallery Kyobashi",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6782,
+    "lon": 139.7708,
+    "genre": "회화",
+    "startDate": "2026-12-19",
+    "endDate": "2027-01-30",
+    "price": 0,
+    "description": "중국 화가 쉬닝(Xu Ning)의 회화 개인전으로, 가로 2.5m가 넘는 신작 유화 〈천 년 뒤의 사람들에게〉를 중심으로 보여 준다. 도쿄역 근처 교바시의 고야마 도미오 갤러리에서 열린다. 일·월요일과 공휴일은 쉰다.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-12/6b3b2f4e/d481eb63-cd13-4a8c-a5d3-1f22185750ca.jpg",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Xu-Ning-To-the-People-of-a-Thousand-Years-from-Now/tomio-koyama-gallery-kyobashi/2026-12-19",
+    "address": "3F Toda Building, 1-7-1 Kyobashi, Chuo-ku, Tokyo 104-8388",
+    "keywords": [
+      "고야마도미오갤러리",
+      "토미오코야마갤러리",
+      "小山登美夫ギャラリー",
+      "쉬닝"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-irving-penn-pace-tokyo-2027",
+    "title": "Irving Penn: Photographs 1939–2006 (アーヴィング・ペン「Photographs 1939–2006」)",
+    "venue": "Pace Tokyo",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.661,
+    "lon": 139.7397,
+    "genre": "사진",
+    "startDate": "2027-01-27",
+    "endDate": "2027-03-14",
+    "price": 0,
+    "description": "20세기 사진가 어빙 펜의 초상·패션·정물·누드 사진을 평생에 걸쳐 고른 전시로, 이세이 미야케와 함께한 작업도 나온다. 아자부다이 힐스의 페이스 도쿄가 처음 여는 사진전이다. 월요일 휴관, 저녁 시간 일부는 예약제.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-11/2ef9f5cf/81bc3fd9-93a0-4e71-9194-2614dd994c67.jpeg",
+    "url": "https://www.tokyoartbeat.com/events/-/Irving-Penn-Photographs-19392006/pace-tokyo/2027-01-27",
+    "address": "Azabudai Hills Garden Plaza A 1F-2F, 5-8-1 Toranomon, Minato-ku, Tokyo 105-0001",
+    "keywords": [
+      "페이스도쿄",
+      "페이스갤러리",
+      "Pace 東京",
+      "어빙펜",
+      "麻布台ヒルズ"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-enrico-isamu-oyama-sky-gallery-2027",
+    "title": "Enrico Isamu Oyama: Resolution in the Air (大山エンリコイサム「Resolution in the Air」)",
+    "venue": "SHIBUYA SKY Sky Gallery (Shibuya Scramble Square 46F)",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6584,
+    "lon": 139.7022,
+    "genre": "조각·설치",
+    "startDate": "2027-01-20",
+    "endDate": "2027-03-22",
+    "price": null,
+    "priceText": "일반 ¥2,700(온라인)~¥3,000(당일), 시부야 스카이 입장권",
+    "description": "그라피티의 선을 추상적인 형태로 풀어 온 작가 오야마 엔리코 이사무의 조각·설치 전시로, 'SPECULA', 'FFIGURATI' 연작 등이 나온다. 시부야 스크램블 스퀘어 46층 스카이 갤러리에서 열려 전망대 입장권으로 본다.",
+    "thumbnail": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/c5dd47eb/a80e8485-b0c4-4386-be68-f00e4e28f118.jpg",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Enrico-Isamu-Oyama-Resolution-in-the-Air/sky-gallery/2027-01-20",
+    "address": "46F Shibuya Scramble Square, 2-24-12 Shibuya, Shibuya-ku, Tokyo 150-0002",
+    "keywords": [
+      "시부야스카이",
+      "시부야스크램블스퀘어",
+      "渋谷スクランブルスクエア",
+      "SHIBUYA SKY",
+      "오야마엔리코이사무"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-geidai-graduation-2027",
+    "title": "Tokyo University of the Arts Graduation Works Exhibition (東京藝術大学 卒業・修了作品展)",
+    "venue": "Tokyo Metropolitan Art Museum (LBF Citizen's Gallery 1–4, Gallery A–C) and Tokyo University of the Arts",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.7174,
+    "lon": 139.7727,
+    "genre": "기타",
+    "startDate": "2027-01-28",
+    "endDate": "2027-02-02",
+    "price": 0,
+    "description": "도쿄예술대학(게이다이) 졸업·수료생들이 유화·일본화·판화·공예 등 작품을 선보이는 졸업전시로, 우에노 도쿄도미술관과 학교 안 여러 곳에서 열린다. 무료이며 1월 30·31일은 온라인 사전 예약이 필요하다.",
+    "url": "https://www.tobikan.jp/media/pdf/2026/citizens_calendar_202701_en.pdf",
+    "address": "8-36 Uenokoen, Taito-ku, Tokyo 110-0007",
+    "tags": [
+      "졸업전시"
+    ],
+    "keywords": [
+      "도쿄예술대학",
+      "게이다이",
+      "도쿄예대",
+      "東京藝大",
+      "도쿄도미술관",
+      "東京都美術館",
+      "졸업전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-mariko-mori-shrine-ii-time-do-2026",
+    "title": "Mariko Mori: Shrine II — Topology of Inner Light (森万里子「Shrine II ─ 内なる光のトポロジー」)",
+    "venue": "Time-Do Gallery",
+    "city": "교토",
+    "country": "JP",
+    "lat": 35.0175,
+    "lon": 135.7593,
+    "genre": "조각·설치",
+    "startDate": "2026-11-06",
+    "endDate": "2027-03-31",
+    "price": 0,
+    "description": "2026년 11월 교토 고쇼(옛 궁궐) 근처에 새로 연 '타임도 갤러리'의 첫 전시로, 모리 마리코가 가스가타이샤 미즈야 신사의 바위 신앙에 바친 설치 〈Shrine II〉와 족자 8점을 보여 준다. 크리스털로 만든 바위를 겹겹의 장막이 둘러싼다. 무료.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-09/06381bc5/Great%20Light%20Scroll%202024-2026%20copy%20(1).jpg",
+    "url": "https://www.tokyoartbeat.com/events/-/Mariko-Mori-Shrine-II/Time-Do-Gallery/2026-11-06",
+    "address": "426-2 Kasuga-cho, Kamigyo-ku, Kyoto 602-8023",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "타임도갤러리",
+      "타임당갤러리",
+      "タイム堂ギャラリー",
+      "모리마리코"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-urbex-graffiti-fluctuart-2027",
+    "title": "Urbex & Graffiti: Immersion in a Refinery (Urbex & Graffiti : Immersion en raffinerie)",
+    "venue": "Fluctuart – Centre d'art urbain",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8627,
+    "lon": 2.3101,
+    "genre": "사진",
+    "startDate": "2027-01-14",
+    "endDate": "2027-04-18",
+    "price": 0,
+    "description": "센강 위 배를 개조한 거리 예술 센터 플뤽튀아르에서, 두 작가 앙토냉 카트르와 종크가 노르망디의 버려진 정유 공장을 며칠간 탐사하며 찍은 사진 600여 장과 그림·설치, 현장에서 주워 온 물건들을 보여 준다. 무료.",
+    "url": "https://www.paris.fr/evenements/urbex-graffiti-immersion-en-raffinerie-128750",
+    "address": "2 Port du Gros Caillou, 75007 Paris",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "플뤽튀아르",
+      "플럭추아트",
+      "Fluctuart"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-hybrid-creatures-haus-kunst-mitte-2027",
+    "title": "Hybrid Creatures: Posthuman Worlds and Modern Bestiaries — Annina Roescheisen in Dialogue",
+    "venue": "HAUS.KUNST.MITTE.",
+    "city": "베를린",
+    "country": "DE",
+    "lat": 52.5355,
+    "lon": 13.3683,
+    "genre": "기타",
+    "startDate": "2027-01-15",
+    "endDate": "2027-04-10",
+    "price": null,
+    "priceText": "일반 €8 (일요일 무료)",
+    "description": "독일·슬로베니아 작가 아니나 뢰샤이젠의 '용', '별자리', '지구' 연작 등 회화·드로잉·설치·영상 70여 점을 중심으로, 사람과 자연·기술이 뒤섞인 몸을 다루는 다른 작가들의 작품을 함께 놓는다. 베를린 중앙역 북쪽의 옛 건물을 쓰는 전시장으로 엘리베이터가 없다.",
+    "thumbnail": "https://images.squarespace-cdn.com/content/v1/5fc0c55ec6229360ecac4ebb/30f13249-257e-45fa-841d-8bd5d1253e27/HKM_Plakat_HYBRID_Creatures.jpg",
+    "url": "https://www.hauskunstmitte.de/hybrid-creatures-eng",
+    "address": "Heidestraße 54, 10557 Berlin",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "하우스쿤스트미테",
+      "Haus Kunst Mitte"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-felix-gonzalez-torres-zwirner-london-2027",
+    "title": "Felix Gonzalez-Torres: The Complete Puzzles (1987–1992)",
+    "venue": "David Zwirner London",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5092,
+    "lon": -0.1428,
+    "genre": "사진",
+    "startDate": "2027-01-21",
+    "endDate": "2027-03-06",
+    "price": null,
+    "description": "펠릭스 곤잘레스토레스가 사진을 직소 퍼즐로 만든 연작 55점 전체를 한자리에 모은 전시로, 사진가 볼프강 틸먼스가 배치를 맡았다. 복제 가능한 이미지와 '하나뿐인 작품'의 의미를 되묻는 작가의 사진 작업을 살핀다. 월~금요일 운영.",
+    "url": "https://ocula.com/art-galleries/david-zwirner/exhibitions/felix-gonzalez-torres-2/",
+    "address": "24 Grafton Street, London W1S 4EZ",
+    "keywords": [
+      "데이비드즈워너",
+      "데이비드 즈워너 런던",
+      "펠릭스곤잘레스토레스"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-ica-currents-2027",
+    "title": "CURRENTS: Ana Viktoria Dzinic, Existers, Louis Morlæ, Ruoru Mou and Claudia Williams",
+    "venue": "Institute of Contemporary Arts (ICA)",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5063,
+    "lon": -0.1313,
+    "genre": "미디어",
+    "startDate": "2027-01-15",
+    "endDate": "2027-03-28",
+    "price": null,
+    "priceText": "일반 £7.50 (매일 12–13시 £3부터 원하는 만큼)",
+    "description": "런던에서 활동하는 신진 작가 네 명(회화·영상, 조각·영상 설치, 소비 뒤의 숨은 체계를 다루는 설치, 드로잉)을 소개하는 전시로, ICA 80주년 'Emerging London' 시즌의 하나다. 뒤쪽 전시실은 작가 모임 Existers가 기획하는 단체전이 차례로 바뀐다.",
+    "thumbnail": "https://img.artrabbit.com/events/currents-ana-viktoria-dzinic-existers-louis-morlæ-ruoru-mou-and-claudia-williams/images/GdspTNsdfZCj/1500x1124/image-1.jpg",
+    "url": "https://www.artrabbit.com/events/currents-ana-viktoria-dzinic-existers-louis-morlæ-ruoru-mou-and-claudia-williams",
+    "address": "The Mall, London SW1Y 5AH",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "ICA",
+      "인스티튜트오브컨템포러리아트",
+      "런던현대미술원"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-laurent-grasso-mithraeum-2027",
+    "title": "Laurent Grasso: Soleil Noir",
+    "venue": "London Mithraeum Bloomberg SPACE",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5124,
+    "lon": -0.0903,
+    "genre": "미디어",
+    "startDate": "2027-01-21",
+    "endDate": "2027-07-03",
+    "price": 0,
+    "description": "로마 시대 미트라 신전 유적 위 전시장에서 프랑스 작가 로랑 그라소가 폼페이와 스트롬볼리 화산 위를 찍은 영상, 일식·두 개의 태양이 끼어든 옛 화풍의 신작 회화, 검은 대리석 구름 조각을 보여 준다. 과거가 어떻게 기억되고 다시 상상되는지를 묻는다. 무료.",
+    "thumbnail": "https://img.artrabbit.com/events/soleil-noir/images/5eu0x0sZhNUA/1277x715/Screenshot-2026-11-25-110323.png",
+    "url": "https://www.artrabbit.com/events/soleil-noir",
+    "address": "12 Walbrook, London EC4N 8AA",
+    "keywords": [
+      "런던미트라에움",
+      "블룸버그스페이스",
+      "로랑그라소"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-miguel-fructuoso-centrocentro-2027",
+    "title": "Miguel Fructuoso: Luto. Sierra Bermeja",
+    "venue": "CentroCentro (Patio de Operaciones)",
+    "city": "마드리드",
+    "country": "ES",
+    "lat": 40.4189,
+    "lon": -3.6921,
+    "genre": "기타",
+    "startDate": "2027-01-20",
+    "endDate": "2027-03-28",
+    "price": null,
+    "description": "마드리드 시청 건물(시벨레스 궁) 안의 문화센터 센트로센트로가 젊은 작가를 소개하는 'EPICENTRO' 프로그램으로, 미겔 프룩투오소의 〈애도. 시에라 베르메하〉를 옛 우체국 홀(파티오 데 오페라시오네스)에 펼친다. 2027년 센트로센트로 전시 일정의 첫 전시다.",
+    "url": "https://diario.madrid.es/blog/notas-de-prensa/centrocentro-presenta-su-programacion-para-2027-con-siete-monograficas-residencias-artisticas-y-una-catedra-de-investigacion/",
+    "address": "Plaza de Cibeles 1, 28014 Madrid",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "센트로센트로",
+      "시벨레스궁",
+      "Palacio de Cibeles"
+    ],
+    "source": "manual"
   }
 ]

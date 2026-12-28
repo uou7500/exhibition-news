@@ -11537,5 +11537,47 @@
       "교보 아트스페이스"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-kcdf-kimsanga-2026",
+    "title": "김상아 개인전 《그래도 언젠가 Still, Someday》",
+    "venue": "KCDF 윈도우갤러리",
+    "city": "서울",
+    "lat": 37.5747,
+    "lon": 126.985,
+    "genre": "공예",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-17",
+    "price": 0,
+    "description": "버려진 스티로폼 위에 42개 언어의 '나'를 한글 발음으로 수놓아 합창단처럼 배치한 신진 공예작가의 개인전입니다. 천장에 매달린 마이크로 관람객이 직접 그 말들을 소리 내어 읽어 볼 수 있습니다. 서로를 다 이해하지 못해도 함께 있을 수 있는지를 묻습니다.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_YlLeCzgN_cadabe35ff234764f4d476ab427bb94e38afd537_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/solo-exhibitions/1713",
+    "address": "서울 종로구 인사동11길 8",
+    "keywords": [
+      "KCDF갤러리",
+      "한국공예디자인문화진흥원",
+      "케이씨디에프"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-sana-button-2026",
+    "title": "곽수연 《BUTTON PROJECT》",
+    "venue": "공간 산아가든",
+    "city": "전주",
+    "lat": 35.8085,
+    "lon": 127.147,
+    "genre": "조각·설치",
+    "startDate": "2026-12-29",
+    "endDate": "2027-01-02",
+    "price": null,
+    "description": "단추를 매개로 사람들의 이야기와 기억, 관계에서 생겨나는 감정을 모으고 기록하는 프로젝트입니다. 설치·오브제·회화·아카이브 자료로 그 흔적을 보여 주며, 관람객이 자기 관계 속의 사랑을 돌아보게 합니다. 화~토 12:30~17:30, 일·월 휴관.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_copy_Uk8zeQ1.jpg",
+    "url": "https://www.artbava.com/exhibits/button-project",
+    "address": "전북특별자치도 전주시 완산구 방마길 8",
+    "tags": [
+      "작가전"
+    ],
+    "source": "manual"
   }
 ]
