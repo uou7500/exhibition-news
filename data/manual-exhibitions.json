@@ -11379,5 +11379,163 @@
       "리아카이브"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-duarte-hyunjinkim-fool-2026",
+    "title": "김현진 개인전 《Fool 바보》",
+    "venue": "두아르트 스퀘이라 서울",
+    "city": "서울",
+    "lat": 37.5368,
+    "lon": 127.0042,
+    "genre": "회화",
+    "startDate": "2026-11-15",
+    "endDate": "2027-01-16",
+    "price": null,
+    "description": "작가 김현진이 '바보'를 상처받기 쉽고 무방비한, 감정이 그대로 드러나는 상태로 바라보며 꾸린 개인전이다. 고양이·시계탑·무지개·소원을 비는 달 같은 이미지가 되풀이해 등장한다. 독립 큐레이터 이상엽이 기획했다.",
+    "thumbnail": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0591/usr/images/exhibitions/main_image_override/79/_261113_05.jpg",
+    "url": "https://duartesequeira.com/exhibitions/79-hyunjin-kim-fool/",
+    "address": "서울 용산구 한남대로20길 61-17",
+    "keywords": [
+      "Duarte Sequeira",
+      "두아르테 세퀘이라",
+      "Hyunjin Kim"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-hanmi-kimtaedong-morphing-2026",
+    "title": "김태동 개인전 《Morphing》",
+    "venue": "뮤지엄한미 삼청별관",
+    "city": "서울",
+    "lat": 37.584,
+    "lon": 126.9815,
+    "genre": "사진",
+    "startDate": "2026-11-20",
+    "endDate": "2027-02-14",
+    "price": null,
+    "description": "전망대에서 도시를 내려다보는 사람들의 옆얼굴 사진을 광고용 아크릴·메시 소재에 출력해 밤의 도시 풍경 속에 세우고 다시 찍은 '모핑' 연작을 선보인다. 초상과 도시의 불빛이 겹쳐 한 장면이 다른 장면으로 스며드는 듯한 사진들이다.",
+    "thumbnail": "https://museumhanmi.or.kr/wp-content/uploads/2026/11/모핑_김태동포스터_A3LR.jpg",
+    "url": "https://museumhanmi.or.kr/en/post_exhibition/%ea%b9%80%ed%83%9c%eb%8f%99-%ea%b0%9c%ec%9d%b8%ec%a0%84-%e3%80%8amorphing%e3%80%8b/",
+    "address": "서울 종로구 삼청로11길 11",
+    "keywords": [
+      "Museum Hanmi",
+      "한미사진미술관",
+      "Kim Taedong"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-onair-parallel-worlds-2026",
+    "title": "《PARALLEL WORLDS》 Alex Kim · Dada Yi · Dawon · 정혜성 외 8인",
+    "venue": "온에어갤러리 (On Air Gallery)",
+    "city": "서울",
+    "lat": 37.5665,
+    "lon": 126.933,
+    "genre": "기타",
+    "startDate": "2026-12-28",
+    "endDate": "2027-01-23",
+    "price": 0,
+    "description": "온에어갤러리와 갤러리 크레인이 함께 연 단체전으로, 여덟 작가의 회화·드로잉·조각·설치를 네 개 층에 나눠 보여 준다. 층마다 하나의 작은 전시처럼 꾸며져 있고 관람은 무료다(수~일 13~19시).",
+    "url": "https://anthology-art.org/ko/exhibitions/seoul-onair-gallery-parallel-worlds-2026",
+    "address": "서울 서대문구 연희로14길 62-57",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "온에어 갤러리",
+      "갤러리 크레인",
+      "연희동"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-mullae-lines-of-offering-2026",
+    "title": "《선의 제의 Lines of Offering》 조인한 · 김은정 · 이헌 · 타이키 삭피싯 외",
+    "venue": "문래예술공장 갤러리 M30",
+    "city": "서울",
+    "lat": 37.5175,
+    "lon": 126.8945,
+    "genre": "미디어",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-07",
+    "price": null,
+    "description": "한국·태국·대만 작가 7명이 모인 아시아 무빙이미지 플랫폼(AAMP)의 영상 전시다. 작가들은 각자 사는 곳의 물길을 살핀 뒤 라오스 맞은편 태국 농카이의 메콩강 유역에서 함께 걷고 듣고 강가의 물건을 모았고, 그 경험을 영상 설치로 풀어냈다.",
+    "url": "https://anthology-art.org/ko/exhibitions/seoul-mullae-art-factory-lines-of-offering-2026",
+    "address": "서울 영등포구 경인로88길 5-4",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "AAMP",
+      "아시아 무빙이미지 플랫폼",
+      "문래"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-craftmuseum-souvenirs-2026",
+    "title": "공예동행@쇼윈도 #7 권혜현 《Souvenirs: 장소의 기억들》",
+    "venue": "서울공예박물관 전시3동 1층 쇼윈도 갤러리",
+    "city": "서울",
+    "lat": 37.5763,
+    "lon": 126.9845,
+    "genre": "공예",
+    "startDate": "2026-12-16",
+    "endDate": "2027-01-31",
+    "price": 0,
+    "description": "숭례문·에펠탑·서핑 보드·가면·나막신처럼 장소와 문화를 떠올리게 하는 사물을 작은 도자 오브제로 빚은 권혜현의 작업을 기념품 진열장처럼 보여 준다. 흘러내린 유약과 고르지 않은 표면이 사실 묘사 대신 작가의 기억을 드러낸다. 박물관 쇼윈도에서 무료로 볼 수 있다.",
+    "thumbnail": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=2174",
+    "url": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/207",
+    "address": "서울 종로구 율곡로3길 4",
+    "keywords": [
+      "공예동행",
+      "쇼윈도",
+      "권혜현"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-geumam-bijeum-ieum-2026",
+    "title": "《빚음, 이음: 손이 지나간 자리》 김판기 · 최덕주",
+    "venue": "삼각산금암미술관",
+    "city": "서울",
+    "lat": 37.6385,
+    "lon": 126.938,
+    "genre": "공예",
+    "startDate": "2026-12-16",
+    "endDate": "2027-02-21",
+    "price": 0,
+    "description": "김판기의 달항아리와 최덕주의 조각보로 오늘의 전통 공예를 돌아보는 2인전이다. 흙과 유약의 흐름을 따른 넉넉한 항아리, 자연 염색 천을 맞춰 이은 보자기가 은평 한옥 전시장에 함께 놓인다. 관람은 무료다.",
+    "thumbnail": "https://museum.ep.go.kr/UpFiles/exhibit/%EB%B9%9A%EC%9D%8C,%20%EC%9D%B4%EC%9D%8C(%ED%8F%AC%EC%8A%A4%ED%84%B0).png",
+    "url": "https://museum.ep.go.kr/exhibit/special_scheduled.asp?page=v&seq=37",
+    "address": "서울 은평구 진관길 21-2",
+    "keywords": [
+      "금암미술관",
+      "은평한옥마을",
+      "달항아리",
+      "조각보"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kyobo-morning-beginning-2026",
+    "title": "《아침이 시작되고 있다》 노석미 · 로지은 (글: 김금희 · 손보미 · 이승우)",
+    "venue": "교보아트스페이스",
+    "city": "서울",
+    "lat": 37.5711,
+    "lon": 126.9779,
+    "genre": "회화",
+    "startDate": "2026-12-22",
+    "endDate": "2027-01-31",
+    "price": 0,
+    "description": "함께 사는 고양이들을 그리는 노석미, 일상에서 만난 사람과 동물·동물이 된 자신을 그리는 로지은의 그림에 소설가 김금희·손보미·이승우가 새해를 바라보며 쓴 글을 곁들인 연말연시 전시다. 교보문고 광화문점 안에 있어 예약 없이 무료로 볼 수 있다.",
+    "thumbnail": "https://contents.kyobobook.co.kr/etc/culture/d5eea6941cd2401ea8749d928e2f999f.jpg",
+    "url": "https://store.kyobobook.co.kr/culture/art-space/894",
+    "address": "서울 종로구 종로 1",
+    "keywords": [
+      "교보문고 광화문점",
+      "교보 아트스페이스"
+    ],
+    "source": "manual"
   }
 ]
