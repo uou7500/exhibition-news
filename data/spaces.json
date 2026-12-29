@@ -1437,5 +1437,15 @@
     "url": "https://tya.kr/",
     "instagram": "https://www.instagram.com/thereyouare_tya/",
     "note": "서촌의 작은 현대미술 갤러리로, 달마다 전시 공모를 열어 젊은 작가 팀을 소개한다."
+  },
+  {
+    "id": "gallery-mos-euljiro",
+    "name": "갤러리 모스 (Gallery MOS)",
+    "search": "갤러리 모스 을지로",
+    "area": "을지로",
+    "lat": 37.5664,
+    "lon": 126.9915,
+    "url": "https://www.newswire.co.kr/newsRead.php?no=1028830",
+    "note": "2025년 을지로에 문을 연 20평 남짓한 현대미술 갤러리로, 신진부터 중견까지 작가 실험을 꾸준히 보여 준다"
   }
 ]
