@@ -11579,5 +11579,163 @@
       "작가전"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-boneunbangsik-untitledvoid-2026",
+    "title": "《보는 방식》 박이재 · 서예원 · 이서경",
+    "venue": "디언타이틀드보이드 (The Untitled Void)",
+    "city": "서울",
+    "lat": 37.5455,
+    "lon": 127.044,
+    "genre": "기타",
+    "startDate": "2026-12-17",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "박이재·서예원·이서경 세 작가가 함께하는 전시로, 제목처럼 무언가를 바라보는 저마다의 방식을 나란히 보여 줍니다. 성수동의 작은 전시공간 디언타이틀드보이드에서 열립니다. 화~토 10:00~18:00 운영, 일·월 휴관.",
+    "thumbnail": "https://cdn.artbava.com/media/xlarge/img/953396827_18119740604118864_4457757213920454441_n.webp",
+    "url": "https://www.artbava.com/exhibits/%EB%B3%B4%EB%8A%94-%EB%B0%A9%EC%8B%9D",
+    "address": "서울 성동구 성수동1가 656-1146",
+    "tags": [
+      "실험전시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-leejaehee-onvolume-2027",
+    "title": "이재희 개인전 《ON VOLUME》",
+    "venue": "갤러리 모스 (Gallery MOS)",
+    "city": "서울",
+    "lat": 37.5664,
+    "lon": 126.9915,
+    "genre": "조각·설치",
+    "startDate": "2027-01-05",
+    "endDate": "2027-01-10",
+    "price": null,
+    "description": "물의 성질과 파도의 움직임에서 출발해, 부피를 완성된 형태가 아니라 힘과 움직임이 만드는 상태로 바라보는 전시입니다. 자연 속에 세운 설치 작업, 그 기록 사진·영상, 천의 주름과 당김을 그린 회화가 함께 나옵니다. 11시~20시.",
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503117",
+    "address": "서울 중구 을지로 138",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "갤러리모스",
+      "Gallery MOS",
+      "이재희"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-new-wave-hikerground-2-2027",
+    "title": "《NEW WAVE》 신진작가 10인 특별전 (2부)",
+    "venue": "하이커 그라운드 4층 로컬그라운드",
+    "city": "서울",
+    "lat": 37.5691,
+    "lon": 126.9803,
+    "genre": "기타",
+    "startDate": "2027-01-27",
+    "endDate": "2027-03-30",
+    "price": 0,
+    "description": "한국화랑협회와 한국관광공사가 함께 여는 신진작가 특별전의 두 번째 전시로, 노기쁨 등 젊은 작가 다섯 명이 참여합니다. 동시대 미술과 디지털 기술이 만나는 지점을 살피며, 무료로 볼 수 있습니다.",
+    "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261127/k-art-takes-center-stage-in-seoul-with-new-wave-of-young-talent",
+    "address": "서울 중구 청계천로 40",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "하이커그라운드",
+      "HiKR Ground",
+      "뉴웨이브"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-doden-newyear-2027",
+    "title": "도든아트하우스 개관 7주년 《2027 신년초대전》",
+    "venue": "도든아트하우스",
+    "city": "인천",
+    "lat": 37.4737,
+    "lon": 126.6235,
+    "genre": "회화",
+    "startDate": "2027-01-01",
+    "endDate": "2027-01-15",
+    "price": 0,
+    "description": "인천 신포동 옛 골목의 작은 갤러리가 문을 연 지 7년을 맞아 여는 새해 초대전입니다. 한국화·서양화·드로잉·혼합매체·조각과 설치까지 여러 세대 작가 25명의 작품을 모았습니다. 10시 30분~18시, 무료.",
+    "url": "https://www.theicn.co.kr/news/articleView.html?idxno=12403",
+    "address": "인천 중구 신포로23번길 90",
+    "tags": [],
+    "keywords": [
+      "도든아트하우스",
+      "신년초대전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-intl-creative-art-kepco-2026",
+    "title": "제3회 국제창작미전",
+    "venue": "한전아트센터",
+    "city": "서울",
+    "lat": 37.4856,
+    "lon": 127.0281,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-31",
+    "price": 0,
+    "description": "한국과 러시아 등 여러 나라의 작가 37명이 한국화·수묵·수채·서양화·현대미술을 함께 보여 주는 단체전입니다. 국적과 세대, 장르를 넘어 창작을 공통의 언어로 삼자는 뜻을 담았습니다. 10시~18시, 무료.",
+    "thumbnail": "https://artnet.kr/data/file/1540558593/thumb-12c4a7d553ddcfe89950d42a3f641f27_ifYGnOub_8206a93d63dfdae360ef2c5d32a723f00cba0a85_600x0_jpg.jpg",
+    "url": "https://artnet.kr/p/group-exhibitions/1509",
+    "address": "서울 서초구 효령로72길 60",
+    "tags": [],
+    "keywords": [
+      "한전아트센터",
+      "KEPCO Art Center",
+      "국제창작미전"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kimjeongsun-hanji-wonju-2027",
+    "title": "김정순 개인전 《비움과 염원 사이》",
+    "venue": "원주한지테마파크 기획전시실 1",
+    "city": "원주",
+    "lat": 37.333,
+    "lon": 127.93,
+    "genre": "공예",
+    "startDate": "2027-01-16",
+    "endDate": "2027-03-21",
+    "price": 0,
+    "description": "한지와 빛을 엮어 조명과 설치 작품을 만드는 김정순 작가의 개인전으로, 한지재단의 '2027 종이여행Ⅰ' 전시입니다. 한지를 통과하는 빛으로 비움과 바람(염원)을 이야기합니다. 9시~18시, 월요일 휴관, 무료.",
+    "url": "https://anbnews.co.kr/article/1e604091-df47-4971-b6f9-5d01b5df7b42",
+    "address": "강원특별자치도 원주시 한지공원길 151",
+    "tags": [],
+    "keywords": [
+      "원주한지테마파크",
+      "한지재단",
+      "종이여행"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-seoul-parks-after-skyplaza-2026",
+    "title": "프로젝트 썬 사진전 《서울의 공원, 그 이후》",
+    "venue": "서울시청 하늘광장 갤러리 (신청사 8층)",
+    "city": "서울",
+    "lat": 37.5663,
+    "lon": 126.9779,
+    "genre": "사진",
+    "startDate": "2026-12-22",
+    "endDate": "2027-03-11",
+    "price": null,
+    "description": "도시와 자연의 관계를 사진으로 탐구하는 사진 모임 '프로젝트 썬'의 전시로, 공장 터가 쉼터로 바뀐 곳이나 동네 공원처럼 도시 속 자연을 담았습니다. 하늘광장 갤러리 올해 공모로 뽑힌 세 전시 중 마지막 전시이며, 종이 카메라를 만들며 사진을 배우는 프로그램도 열립니다.",
+    "url": "https://anbnews.co.kr/article/34cb913a-5663-4fbb-ae0a-9f16680ea4d4",
+    "address": "서울 중구 세종대로 110",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "하늘광장갤러리",
+      "서울시청",
+      "프로젝트썬"
+    ],
+    "source": "manual"
   }
 ]
