@@ -14748,5 +14748,555 @@
       "페컴"
     ],
     "source": "manual"
+  },
+  {
+    "id": "us-nmaa-do-ho-suh-public-figures-2024",
+    "title": "Do Ho Suh: Public Figures",
+    "venue": "Smithsonian's National Museum of Asian Art (Freer Plaza)",
+    "city": "워싱턴 D.C.",
+    "country": "US",
+    "lat": 38.8884,
+    "lon": -77.027,
+    "genre": "조각·설치",
+    "startDate": "2024-04-27",
+    "endDate": "2029-04-29",
+    "price": null,
+    "description": "서도호 작가가 박물관 100주년을 맞아 만든 야외 조각이에요. 영웅 한 사람의 동상 대신, 수많은 작은 사람들이 걸어가며 커다란 받침대를 함께 떠받치고 있어요. 내셔널 몰 쪽 프리어 미술관 앞 광장에 있어 언제든 지나가며 볼 수 있어요.",
+    "url": "https://asia.si.edu/whats-on/exhibitions/public-figures/",
+    "address": "Freer Plaza, 1050 Independence Ave SW, Washington, DC 20560",
+    "keywords": [
+      "서도호",
+      "스미소니언 국립아시아미술관",
+      "프리어 미술관"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-pafa-fred-wilson-master-plan-2026",
+    "title": "Fred Wilson: THE MASTER PLAN or In Between the Big Bang and Modern Art Is the Restroom",
+    "venue": "Pennsylvania Academy of the Fine Arts (PAFA), Historic Landmark Building",
+    "city": "필라델피아",
+    "country": "US",
+    "lat": 39.9557,
+    "lon": -75.1636,
+    "genre": "사진",
+    "startDate": "2026-04-12",
+    "endDate": "2027-04-04",
+    "price": null,
+    "priceText": "일반 $25",
+    "description": "프레드 윌슨이 미술관 18곳의 관람 안내 지도를 사진 동판화 22점으로 옮긴 작업이에요. 지도 대부분을 지우고 화장실·안내 표시 같은 기호만 남겨, 미술관 건물이 우리가 무엇을 보게 하는지 되묻게 해요.",
+    "url": "https://www.pafa.org/museum/exhibitions/fred-wilson-master-plan-or-between-big-bang-modern-art-restroom",
+    "address": "118-128 N Broad St, Philadelphia, PA 19102",
+    "keywords": [
+      "펜실베이니아 미술아카데미",
+      "파파",
+      "프레드 윌슨"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-icaphila-waste-scenes-2026",
+    "title": "Waste Scenes: Maia Chao and Fred Schmidt-Arenales",
+    "venue": "Institute of Contemporary Art, University of Pennsylvania",
+    "city": "필라델피아",
+    "country": "US",
+    "lat": 39.9542,
+    "lon": -75.1949,
+    "genre": "미디어",
+    "startDate": "2026-09-26",
+    "endDate": "2027-02-21",
+    "price": 0,
+    "description": "두 작가가 필라델피아의 재활용 공장에 머물며 만든 약 40분짜리 2채널 영상이에요. 한쪽 화면은 버려진 물건으로 꾸민 장면을, 다른 쪽은 버려진 회사 교육 영상 같은 주운 영상을 엮어 보여 줘요. 무료로 볼 수 있어요.",
+    "url": "https://icaphila.org/exhibitions/waste-scenes-maia-chao-and-fred-schmidt-arenales/",
+    "address": "118 S 36th St, Philadelphia, PA 19104",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "ICA 필라델피아",
+      "펜실베이니아대 현대미술관"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-nmwa-marlo-pascual-2026",
+    "title": "Marlo Pascual: Making Something Out of Something",
+    "venue": "National Museum of Women in the Arts (NMWA)",
+    "city": "워싱턴 D.C.",
+    "country": "US",
+    "lat": 38.9002,
+    "lon": -77.0297,
+    "genre": "사진",
+    "startDate": "2026-07-24",
+    "endDate": "2027-02-28",
+    "price": null,
+    "priceText": "일반 $16",
+    "description": "말로 파스쿠알(1972–2020)이 중고 가게와 졸업앨범에서 찾은 사진을 가구만 한 크기로 키운 뒤 자르고 깨고 덧대어 만든 작품 17점이에요. 모두 미술관 소장품이에요. 매달 첫째 일요일과 둘째 수요일은 무료예요.",
+    "url": "https://nmwa.org/exhibitions/marlo-pascual-making-something-out-of-something/",
+    "address": "1250 New York Ave NW, Washington, DC 20005",
+    "keywords": [
+      "국립여성미술관"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-csun-betty-2027",
+    "title": "Betty: A Sequel to Valley Girl Redefined",
+    "venue": "CSUN Art Galleries (Art & Design Center, California State University, Northridge)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.2438,
+    "lon": -118.5289,
+    "genre": "기타",
+    "startDate": "2027-01-25",
+    "endDate": "2027-03-11",
+    "price": 0,
+    "description": "샌퍼낸도 밸리와 여성에 대한 대중문화의 고정관념을 뒤집는 단체전이에요. 이 지역에서 활동해 온 작가 15명이 노동·친밀함·정체성을 주제로 작업을 보여 줘요. 대학 미술관이라 무료예요.",
+    "thumbnail": "https://img.artrabbit.com/events/betty/images/fLxRXRz5aPD9/306x460/Spitboy-at-Cell-63-1992-by-David-Sine.jpg",
+    "url": "https://www.artrabbit.com/events/betty",
+    "address": "18111 Nordhoff St, Northridge, CA 91330",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "캘리포니아 주립대 노스리지",
+      "CSUN"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-tempest-abdul-qadir-siteseer-2026",
+    "title": "Zakariya Abdul-Qadir: SiteSeer",
+    "venue": "TEMPEST",
+    "city": "퀸스",
+    "country": "US",
+    "lat": 40.696,
+    "lon": -73.9035,
+    "genre": "기타",
+    "startDate": "2026-12-03",
+    "endDate": "2027-01-09",
+    "price": 0,
+    "description": "퀸스 리지우드의 작은 공간 템페스트에서 여는 자카리야 압둘카디르의 개인전이에요. 작가는 이 전시를 '뉴욕에 보내는 연애편지'라고 소개해요. 무료로 볼 수 있어요.",
+    "thumbnail": "https://img.artrabbit.com/events/zakariya-abdulqadir-siteseer/images/RKAzJbHR5sgy/689x460/Zakariya-B-small.jpg",
+    "url": "https://www.artrabbit.com/events/zakariya-abdulqadir-siteseer",
+    "address": "1642 Weirfield St, Queens, NY 11385",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "템페스트",
+      "리지우드"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-petzel-tschabalala-self-2026",
+    "title": "Tschabalala Self: Tools of Worship",
+    "venue": "Petzel",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7491,
+    "lon": -74.0042,
+    "genre": "회화",
+    "startDate": "2026-11-05",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "차발랄라 셀프가 2020년 이후 뉴욕에서 처음 여는 갤러리 개인전으로, 새 회화와 첫 콘크리트 조각을 보여 줘요. 주운 천을 이어 붙여 만든 인물들로 몸을 믿음과 기억을 담는 그릇처럼 다뤄요.",
+    "thumbnail": "https://img.artrabbit.com/events/tschabalala-self-tools-of-worship/images/DFwfevLECKLb/460x460/69fedfc116fa45afc2b25c4de09ff047.jpg",
+    "url": "https://www.artrabbit.com/events/tschabalala-self-tools-of-worship",
+    "address": "520 W 25th St, New York, NY 10001",
+    "keywords": [
+      "페첼",
+      "페첼 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-gallery-blue-door-michael-hyman-2027",
+    "title": "Michael Hyman: Bear Witness, An Artist's Mark",
+    "venue": "Gallery Blue Door",
+    "city": "볼티모어",
+    "country": "US",
+    "lat": 39.2994,
+    "lon": -76.6191,
+    "genre": "회화",
+    "startDate": "2027-01-16",
+    "endDate": "2027-03-27",
+    "price": null,
+    "description": "볼티모어 출신 화가 마이클 하이먼의 개인전이에요. 유화·아크릴과 혼합 재료로 그린 크고 힘 있는 인물화로, 그림 속 사람들의 이야기를 함께 지켜봐 달라고 말해요.",
+    "url": "https://bmoreart.com/events/bear-witness-an-artist-mark-opening-reception",
+    "address": "833 Park Ave, Baltimore, MD 21201",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "갤러리 블루 도어"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-chazan-marjorie-hellman-2027",
+    "title": "Marjorie Hellman: A Decade, 2017–2027",
+    "venue": "Chazan Gallery at Wheeler",
+    "city": "프로비던스",
+    "country": "US",
+    "lat": 41.8282,
+    "lon": -71.3995,
+    "genre": "기타",
+    "startDate": "2027-01-28",
+    "endDate": "2027-02-27",
+    "price": 0,
+    "description": "프로비던스 휠러 스쿨 안의 작은 갤러리에서 열리는 마저리 헬먼의 개인전으로, 지난 10년의 작업을 모았어요. 무료이고 첫날 저녁에 여는 모임도 있어요.",
+    "url": "https://www.visitrhodeisland.com/event/marjorie-hellman_-a-decade%3a-2017-2027/112141/",
+    "address": "228 Angell St, Providence, RI 02906",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "체이선 갤러리",
+      "휠러 스쿨"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-bluesky-brian-van-lau-2027",
+    "title": "Brian Van Lau: We're Just Here For the Bad Guys",
+    "venue": "Blue Sky, Oregon Center for the Photographic Arts",
+    "city": "포틀랜드",
+    "country": "US",
+    "lat": 45.5244,
+    "lon": -122.6778,
+    "genre": "사진",
+    "startDate": "2027-01-07",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "베트남에서 병든 아버지와 다시 만나며 시작된 가족사를 7년 동안 좇은 사진 작업이에요. 수감 기록과 옛 사진 같은 자료를 함께 놓고, 무엇이 사실이고 누가 이야기를 쓰는지 묻는 전시예요.",
+    "url": "https://www.blueskygallery.org/news/2027/january-at-bluesky",
+    "address": "122 NW 8th Ave, Portland, OR 97209",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "블루 스카이"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-bluesky-caleb-stein-2027",
+    "title": "Caleb Stein: Down by the Hudson",
+    "venue": "Blue Sky, Oregon Center for the Photographic Arts",
+    "city": "포틀랜드",
+    "country": "US",
+    "lat": 45.5244,
+    "lon": -122.6778,
+    "genre": "사진",
+    "startDate": "2027-01-07",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "뉴욕주 포킵시의 자동차 극장 뒤에 숨은 개울가를 찍은 사진전이에요. 쇠락한 공장 도시의 모습과, 동네 사람들이 모여 쉬는 작은 물가의 풍경을 함께 담았어요.",
+    "url": "https://www.blueskygallery.org/news/2027/january-at-bluesky",
+    "address": "122 NW 8th Ave, Portland, OR 97209",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "블루 스카이"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-spinello-marlon-portales-2026",
+    "title": "Marlon Portales: Becoming Landscape",
+    "venue": "Spinello Projects",
+    "city": "마이애미",
+    "country": "US",
+    "lat": 25.8044,
+    "lon": -80.2075,
+    "genre": "회화",
+    "startDate": "2026-11-30",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "쿠바를 떠나온 경험을 바탕으로 사람의 몸을 하나의 풍경처럼 그린 새 유화들이에요. 기억과 이주, 상상으로 계속 바뀌어 가는 정체성을 다루고, 아나 멘디에타에게 받은 영향도 엿보여요.",
+    "thumbnail": "https://img.artrabbit.com/events/becoming-landscape/images/dMarM5oqfXOj/652x460/image-1.jpg",
+    "url": "https://www.artrabbit.com/events/becoming-landscape",
+    "address": "2930 NW 7th Ave, Miami, FL 33127",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "스피넬로 프로젝츠"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-sakhalin-anthology-kac-2027",
+    "title": "Sakhalin Anthology: Japan, Korea, Russia — Many Languages and Cultures, Diasporas (未来に向かう展覧会『サハリンアンソロジー』～日本・韓国・ロシア複数の言語と文化、ディアスポラたち～)",
+    "venue": "Kyoto Art Center (Large Hall)",
+    "city": "교토",
+    "country": "JP",
+    "lat": 35.0058,
+    "lon": 135.7579,
+    "genre": "사진",
+    "startDate": "2027-01-12",
+    "endDate": "2027-01-20",
+    "price": 0,
+    "description": "재일 한인 사진가이자 작가인 김사지(金サジ)가 일본·한국·러시아의 역사와 이주가 겹친 섬 사할린 사람들의 삶과 목소리를 사진·영상·소리 설치로 보여 줘요. 뿌리와 언어, 정체성을 묻고 서로 다른 배경의 사람들이 어떻게 함께 살 수 있을지 생각해 보는 9일간의 짧은 전시예요. 첫날은 오후 1시, 마지막 날은 오후 3시까지 열어요.",
+    "url": "https://bijutsutecho.com/magazine/news/exhibition/33444",
+    "address": "546-2 Yamabushiyama-cho, Muromachi-dori Takoyakushi-sagaru, Nakagyo-ku, Kyoto",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "교토예술센터",
+      "교토 예술센터",
+      "김사지",
+      "사할린 앤솔러지"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-clara-spilliaert-shugoarts-2027",
+    "title": "Clara Spilliaert: I'm Home",
+    "venue": "ShugoArts",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6618,
+    "lon": 139.7315,
+    "genre": "조각·설치",
+    "startDate": "2027-01-08",
+    "endDate": "2027-02-13",
+    "price": null,
+    "description": "벨기에 작가 클라라 스필리아르트가 5년 만에 일본에서 여는 개인전이에요. 지렁이와 굴이 사람의 몸으로 바뀌어 가는 점토 스톱모션 애니메이션, 땅속줄기로 퍼지는 외래 식물 '일본 마디풀'을 소재로 한 판화와 조각을 보여 줘요. 사람과 자연, 성별과 사회 관습이 정한 경계를 되묻는 전시예요.",
+    "url": "https://ocula.com/art-galleries/shugo-arts/exhibitions/clara-spilliaert-im-home/",
+    "address": "Complex 665 2F, 6-5-24 Roppongi, Minato-ku, Tokyo",
+    "keywords": [
+      "슈고아츠",
+      "롯폰기"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-kiyoshi-hamada-k-contemporary-2026",
+    "title": "Kiyoshi Hamada: Unfolding Space – Day by Day",
+    "venue": "√K Contemporary",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.7012,
+    "lon": 139.7365,
+    "genre": "회화",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "화가 하마다 기요시의 개인전으로, 1980년대부터 이어 온 드로잉 연작과 1990년대 이후의 유화, 폭 4미터에 이르는 새 대작을 함께 보여 줘요. 하루하루 작업하며 얻은 깨달음을 다음 그림으로 이어 가는 태도를 제목에 담았어요. 2025년 고치현립미술관에서 활동 50년을 돌아본 뒤 여는 전시예요.",
+    "url": "https://ocula.com/art-galleries/k-contemporary/exhibitions/kiyoshi-hamada-unfolding-space-day-by-day/",
+    "address": "6 Minamicho, Shinjuku-ku, Tokyo",
+    "keywords": [
+      "루트K 컨템포러리",
+      "√K 컨템포러리",
+      "가구라자카"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-xavier-veilhan-perrotin-tokyo-2027",
+    "title": "Xavier Veilhan",
+    "venue": "Perrotin Tokyo",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6627,
+    "lon": 139.7307,
+    "genre": "조각·설치",
+    "startDate": "2027-01-14",
+    "endDate": "2027-03-06",
+    "price": null,
+    "description": "파리에서 활동하는 프랑스 작가 자비에 베이앙(1963년생)의 개인전이에요. 롯폰기 피라미데 빌딩 1층의 페로탱 도쿄에서 열려요. 자세한 작품 구성은 아직 공개되지 않았어요.",
+    "url": "https://ocula.com/art-galleries/perrotin/exhibitions/xavier-veilhan-(1)/",
+    "address": "Piramide Building 1F, 6-6-9 Roppongi, Minato-ku, Tokyo",
+    "keywords": [
+      "페로탱",
+      "페로탕",
+      "페로탱 도쿄",
+      "롯폰기"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-le-petit-prince-tokyo-city-view-2026",
+    "title": "Le Petit Prince: A Journey to the Skies in Search of Something Precious — 80th Anniversary of the French Publication (フランス刊行80周年記念『星の王子さま 大切なものを探しに空の旅へ』)",
+    "venue": "Tokyo City View (Roppongi Hills Mori Tower 52F)",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6605,
+    "lon": 139.7292,
+    "genre": "기타",
+    "startDate": "2026-11-13",
+    "endDate": "2027-02-14",
+    "price": null,
+    "description": "『어린 왕자』 프랑스 출간 80주년을 맞아, 생텍쥐페리가 작가가 되어 이 책을 쓰기까지의 이야기를 창작의 바탕이 된 드로잉 재현 전시로 소개해요. 롯폰기힐스 모리타워 52층 전망대에서 열려 도쿄 풍경도 함께 볼 수 있어요. 관람료는 전망대 입장료와 묶여 있어요.",
+    "url": "https://www.enjoytokyo.jp/event/2091273/",
+    "address": "Roppongi Hills Mori Tower 52F, 6-10-1 Roppongi, Minato-ku, Tokyo",
+    "keywords": [
+      "도쿄 시티뷰",
+      "롯폰기힐스",
+      "모리타워",
+      "어린 왕자"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-kogumachan-play-museum-2026",
+    "title": "Kogumachan and Shirokumachan (「こぐまちゃん と しろくまちゃん」展)",
+    "venue": "PLAY! MUSEUM",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.7025,
+    "lon": 139.414,
+    "genre": "기타",
+    "startDate": "2026-12-23",
+    "endDate": "2027-02-23",
+    "price": null,
+    "priceText": "일반 ¥1,800",
+    "description": "1970년에 처음 나온 와카야마 겐의 그림책 '고구마짱' 시리즈를 다룬 전시예요. 거대한 그림책과 이야기 장면을 몸으로 체험하는 공간, 원화·스케치·석판화 약 70점으로 그림책이 만들어진 과정을 보여 줘요. 12월 31일부터 1월 2일까지는 쉬어요.",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Kogumachan-and-Shirokumachan/B43-A7496/2026-12-23",
+    "address": "GREEN SPRINGS W3 2F, 3-1 Midori-cho, Tachikawa-shi, Tokyo 190-0014",
+    "keywords": [
+      "플레이 뮤지엄",
+      "다치카와",
+      "그린 스프링스",
+      "고구마짱"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-life-and-depth-wellcome-2027",
+    "title": "Life and Depth",
+    "venue": "Wellcome Collection (Gallery 1)",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5259,
+    "lon": -0.1339,
+    "genre": "미디어",
+    "startDate": "2027-01-29",
+    "endDate": "2027-04-22",
+    "price": 0,
+    "description": "바다의 건강이 사람의 삶에 어떤 영향을 주는지 다룬 영상 네 편을 모은 전시예요. 멕시코만 수심 4km 아래를 찍은 에밀리야 슈카르눌리테, 필리핀 섬마을을 담은 마르타 아티엔자, 파푸아뉴기니 산호 복원과 조상의 지혜를 다룬 탈로이 하비니·마이클 토이수타의 작품이 나와요. 무료이고 화요일부터 일요일까지 열어요.",
+    "url": "https://wellcomecollection.org/exhibitions/life-and-depth",
+    "address": "183 Euston Road, London NW1 2BE",
+    "keywords": [
+      "웰컴 컬렉션",
+      "웰컴컬렉션"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-juno-calypso-photographers-gallery-2026",
+    "title": "Juno Calypso: Empty Pleasures",
+    "venue": "The Photographers' Gallery",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.515,
+    "lon": -0.1395,
+    "genre": "사진",
+    "startDate": "2026-11-26",
+    "endDate": "2027-01-24",
+    "price": 0,
+    "description": "연출한 자화상 사진으로 알려진 런던 작가 주노 칼립소의 전시예요. 자신의 옛 사진을 다시 꺼내 1970~80년대의 발견 이미지와 오려 붙인 새 작업을 함께 보여 줘요. 여성성과 아름다움, 완벽함을 좇으라는 압박을 낯설고 묘한 장면으로 그려요.",
+    "url": "https://www.artrabbit.com/events/juno-calypso-empty-pleasures",
+    "address": "16-18 Ramillies Street, London W1F 7LW",
+    "keywords": [
+      "포토그래퍼스 갤러리",
+      "포토그래퍼스갤러리",
+      "소호"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-hope-youth-voices-mall-galleries-2027",
+    "title": "HOPE, Youth Voices for Change",
+    "venue": "Mall Galleries (West, East and North Galleries)",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5063,
+    "lon": -0.1316,
+    "genre": "기타",
+    "startDate": "2027-01-10",
+    "endDate": "2027-01-23",
+    "price": 0,
+    "description": "영국 청소년 예술 자선단체 아츠워크(Artswork)가 여는, 청소년이 이끄는 전시예요. 젊은이들이 정신 건강, 기후, 공동체 소속감, 일자리와 기회에 대해 만든 그림·영상·소리·글을 보여 줘요. 무료이고 오전 10시부터 오후 5시까지(1월 14일은 4시까지) 열어요.",
+    "url": "https://www.mallgalleries.org.uk/node/141267",
+    "address": "17 Carlton House Terrace, London SW1Y 5BD",
+    "keywords": [
+      "몰 갤러리",
+      "몰 갤러리즈"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-villegle-carnavalet-2026",
+    "title": "Paris Torn Away: Jacques Villeglé and Urban Art (Paris à l'arraché. Jacques Villeglé et l'art urbain)",
+    "venue": "Musée Carnavalet – Histoire de Paris",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8575,
+    "lon": 2.3625,
+    "genre": "기타",
+    "startDate": "2026-10-14",
+    "endDate": "2027-02-14",
+    "price": null,
+    "description": "자크 빌글레(1926~2022) 탄생 100주년을 맞아 파리 거리 벽에서 떼어 온 찢긴 포스터 작품을 보여 주는 전시예요. 사진, 소리 기록, 영화, 인터뷰를 곁들여 그의 작업과 오늘날 거리 예술의 관계도 살펴요. 예약이 필요해요.",
+    "url": "https://www.paris.fr/evenements/paris-a-l-arrache-jacques-villegle-et-l-art-urbain-116772",
+    "address": "23 Rue de Sévigné, 75003 Paris",
+    "keywords": [
+      "카르나발레 박물관",
+      "카르나발레",
+      "파리 역사박물관",
+      "마레"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-navid-nuur-plan-b-berlin-2026",
+    "title": "Navid Nuur: PAINTPUSHER",
+    "venue": "Galeria Plan B",
+    "city": "베를린",
+    "country": "DE",
+    "lat": 52.5183,
+    "lon": 13.4282,
+    "genre": "회화",
+    "startDate": "2026-11-27",
+    "endDate": "2027-02-13",
+    "price": null,
+    "description": "나비드 누르가 지난 20년 동안 회화를 어떻게 다뤄 왔는지 돌아보는 개인전이에요. 바탕·물감·몸짓·빛으로 그림을 나누어 실험하는데, 가게에서 펜을 시험한 낙서를 크게 키운 작업, 휴대폰 불빛을 비춰야 보이는 단색화, 마블링과 색 연기를 쓴 캔버스가 나와요.",
+    "url": "https://www.visitberlin.de/en/node/2296615",
+    "address": "Strausberger Platz 1, 10243 Berlin",
+    "keywords": [
+      "갤러리아 플랜 B",
+      "플랜비 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-otherworlds-scotty-berlin-2027",
+    "title": "Otherworlds — Screentime: The Third Dimension",
+    "venue": "SCOTTY e.V.",
+    "city": "베를린",
+    "country": "DE",
+    "lat": 52.503,
+    "lon": 13.409,
+    "genre": "미디어",
+    "startDate": "2027-01-08",
+    "endDate": "2027-02-13",
+    "price": 0,
+    "description": "크로이츠베르크의 비영리 전시공간 스코티에서 여는 영상 그룹전이에요. 알리시 텔렌구트, 비앙카 케네디, 스완 콜렉티브 등 7팀이 스톱모션·사진측량·컴퓨터로 만든 세계·회화를 섞어 '3차원'의 가능성과 한계를 실험해요. 금·토요일 오후 4시~7시 30분에만 열고 무료예요.",
+    "url": "https://www.artrabbit.com/events/otherworlds-scotty-ev",
+    "address": "Oranienstraße 46, 10969 Berlin",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "스코티",
+      "크로이츠베르크"
+    ],
+    "source": "manual"
   }
 ]

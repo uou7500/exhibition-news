@@ -11737,5 +11737,76 @@
       "프로젝트썬"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-theo-image-entrance-2027",
+    "title": "《The Image Is an Entrance》 김다혜 · 방수연 · 황형신",
+    "venue": "테오 (THEO) 지하1층",
+    "city": "서울",
+    "lat": 37.511,
+    "lon": 127.048,
+    "genre": "기타",
+    "startDate": "2026-12-29",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "보는 자리와 시간에 따라 달라지는 작품을 모은 3인전이에요. 한 지점에서만 맞아떨어지는 김다혜의 선과 그림자, 서로 다른 시간과 속도를 겹친 방수연의 회화, 빈틈이 윤곽을 만드는 황형신의 조각을 직접 다가가고 물러나며 볼 수 있어요. 화~토 13~19시, 일·월 휴관.",
+    "url": "https://www.artbava.com/exhibits/the-image-is-an-entrance",
+    "address": "서울 강남구 봉은사로68길 55-3",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "THEO",
+      "갤러리 테오",
+      "더 이미지 이즈 언 엔트런스"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-lim-sangbin-sbart-2027",
+    "title": "임상빈 개인전 《다른 세계: 찍다 The Next World: Scan》",
+    "venue": "성북예술창작터",
+    "city": "서울",
+    "lat": 37.5896,
+    "lon": 127.0056,
+    "genre": "사진",
+    "startDate": "2026-12-29",
+    "endDate": "2027-01-20",
+    "price": null,
+    "description": "사진·회화·영상을 넘나드는 임상빈 작가의 개인전으로, 대학 미술 교수의 연구와 작업을 동네와 잇는 'A.P. 커먼스 성북'의 두 번째 전시예요. 현실과 상상, 자연과 인공처럼 맞서는 짝이 부딪혀 생기는 '다른 세계'를 보여 줘요. 화~토 10~18시, 일·월 휴관.",
+    "url": "https://www.artbava.com/exhibits/임상빈-개인전-다른-세계-찍다-the-next-world-scan",
+    "address": "서울 성북구 성북로 23",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "A.P. 커먼스 성북",
+      "The Next World Scan"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-bandi-gift-of-eight-2027",
+    "title": "신년 특별초대전 《양(羊)들의 선물 THE GIFT OF EIGHT》",
+    "venue": "갤러리 반디트라소 (운석빌딩 3층)",
+    "city": "서울",
+    "lat": 37.591,
+    "lon": 127.003,
+    "genre": "기타",
+    "startDate": "2027-01-07",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "발달장애가 있는 청년 작가 8명(강원진·박성호·손제형·양현빈·정장우·최재원·천민준·한정민)이 양의 해를 맞아 여는 신년 전시예요. 작가마다 그동안의 작품 5~7점과 양을 주제로 한 새 소품을 함께 걸어요. 1월 8·9·15일 오후 2시에는 무료 체험 프로그램도 있어요. 화~토 10~18시.",
+    "url": "https://www.newsian.co.kr/news/articleView.html?idxno=104064",
+    "address": "서울 성북구 성북로 49",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "반디트라소",
+      "양들의 선물",
+      "도와지"
+    ],
+    "source": "manual"
   }
 ]
