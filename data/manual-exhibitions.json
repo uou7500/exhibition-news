@@ -12039,5 +12039,78 @@
       "민화"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-ahn-eunsaem-snow-tulip-ice-dice-2026",
+    "title": "안은샘 개인전 《눈 튤립 얼음 주사위 Snow Tulip Ice Dice》",
+    "venue": "프라이머리 프랙티스 (Primary Practice)",
+    "city": "서울",
+    "lat": 37.5928,
+    "lon": 126.964,
+    "genre": "회화",
+    "startDate": "2026-12-15",
+    "endDate": "2027-01-31",
+    "price": null,
+    "description": "일상의 대상을 점·선·면 같은 기본 형태로 바꿔 그리는 안은샘 작가의 개인전이에요. 이번에는 자연의 시간인 절기에 주목해, 여러 계절이 한 화면에 겹쳐 보이는 회화를 선보여요. 수~일 12~19시에 열려요.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_copy_YsJThXK.jpg",
+    "url": "https://www.artbava.com/exhibits/%EC%95%88%EC%9D%80%EC%83%98-%EA%B0%9C%EC%9D%B8%EC%A0%84-%EB%88%88-%ED%8A%A4%EB%A6%BD-%EC%96%BC%EC%9D%8C-%EC%A3%BC%EC%82%AC%EC%9C%84",
+    "address": "서울 종로구 창의문로11길 7",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "Primary Practice",
+      "AHN Eunsaem",
+      "Snow Tulip Ice Dice",
+      "프라이머리프랙티스"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-nocturne-in-black-cda-2026",
+    "title": "《Nocturne: In Black》 (씨디에이)",
+    "venue": "씨디에이 (CDA) 2층",
+    "city": "서울",
+    "lat": 37.5447,
+    "lon": 127.056,
+    "genre": "회화",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "휘슬러의 1875년 그림 〈검정과 금색의 녹턴: 떨어지는 불꽃〉에서 출발해, 사라진 뒤에도 남는 흔적과 기억을 여러 작가의 작품으로 살펴보는 전시예요. 씨디에이·디아컨템포러리·초이앤초이 갤러리가 같은 주제를 각자의 방식으로 풀어내요. 성수 씨디에이는 수~토 13~19시에 열려요.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/1_PyWkFD0.jpg",
+    "url": "https://www.artbava.com/exhibits/nocturne-in-black-cda",
+    "address": "서울 성동구 아차산로 120",
+    "keywords": [
+      "CDA",
+      "씨디에이",
+      "녹턴",
+      "cdagallery"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-hanho-eternal-light-2026",
+    "title": "한호 기획초대전 《이터널 라이트 Eternal Light》",
+    "venue": "세종뮤지엄갤러리 1관 (세종대학교 대양AI센터 지하1층)",
+    "city": "서울",
+    "lat": 37.5509,
+    "lon": 127.0736,
+    "genre": "미디어",
+    "startDate": "2026-12-23",
+    "endDate": "2027-01-10",
+    "price": null,
+    "description": "전통 회화에 LED 빛과 영상을 더해, 보는 시간과 각도에 따라 다르게 보이는 작품 30여 점을 모은 한호 작가의 전시예요. 자연과 기억, 희망을 빛으로 풀어내요.",
+    "thumbnail": "https://img1.newsis.com/2026/12/23/NISI20261223_0002328002_web.jpg",
+    "url": "https://www.newsis.com/view/NISX20261223_0003920806",
+    "address": "서울 광진구 능동로 209",
+    "keywords": [
+      "Han Ho",
+      "한호",
+      "세종대",
+      "Eternal Light",
+      "이터널라이트"
+    ],
+    "source": "manual"
   }
 ]
