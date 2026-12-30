@@ -15300,6 +15300,531 @@
     "source": "manual"
   },
   {
+    "id": "us-alberto-valdes-a-beginning-2026",
+    "title": "Alberto Valdés: A Beginning",
+    "venue": "Marc Selwyn Fine Art, Camden Annex",
+    "city": "베벌리힐스",
+    "country": "US",
+    "lat": 34.0689,
+    "lon": -118.4048,
+    "genre": "회화",
+    "startDate": "2026-11-04",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "멕시코계 미국 화가 알베르토 발데스가 콜럼버스 이전 아메리카의 그림과 상징을 현대 회화로 옮긴 작품들을 모은 전시예요. 평생 작품을 거의 공개하지 않았던 작가라 이번이 처음으로 세상에 선보이는 자리예요. 목~일요일 낮 12시~오후 6시에 열어요.",
+    "thumbnail": "https://img.artrabbit.com/events/alberto-valdés-a-beginning/images/sWLaBwCrIJdV/1000x1000/image-1.jpg",
+    "url": "https://www.artrabbit.com/events/alberto-valdés-a-beginning",
+    "address": "427 N Camden Drive, Beverly Hills, CA 90210",
+    "keywords": [
+      "마크 셀윈",
+      "Marc Selwyn"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-spotlight-rick-lowe-flag-2027",
+    "title": "Spotlight: Rick Lowe",
+    "venue": "The FLAG Art Foundation",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7499,
+    "lon": -74.0049,
+    "genre": "회화",
+    "startDate": "2027-01-06",
+    "endDate": "2027-02-13",
+    "price": null,
+    "description": "첼시의 비영리 전시공간 플래그 아트 파운데이션이 새 작품 한 점과 새로 쓴 글을 짝지어 보여 주는 '스포트라이트' 시리즈예요. 이번에는 휴스턴의 공동체 예술 프로젝트로 잘 알려진 작가 릭 로의 신작을 비평가 필립 파일의 글과 함께 소개해요. 1월 21일 저녁에는 작가와의 대화도 열려요.",
+    "thumbnail": "https://img.artrabbit.com/events/spotlight-rick-lowe/images/KHBPaQMoNwwh/1500x1500/RickLowe-2025-Daniel-E.jpg",
+    "url": "https://www.flagartfoundation.org/exhibitions/rick-lowe",
+    "address": "545 West 25th Street, 9th Floor, New York, NY 10001",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "플래그 아트 파운데이션",
+      "첼시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-its-lit-lic-arts-open-2027",
+    "title": "It's LIT",
+    "venue": "LIC Arts Open Gallery (The Factory)",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7422,
+    "lon": -73.9364,
+    "genre": "조각·설치",
+    "startDate": "2027-01-08",
+    "endDate": "2027-02-10",
+    "price": 0,
+    "description": "퀸스 롱아일랜드시티 작가들이 꾸리는 비영리 갤러리에서 여는 '빛' 그룹전이에요. 빛이 공간의 느낌과 보는 방식을 어떻게 바꾸는지를 24명의 작가가 저마다의 방식으로 보여 줘요. 화~일요일에 열고 무료예요.",
+    "thumbnail": "https://img.artrabbit.com/events/its-lit/images/RLEchWs4qLVX/1000x1294/It-sLIT-FLYER.png",
+    "url": "https://www.artrabbit.com/events/its-lit",
+    "address": "30-30 47th Avenue, Long Island City, NY 11101",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "롱아일랜드시티",
+      "퀸스"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-graphic-modernity-met-2027",
+    "title": "Graphic Modernity: Selections from the Department of Drawings and Prints",
+    "venue": "The Metropolitan Museum of Art (Robert Wood Johnson, Jr. Gallery)",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7794,
+    "lon": -73.9632,
+    "genre": "기타",
+    "startDate": "2027-01-07",
+    "endDate": "2027-05-11",
+    "price": null,
+    "description": "메트로폴리탄 미술관이 가진 1820년대부터 2020년대까지의 근현대 판화·드로잉을 골라 보여 주는 전시예요. 산후안에서 로렌소 오마르의 공방이 만든 포스터가 1960년대 이후 처음 공개되고, 벨키스 아욘·게고·모나 하툼의 판화도 만날 수 있어요.",
+    "thumbnail": "https://img.artrabbit.com/events/graphic-modernity-selections-from-the-department-of-drawings-and-prints/images/eD2rAPOHuaOn/1500x1500/image-1.jpg",
+    "url": "https://www.metmuseum.org/exhibitions/graphic-modernity-selections-from-the-department-of-drawings-and-prints",
+    "address": "1000 Fifth Avenue, New York, NY 10028",
+    "keywords": [
+      "메트로폴리탄 미술관",
+      "메트",
+      "The Met",
+      "판화"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-take-shape-uprise-art-2027",
+    "title": "Take Shape",
+    "venue": "Uprise Art",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7188,
+    "lon": -74.0008,
+    "genre": "회화",
+    "startDate": "2027-01-11",
+    "endDate": "2027-03-12",
+    "price": 0,
+    "description": "비키 셔, 세라 설리번 셰로드, 기젬 부랄 세 작가가 알록달록한 기하학적 추상으로 모양이 생기고 이어지고 균형을 찾아가는 과정을 보여 주는 그룹전이에요. 놀이하듯 가벼운 기운이 흐르는 작품들이에요. 평일 낮 12시~오후 6시에 열고 무료예요.",
+    "thumbnail": "https://img.artrabbit.com/events/take-shape/images/5JU9ZDte2AuL/1495x1500/Sarah-Sullivan-Sherrod-Brave-World-hi-res.jpg",
+    "url": "https://www.artrabbit.com/events/take-shape",
+    "address": "264 Canal Street #4W, New York, NY 10013",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "업라이즈 아트"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-what-we-grow-csun-2027",
+    "title": "What We Grow",
+    "venue": "CSUN Art Galleries (California State University, Northridge)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.2438,
+    "lon": -118.5289,
+    "genre": "기타",
+    "startDate": "2027-01-25",
+    "endDate": "2027-02-18",
+    "price": 0,
+    "description": "캘리포니아 주립대 노스리지 갤러리의 공모 그룹전으로, '기르고 가꾸는 일'을 식물·문화·생각·관계의 여러 뜻으로 풀어 봐요. 15명의 작가가 식물을 소재이자 재료, 함께 만드는 동료로 다뤄요. 무료이고 1월 28일 저녁에 여는 모임이 있어요.",
+    "thumbnail": "https://img.artrabbit.com/events/what-we-grow/images/NzMcDzPSzSOb/1199x1500/Here-to-Grow-Free.jpg",
+    "url": "https://www.artrabbit.com/events/what-we-grow",
+    "address": "18111 Nordhoff Street, Northridge, CA 91330",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "캘리포니아 주립대 노스리지",
+      "CSUN"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-the-lives-of-things-ica-boston-2027",
+    "title": "The Lives of Things",
+    "venue": "Institute of Contemporary Art/Boston",
+    "city": "보스턴",
+    "country": "US",
+    "lat": 42.3529,
+    "lon": -71.043,
+    "genre": "조각·설치",
+    "startDate": "2027-01-29",
+    "endDate": "2028-01-09",
+    "price": null,
+    "description": "작가들이 왜 그 재료를 골랐는지, 재료에 어떤 사회적·문화적 의미가 담기는지를 살피는 소장품 전시예요. 민물 진주, 준보석, 골판지와 잡지 조각 같은 재료로 만든 작품을 통해 교역과 노동 이야기를 들려줘요. 모나 하툼, 도리스 살세도, 찰스 게인스, 메리엠 베나니 등이 참여해요.",
+    "url": "https://www.e-flux.com/announcements/6787448/upcoming-exhibitions-2027",
+    "address": "25 Harbor Shore Drive, Boston, MA 02210",
+    "keywords": [
+      "보스턴 현대미술관",
+      "ICA 보스턴"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-ali-banisadr-the-alchemist-rose-2027",
+    "title": "Ali Banisadr: The Alchemist",
+    "venue": "Rose Art Museum, Brandeis University",
+    "city": "월섬",
+    "country": "US",
+    "lat": 42.3656,
+    "lon": -71.2626,
+    "genre": "회화",
+    "startDate": "2027-01-27",
+    "endDate": "2027-06-06",
+    "price": 0,
+    "description": "테헤란 출신 화가 알리 바니사드르의 20년 작업을 회화·드로잉·판화·조각으로 돌아보는 미국 첫 대형 미술관 개인전이에요. 소리를 색으로 느끼는 공감각과 어린 시절 전쟁의 기억이 추상과 구상이 뒤섞인 빽빽한 화면에 담겨 있어요. 보스턴 근교 브랜다이스 대학 안 미술관이고 무료예요.",
+    "thumbnail": "https://img.artrabbit.com/events/ali-banisadr-the-alchemist/images/MoDTUYpmN5Dx/1500x600/banisadr-hero.jpg",
+    "url": "https://www.brandeis.edu/rose/exhibitions/2027/ali-banisadr.html",
+    "address": "415 South Street, Waltham, MA 02453",
+    "keywords": [
+      "로즈 미술관",
+      "브랜다이스 대학",
+      "보스턴"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-lubaina-himid-low-key-shrines-2026",
+    "title": "Lubaina Himid: Low Key Shrines: French Paintings and German Ceramics",
+    "venue": "Greene Naftali",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7498,
+    "lon": -74.0037,
+    "genre": "회화",
+    "startDate": "2026-11-12",
+    "endDate": "2027-02-13",
+    "price": null,
+    "description": "2026년 베니스 비엔날레 영국관 작가 루바이나 히미드가 '기리는 일'을 주제로 만든 신작 전시예요. 칸칸이 나뉜 그림 속 작은 제단, 골판지 흉상, 버려진 가구 서랍에 그린 인물들이 잊힌 삶을 담는 그릇처럼 놓여 있어요.",
+    "thumbnail": "https://files.ocula.com/ri/b4/b4386c3c-e0f7-48eb-bc89-6c6241c4b279/1200/675/untitled.jpeg",
+    "url": "https://greenenaftaligallery.com/artists/lubaina-himid",
+    "address": "508 West 26th Street, 8th Floor, New York, NY 10001",
+    "keywords": [
+      "그린 나프탈리",
+      "첼시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-masao-gozu-windows-and-bars-2026",
+    "title": "Masao Gozu: Windows and Bars",
+    "venue": "MoMA PS1",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7454,
+    "lon": -73.9471,
+    "genre": "사진",
+    "startDate": "2026-11-05",
+    "endDate": "2027-03-15",
+    "price": 0,
+    "description": "뉴욕에서 50년 가까이 사진을 찍어 온 일본 작가 고즈 마사오의 미국 첫 미술관 전시예요. 베이리지에서 리틀 이탈리아까지 이민자 동네 공동주택 창가의 사람들을 올려다보며 찍은 '창문' 연작과 '해리스 바' 연작을 보여 줘요. 무료예요.",
+    "thumbnail": "https://d1tcycker2ppj.cloudfront.net/resize=width:2048,fit:max/4Sz4xIh3QwiFbV7rgewq",
+    "url": "https://www.momaps1.org/en/programs/799-masao-gozu-windows-and-bars",
+    "address": "22-25 Jackson Avenue, Long Island City, NY 11101",
+    "keywords": [
+      "모마 PS1",
+      "고즈 마사오"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-tide-no-henkyo-2027",
+    "title": "TIDE: no (TIDE「no」)",
+    "venue": "Gallery HENKYO",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.667,
+    "lon": 139.7073,
+    "genre": "회화",
+    "startDate": "2027-01-16",
+    "endDate": "2027-02-20",
+    "price": 0,
+    "description": "고양이 그림으로 알려진 작가 TIDE가 3년 만에 HENKYO에서 여는 개인전이에요. 흑백 침실 속에 있던 고양이들이 이번엔 친구 개와 함께 색이 있는 자연 풍경(제목 'no'는 들판을 뜻하는 '野')으로 나왔어요. 오모테산도·메이지진구마에역에서 걸어서 5분 거리예요.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-12/b4e3c2d9/de9ef590-99fe-4fe0-ae0f-e7957ca018c5.jpg?w=1200",
+    "url": "https://www.tokyoartbeat.com/events/-/Tide-No/henkyo/2027-01-16",
+    "address": "B2F, 5-9-15 Jingumae, Shibuya-ku, Tokyo 150-0001",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "헨쿄",
+      "타이드",
+      "HENKYO"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-aimaimoko-atelier-zo-toto-2027",
+    "title": "Aimaimoko: Atelier Zo A to Z (あいまいもこ――象設計集団のA to Z)",
+    "venue": "TOTO GALLERY·MA",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6675,
+    "lon": 139.7267,
+    "genre": "디자인",
+    "startDate": "2027-01-14",
+    "endDate": "2027-03-21",
+    "price": 0,
+    "description": "1971년부터 활동해 온 건축가 그룹 象設計集団(아틀리에 조)의 56년을 돌아보는 건축 전시예요. 오키나와, 홋카이도 도카치, 대만 이란 등지의 작업을 알파벳 26개 낱말로 엮어 보여 줘요. 노기자카역 바로 앞 TOTO 건물 3층에서 무료로 볼 수 있어요.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-11/cc9fddb2/ad26a44b-f397-47a2-b669-cd7c84d967ac.jpeg",
+    "url": "https://www.nact.jp/artcommons/user/detail/80828",
+    "address": "3F TOTO Nogizaka Bldg., 1-24-3 Minami-Aoyama, Minato-ku, Tokyo 107-0062",
+    "keywords": [
+      "토토 갤러리 마",
+      "갤러리 마",
+      "TOTO 갤러리",
+      "아틀리에 조"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-hamaguchi-yozo-playing-with-numbers-2027",
+    "title": "Yozo Hamaguchi: Playing with Numbers (浜口陽三 数あそび)",
+    "venue": "Musée Hamaguchi Yozo: Yamasa Collection",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6817,
+    "lon": 139.7859,
+    "genre": "회화",
+    "startDate": "2027-01-16",
+    "endDate": "2027-04-11",
+    "price": null,
+    "priceText": "일반 ¥600",
+    "description": "컬러 메조틴트 판화로 이름난 浜口陽三(하마구치 요조)의 동판화 약 50점을 모은 소장품 전시예요. 숫자가 들어간 작품 제목을 실마리로 삼아 가벼운 일화와 함께 작품을 둘러봐요. 니혼바시 가키가라초의 작은 미술관이에요.",
+    "thumbnail": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/f88a138e/fb0a9dd5-4cef-44ff-8fd4-eabe984219de.jpg?w=2454&h=1920&q=70&fm=webp",
+    "url": "https://www.yamasa.com/musee/exhibitions/20270116-0411/",
+    "address": "1-35-7 Nihonbashi Kakigaracho, Chuo-ku, Tokyo 103-0014",
+    "keywords": [
+      "뮈제 하마구치 요조",
+      "하마구치 요조",
+      "야마사 컬렉션"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-corraini-books-itabashi-2026",
+    "title": "Corraini Books: Creative, Free and Full of Wonder (コッライーニの本づくり アートで 自由で ワクワクで)",
+    "venue": "Itabashi Art Museum",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.7842,
+    "lon": 139.6445,
+    "genre": "디자인",
+    "startDate": "2026-11-21",
+    "endDate": "2027-01-11",
+    "price": null,
+    "priceText": "일반 ¥900",
+    "description": "1973년 이탈리아 만토바의 갤러리에서 출발한 출판사 코라이니(Corraini)의 책 만들기를 보여 주는 전시예요. 브루노 무나리 등 작가들과 만든 아트북과 그림책을 통해 작가의 자유를 아끼는 책 만들기를 만나요. 연말연시(12월 29일~1월 3일)는 쉬고, 1월 11일(월)은 열어요.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-11/9a43a09e/b407d796-bfa1-4dcc-9ec6-527673367989.jpg?w=1200",
+    "url": "https://www.tokyoartbeat.com/events/-/Corraini-Books-Creative-Free-and-Full-of-Wonder/3-B8-E4951/2026-11-21",
+    "address": "5-34-27 Akatsuka, Itabashi-ku, Tokyo 175-0092",
+    "keywords": [
+      "이타바시구립미술관",
+      "이타바시 미술관",
+      "코라이니",
+      "브루노 무나리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-ima-kyoto-tamenaga-2026",
+    "title": "Ima Kyoto (新京都)",
+    "venue": "Galerie Taménaga Kyoto",
+    "city": "교토",
+    "country": "JP",
+    "lat": 34.9907,
+    "lon": 135.7681,
+    "genre": "회화",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-11",
+    "price": 0,
+    "description": "교토와 인연이 있는 젊은 작가 네 명(村田奈生子·小松本結·薬師川千晴·金子明日香)이 함께하는 해마다 열리는 그룹전이에요. 콜라주, 광물 무늬 회화, 색을 다루는 작업, 상상의 풍경까지 저마다 다른 작업을 볼 수 있어요. 연말연시(12월 27일~1월 4일)는 쉬어요.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-11/95dbea0a/4b523f4d-0bbf-4b68-9586-4bd3c2d49c57.webp?w=1200",
+    "url": "https://www.tokyoartbeat.com/events/-/Ima-Kyoto/galerie-tamenaga-kyoto/2026-12-05",
+    "address": "265-7 Kamihorizumecho, Higashiyama-ku, Kyoto 605-0991",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "갤러리 타메나가 교토",
+      "타메나가",
+      "Taménaga"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-coral-islands-biennale-kyoto-2027",
+    "title": "Coral Islands Science and Art Biennale 2026-27 Kyoto Touring Exhibition",
+    "venue": "Fushimi Port \"Sangoan\"",
+    "city": "교토",
+    "country": "JP",
+    "lat": 34.9314,
+    "lon": 135.7547,
+    "genre": "조각·설치",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-17",
+    "price": 0,
+    "description": "2026년 가을 기카이섬에서 열린 과학·예술 비엔날레를 교토 후시미의 130년 넘은 옛 상가 주택 '산고안'에 맞게 다시 꾸민 순회전이에요. 과학이 놓치는 것을 예술이 알아챌 수 있을지 묻는 작품들을 모았어요. 짧게 열리는 무료 전시예요.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-12/86c46000/1798584c-acf6-4b3d-a56b-fea0cf910d4e.jpg?w=1200",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Coral-Islands-Science-and-Art-Biennale-2026-27-Kyoto-Touring-Exhibition/fushimi-port-sangoan/2027-01-09",
+    "address": "452 Sugimoto-cho, Fushimi-ku, Kyoto 612-8231",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "산고안",
+      "후시미",
+      "산호섬 비엔날레"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-michiko-itatani-edel-assanti-2027",
+    "title": "Michiko Itatani: Cosmic Embrace",
+    "venue": "Edel Assanti (Bury Street)",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5068,
+    "lon": -0.1383,
+    "genre": "회화",
+    "startDate": "2027-01-07",
+    "endDate": "2027-02-12",
+    "price": 0,
+    "description": "오사카에서 태어나 시카고에서 활동하는 화가 미치코 이타타니의 최근 회화를 영국에서 처음 소개하는 전시예요. 콘서트홀·도서관·천문관처럼 지식을 위한 공간을 꿈결 같은 바로크풍 건축으로 그려요. 세인트제임스 거리의 갤러리에서 무료로 볼 수 있어요.",
+    "thumbnail": "https://img.artrabbit.com/events/michiko-itatani-cosmic-embrace/images/OdhA4AOfLV2N/1500x1307/michiko-itatani-cosmic-embrace-2023-oil-on-canvas-182-88-x-213-36-cm-72-x-84-in-michiko-itatani-courtesy-edel-assanti-photo-by-tom-carter-1.jpg",
+    "url": "https://edelassanti.com/exhibitions/197-michiko-itatani-cosmic-embrace/",
+    "address": "11 Bury Street, St James's, London",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "에델 아산티",
+      "미치코 이타타니"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-gasper-kunsic-kvost-2026",
+    "title": "Gašper Kunšič: Breath After Breath",
+    "venue": "KVOST – Kunstverein Ost",
+    "city": "베를린",
+    "country": "DE",
+    "lat": 52.5104,
+    "lon": 13.398,
+    "genre": "회화",
+    "startDate": "2026-12-10",
+    "endDate": "2027-02-20",
+    "price": 0,
+    "description": "슬로베니아 출신 작가 가스페르 쿤시치가 전시장 큰 벽에 새 벽화를 그린 개인전이에요. 어린 시절 블레드에서 본 동유럽 프레스코를 퀴어의 시선으로 다시 읽어, 서로를 업고 받치는 몸들로 이주·가까움·돌봄을 그려요. 회화·판화·글 작업과 조각도 함께 있어요.",
+    "thumbnail": "https://img.artrabbit.com/events/gašper-kunšič-breath-after-breath/images/sP3mjCBaxDBc/321x460/Gasper-Kunsic-When-the-Night-Falls-2025-KeyVisual-HR.jpg",
+    "url": "https://kvost.de/en/exhibition/upcoming-gasper-kunsic/",
+    "address": "Leipziger Strasse 47, 10117 Berlin",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "크보스트",
+      "쿤스트페어라인 오스트"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-bethan-huws-nbk-2026",
+    "title": "Bethan Huws",
+    "venue": "Neuer Berliner Kunstverein (n.b.k.), Showroom",
+    "city": "베를린",
+    "country": "DE",
+    "lat": 52.5285,
+    "lon": 13.3855,
+    "genre": "기타",
+    "startDate": "2026-12-05",
+    "endDate": "2027-02-07",
+    "price": 0,
+    "description": "말과 글로 작업하는 웨일스 출신 작가 베서니 휴즈의 개인전이에요. 마르셀 뒤샹의 작품과 손글씨 메모를 사전·백과사전 구절과 짝지은 새 이미지 패널로 뒤샹 작업 속 숨은 연결을 따라가요. 무료이고 토·일·월요일은 쉬어요.",
+    "thumbnail": "https://img.artrabbit.com/events/bethan-huws/images/hNyvQybJJPVU/1166x1500/BH2023-10-24-Portrait.jpg",
+    "url": "https://www.museumsportal-berlin.de/en/exhibitions/bethan-huws/",
+    "address": "Chausseestrasse 128-129, 10115 Berlin",
+    "keywords": [
+      "노이어 베를리너 쿤스트페어라인",
+      "nbk"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-louise-bourgeois-bnf-2026",
+    "title": "Louise Bourgeois: Extreme Tension (Louise Bourgeois, extrême tension)",
+    "venue": "Bibliothèque nationale de France – Richelieu (Galerie Mansart / Galerie Pigott)",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8669,
+    "lon": 2.3394,
+    "genre": "회화",
+    "startDate": "2026-10-20",
+    "endDate": "2027-02-21",
+    "price": null,
+    "priceText": "일반 €15",
+    "description": "루이즈 부르주아의 판화와 드로잉을 모은 회고전이에요. 프랑스국립도서관과 퐁피두센터가 가진 부르주아의 판화·드로잉 소장품을 처음으로 한자리에 보여 줘요. 월요일과 1월 1일은 쉬어요.",
+    "thumbnail": "https://www.bnf.fr/sites/default/files/2026-08/visuel_expo_Louise_Bourgeois.jpg",
+    "url": "https://www.bnf.fr/fr/agenda/louise-bourgeois-extreme-tension",
+    "address": "5 rue Vivienne, 75002 Paris",
+    "keywords": [
+      "프랑스국립도서관",
+      "BnF 리슐리외",
+      "루이즈 부르주아"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-jenny-holzer-orsay-2026",
+    "title": "Jenny Holzer: I Have Seen (Jenny Holzer. J'ai vu)",
+    "venue": "Musée d'Orsay",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.86,
+    "lon": 2.3266,
+    "genre": "조각·설치",
+    "startDate": "2026-10-20",
+    "endDate": "2027-02-21",
+    "price": null,
+    "priceText": "일반 €16",
+    "description": "제니 홀저가 오르세 미술관과 함께 만든 전시로, 미술관 소장품과 그 시대 글에서 뽑은 문장들을 작품으로 바꿨어요. 돔 전시실 역사화 사이를 흐르는 LED 글자, 금박 속에 글이 숨은 회화, 1848~1914년 글을 새긴 돌 벤치를 볼 수 있어요. 예약이 필요하고 목요일은 밤까지 열어요.",
+    "url": "https://www.paris.fr/evenements/jenny-holzer-j-ai-vu-117935",
+    "address": "Esplanade Valéry Giscard d'Estaing, 75007 Paris",
+    "keywords": [
+      "오르세 미술관",
+      "오르세",
+      "제니 홀저"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-ibrahim-mahama-fondation-cartier-2026",
+    "title": "Ibrahim Mahama: The Harvest Season",
+    "venue": "Fondation Cartier pour l'art contemporain (Place du Palais-Royal)",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8623,
+    "lon": 2.3366,
+    "genre": "조각·설치",
+    "startDate": "2026-10-22",
+    "endDate": "2027-02-28",
+    "price": null,
+    "description": "버려진 자재와 산업 폐품으로 거대한 설치를 만드는 가나 작가 이브라힘 마하마가 초대 작가 9명과 함께 팔레루아얄 앞 카르티에 재단 새 건물 전체를 채운 전시예요. 가나의 식민·탈식민 역사, 노동, 반환을 주제로 현장 맞춤 작품과 대표 설치의 이전 버전을 보여 줘요.",
+    "url": "https://www.fondationcartier.com/en/programme/exhibition/the-harvest-season",
+    "address": "2 Place du Palais-Royal, 75001 Paris",
+    "keywords": [
+      "카르티에 재단",
+      "까르띠에 재단",
+      "이브라힘 마하마"
+    ],
+    "source": "manual"
+  },
+  {
     "id": "jp-kac-koki-tanaka-2026",
     "title": "Koki Tanaka: No Time to Sleep / Time to Sleep",
     "venue": "Kyoto Art Center",
