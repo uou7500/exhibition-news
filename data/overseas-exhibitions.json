@@ -15825,6 +15825,188 @@
     "source": "manual"
   },
   {
+    "id": "us-sdma-100-years-2026",
+    "title": "SDMA 100 Years",
+    "venue": "The San Diego Museum of Art",
+    "city": "샌디에이고",
+    "country": "US",
+    "lat": 32.7319,
+    "lon": -117.1503,
+    "genre": "기타",
+    "startDate": "2026-01-24",
+    "endDate": "2027-01-24",
+    "price": null,
+    "description": "1926년 문을 연 샌디에이고 미술관의 100년을 사진·기록물·옛 영상으로 돌아보는 전시예요. 발보아 공원의 1915년 박람회에서 시작된 미술관이 동네와 어떻게 함께해 왔는지 볼 수 있어요. 관람객이 보낸 추억 사진도 전시에 함께할 수 있어요.",
+    "url": "https://www.sdmart.org/exhibition/sdma-100-years/",
+    "address": "1450 El Prado, Balboa Park, San Diego, CA 92101",
+    "keywords": [
+      "샌디에이고 미술관",
+      "SDMA"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-noah-malone-outlet-2026",
+    "title": "Noah Malone: Outlet",
+    "venue": "Good Mother Gallery",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0331,
+    "lon": -118.3529,
+    "genre": "조각·설치",
+    "startDate": "2026-12-12",
+    "endDate": "2027-01-02",
+    "price": null,
+    "description": "LA 작가 노아 말론이 설치·퍼포먼스·회화·드로잉을 오가며 우연에 기대어 만든 개인전이에요. 스스로 칠을 하는 울타리, 칠면조 발이 치는 피아노처럼 주운 물건과 합판, 모터로 엉뚱한 장치를 만들었어요. 전시 기간 토요일마다 작품을 무대 삼아 라이브 음악이 열려요.",
+    "url": "https://www.galleryplatform.la/galleries/good-mother-gallery/exhibitions/outlet",
+    "address": "5103 W Adams Blvd, Los Angeles, CA 90016",
+    "tags": [
+      "작가전",
+      "실험전시"
+    ],
+    "keywords": [
+      "굿 마더 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-zach-teplin-copy-cat-2026",
+    "title": "Zach Teplin: Copy Cat",
+    "venue": "induction gallery",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0613,
+    "lon": -118.2826,
+    "genre": "회화",
+    "startDate": "2026-11-14",
+    "endDate": "2027-01-09",
+    "price": null,
+    "description": "뉴욕 작가 잭 테플린이 LA에서 처음 여는 개인전으로, 거울과 제단을 소재로 한 새 그림들을 보여줘요. 텅 비거나 어긋난 거울 그림, 성스러운 이미지에 술·담배 같은 것을 섞은 제단 그림이 있어요. 따라 그리기를 속임수가 아니라 자세히 보는 방법으로 다뤄요.",
+    "url": "https://www.galleryplatform.la/galleries/induction-gallery/exhibitions/zach-teplin-copy-cat",
+    "address": "672 S Lafayette Park Pl, Suite 42, Los Angeles, CA 90057",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "인덕션 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-gracie-devito-plainclothes-2026",
+    "title": "Gracie DeVito: Plainclothes",
+    "venue": "Overduin & Co.",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0981,
+    "lon": -118.3366,
+    "genre": "기타",
+    "startDate": "2026-11-21",
+    "endDate": "2027-01-16",
+    "price": null,
+    "description": "할리우드 선셋 대로의 갤러리 오버듀인 앤 코에서 열리는 그레이시 드비토의 개인전이에요. 작은 갤러리에서 젊은 작가의 작업을 가까이 볼 수 있어요.",
+    "thumbnail": "https://www.galleryplatform.la/media/pages/galleries/overduin-co/exhibitions/gracie-devito-plainclothes/a580293147-1795138681/2026_11_17_overduin123562-1200x630-crop.jpg",
+    "url": "https://www.galleryplatform.la/galleries/overduin-co/exhibitions/gracie-devito-plainclothes",
+    "address": "6693 Sunset Blvd, Los Angeles, CA 90028",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "오버듀인 앤 코",
+      "Overduin"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-ruven-afanador-grand-illusion-2026",
+    "title": "Ruven Afanador: Grand Illusion Photographs",
+    "venue": "Fahey/Klein Gallery",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0738,
+    "lon": -118.3443,
+    "genre": "사진",
+    "startDate": "2026-12-03",
+    "endDate": "2027-01-23",
+    "price": null,
+    "description": "콜롬비아 출신 사진가 루벤 아파나도르의 패션 사진만 모은 첫 전시예요. 고향의 문화와 춤, 변신에 대한 관심이 녹아든 극적인 흑백과 짙은 색의 사진들을 볼 수 있어요. 아름다움과 성별에 대한 그의 개인 작업과도 이어져 있어요.",
+    "url": "https://www.galleryplatform.la/galleries/fahey-klein-gallery/exhibitions/ruven-afanador-grand-illusion-photographs",
+    "address": "148 N La Brea Ave, Los Angeles, CA 90036",
+    "keywords": [
+      "페이히 클라인 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-nell-warren-homing-2026",
+    "title": "Nell Warren: Homing",
+    "venue": "PDX Contemporary Art",
+    "city": "포틀랜드",
+    "country": "US",
+    "lat": 45.5364,
+    "lon": -122.691,
+    "genre": "회화",
+    "startDate": "2026-12-10",
+    "endDate": "2027-01-02",
+    "price": null,
+    "description": "컬럼비아강 협곡에서 자란 작가 넬 워런이 자연에 대한 마음을 담은 콜라주 신작전이에요. 남은 물감과 예전 작업, 집과 작업실 홍수로 망가진 작품까지 다시 써서 추상 풍경을 만들었어요.",
+    "url": "https://www.travelportland.com/event/6b107b57d63f5dba60d3e63a/",
+    "address": "1881 NW Vaughn St, Portland, OR 97209",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "PDX 컨템포러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-sabine-marcelis-zurich-2026",
+    "title": "Sabine Marcelis: Light and Color",
+    "venue": "Museum für Gestaltung Zürich (Toni-Areal)",
+    "city": "취리히",
+    "country": "CH",
+    "lat": 47.3903,
+    "lon": 8.5115,
+    "genre": "디자인",
+    "startDate": "2026-10-30",
+    "endDate": "2027-04-04",
+    "price": null,
+    "priceText": "일반 CHF 15",
+    "description": "네덜란드 디자이너 자비네 마르셀리스의 첫 미술관 개인전이에요. 빛·색·반사·투명함을 다룬 거울, 라바 램프 기둥, 조명으로 만든 터널 같은 새 설치 작품을 만날 수 있어요. 재료 견본으로 작업 과정도 엿볼 수 있어요.",
+    "url": "https://museum-gestaltung.ch/en/exhibition/sabine-marcelis-light-and-color",
+    "address": "Pfingstweidstrasse 96, 8005 Zürich",
+    "keywords": [
+      "취리히 디자인 박물관",
+      "무제움 퓌어 게슈탈퉁",
+      "Museum für Gestaltung",
+      "토니 아레알"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-global-antiquity-prada-2026",
+    "title": "Global Antiquity",
+    "venue": "Fondazione Prada",
+    "city": "밀라노",
+    "country": "IT",
+    "lat": 45.4446,
+    "lon": 9.205,
+    "genre": "기타",
+    "startDate": "2026-11-05",
+    "endDate": "2027-03-01",
+    "price": null,
+    "description": "기원전 700년부터 서기 1000년 무렵까지 지중해와 아시아 문화가 주고받은 영향을 150점이 넘는 유물과 작품으로 보여 주는 전시예요. 실크로드·향신료 길 너머의 무역·종교 교류를 촘촘한 그물처럼 풀어내요. 전시 디자인은 렘 콜하스와 AMO/OMA가 맡았어요.",
+    "url": "https://www.e-flux.com/announcements/6787884/global-antiquity",
+    "address": "Largo Isarco 2, 20139 Milano",
+    "keywords": [
+      "프라다 재단",
+      "폰다지오네 프라다",
+      "프라다 파운데이션"
+    ],
+    "source": "manual"
+  },
+  {
     "id": "jp-kac-koki-tanaka-2026",
     "title": "Koki Tanaka: No Time to Sleep / Time to Sleep",
     "venue": "Kyoto Art Center",
