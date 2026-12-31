@@ -16402,6 +16402,247 @@
     "source": "manual"
   },
   {
+    "id": "us-james-brantley-force-field-2027",
+    "title": "Force/Field: The Art of James Brantley",
+    "venue": "Frances M. Maguire Art Museum, Saint Joseph's University",
+    "city": "필라델피아",
+    "country": "US",
+    "lat": 39.9962,
+    "lon": -75.243,
+    "genre": "회화",
+    "startDate": "2027-01-13",
+    "endDate": "2027-04-04",
+    "price": null,
+    "description": "필라델피아 화가 제임스 브랜틀리(1945년생)의 첫 대규모 미술관 개인전. 21세기에 그린 초현실적인 풍경, 도시 장면, 초상, '개념적 풍경' 연작을 모아 보여 줍니다. 세인트조지프대학교 매과이어 미술관(필라델피아 바로 옆 메리언)에서 열립니다.",
+    "url": "https://www.sju.edu/maguire-art-museum/exhibitions/force-field",
+    "address": "50 Lapsley Lane, Merion, PA 19066",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "매과이어 미술관",
+      "세인트조지프대학교"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-kishida-ryusei-sanno-2026",
+    "title": "135 Years of Ryusei Kishida: From the Sanno Art Museum Collection (生誕135年 山王美術館コレクションでつづる 岸田劉生展)",
+    "venue": "Sanno Art Museum",
+    "city": "오사카",
+    "country": "JP",
+    "lat": 34.6942,
+    "lon": 135.533,
+    "genre": "회화",
+    "startDate": "2026-09-03",
+    "endDate": "2027-01-31",
+    "price": null,
+    "priceText": "일반 ¥1,300",
+    "description": "기시다 류세이(1891–1929) 탄생 135주년을 맞아 산노미술관 소장품으로 꾸민 전시예요. 4년 만에 공개되는 〈레이코 초상〉과 교토 시기의 일본화, 말년의 정물화, 시라카바파 화가들의 작품을 함께 볼 수 있어요.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/transferred/images.ctfassets.net/j05yk38inose/58V8Bqt3WDETqdH1ai9ZCP/22b309721f0a1b3ff7d6b182f73e2e1f/20260901.jpg?w=1200",
+    "url": "https://www.tokyoartbeat.com/events/-/135-Years-of-Ryusei-Kishida/sanno-art-museum/2026-09-03",
+    "address": "2-2-27 Shiromi, Chuo-ku, Osaka 540-0001",
+    "keywords": [
+      "산노미술관",
+      "山王美術館",
+      "기시다 류세이",
+      "岸田劉生"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-hiroshige-hokusai-ashiya-2026",
+    "title": "Enjoying Ukiyo-e Landscape Prints: Hiroshige + Hokusai (浮世絵の風景画を楽しむ 広重＋北斎)",
+    "venue": "Ashiya City Museum of Art and History",
+    "city": "아시야",
+    "country": "JP",
+    "lat": 34.7218,
+    "lon": 135.3104,
+    "genre": "회화",
+    "startDate": "2026-10-22",
+    "endDate": "2027-01-17",
+    "price": null,
+    "priceText": "일반 ¥1,500",
+    "description": "에도 시대 우키요에의 두 거장 가쓰시카 호쿠사이와 우타가와 히로시게의 풍경화를 나란히 보여 주는 전시예요. 날씨·계절·시간과 사람들 모습을 두 화가가 각기 어떻게 그렸는지 비교해 볼 수 있어요.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-10/acaf5368/b8fd6cbd-85fa-4de6-88c2-19a5fdc8354e.jpg?w=1200",
+    "url": "https://www.tokyoartbeat.com/events/-/Enjoying-Ukiyo-e-Landscape-Paintings-Hiroshige-Hokusai/ashiya-city-museum-of-art-and-history/2026-10-22",
+    "address": "12-25 Isecho, Ashiya, Hyogo 659-0052",
+    "keywords": [
+      "아시야시립미술박물관",
+      "芦屋市立美術博物館",
+      "히로시게",
+      "호쿠사이"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-kyoto-through-pictures-samac-2026",
+    "title": "Discover and Enjoy Kyoto Even More Through Pictures (絵で知る、もっと楽しむ京都)",
+    "venue": "Saga Arashiyama Museum of Arts and Culture",
+    "city": "교토",
+    "country": "JP",
+    "lat": 35.0137,
+    "lon": 135.6738,
+    "genre": "회화",
+    "startDate": "2026-10-03",
+    "endDate": "2027-02-28",
+    "price": null,
+    "priceText": "일반 ¥1,000",
+    "description": "낙중낙외도 병풍과 하라 자이추의 아오이 마쓰리 그림 등으로 교토의 명소·연중행사·전통문화를 소개하는 전시예요. 도미오카 뎃사이 등이 디자인한 교토 과자점 포장지도 나와요. 12월 16일부터 후기 전시예요.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-08/8f4a3628/1784084434_0.jpg?w=1200",
+    "url": "https://www.tokyoartbeat.com/events/-/Discover-And-Enjoy-Kyoto-Even-More-Through-Pictures/saga-arashiyama-museum-of-arts-and-culture/2026-10-03",
+    "address": "11 Susukinobaba-cho, Saga Tenryuji, Ukyo-ku, Kyoto 616-8385",
+    "keywords": [
+      "사가아라시야마문화관",
+      "嵯峨嵐山文華館",
+      "아라시야마"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-designer-project-takeo-2026",
+    "title": "DESIGNER × PROJECT: Junko Tsuda — Design no Hikidashi and Trial and Error (DESIGNER × PROJECT ─デザインのひきだしと試行錯誤─)",
+    "venue": "Takeo Yodoyabashi Mihoncho",
+    "city": "오사카",
+    "country": "JP",
+    "lat": 34.6911,
+    "lon": 135.5003,
+    "genre": "디자인",
+    "startDate": "2026-11-20",
+    "endDate": "2027-01-17",
+    "price": null,
+    "description": "편집자 쓰다 준코가 2006년 만든 인쇄·종이·가공 실용 잡지 『디자인의 서랍』의 제작 과정을 보여 주는 작은 전시예요. 지난 호와 색 교정지 같은 제작 자료로 편집의 시행착오를 따라가요. 12월 31일~1월 3일은 쉬어요.",
+    "thumbnail": "https://prcdn.freetls.fastly.net/release_image/85255/70/85255-70-a6d14cd0e36356a4251af70402b93d83-2161x2700.jpg",
+    "url": "https://koubo.jp/press-release/prtimes/c85255_r70",
+    "address": "Yodoyabashi odona 1F, 4-1-1 Imabashi, Chuo-ku, Osaka",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "다케오",
+      "竹尾",
+      "淀屋橋見本帖",
+      "쓰다 준코",
+      "津田淳子"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-kasuga-onmatsuri-narahaku-2026",
+    "title": "Kasuga Wakamiya Onmatsuri: Art and Devotion (春日若宮おん祭の信仰と美術)",
+    "venue": "Nara National Museum",
+    "city": "나라",
+    "country": "JP",
+    "lat": 34.6836,
+    "lon": 135.8367,
+    "genre": "기타",
+    "startDate": "2026-12-12",
+    "endDate": "2027-01-17",
+    "price": null,
+    "priceText": "일반 ¥700",
+    "description": "나라 가스가 와카미야 온마쓰리 축제의 역사와 모습을 그림·문서·공연 예술 자료로 소개하는 전시예요. 해마다 12월 축제 시기에 맞춰 열려요.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-11/1bc0e643/4b76f737-2d11-4234-8c96-58157f5071fc.jpg?w=1200",
+    "url": "https://www.tokyoartbeat.com/events/-/Kasuga-Wakamiya-Onmatsuri-Art-and-Devotion/73-AF6-C57/2026-12-12",
+    "address": "50 Noboriojicho, Nara 630-8213",
+    "keywords": [
+      "나라국립박물관",
+      "奈良国立博物館"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-2000ad-cartoon-museum-2027",
+    "title": "Takeover: 50 Years of 2000 AD & Judge Dredd",
+    "venue": "The Cartoon Museum",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5174,
+    "lon": -0.1384,
+    "genre": "기타",
+    "startDate": "2027-01-14",
+    "endDate": "2027-04-18",
+    "price": null,
+    "description": "영국 만화 잡지 『2000 AD』 창간 50주년을 맞아 카툰 뮤지엄 전체를 채우는 전시예요. 원화와 출판사 자료로 만화가 만들어지는 과정과 그 영향을 보여 주고, 실물 크기 저지 드레드 조각상도 있어요.",
+    "url": "https://www.ianvisits.co.uk/calendar/takeover-50-years-of-2000-ad-judge-dredd-436458/",
+    "address": "63 Wells Street, London W1A 3AE",
+    "keywords": [
+      "카툰 뮤지엄",
+      "카툰뮤지엄",
+      "저지 드레드"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-edo-tokyo-kirari-ateliers-2027",
+    "title": "Edo Tokyo Kirari",
+    "venue": "Galerie des Ateliers de Paris",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8527,
+    "lon": 2.3713,
+    "genre": "공예",
+    "startDate": "2027-01-20",
+    "endDate": "2027-02-20",
+    "price": 0,
+    "description": "2021년부터 파리 디자이너와 도쿄의 전통 공예 제작자가 함께 만든 물건들을 돌아보는 전시예요. 2026년 참여 디자이너(Miles Le Gras, Carbonne14.Studio, Sophie Cure)의 새 작업도 나와요. 파리시가 운영하는 공방 갤러리에서 무료로 열려요.",
+    "thumbnail": "https://cdn.paris.fr/qfapv4/2026/11/30/huge-21709f65916dbcc7a2be2770b0c14339.jpg",
+    "url": "https://www.paris.fr/evenements/exposition-edo-tokyo-kirari-128581",
+    "address": "30 Rue du Faubourg Saint-Antoine, 75012 Paris",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "아틀리에 드 파리",
+      "Ateliers de Paris",
+      "에도 도쿄 키라리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-billie-holiday-philharmonie-2027",
+    "title": "Billie Holiday: Black Legend (Billie Holiday. Légende noire)",
+    "venue": "Philharmonie de Paris – Musée de la Musique",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8919,
+    "lon": 2.394,
+    "genre": "기타",
+    "startDate": "2027-01-22",
+    "endDate": "2027-07-11",
+    "price": null,
+    "description": "재즈 가수 빌리 홀리데이(1915–1959)의 삶과 음악, 인종 차별에 맞선 활동을 돌아보는 회고전이에요. 니키 드 생팔, 미칼린 토머스, 로메어 비어든 등 미술가들의 작품도 함께 나와요.",
+    "thumbnail": "https://parisjetaime.com/data/layout_image/52018_billie-holiday-legende-noire-philharmonie-de-paris-%C2%A9-music-division-library-of-congress_landscape_3-2_xs.jpg?ver=1798018067",
+    "url": "https://parisjetaime.com/eng/event/exhibition-billie-holiday-black-legend-e2727",
+    "address": "221 Avenue Jean Jaurès, 75019 Paris",
+    "keywords": [
+      "필하모니 드 파리",
+      "파리 필하모니",
+      "빌리 홀리데이"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-van-de-moortel-obadia-2027",
+    "title": "Joris Van de Moortel: Le Versant caché. Dans le sillage du Mont Analogue",
+    "venue": "Galerie Nathalie Obadia (Faubourg Saint-Honoré)",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8718,
+    "lon": 2.315,
+    "genre": "회화",
+    "startDate": "2027-01-16",
+    "endDate": "2027-03-13",
+    "price": null,
+    "description": "벨기에 작가 요리스 반 더 모르텔이 르네 도말의 소설 『마운트 아날로그』에서 출발한 새 회화 작업을 선보이는 개인전이에요.",
+    "url": "https://www.nathalieobadia.com/artists/61-joris-van-de-moortel/exhibitions",
+    "address": "91 Rue du Faubourg Saint-Honoré, 75008 Paris",
+    "keywords": [
+      "나탈리 오바디아",
+      "Nathalie Obadia"
+    ],
+    "source": "manual"
+  },
+  {
     "id": "jp-kac-koki-tanaka-2026",
     "title": "Koki Tanaka: No Time to Sleep / Time to Sleep",
     "venue": "Kyoto Art Center",

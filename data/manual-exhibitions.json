@@ -12157,5 +12157,48 @@
       "Why Plants"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-yuk-junseo-instinct-nature-2026",
+    "title": "육준서 개인전 《천성(天性): NATURE》",
+    "venue": "KT&G 상상마당 홍대 갤러리",
+    "city": "서울",
+    "lat": 37.5509,
+    "lon": 126.9216,
+    "genre": "조각·설치",
+    "startDate": "2026-12-18",
+    "endDate": "2027-02-28",
+    "price": null,
+    "description": "배우이자 시각예술가인 육준서의 두 번째 개인전으로, 상상마당 홍대 갤러리 3~5층에서 열린다. 생존 본능과 자연을 겪는 방식을 주제로 불에 그을린 나무와 한지 위 먹 드로잉, 전시장 바닥을 하나의 세계로 바꾼 설치, 작업 노트와 드로잉 아카이브를 선보인다.",
+    "thumbnail": "https://images.khan.co.kr/article/2026/12/29/news-p.v1.20261229.72786dc6fa01403683fb6c0af19c164f_P1.jpg",
+    "url": "https://sports.khan.co.kr/en/article/202612291132007",
+    "address": "서울 마포구 어울마당로 65",
+    "keywords": [
+      "상상마당",
+      "육준서",
+      "Instinct NATURE"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kwon-jeongsoon-solgeo-2026",
+    "title": "권정순 작가전",
+    "venue": "경주솔거미술관",
+    "city": "경주",
+    "lat": 35.8296,
+    "lon": 129.2918,
+    "genre": "회화",
+    "startDate": "2026-10-03",
+    "endDate": "2027-03-07",
+    "price": 1000,
+    "description": "영남 지역 민화 작가 권정순의 개인전이에요. 책가도·어해도·화조도 세 갈래로 배움과 출세, 평안을 뜻하는 전통 상징을 작가만의 색과 구도로 다시 그렸어요. 경주엑스포대공원 안 솔거미술관에서 열리고, 월요일과 1월 1일·설·추석에는 쉬어요.",
+    "thumbnail": "https://artnet.kr/data/file/1540558452/thumb-12c4a7d553ddcfe89950d42a3f641f27_DfduCm1k_f1c99b67011f48dfa2043efcc78d8b7a04e408cc_600x0.webp",
+    "url": "https://artnet.kr/p/solo-exhibitions/1697",
+    "address": "경북 경주시 경감로 614",
+    "keywords": [
+      "솔거미술관",
+      "민화"
+    ],
+    "source": "manual"
   }
 ]
