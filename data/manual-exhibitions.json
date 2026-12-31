@@ -12112,5 +12112,50 @@
       "이터널라이트"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-soma-cluster-2026",
+    "title": "국립현대미술관 미술은행 소장품 기획전 《군락: 여섯 개의 뜰》",
+    "venue": "소마미술관 2관",
+    "city": "서울",
+    "lat": 37.5166,
+    "lon": 127.1213,
+    "genre": "조각·설치",
+    "startDate": "2026-10-09",
+    "endDate": "2027-05-30",
+    "price": 8000,
+    "description": "국립현대미술관 미술은행과 정부미술은행이 가진 작품 약 80점을 모은 기획전입니다. 조각과 설치, 미디어 작품을 여섯 개의 뜰처럼 나눈 공간에서 함께 볼 수 있습니다. 올림픽공원 안 소마미술관 2관에서 열립니다.",
+    "thumbnail": "https://www.mcst.go.kr/attachFiles/cultureInfoCourt/monthServ/1790921568964.png",
+    "url": "https://www.mcst.go.kr/kor/s_culture/culture/cultureView.jsp?pSeq=76015",
+    "address": "서울 송파구 위례성대로 51",
+    "keywords": [
+      "소마미술관",
+      "SOMA",
+      "Cluster: Six Scenes",
+      "미술은행"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-snumoa-why-plants-2027",
+    "title": "《식물이라는 질문: Why Plants?》",
+    "venue": "서울대학교미술관 (MoA)",
+    "city": "서울",
+    "lat": 37.4603,
+    "lon": 126.9512,
+    "genre": "기타",
+    "startDate": "2027-01-08",
+    "endDate": "2027-03-28",
+    "price": 0,
+    "description": "식물을 주제로 작가 12명이 참여하는 서울대학교미술관 기획전입니다. 강요배·손동현·정희승 등이 참여해 식물을 바라보는 여러 시선을 보여 줍니다. 화~일 10~18시(입장 17:30까지), 월요일 휴관, 무료입니다.",
+    "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=707913",
+    "address": "서울 관악구 관악로 1",
+    "keywords": [
+      "서울대미술관",
+      "서울대학교 미술관",
+      "MoA",
+      "Why Plants"
+    ],
+    "source": "manual"
   }
 ]
