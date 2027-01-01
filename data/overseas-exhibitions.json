@@ -16954,5 +16954,438 @@
       "Thaddaeus Ropac"
     ],
     "source": "manual"
+  },
+  {
+    "id": "us-whitney-farah-al-qasimi-2027",
+    "title": "Farah Al Qasimi: TAILSPIN",
+    "venue": "Whitney Museum of American Art",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7396,
+    "lon": -74.0089,
+    "genre": "미디어",
+    "startDate": "2027-01-30",
+    "endDate": "2027-08-01",
+    "price": null,
+    "description": "파라 알 카시미의 영상 작품 〈TAILSPIN〉을 중심으로 한 전시. 미시간·서부 텍사스·동부 해안에서 찍은 영상에 정령(진)이 내레이션을 맡아, 미국의 산업·석유·자동차 문화와 아랍계 이민의 관계를 허구와 다큐멘터리, 실제 증언을 섞어 보여 준다.",
+    "thumbnail": "https://img.artrabbit.com/events/farah-al-qasimi-tailspin/images/sERLhJaH3ZSg/872x460/image-1.jpg",
+    "url": "https://www.artrabbit.com/events/farah-al-qasimi-tailspin",
+    "address": "99 Gansevoort Street, New York, NY 10014",
+    "keywords": [
+      "휘트니 미술관",
+      "휘트니",
+      "Whitney"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-icp-fallout-2027",
+    "title": "Fallout: American Science and Photography at Midcentury",
+    "venue": "International Center of Photography (ICP)",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7185,
+    "lon": -73.9894,
+    "genre": "사진",
+    "startDate": "2027-01-28",
+    "endDate": "2027-05-03",
+    "price": null,
+    "description": "ICP 소장품만으로 꾸린 전시로, 대공황 무렵부터 1960년대까지 사진이 미국의 과학기술—핵무기 개발에서 베트남 전쟁까지—을 어떻게 기록하고 만들어 왔는지 살핀다. 마거릿 버크화이트, 로버트 카파, 루이스 하인, W. 유진 스미스, 위지 등의 사진이 나온다.",
+    "thumbnail": "https://img.artrabbit.com/events/fallout-american-science-and-photography-at-midcentury/images/rm9stSVvk5xm/1500x1463/2006-1-731.jpg",
+    "url": "https://www.artrabbit.com/events/fallout-american-science-and-photography-at-midcentury",
+    "address": "84 Ludlow Street, New York, NY 10002",
+    "keywords": [
+      "국제사진센터",
+      "ICP"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-dlan-bill-whiskey-2027",
+    "title": "Bill Whiskey Tjapaltjarri: Rockholes near the Olgas",
+    "venue": "D LAN GALLERIES",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7729,
+    "lon": -73.9654,
+    "genre": "회화",
+    "startDate": "2027-01-28",
+    "endDate": "2027-03-06",
+    "price": null,
+    "description": "오스트레일리아 서부 사막 원주민 화가 빌 위스키 차팔차리의 회화 전시. 제목처럼 올가스(카타추타) 부근의 물웅덩이 땅을 점과 색면으로 그린 그림들을 어퍼이스트사이드의 원주민 미술 전문 갤러리에서 소개한다.",
+    "thumbnail": "https://www.galleriesnow.net/wp-content/uploads/2026/12/Bill-Whiskey-Tjapaltjarri-D-LAN-GALLERIES.webp",
+    "url": "https://www.galleriesnow.net/shows/bill-whiskey-tjapaltjarri-rockholes-near-the-olgas/",
+    "address": "25 East 73rd Street, New York, NY 10021",
+    "keywords": [
+      "디랜 갤러리",
+      "D'LAN"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-ghostmachine-tertiary-protention-2027",
+    "title": "Tertiary Protention (Wenfei Quan & Emerita Baik)",
+    "venue": "GHOSTMACHINE",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7113,
+    "lon": -73.9956,
+    "genre": "조각·설치",
+    "startDate": "2027-01-06",
+    "endDate": "2027-01-30",
+    "price": 0,
+    "description": "기억과 시간, 저장된 데이터가 미래를 미리 짐작하게 한다는 '3차 예지' 개념을 바탕으로 한 2인전. 원페이 취안은 망점 판화와 지워진 눈으로 보는 일이 어떻게 걸러지는지 묻고, 에메리타 백은 일상 사진 위에 알루미늄을 자르고 구부려 얹어 주름과 찢긴 자국 같은 흔적을 남긴다. 차이나타운의 작은 갤러리에서 열린다.",
+    "thumbnail": "https://img.artrabbit.com/events/tertiary-protention/images/etTHt1WLUGmi/938x1250/Invitation-Tertiary-Protention.png",
+    "url": "https://www.artrabbit.com/events/tertiary-protention",
+    "address": "23 Monroe Street, New York, NY 10002",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "고스트머신",
+      "고스트 머신"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-pam-data-consciousness-2027",
+    "title": "Data Consciousness: Reframing Blackness in Contemporary Print",
+    "venue": "Portland Art Museum",
+    "city": "포틀랜드",
+    "country": "US",
+    "lat": 45.5163,
+    "lon": -122.6833,
+    "genre": "기타",
+    "startDate": "2027-01-30",
+    "endDate": "2027-08-22",
+    "price": null,
+    "priceText": "일반 $27.50, 65세 이상 $24.50, 학생 $22.50, 17세 이하 무료",
+    "description": "현대 판화를 통해 흑인의 정체성과 그것이 기록·데이터로 다뤄지는 방식을 새롭게 바라보는 전시. 미술관 112~114 전시실에서 열리며 일반 입장권으로 볼 수 있다.",
+    "url": "https://portlandartmuseum.org/event/data-consciousness-reframing-blackness-in-contemporary-print/",
+    "address": "1219 SW Park Avenue, Portland, OR 97205",
+    "keywords": [
+      "포틀랜드 미술관",
+      "포틀랜드 아트 뮤지엄"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-sdws-architectural-inspirations-2026",
+    "title": "Architectural Inspirations",
+    "venue": "San Diego Watercolor Society Gallery (Liberty Station)",
+    "city": "샌디에이고",
+    "country": "US",
+    "lat": 32.7395,
+    "lon": -117.2132,
+    "genre": "회화",
+    "startDate": "2026-12-27",
+    "endDate": "2027-01-30",
+    "price": null,
+    "description": "샌디에이고 수채화협회가 건축을 주제로 연 수채화 전시로, 약 95점의 원화를 보여 준다. 리버티 스테이션 예술 지구 안 협회 갤러리에서 수요일부터 일요일까지 열린다.",
+    "thumbnail": "https://cdn.kpbs.org/dims4/default/61c02f2/2147483647/strip/true/crop/600x400+0+0/resize/254x169!/quality/90/?url=http%3A%2F%2Fkpbs-brightspot.s3.us-west-2.amazonaws.com%2Ff8%2F05%2F11686c6a4f97ad0ae4a55f607b39%2Fflooded-piazza-san-marco-by-robin-erickson.jpg",
+    "url": "https://www.kpbs.org/events/ongoing/the-san-diego-watercolor-society-proudly-presents-architectural-inspirations",
+    "address": "2825 Dewey Road, Building 202, San Diego, CA 92106",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "샌디에이고 수채화협회",
+      "SDWS"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-curation-fair-beyond-painting-2027",
+    "title": "CURATION⇄FAIR Tokyo: Beyond Painting — The Sublime, Spirits, Myth, Delusion and Passion",
+    "venue": "kudan house",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6962,
+    "lon": 139.7481,
+    "genre": "회화",
+    "startDate": "2027-01-22",
+    "endDate": "2027-02-07",
+    "price": null,
+    "priceText": "일반 ¥2,400 (당일), 예매 ¥2,000",
+    "description": "등록유형문화재인 옛 양옥 '구단 하우스'에서 열리는 큐레이션 전시로, 작가 29명이 '회화를 넘어'라는 주제 아래 숭고·영혼·신화·망상·열정을 다룬다. 시대와 장르가 다른 작품들이 오래된 집의 방마다 놓여 서로 대화하듯 펼쳐진다. 전시가 끝난 뒤 2월 12~14일에는 같은 곳에서 아트페어가 따로 열린다.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-12/b5b1b629/c1b1881a-1a13-44f0-92ed-c92db90f2923.webp?w=1200",
+    "url": "https://www.tokyoartbeat.com/en/events/-/CurationFair-Tokyo-2027/89353803/2027-01-22",
+    "address": "1-15-9 Kudankita, Chiyoda-ku, Tokyo 102-0073",
+    "keywords": [
+      "구단하우스",
+      "구단 하우스",
+      "九段ハウス",
+      "큐레이션 페어",
+      "CURATION FAIR"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-hikari-shimoda-healing-scars-2027",
+    "title": "Hikari Shimoda: Healing Scars",
+    "venue": "Megumi Ogita Gallery",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6664,
+    "lon": 139.7639,
+    "genre": "공예",
+    "startDate": "2027-01-29",
+    "endDate": "2027-02-20",
+    "price": 0,
+    "description": "화가 시모다 히카리가 처음으로 도자 작업만 모아 여는 개인전. 도자기에 그림을 그려 구운 뒤 일부러 깨뜨리고 금으로 이어 붙이는(긴쓰기) 'Healing Scars' 연작 11점과, 이 작업의 출발점이 된 회화 한 점을 함께 보여 준다. 긴자 8초메의 작은 지하 화랑이며 월·일요일은 쉰다.",
+    "thumbnail": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/58e52cbc/e15f3276-b6ae-4c3b-bea9-190e4b1bf299.jpg",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Hikari-Shimoda-Healing-Scars/B926470-D/2027-01-29",
+    "address": "B1, 8-14-9 Ginza, Chuo-ku, Tokyo 104-0061",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "메구미 오기타 갤러리",
+      "시모다 히카리",
+      "下田ひかり"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-shogo-takarada-hirota-2027",
+    "title": "Shogo Takarada: What I See Now",
+    "venue": "Hirota Fine Arts",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6705,
+    "lon": 139.7604,
+    "genre": "회화",
+    "startDate": "2027-01-15",
+    "endDate": "2027-01-30",
+    "price": 0,
+    "description": "물감을 겹쳐 바르고 긁어내고 뿌리며 스쳐 가는 풍경과 거친 감정을 붙잡는 다카라다 쇼고의 신작 회화전. 어린 시절 보았던 영화를 다시 보고 5년 만에 고향 야마가타로 돌아간 경험에서 시작해, 나와 남과 사물의 관계를 더듬는다. 긴자 7초메의 작은 화랑으로 일·월요일과 공휴일은 쉰다.",
+    "thumbnail": "https://www.tokyoartbeat.com/images/143215756-f1ead752-cee1-4c9c-9c92-d5f0c5bcfbe3.jpg",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Shogo-Takarada-What-I-See-Now/CC194852/2027-01-15",
+    "address": "1F Zenya Bldg., 7-3-15 Ginza, Chuo-ku, Tokyo 104-0061",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "히로타 파인아트",
+      "갤러리 히로타",
+      "다카라다 쇼고"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-kazuo-yagi-family-chiba-2026",
+    "title": "Kazuo Yagi and the Yagi Family (八木一夫、その家族)",
+    "venue": "Chiba City Museum of Art",
+    "city": "지바",
+    "country": "JP",
+    "lat": 35.609,
+    "lon": 140.1246,
+    "genre": "공예",
+    "startDate": "2026-12-09",
+    "endDate": "2027-02-11",
+    "price": null,
+    "priceText": "일반 ¥1,500",
+    "description": "전후 일본 도예를 새롭게 연 '소데이샤'의 창립자 야기 가즈오와 그 가족이 만든 작품 약 170점을 모은 전시. 도자·염직·조각으로 이어진 한 집안의 작업을 따라가며 일본 입체 미술이 근대에서 오늘로 어떻게 달라져 왔는지 보여 준다. 도쿄에서 전철로 가까운 지바시 미술관에서 열리며 월요일과 1월 12일은 쉰다.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-11/a2171648/1af9cd87-e970-4e73-a082-3ce12b3c19d4.jpg",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Kazuo-Yagi-and-the-Yagi-Family/B41-FF3-AF/2026-12-09",
+    "address": "3-10-8 Chuo, Chuo-ku, Chiba-shi, Chiba 260-0013",
+    "keywords": [
+      "지바시 미술관",
+      "치바시 미술관",
+      "千葉市美術館",
+      "야기 가즈오"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-kazuyuki-uno-gallery-kobo-2027",
+    "title": "Kazuyuki Uno: In the Flowing zone",
+    "venue": "Gallery Kobo",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6737,
+    "lon": 139.7688,
+    "genre": "회화",
+    "startDate": "2027-01-07",
+    "endDate": "2027-01-16",
+    "price": 0,
+    "description": "긴자 1초메 오쿠노 빌딩 안의 작은 화랑 '갤러리 고보'에서 열리는 우노 가즈유키의 회화·드로잉 개인전. 오래된 건물 속 작은 방들을 돌며 둘러볼 수 있는 곳이다. 일요일은 쉬고 마지막 날은 오후 5시까지 연다.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-12/7be0bf34/3a610e3d-24fd-40b4-b780-244fb65ae698.jpg",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Kazuyuki-Uno-In-the-Flowing-zone/D64-B034-A/2027-01-07",
+    "address": "#302 Okuno Bldg., 1-9-8 Ginza, Chuo-ku, Tokyo 104-0061",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "갤러리 고보",
+      "오쿠노 빌딩",
+      "奥野ビル"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-mariko-baba-gallery-kobo-2027",
+    "title": "Mariko Baba Exhibition",
+    "venue": "Gallery Kobo",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6737,
+    "lon": 139.7688,
+    "genre": "기타",
+    "startDate": "2027-01-25",
+    "endDate": "2027-02-06",
+    "price": 0,
+    "description": "긴자의 오래된 건물 오쿠노 빌딩 3층 작은 화랑 '갤러리 고보'에서 열리는 바바 마리코 개인전. 작은 방 하나에서 한 작가의 작업을 차분히 만날 수 있다. 일요일은 쉬고 마지막 날은 오후 5시까지 연다.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-12/03df6090/7e56d6ce-998f-49c0-8e4b-dad1ea217f4e.jpg",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Mariko-Baba-Exhibition/D64-B034-A/2027-01-25",
+    "address": "#302 Okuno Bldg., 1-9-8 Ginza, Chuo-ku, Tokyo 104-0061",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "갤러리 고보",
+      "오쿠노 빌딩",
+      "奥野ビル"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-harry-nuriev-dehors-dedans-2027",
+    "title": "Harry Nuriev: Dehors Dedans (Outside Inside)",
+    "venue": "Crosby Studios Gallery",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8562,
+    "lon": 2.3353,
+    "genre": "조각·설치",
+    "startDate": "2027-01-05",
+    "endDate": "2027-01-14",
+    "price": 0,
+    "description": "디자이너 해리 누리에프가 생제르맹데프레의 자기 갤러리 바닥과 가구를 두꺼운 흰 눈으로 덮어, 실내를 눈 내린 도시 풍경으로 바꾼 설치 전시. 날씨를 막아 주는 실내라는 공간의 역할을 뒤집어 보자는 작업이다. 열흘만 열리며 월·금요일은 쉰다(시간은 방문 전 확인 권장).",
+    "thumbnail": "https://cdn.sortiraparis.com/images/80/83043/1356213-crosby-studios-le-designer-harry-nuriev-fait-rentrer-de-la-neige-dans-la-galerie-d-art.jpg",
+    "url": "https://www.sortiraparis.com/arts-culture/exposition/articles/362019-dehors-dedans-harry-nuriev-fait-tomber-la-neige-dans-sa-galerie-parisienne",
+    "address": "8 Rue des Beaux-Arts, 75006 Paris",
+    "keywords": [
+      "크로스비 스튜디오",
+      "해리 누리에프"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-beyond-bayeux-guildhall-2026",
+    "title": "Beyond Bayeux: Tapestry Now",
+    "venue": "Guildhall Art Gallery and Roman London's Amphitheatre",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5157,
+    "lon": -0.0916,
+    "genre": "공예",
+    "startDate": "2026-10-23",
+    "endDate": "2027-03-21",
+    "price": null,
+    "description": "바이외 태피스트리가 영국에 돌아오는 때에 맞춰, 21세기의 태피스트리를 보여 주는 20점 넘는 작품을 모은 전시. 데이비드 호크니, 잉카 쇼니바레, 앨버타 휘틀 등 작가의 그림을 에든버러 도브코트 스튜디오 직조가들이 실로 짜 옮겼다. 시티 오브 런던의 길드홀 미술관과 지하 로마 원형극장 유적에서 매일 열린다.",
+    "thumbnail": "https://img.artrabbit.com/events/beyond-bayeux-tapestry-now/images/AG2H0bwN4GKm/720x460/Cutting-off-The-Garden-Carpet-Tapestry-Photography-by-Phil-Wilkinson.jpg",
+    "url": "https://www.artrabbit.com/events/beyond-bayeux-tapestry-now",
+    "address": "Guildhall Yard, London EC2V 5AE",
+    "keywords": [
+      "길드홀 미술관",
+      "길드홀 아트 갤러리",
+      "바이외 태피스트리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-dorthe-baumer-wichtendahl-2027",
+    "title": "Dörthe Bäumer",
+    "venue": "Wichtendahl Galerie",
+    "city": "베를린",
+    "country": "DE",
+    "lat": 52.5065,
+    "lon": 13.3241,
+    "genre": "기타",
+    "startDate": "2027-01-29",
+    "endDate": "2027-03-06",
+    "price": null,
+    "description": "베를린 샤를로텐부르크 사비니 광장 근처의 작은 화랑에서 열리는 되르테 보이머 개인전. 얇은 티슈 종이 작업(2020~2021)과 콜라주(2021) 등 혼합 매체·드로잉·설치 일곱 점을 보여 준다. 개막은 1월 29일 오후 5~7시.",
+    "thumbnail": "https://img.artrabbit.com/events/dörthe-bäumer/images/HP9RUxiLjB1M/369x460/image-1.jpg",
+    "url": "https://www.artrabbit.com/events/d%C3%B6rthe-b%C3%A4umer",
+    "address": "Carmerstraße 10, 10623 Berlin",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "비히텐달 갤러리"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-lisetta-carmi-kinship-foam-2027",
+    "title": "Lisetta Carmi: Kinship",
+    "venue": "Foam",
+    "city": "암스테르담",
+    "country": "NL",
+    "lat": 52.364,
+    "lon": 4.8931,
+    "genre": "사진",
+    "startDate": "2027-01-29",
+    "endDate": "2027-05-26",
+    "price": null,
+    "description": "이탈리아 사진가 리세타 카르미(1924~2022)가 20년 가까이 찍은 사진을 모은 전시. 제노바의 트랜스젠더 공동체와 항만 노동자, 시칠리아·사르데냐 시골, 북아일랜드, 암스테르담 프로보 운동 등 노동·계급·성별·주변부의 삶을 가까이에서 기록했다. 운하 옆 옛 저택을 쓰는 사진 미술관 Foam에서 열린다.",
+    "thumbnail": "https://a.storyblok.com/f/113697/1017x1440/a22504e2bb/lisetta-carmi-i-travestiti-lola-montez-1965-19670-c-martini-ronchetti-courtesy-archivio-lisetta-carmi.jpg",
+    "url": "https://www.foam.org/events/lisetta-carmi",
+    "address": "Keizersgracht 609, 1017 DS Amsterdam",
+    "keywords": [
+      "포암",
+      "폼 사진미술관",
+      "Foam 사진미술관"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-alicia-viebrock-kandlhofer-2026",
+    "title": "Alicia Viebrock: Magnets in the sun",
+    "venue": "Galerie Kandlhofer",
+    "city": "빈",
+    "country": "AT",
+    "lat": 48.1991,
+    "lon": 16.3745,
+    "genre": "회화",
+    "startDate": "2026-12-11",
+    "endDate": "2027-02-06",
+    "price": 0,
+    "description": "독일 화가 알리시아 피브로크(1986년생)가 갤러리 레지던시와 쾰른 작업실에서 그린 새 회화 연작. 절제된 화면에서 점점 느슨한 붓질과 유화로 옮겨 가며, 기억과 기분, 스승이자 친구였던 헤르베르트 브란들을 잃은 마음에 응답한다. 작업 과정을 담은 영상도 함께 보여 주며 일·월요일은 쉰다.",
+    "thumbnail": "https://img.artrabbit.com/events/alicia-viebrock-magnets-in-the-sun/images/DuLlH0EFjlvU/1500x1000/image.jpg",
+    "url": "https://www.artrabbit.com/events/alicia-viebrock-magnets-in-the-sun",
+    "address": "Brucknerstraße 4, 1040 Wien",
+    "keywords": [
+      "칸들호퍼 갤러리",
+      "갈레리 칸들호퍼"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-instante-tan-claro-sala-arte-joven-2026",
+    "title": "Instante, tan claro: Echoes of the Generation of '27 in Recent Art (Ecos del 27 en el arte último)",
+    "venue": "Sala de Arte Joven",
+    "city": "마드리드",
+    "country": "ES",
+    "lat": 40.4385,
+    "lon": -3.6764,
+    "genre": "기타",
+    "startDate": "2026-11-26",
+    "endDate": "2027-03-07",
+    "price": 0,
+    "description": "로르카·세르누다·부뉴엘 등 스페인 '27세대' 100주년을 맞아, 1980년대 초부터 2000년 무렵 사이에 태어난 젊은 작가들이 그 세대의 문화에 응답한 작품을 모은 단체전. 마드리드 주가 운영하는 청년 작가 전시장에서 무료로 열린다. 월요일과 1월 6일은 쉰다.",
+    "thumbnail": "https://www.comunidad.madrid/s3/files/styles/16x9_1272w_x1/public/2026-10/1_1.jpg?itok=8L4tuRAa",
+    "url": "https://www.comunidad.madrid/node/120394",
+    "address": "Avenida de América 13, 28002 Madrid",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "살라 데 아르테 호벤",
+      "청년미술관"
+    ],
+    "source": "manual"
   }
 ]
