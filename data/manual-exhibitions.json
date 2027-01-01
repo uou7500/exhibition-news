@@ -12200,5 +12200,271 @@
       "민화"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-mmca-etrangers-paris-2026",
+    "title": "《파리(巴里)의 이방인》",
+    "venue": "국립현대미술관 덕수궁",
+    "city": "서울",
+    "lat": 37.5657,
+    "lon": 126.9749,
+    "genre": "회화",
+    "startDate": "2026-12-17",
+    "endDate": "2027-05-09",
+    "price": 2000,
+    "description": "1950~70년대 프랑스로 건너간 한국 작가들의 발자취를 따라가는 전시예요. 이응노·이성자·김창열·남관·방혜자 등 한국 작가와 해외 작가들의 작품 170여 점, 자료 100여 점을 볼 수 있어요. 한국·프랑스 수교 140주년을 맞아 열리고, 덕수궁 입장료(1,000원)는 따로예요.",
+    "thumbnail": "https://www.mmca.go.kr/upload/exhibition/2026/11/2026113009583037316057.gif",
+    "url": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=2&exhId=202601120002030",
+    "address": "서울 중구 세종대로 99",
+    "keywords": [
+      "국현 덕수궁",
+      "MMCA 덕수궁",
+      "파리의 이방인",
+      "한불수교 140주년"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kwon-byungjun-sema-2026",
+    "title": "2026 어린이+ 전시 《권병준: 내 마음속에 너는》",
+    "venue": "서울시립 북서울미술관 (지하1층 전시실 5·6)",
+    "city": "서울",
+    "lat": 37.6405,
+    "lon": 127.0665,
+    "genre": "미디어",
+    "startDate": "2026-06-11",
+    "endDate": "2027-05-16",
+    "price": 0,
+    "description": "미디어 작가 권병준이 사람을 닮았지만 사람은 아닌 로봇들로 '함께 산다는 것'을 묻는 어린이+ 전시예요. 높이 3.5m의 로봇 조각 〈황금꽃〉 등이 전시 기간 내내 약 10분씩 공연을 펼쳐요. 어린이와 가족이 함께 보기 좋아요.",
+    "thumbnail": "https://sema.seoul.go.kr/common/imgFileView?FILE_ID=1011451",
+    "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1538201",
+    "address": "서울 노원구 동일로 1238",
+    "keywords": [
+      "북서울시립미술관",
+      "SeMA",
+      "권병준"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-bma-safe-base-2026",
+    "title": "재개관 특별전 《안전기지 Safe Base》 네임리스 · 방&리",
+    "venue": "부산시립미술관 어린이갤러리 (지하1층)",
+    "city": "부산",
+    "lat": 35.1667,
+    "lon": 129.137,
+    "genre": "조각·설치",
+    "startDate": "2026-09-17",
+    "endDate": "2027-05-30",
+    "price": 0,
+    "description": "애착 이론을 바탕으로, 디지털 화면과 알고리즘·AI 속에서 자라는 요즘 아이들의 환경을 살펴보는 어린이 전시예요. 건축가 그룹 네임리스와 작가 방&리가 손으로 만지고 리듬을 느끼는 몸의 경험을 함께 보여 줘요. 입장은 무료예요.",
+    "url": "https://art.busan.go.kr/tblTsite07Display/viewNowClient.nm?id=2026091311062417",
+    "address": "부산 해운대구 APEC로 58",
+    "keywords": [
+      "부산미술관",
+      "BMA",
+      "안전기지"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-sophora-obsessive-murmur-2026",
+    "title": "《독한 독백 The Obsessive Murmur》 권소진 · 권순한 · 김선두 · 신미경 · 최기창",
+    "venue": "스페이스 소포라 (Space Sophora)",
+    "city": "서울",
+    "lat": 37.569,
+    "lon": 126.9718,
+    "genre": "기타",
+    "startDate": "2026-12-17",
+    "endDate": "2027-01-22",
+    "price": null,
+    "description": "작품이 끝나기 전, 작가가 스스로 묻고 답하는 시간에 주목한 5인 그룹전이에요. 나르키소스와 에코 신화를 실마리로 1950년대생부터 1990년대생까지 서로 다른 세대와 재료를 다루는 작가들의 '독백'을 보여 줘요. 1월 1일~7일은 쉬어요.",
+    "thumbnail": "https://cdn.artbava.com/media/exhibit-img/14_copy_Vc5bwO6.jpg",
+    "url": "https://www.artbava.com/exhibits/%EB%8F%85%ED%95%9C-%EB%8F%85%EB%B0%B1-the-obsessive-murmur",
+    "address": "서울 중구 덕수궁길 114",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "소포라",
+      "스페이스소포라",
+      "Space Sophora"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-refik-anadol-pompidou-2026",
+    "title": "레픽 아나돌 개인전 《기계 기억: 우주》",
+    "venue": "퐁피두센터 한화 제2전시실 (63빌딩 별관)",
+    "city": "서울",
+    "lat": 37.5197,
+    "lon": 126.9403,
+    "genre": "미디어",
+    "startDate": "2026-12-12",
+    "endDate": "2027-03-28",
+    "price": null,
+    "description": "허블 망원경, 국제우주정거장 등에서 찍은 우주 사진을 AI가 색과 질감으로 풀어내 꿈같은 풍경으로 바꾼 몰입형 미디어 작품이에요. 바닥과 거울 천장 위로 약 18분 동안 우주 이미지가 흘러요. 옆 전시실의 샤갈 전시와 묶은 통합권도 있어요.",
+    "thumbnail": "https://www.centrepompidou-hanwha.kr/upload/exhibition/2026/11/18/1794991889101_76.png",
+    "url": "https://www.centrepompidou-hanwha.kr/exhibition/detail?seq=188",
+    "address": "서울 영등포구 63로 50",
+    "keywords": [
+      "Refik Anadol",
+      "퐁피두 한화",
+      "63빌딩"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-baikart-good-goods-2026",
+    "title": "《Good Goods Supermarket》",
+    "venue": "백아트 서울 (BAIK ART Seoul)",
+    "city": "서울",
+    "lat": 37.5789,
+    "lon": 126.9823,
+    "genre": "기타",
+    "startDate": "2026-12-09",
+    "endDate": "2027-02-27",
+    "price": null,
+    "description": "갤러리를 잠시 슈퍼마켓으로 바꾸어 작품과 생활용품을 나란히 놓은 그룹전이에요. 물건이 만들어지고 팔리고 소비되는 과정을 가볍고 재치 있게 돌아보게 해요.",
+    "thumbnail": "https://baikart.com/wp-content/uploads/2026/11/web-banner-good-goods-supermarket.jpg",
+    "url": "https://baikart.com/",
+    "address": "서울 종로구 율곡로3길 74-13",
+    "keywords": [
+      "백아트",
+      "BAIK ART",
+      "굿굿즈슈퍼마켓"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kl-wifredo-lam-2026",
+    "title": "《위프레도 람: 새로운 신세계 A New New World》",
+    "venue": "K&L뮤지엄",
+    "city": "과천",
+    "lat": 37.4135,
+    "lon": 127.0005,
+    "genre": "회화",
+    "startDate": "2026-08-30",
+    "endDate": "2027-01-31",
+    "price": 6000,
+    "description": "쿠바 출신 작가 위프레도 람의 판화를 한국에서 처음 크게 소개하는 전시예요. 시인·출판인과 함께 약 40년 동안 만든 판화 50여 점과 아티스트 북, 자료를 세 갈래로 나눠 보여 줘요.",
+    "thumbnail": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1584/usr/exhibitions/images/exhibitions/21/k-l_wifredolam_a-new-new-world_installation-view1.jpg",
+    "url": "https://www.kandlmuseum.com/en/exhibitions/21-wifredo-lam-a-new-new-world/",
+    "address": "경기 과천시 뒷골2로 19",
+    "keywords": [
+      "케이앤엘뮤지엄",
+      "K&L Museum",
+      "Wifredo Lam"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-piknic-turbeville-2026",
+    "title": "《데보라 터브빌 사진전: 분위기》",
+    "venue": "피크닉 (piknic)",
+    "city": "서울",
+    "lat": 37.5566,
+    "lon": 126.9786,
+    "genre": "사진",
+    "startDate": "2026-10-23",
+    "endDate": "2027-02-28",
+    "price": null,
+    "description": "1970~80년대 패션 사진의 틀을 깬 미국 사진가 데보라 터브빌의 작품을 한국에서 처음 소개하는 전시예요. 초기 실험작부터 패션 화보, 건축 사진, 말년의 콜라주까지 약 200점을 볼 수 있어요.",
+    "thumbnail": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/10/26231253/20261026141248-20261026_141248-832x555.jpg",
+    "url": "https://design.co.kr/article/179109/",
+    "address": "서울 중구 퇴계로6가길 30",
+    "keywords": [
+      "피크닉",
+      "Deborah Turbeville",
+      "터브빌"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-nmk-yi-insang-2026",
+    "title": "《아는 사람만 아는 문인화가, 이인상》",
+    "venue": "국립중앙박물관 상설전시관 서화1실",
+    "city": "서울",
+    "lat": 37.5241,
+    "lon": 126.9802,
+    "genre": "회화",
+    "startDate": "2026-11-27",
+    "endDate": "2027-03-14",
+    "price": null,
+    "description": "추사 김정희가 본보기로 꼽았던 조선 문인화가 이인상(1710~1760)을 조명하는 작은 주제전이에요. 보물 《원령첩》을 비롯한 글씨와 그림 22점을 볼 수 있고, 일부 그림은 기간 중 바꿔 걸어요.",
+    "url": "https://www.khan.co.kr/article/202611271049001/",
+    "address": "서울 용산구 서빙고로 137",
+    "keywords": [
+      "국중박",
+      "국립중앙박물관",
+      "이인상",
+      "원령첩"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-oci-yun-sungfeel-2027",
+    "title": "윤성필 개인전 《Avant Classic》",
+    "venue": "OCI미술관",
+    "city": "서울",
+    "lat": 37.5726,
+    "lon": 126.9828,
+    "genre": "조각·설치",
+    "startDate": "2027-01-14",
+    "endDate": "2027-03-20",
+    "price": null,
+    "description": "조각가 윤성필의 개인전이에요. 인사동 가까이 있는 OCI미술관에서 새해에 문을 여는 전시예요.",
+    "url": "https://artnet.kr/p/solo-exhibitions/1732",
+    "address": "서울 종로구 우정국로 45-14",
+    "keywords": [
+      "OCI미술관",
+      "윤성필",
+      "Yun Sungfeel"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-gimhae-buncheong-turtle-2026",
+    "title": "기획전 《분청, 거북의 시선》",
+    "venue": "김해분청도자박물관",
+    "city": "김해",
+    "lat": 35.2515,
+    "lon": 128.7459,
+    "genre": "공예",
+    "startDate": "2026-12-30",
+    "endDate": "2027-04-11",
+    "price": null,
+    "description": "장수와 행운을 뜻하는 거북을 실마리로 김해의 역사와 분청사기를 잇는 전시예요. 6세기 거북 모양 토기, 일곱 가지 기법으로 등껍질을 꾸민 분청 거북, 지역 작가 작품을 네 구역에 나눠 보여 줘요.",
+    "thumbnail": "https://cdn.newsgn.com/news/photo/202612/593403_402435_2826.jpg",
+    "url": "https://www.joongdo.co.kr/web/view.php?key=20261228010009223",
+    "address": "경남 김해시 진례면 분청로 17",
+    "keywords": [
+      "분청도자박물관",
+      "김해 분청",
+      "거북의 시선"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-baek-kwondo-welcome-2027",
+    "title": "백권도 개인전 《Beyond the Visible》",
+    "venue": "웰컴금융타워 1층 로비",
+    "city": "서울",
+    "lat": 37.5313,
+    "lon": 126.9696,
+    "genre": "회화",
+    "startDate": "2027-01-01",
+    "endDate": "2027-01-31",
+    "price": null,
+    "description": "‘보이지 않는 힘, 새로운 항해’를 주제로 한 백권도 작가의 회화전이에요. 돛을 편 배가 파도를 가르는 〈Cheerful Sailing〉, 얼굴 없이 모자와 양복만 있는 인물을 그린 〈Invisible〉 등을 볼 수 있어요. 1월 4일 오후 2시에는 작가가 직접 작품을 설명해 줘요.",
+    "thumbnail": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026123011102308149a6e8311f6421815512796.jpg",
+    "url": "https://www.g-enews.com/article/Economy/2026/12/202612301110092249a6e8311f64_1",
+    "address": "서울 용산구 한강대로 148",
+    "keywords": [
+      "웰컴저축은행",
+      "웰컴금융그룹",
+      "백권도"
+    ],
+    "source": "manual"
   }
 ]
