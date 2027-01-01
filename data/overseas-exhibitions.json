@@ -16643,6 +16643,319 @@
     "source": "manual"
   },
   {
+    "id": "us-taryn-simon-guggenheim-2026",
+    "title": "Taryn Simon: Father Country I Do Love You",
+    "venue": "Solomon R. Guggenheim Museum",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.783,
+    "lon": -73.959,
+    "genre": "사진",
+    "startDate": "2026-09-18",
+    "endDate": "2027-03-14",
+    "price": null,
+    "description": "사진가이자 개념미술가 테린 사이먼이 구겐하임 나선형 로툰다 전체를 채운 대형 개인전이에요. 이름 없는 연방 요원의 행적을 따라가는 사진·글·영상·조각으로 권력과 정의, 국가 정체성을 묻고, 미국 정부에서 일했던 작가 아버지의 이야기도 함께 담았어요.",
+    "url": "https://www.designboom.com/events/taryn-simon-father-country-i-do-love-you/",
+    "address": "1071 Fifth Avenue, New York, NY 10128",
+    "keywords": [
+      "구겐하임",
+      "구겐하임 미술관",
+      "Guggenheim",
+      "테린 사이먼"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-berenice-olmedo-sculpturecenter-2027",
+    "title": "Berenice Olmedo: Epithumia",
+    "venue": "SculptureCenter",
+    "city": "퀸스",
+    "country": "US",
+    "lat": 40.7469,
+    "lon": -73.9408,
+    "genre": "조각·설치",
+    "startDate": "2027-01-28",
+    "endDate": "2027-04-19",
+    "price": null,
+    "description": "멕시코 작가 베레니세 올메도의 개인전으로, 퀸스 롱아일랜드시티의 비영리 조각 전문 공간에서 열려요. 보조기구 같은 의료·재활 도구를 재료로 몸과 돌봄, 욕망을 다루는 조각과 설치로 알려진 작가예요.",
+    "url": "https://culturedmag.com/article/2026/12/28/art-new-york-city-exhibitions-2027-museum-shows/",
+    "address": "44-19 Purves Street, Long Island City, NY 11101",
+    "keywords": [
+      "스컬프처센터",
+      "조각센터",
+      "SculptureCenter"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-lenscratch-lacp-2026",
+    "title": "Lenscratch: The First Twenty Years",
+    "venue": "Los Angeles Center of Photography (LACP)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0488,
+    "lon": -118.2442,
+    "genre": "사진",
+    "startDate": "2026-12-03",
+    "endDate": "2027-01-09",
+    "price": 0,
+    "description": "사진 온라인 매체 렌즈스크래치의 20주년을 기념하는 단체전이에요. 렌즈스크래치 학생상 작가들과 LA의 신진 여성 사진가들을 위한 'Aline Smithson Next Generation Award' 작가들의 사진을 볼 수 있어요. 연말 휴관 뒤 1월 7일에 다시 문을 열어요.",
+    "url": "https://lacphoto.org/exhibitions",
+    "address": "252 S. Los Angeles St., Los Angeles, CA 90012",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "LA 사진센터",
+      "로스앤젤레스 사진센터",
+      "LACP",
+      "렌즈스크래치"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-cloth-of-the-earth-risd-2026",
+    "title": "Cloth of the Earth: Indigo, Cape Verde, and West African Knowledge",
+    "venue": "RISD Museum",
+    "city": "프로비던스",
+    "country": "US",
+    "lat": 41.8268,
+    "lon": -71.4075,
+    "genre": "공예",
+    "startDate": "2026-08-01",
+    "endDate": "2027-03-28",
+    "price": null,
+    "description": "로드아일랜드 디자인스쿨(RISD) 미술관 소장품 가운데 쪽빛(인디고)으로 물들인 직물과 옷을 오늘날 서아프리카의 인디고 작품과 나란히 보여 주는 전시예요. 인디고가 보호·치유·정체성·솜씨와 어떻게 이어져 왔는지 따라가 볼 수 있어요.",
+    "url": "https://www.risd.edu/news/exhibitions/",
+    "address": "20 North Main Street, Providence, RI 02903",
+    "keywords": [
+      "RISD 미술관",
+      "리즈디 뮤지엄",
+      "로드아일랜드 디자인스쿨",
+      "RISD Museum"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-sinners-caam-2026",
+    "title": "Sinners: Sounds That Summon",
+    "venue": "California African American Museum (CAAM)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0158,
+    "lon": -118.2835,
+    "genre": "기타",
+    "startDate": "2026-10-20",
+    "endDate": "2027-03-14",
+    "price": null,
+    "description": "라이언 쿠글러 감독의 2025년 영화 '씨너스(Sinners)'의 클럽 장면을 바탕으로, 음악이 흑인 문화의 기억과 정신을 어떻게 잇는지 보여 주는 전시예요. 극 중 기타를 중심으로 의상과 소품, 기록 자료를 만날 수 있어요.",
+    "url": "https://www.artrabbit.com/events/sinners-sounds-that-summon",
+    "address": "600 State Drive, Exposition Park, Los Angeles, CA 90037",
+    "keywords": [
+      "캘리포니아 아프리칸 아메리칸 뮤지엄",
+      "CAAM",
+      "씨너스"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-free-and-queer-caam-2026",
+    "title": "Free and Queer: Black Californian Roots of Gay Liberation",
+    "venue": "California African American Museum (CAAM)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0158,
+    "lon": -118.2835,
+    "genre": "기타",
+    "startDate": "2026-04-07",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "description": "캘리포니아, 특히 LA의 흑인 퀴어 문화가 성소수자 권리 운동에서 해 온 역할을 되짚는 전시예요. 사진·영상·옛 신문 같은 기록 자료로 잘 알려지지 않았던 장소와 인물, 연대자들의 이야기를 들려줘요.",
+    "url": "https://www.artrabbit.com/organisations/california-african-american-museum",
+    "address": "600 State Drive, Exposition Park, Los Angeles, CA 90037",
+    "keywords": [
+      "캘리포니아 아프리칸 아메리칸 뮤지엄",
+      "CAAM"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "us-jamea-richmond-edwards-caam-2026",
+    "title": "Jamea Richmond-Edwards: Another World and Yet the Same",
+    "venue": "California African American Museum (CAAM)",
+    "city": "로스앤젤레스",
+    "country": "US",
+    "lat": 34.0158,
+    "lon": -118.2835,
+    "genre": "회화",
+    "startDate": "2026-11-17",
+    "endDate": "2027-04-04",
+    "price": null,
+    "description": "디트로이트 출신 작가 제이미아 리치먼드-에드워즈의 개인전이에요. 물감과 천, 반짝이는 재료를 겹겹이 붙인 큰 화면에 흑인 여성들의 모습을 과거·현재·미래가 겹친 장면처럼 그려 내요.",
+    "url": "https://www.artrabbit.com/organisations/california-african-american-museum",
+    "address": "600 State Drive, Exposition Park, Los Angeles, CA 90037",
+    "keywords": [
+      "캘리포니아 아프리칸 아메리칸 뮤지엄",
+      "CAAM"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-seyoung-yoon-4649-2026",
+    "title": "Seyoung Yoon: 464,900,000,000 — 10 Years of 'Territory and Jealousy' & 'Dynamic Kids Club' (ユン・セヨン「464,900,000,000：'テリトリーとジェラシー'＆'ダイナミック・キッズ・クラブ'の10年」)",
+    "venue": "4649",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6921,
+    "lon": 139.7076,
+    "genre": "기타",
+    "startDate": "2026-12-19",
+    "endDate": "2027-01-30",
+    "price": 0,
+    "description": "베를린에서 활동하는 작가 Seyoung Yoon의 아시아 첫 전시이자, 작은 갤러리 4649가 신주쿠의 새 공간에서 여는 첫 전시예요. 2016년 데뷔 개인전 때 한 공간에 함께 걸었던 두 전시를 다시 꺼내 욕망과 나뉨, 사랑을 이야기해요. 일·월요일은 쉬어요.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-12/bcd87bf5/ee067b22-6381-484e-a6c1-ed820b7e41a5.jpg?w=1200",
+    "url": "https://4-6-4-9.jp/seyoung-yoon-464900000000-10-years-of-territory-and-jealousy-dynamic-kids-club-december-19-2026-january-30th-2027-4649-shinjuku",
+    "address": "201, 5-4-1 Shinjuku, Shinjuku-ku, Tokyo 160-0022",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "4649 갤러리",
+      "신주쿠",
+      "Yoon Seyoung",
+      "ユン・セヨン"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-annual-brake-2026-5th-floor",
+    "title": "ANNUAL BRAKE 2026: Shun Ikezoe / Marina Lisa Komiya (池添俊「あなたの夢でわたしは眠る」／小宮りさ麻吏奈「異殖のラボラトリー｜Laboratory of Rxproductions」)",
+    "venue": "The 5th Floor",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.7163,
+    "lon": 139.766,
+    "genre": "미디어",
+    "startDate": "2026-12-19",
+    "endDate": "2027-01-31",
+    "price": null,
+    "priceText": "일반 ¥500",
+    "description": "우에노·네즈의 작은 공간 The 5th Floor가 해마다 여는 'ANNUAL BRAKE' 전시예요. 젊은 작가가 잠깐 멈춰 지나온 작업을 돌아보도록 옛 작품만으로 개인전을 꾸며요. 이케조에 슌(12/19–27, 1/7–10)에 이어 고미야 리사 마리나의 설치·영상(1/16–31)이 이어져요.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-12/ec21ad1c/88bf8c30-3355-4a55-8e64-fc85f59dea9a.jpg?w=1200",
+    "url": "https://www.tokyoartbeat.com/events/-/Annual-Brake-2026/5-C2-E814-D/2026-12-19",
+    "address": "Hanazono Arei 5F, 3-3-9 Ikenohata, Taito-ku, Tokyo 110-0008",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "더 피프스 플로어",
+      "하나조노 아레이",
+      "花園アレイ",
+      "우에노",
+      "네즈"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-anonyme-zeichner-2027",
+    "title": "Anonymous Drawings 2027 (Anonyme Zeichner 2027)",
+    "venue": "ZAK – Zentrum für Aktuelle Kunst, Zitadelle Spandau",
+    "city": "베를린",
+    "country": "DE",
+    "lat": 52.5408,
+    "lon": 13.2123,
+    "genre": "회화",
+    "startDate": "2027-01-30",
+    "endDate": "2027-04-25",
+    "price": null,
+    "priceText": "일반 €4.50",
+    "description": "세계 여러 나라 작가들의 드로잉 약 750점을 이름 없이 걸고 모두 같은 값에 내놓는 전시예요. 작품이 팔려야 비로소 벽에 작가 이름이 붙어요. 2027년에 20주년을 맞고, 매달 첫째 일요일은 무료예요.",
+    "url": "https://www.berlin.de/en/tickets/exhibitions/anonymous-drawings-2027-775ff291-1090-448f-80a7-1b6b6a72f00a/",
+    "address": "Am Juliusturm 64, 13599 Berlin",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "익명 드로잉",
+      "슈판다우 성채",
+      "Zitadelle Spandau",
+      "ZAK"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-ra-schools-sequence-2026",
+    "title": "Sequence (Royal Academy Schools)",
+    "venue": "Royal Academy of Arts, Weston Studio",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5105,
+    "lon": -0.1404,
+    "genre": "조각·설치",
+    "startDate": "2026-11-20",
+    "endDate": "2027-01-10",
+    "price": 0,
+    "description": "로열 아카데미 스쿨 학생 네 명(Woodsy Bransfield, Seren Metcalfe, Joshua Clague, Elliot Jeffries)이 함께 꾸민 전시예요. 조명·스피커·움직임을 엮어 공연 뒤의 장치를 드러내고, 공연자 없이도 볼거리가 생기는지 실험해요. 목~일요일 11–16시에 열어요.",
+    "url": "https://www.artrabbit.com/events/sequence-royal-academy-of-arts",
+    "address": "6 Burlington Gardens, London W1S 3EX",
+    "tags": [
+      "실험전시"
+    ],
+    "keywords": [
+      "로열 아카데미",
+      "왕립 미술원",
+      "RA Schools"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-alexia-ghinwa-bezain-cite-2027",
+    "title": "Alexia Ghinwa Bezain: En roue libre",
+    "venue": "Cité internationale des arts (Site du Marais, La Vitrine)",
+    "city": "파리",
+    "country": "FR",
+    "lat": 48.8546,
+    "lon": 2.3575,
+    "genre": "조각·설치",
+    "startDate": "2027-01-06",
+    "endDate": "2027-02-07",
+    "price": 0,
+    "description": "예술가 레지던시 시테 데 자르에 머무는 프랑스·레바논 작가 알렉시아 긴와 베자인의 설치 작품이에요. 건축·무대·드로잉을 섞어 만든 그림 그리는 기계에서 몸짓과 재료, 우연이 뜻밖의 모양을 만들어요. 길가 유리창 공간이라 월~토 10–19시에 지나가며 볼 수 있어요.",
+    "url": "https://www.paris.fr/evenements/en-roue-libre-alexia-ghinwa-bezain-130093",
+    "address": "18 Rue de l'Hôtel de Ville, 75004 Paris",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "시테 데 자르",
+      "마레",
+      "Cité des arts"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-fear-ropac-pantin-2026",
+    "title": "FEAR. Art in the Age of Anxiety",
+    "venue": "Galerie Thaddaeus Ropac Paris Pantin",
+    "city": "팡탱",
+    "country": "FR",
+    "lat": 48.8995,
+    "lon": 2.408,
+    "genre": "기타",
+    "startDate": "2026-11-07",
+    "endDate": "2027-02-06",
+    "price": 0,
+    "description": "파리 바로 옆 팡탱의 옛 공장 건물 갤러리에서 열리는 단체전으로, 작가 13명이 오늘날의 불안과 두려움을 다뤄요. 니키 드 생팔, 론 뮤익, 발리 엑스포트, 하룬 파로키, 게오르크 바젤리츠 등의 회화·조각·사진·설치·영상을 볼 수 있어요.",
+    "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/360453-fear-art-in-the-age-of-anxiety-the-exhibition-exploring-our-fears-at-the-thaddaeus-ropac-gallery-in-pantin",
+    "address": "69 Avenue du Général Leclerc, 93500 Pantin",
+    "keywords": [
+      "타데우스 로팍",
+      "로팍 팡탱",
+      "Thaddaeus Ropac"
+    ],
+    "source": "manual"
+  },
+  {
     "id": "jp-kac-koki-tanaka-2026",
     "title": "Koki Tanaka: No Time to Sleep / Time to Sleep",
     "venue": "Kyoto Art Center",
