@@ -12466,5 +12466,99 @@
       "백권도"
     ],
     "source": "manual"
+  },
+  {
+    "id": "manual-tya-saju-2027",
+    "title": "《사주에 상처받지 말아요》",
+    "venue": "갤러리 TYA",
+    "city": "서울",
+    "lat": 37.579,
+    "lon": 126.9705,
+    "genre": "기타",
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-31",
+    "price": null,
+    "description": "서촌의 작은 전시공간 갤러리 TYA에서 1월 말 9일 동안 열리는 전시입니다. 참여 작가와 전시 소개, 관람 시간은 갤러리가 나중에 알린다고 밝혔습니다. 평소에는 수~일 낮 12시~오후 6시에 열고 월·화요일은 쉽니다.",
+    "url": "https://tya.kr/event/saju-2027/",
+    "address": "서울 종로구 자하문로5길 28",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "TYA",
+      "갤러리TYA",
+      "서촌"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-kangdonggyun-jejugallery-2027",
+    "title": "강동균 개인전 《섬의 숲, 고요의 소리》",
+    "venue": "제주갤러리 (인사아트센터 B1)",
+    "city": "서울",
+    "lat": 37.5738,
+    "lon": 126.9856,
+    "genre": "회화",
+    "startDate": "2027-01-06",
+    "endDate": "2027-01-25",
+    "price": 0,
+    "description": "제주의 곶자왈 숲을 색과 선, 점을 겹쳐 그린 회화 개인전입니다. 숲을 그대로 옮기기보다 사람과 자연이 함께 지나온 시간과 기억을 화면에 담았습니다. 2026 제주갤러리 공모로 뽑힌 전시로, 10~19시(화요일 휴관) 무료로 볼 수 있습니다.",
+    "thumbnail": "https://cdn.artkoreatv.com/news/thumbnail/202612/106302_342432_2937_v150.jpg",
+    "url": "https://www.artkoreatv.com/news/articleView.html?idxno=106302",
+    "address": "서울 종로구 인사동길 41-1",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "제주갤러리",
+      "인사아트센터",
+      "곶자왈"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-shinmikyung-aod-becoming-stone-2026",
+    "title": "신미경 개인전 《Becoming Stone: From the Remains》",
+    "venue": "AOD 뮤지엄 (Art Of Dalim)",
+    "city": "서울",
+    "lat": 37.5503,
+    "lon": 126.9175,
+    "genre": "조각·설치",
+    "startDate": "2026-10-16",
+    "endDate": "2027-02-28",
+    "price": 0,
+    "description": "비누와 도자로 옛 도자기·고전 조각을 다시 만들어 온 신미경 작가가 약 200점을 선보이는 개인전입니다. 10년 가까이 연구한 '메갈리스' 연작을 국내에서 처음 보여 주고, 금속처럼 부식된 질감의 2026년 신작으로 물질과 시간이 만나는 방식을 살핍니다. 화~일 10~18시(월요일 휴관), 무료.",
+    "thumbnail": "https://img1.newsis.com/2026/12/28/NISI20261228_0002332720_web.jpg",
+    "url": "https://sports.khan.co.kr/en/article/202610132353017",
+    "address": "서울 마포구 잔다리로3길 4",
+    "keywords": [
+      "AOD뮤지엄",
+      "에이오디 뮤지엄",
+      "다림문화재단",
+      "비커밍 스톤"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "manual-njpac-stars-gwae-2026",
+    "title": "제1회 백남준미디어아트페스티벌 《별, 괘卦》",
+    "venue": "백남준아트센터",
+    "city": "용인",
+    "lat": 37.2677,
+    "lon": 127.1105,
+    "genre": "미디어",
+    "startDate": "2026-07-16",
+    "endDate": "2027-02-14",
+    "price": null,
+    "description": "백남준의 1990년대 '행성' 연작을 중심으로 우주에 대한 상상, 동양 사상, 전자 매체가 어떻게 만나는지 보여 주는 전시입니다. 대형 설치 〈가상 금성행 우주선〉(1991)과 〈TV 부처〉 등을 볼 수 있습니다. 백남준 20주기를 맞아 처음 열린 미디어아트 페스티벌 '백남준의 행성'의 전시입니다.",
+    "url": "https://www.newsis.com/view/NISX20260716_0003712249",
+    "address": "경기 용인시 기흥구 백남준로 10",
+    "keywords": [
+      "백남준의 행성",
+      "Waiting for UFO",
+      "백남준미디어아트페스티벌",
+      "별 괘"
+    ],
+    "source": "manual"
   }
 ]
