@@ -17387,5 +17387,119 @@
       "청년미술관"
     ],
     "source": "manual"
+  },
+  {
+    "id": "us-barquet-syllables-2027",
+    "title": "Omar Barquet: Syllables",
+    "venue": "Yancey Richardson Gallery",
+    "city": "뉴욕",
+    "country": "US",
+    "lat": 40.7478,
+    "lon": -74.0063,
+    "genre": "기타",
+    "startDate": "2027-01-07",
+    "endDate": "2027-02-27",
+    "price": null,
+    "description": "오마르 바르케트의 개인전으로, 제목처럼 '음절'을 실마리 삼아 작품을 보여 준다. 첼시의 얀시 리처드슨 갤러리에서 메리 럼 전시와 함께 열린다.",
+    "url": "https://www.galleriesnow.net/shows/omar-barquet-syllables/",
+    "address": "525 West 22nd Street, New York, NY 10011",
+    "keywords": [
+      "얀시 리처드슨",
+      "Yancey Richardson"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-bosco-sodi-rokusho-2027",
+    "title": "Bosco Sodi: Rokusho",
+    "venue": "SCAI Piramide",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.662,
+    "lon": 139.7315,
+    "genre": "회화",
+    "startDate": "2027-01-28",
+    "endDate": "2027-04-24",
+    "price": 0,
+    "description": "멕시코 작가 보스코 소디의 개인전. 구리 안료와 산, 톱밥 반죽이 마르며 갈라지는 녹청빛 대형 회화 신작을 보여 준다. 교토에 머물며 문 닫은 기모노 가게의 붉은 안료로 만든 병풍·족자 형식 작품도 함께 나온다.",
+    "thumbnail": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-12/7e232223/b403403a-b757-46b1-92c0-6199a2f5394a.jpg?w=1200",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Bosco-Sodi-Rokusho/C64-C334-C/2027-01-28",
+    "address": "3F Piramide Bldg., 6-6-9 Roppongi, Minato-ku, Tokyo 106-0032",
+    "keywords": [
+      "스카이 피라미드",
+      "SCAI THE BATHHOUSE",
+      "스카이 더 배스하우스",
+      "롯폰기"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "jp-tangetsutan-jiro-miura-2027",
+    "title": "Tangetsutan 2027",
+    "venue": "Jiro Miura Gallery",
+    "city": "도쿄",
+    "country": "JP",
+    "lat": 35.6893,
+    "lon": 139.7778,
+    "genre": "회화",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-24",
+    "price": 0,
+    "description": "니혼바시 오덴마초의 작은 갤러리에서 새해마다 여는 회화 그룹전. Hope Doe, The Seiji, 스가노 아사코, 다구치 준코, Yu 다섯 작가가 참여한다. 월·화요일은 쉰다.",
+    "thumbnail": "https://www.tokyoartbeat.com/images/143215756-f1ead752-cee1-4c9c-9c92-d5f0c5bcfbe3.jpg",
+    "url": "https://www.tokyoartbeat.com/en/events/-/Tangetsutan-2027/BFE6-C46-A/2027-01-09",
+    "address": "4F Ishikura Bldg., 2-5 Nihombashi Odenmacho, Chuo-ku, Tokyo 103-0011",
+    "tags": [
+      "작가전"
+    ],
+    "keywords": [
+      "지로 미우라 갤러리",
+      "니혼바시"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-issy-wood-self-portraits-npg-2026",
+    "title": "Artist Focus. Issy Wood: Self-Portraits",
+    "venue": "National Portrait Gallery",
+    "city": "런던",
+    "country": "GB",
+    "lat": 51.5094,
+    "lon": -0.1281,
+    "genre": "회화",
+    "startDate": "2026-10-09",
+    "endDate": "2027-02-28",
+    "price": null,
+    "description": "영국 화가 이지 우드가 휴대폰 셀카를 바탕으로 그린 자화상 11점을 모은 전시. 국립초상화미술관이 동시대 초상화를 소개하려고 새로 시작한 '아티스트 포커스' 프로그램의 하나다.",
+    "url": "https://www.theartnewspaper.com/2026/10/14/theyre-not-candid-snapshots-of-me-at-all-issy-wood-on-her-intimate-self-portraits-at-londons-national-portrait-gallery",
+    "address": "St Martin's Place, London WC2H 0HE",
+    "keywords": [
+      "국립초상화미술관",
+      "내셔널 포트레이트 갤러리",
+      "NPG"
+    ],
+    "source": "manual"
+  },
+  {
+    "id": "eu-akingbade-heinemann-kunsthalle-zurich-2026",
+    "title": "Ayo Akingbade: Crossing / Caspar Heinemann: Tempting Fate",
+    "venue": "Kunsthalle Zürich",
+    "city": "취리히",
+    "country": "CH",
+    "lat": 47.3894,
+    "lon": 8.5209,
+    "genre": "미디어",
+    "startDate": "2026-09-26",
+    "endDate": "2027-01-10",
+    "price": null,
+    "description": "두 작가의 개인전이 함께 열린다. 아요 아킹바데는 건물과 도시 공간을 사람들이 어떻게 지나고 나누는지 살핀 단편 영화들을 취리히에서 찍은 신작과 함께 보여 준다. 캐스퍼 하이네만은 펑크·DIY 감각에 수리한 흑림 뻐꾸기시계를 섞은 대형 설치로 민속 이미지에 담긴 정치적 의미를 묻는다.",
+    "url": "https://www.e-flux.com/announcements/6787034/ayo-akingbadecrossingcaspar-heinemanntempting-fate",
+    "address": "Limmatstrasse 270, 8005 Zürich",
+    "keywords": [
+      "취리히 쿤스트할레",
+      "쿤스트할레 취리히",
+      "Löwenbräukunst"
+    ],
+    "source": "manual"
   }
 ]
