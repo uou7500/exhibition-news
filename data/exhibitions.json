@@ -1,22 +1,5 @@
 [
   {
-    "id": "culture-415306",
-    "title": "[청주 갤러리 원] A관 홀씨 개인전 \"네 어깨에 얼굴을 묻는다\"",
-    "venue": "CGV청주(서문) 갤러리원 1층",
-    "city": "청주",
-    "lat": 36.63508289706297,
-    "lon": 127.4869596346555,
-    "genre": "기타",
-    "startDate": "2026-12-29",
-    "endDate": "2027-01-01",
-    "price": 0,
-    "priceText": "무료",
-    "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/c25d04397cba4be4b5bcb56fd37ca1da.jpg",
-    "url": "https://www.instagram.com/cheongju_gallery_one/",
-    "address": "충청북도 청주시 상당구 상당로81번길 63 CGV청주(서문)",
-    "source": "culture.go.kr"
-  },
-  {
     "id": "culture-413513",
     "title": "라킷키 개인전 《점을 놓는 방법》",
     "venue": "KT&G 상상마당 [춘천]",
